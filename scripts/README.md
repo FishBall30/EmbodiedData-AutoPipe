@@ -1,11 +1,65 @@
-# 运行入口
+# Day 2 运行入口
 
-当前唯一可运行入口是：
+当前已实现固定来源下载、字段/时间质检、原创合成异常基准、HTML 汇总及运行留证。完整操作与原理见 [Day 2 教学](../docs/day2_walkthrough.md)。这些入口不运行 SAM、VLM、深度估计、6D 位姿或模型训练。
+
+以下 PowerShell 命令在仓库根目录执行。来源读取与完整测试需要 PyArrow/PyAV；已核验环境的轮子版本和哈希见 [day2.lock.txt](../requirements/day2.lock.txt)，该锁定文件面向 **CPython 3.14 / Windows x86-64**，其他平台需另行验证。
+
+## 1. 获取固定来源切片
 
 ```powershell
-python scripts/check_scaffold.py
+.\.venv\Scripts\python.exe scripts/fetch_dataset.py
 ```
 
-它只检查骨架文件、JSON 模板和本地文档链接，输出 JSON 并用非零退出码报告问题。它不训练模型，不访问 API，不验证算法效果。
+默认按 [来源清单](../data/manifests/aloha_source.json) 获取 `lerobot/aloha_sim_insertion_human` 固定 revision `a7de9cf6a59d1ad641d4c8e17e4f586abfe70580` 的十个文件，保存到 `data/raw/aloha-v21`：四个说明/元数据文件、三个 Parquet、三个视频。来源是 **simulation**；实际视频解码不意味着数据来自真机。
 
-后续训练、数据处理、推理与评测入口在实现且验证后再加入。不要在 README 中把尚不存在的脚本描述为可运行功能。
+- 可选参数：`--manifest`、`--output-dir`、`--ca-bundle`、`--timeout`、`--max-file-bytes`、`--max-seconds`。
+- 默认单次网络超时 30 秒、单文件上限 8 MiB、总下载时间预算 300 秒；保持 TLS 证书和主机名校验。
+- `--output-dir` 必须是本仓库 `data/raw` 下的子目录。已存在文件先验证，不能静默覆盖不匹配文件；失败的部分文件保留，需查明原因后处理。
+- 标准输出为 JSON 下载/校验记录；成功后本地保留 `download.json`。退出码 **0** 为成功，捕获的下载/校验失败为 **1**，命令行参数错误为 **2**。
+
+## 2. 运行质检与合成基准
+
+```powershell
+.\.venv\Scripts\python.exe scripts/run_pipeline.py --mode synthetic --output data/processed/my-synthetic-run
+.\.venv\Scripts\python.exe scripts/run_pipeline.py --mode source --output data/processed/my-source-run
+```
+
+两条命令应分别执行，每次立即检查 `$LASTEXITCODE`。输出目录必须尚不存在；再次运行时换新名称，保留旧证据。
+
+| 参数/模式 | 实际行为 |
+| --- | --- |
+| `--mode synthetic`（默认） | 仅使用版本化 [episodes.json](../data/samples/episodes.json)，拒绝 `--data-dir`；六个 parent 派生 78 个 case |
+| `--mode source` | 默认读取 `data/raw/aloha-v21`；先核验固定文件，再解析表格并实际解码 RGB；可用 `--data-dir` 指定同一固定来源的本地目录 |
+| `--config` | 默认 [day2.json](../configs/day2.json)，仅接受两个已定义的质检参数 |
+| `--output` | 必需；source 的逐帧输出必须留在本仓库被忽略的 `data/processed` 内 |
+
+每次输出 `episodes/`、`predictions.jsonl`、`summary.json` 和 `report.html`；synthetic 另有 `injection_manifest.jsonl`。汇总包含配置/输入哈希、数据来源、检查状态、告警与适用边界。标准输出为 JSON 汇总。退出码 **0** 表示流程完成，**2** 表示参数或处理失败；失败目录可能保留部分产物，不能仅凭文件存在判断完成。
+
+source 没有独立异常真值，不报告真实异常召回率。synthetic 的弱时间扰动可以漏检，标签不随检测阈值改写。HTML 只是规则报告。
+
+## 3. 运行测试并归档证据
+
+单独检查：
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p 'test_*.py' -v
+.\.venv\Scripts\python.exe scripts/check_scaffold.py
+```
+
+单元测试失败返回非零；骨架检查通过/失败分别返回 **0/1**。骨架检查只覆盖文件、模板、链接和忽略规则。
+
+源码和配置提交后，从干净工作区记录完整流程：
+
+```powershell
+.\.venv\Scripts\python.exe scripts/record_run.py --mode both
+```
+
+`record_run.py` 支持 `--mode synthetic|source|both`（默认 both）、`--timeout`（每步骤默认 180 秒，可设 1–600）与显式 `--allow-dirty`。开发运行若允许未提交改动，会保留源码快照并标记 `working_tree_clean=false`；不能称为干净提交复现。
+
+`both` 依次记录测试、synthetic、synthetic 独立重建、source、source 独立重建、骨架检查，共六步；下载不在此流程内。每步保存命令、stdout/stderr、退出码，并比较两次构建的全部产物哈希。来源逐帧产物留本地，公开目录保存汇总与原创 synthetic 证据。
+
+记录器成功返回 **0**，步骤失败/重建不一致/源码运行中变化返回 **1**；未允许脏工作区或参数不合法返回 **2**。子进程超时在运行记录中标为 **124**，整次记录判为失败。
+
+## 已有记录
+
+[首轮 Day 2 开发记录](../reports/runs/20261206T120027371750+0800-day2/run.json) 的六步均退出 0；69 个测试通过，两个模式的独立重建文件哈希一致。该次是有源码快照的 **非干净开发运行**。这份记录不替代后续干净源码提交上的正式运行。

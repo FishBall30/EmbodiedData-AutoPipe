@@ -19,3 +19,6 @@
 ## 已归档记录
 
 - [20261206T105700377504+0800-scaffold](20261206T105700377504+0800-scaffold/run.json)：Day 1 骨架检查。
+- [day2-environment](day2-environment/run.json)：本次隔离环境创建和锁定依赖安装的真实输出。
+- [day2-source-download](day2-source-download/run.json)：固定 revision 的真实下载、校验与 SHA-256。
+- [20261206T120027371750+0800-day2](20261206T120027371750+0800-day2/run.json)：首轮开发运行；69 tests，两个模式独立重建一致；非干净运行保留源码快照。合成逐 case 产物公开，来源逐帧产物本地忽略，只公开摘要与哈希。

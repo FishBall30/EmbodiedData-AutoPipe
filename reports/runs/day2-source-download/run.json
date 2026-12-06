@@ -1,0 +1,23 @@
+{
+  "is_template": false,
+  "started_at": "2026-12-06T11:58:35.632052+08:00",
+  "command": [
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+    "scripts/fetch_dataset.py",
+    "--ca-bundle",
+    "C:\\Program Files\\Git\\mingw64\\etc\\ssl\\certs\\ca-bundle.crt"
+  ],
+  "code_commit": "855ce558a202a664b8e6707eb9d717c305b1a874",
+  "working_tree_clean": false,
+  "source_snapshot_path": "source_snapshot",
+  "source_sha256": {
+    "scripts/fetch_dataset.py": "93a3a8b4c6f05db5ed8c0ed52e586eea1739a250bfbe177af94b7c28b2b1488c",
+    "src/embodied_data/lerobot_adapter.py": "ce6071b6597b00f998be209b67cc77de5db090ba30bf33040800e1e0a2889a35",
+    "data/manifests/aloha_source.json": "478728fca6e58044c4e530a374dd8d4d220e1b08802036c958fab4cb0fe5ea88"
+  },
+  "exit_code": 0,
+  "finished_at": "2026-12-06T11:58:56.784943+08:00",
+  "status": "completed",
+  "stdout_path": "stdout.txt",
+  "stderr_path": "stderr.txt"
+}

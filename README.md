@@ -1,101 +1,79 @@
 # EmbodiedData-AutoPipe
 
-面向机器人操作数据的多模态标注、质量检查与多样性分析学习项目。
+机器人操作数据的可追溯质检学习项目。**当前完成 Day 2 数据与时间轴基础闭环，实际工作日期为 2026-12-06。** Day 2 是冲刺阶段，不是回填的日历日期。
 
-**当前阶段：Day 1 仓库骨架（2026-12-06）。** 当前交付是目录约定、数据契约和实验记录模板。尚未选定并验证数据集，尚未接入模型，也没有已运行的标注、质检、训练或评测结果。本文中的模块、规模和验收项均为后续计划。
+已实现固定来源核验、Parquet/RGB 读取、字段与时序规则、原创合成异常基准、JSON/HTML 报告和运行证据归档。分割追踪、VLM、深度推理、几何与 6D 位姿仍是后续模块。
 
-## 项目目标与边界
+## 已实现与证据范围
 
-计划从一小批来源、许可和字段清楚的 episode 出发，建立“读取数据 → 标注候选 → 质量告警 → 人工抽查 → 汇总报告”的可复现流程。每条告警与每个结果都应能追溯到原始 episode、时间区间、模型版本、配置和代码提交。
-
-项目首先验证分割追踪、相对深度可视化、阶段描述和时序质检。具备经核验的度量深度、相机标定及坐标变换后，再开展 3D 几何与相对位姿实验。单目相对深度、OBB 或 ICP 的输出不直接构成准确 6D 位姿、真实接触或穿模的证据。
-
-真机数据与仿真数据分开标记、切分和报告。LeRobot 是候选数据生态；具体数据集是否包含深度、内外参、末端位姿和夹爪状态，必须逐项核验，不能根据格式或名称推定。
-
-## 当前完成情况
-
-| 项目 | 当前状态 | 说明 |
+| 内容 | 当前实现 | 结论边界 |
 | --- | --- | --- |
-| 目录、数据契约、实验记录约定 | Day 1 骨架 | 供后续实现和记录使用 |
-| 数据下载、许可与字段核验 | 未完成 | 尚无已确认的基准数据集 |
-| 分割、深度、语义模型接入 | 未实现 | 模型名称仅为候选方案 |
-| 质检、多样性统计、可视化 | 未实现 | 尚无可运行的算法流水线 |
-| 单元测试、集成测试、实验评测 | 未执行 | 不存在可报告的通过率或性能数字 |
-| 3D、相对位姿与 6D 评估 | 前提待核验 | 需满足数据与独立验证条件 |
+| 固定来源 | LeRobot ALOHA 仿真插入任务，固定 v2.1 revision，前三个完整 episode | 3 集共 1,500 帧，只作流程验证，不是真机采集 |
+| 读取与审计 | 10 个源文件校验；PyArrow 读取；PyAV 实际解码 RGB 与 PTS | 不按 FPS 编造视频时间轴；保留原始输入 |
+| 字段与时间 | 时间戳、帧 ID、state/action 形状和有限值、RGB 缺失与时间对齐 | 无告警仅表示启用规则未发现问题，不证明任务成功 |
+| 合成评测 | 6 个原创 parent × 13 个 case = 78；各 split 26 个 | 受控注入标签独立于检测器；不是来源数据真实异常标签 |
+| 报告 | 逐例告警、注入清单、混淆计数、覆盖与未知项、HTML | 材质/光照/遮挡未知；几何和 mask 为不可评估 |
+| 测试与复现 | 69 项单元/集成测试；两种模式各独立重建并比较文件哈希 | 运行状态及数量见真实日志，模型效果未评估 |
 
-本仓库不沿用准备材料中的“30 倍”“92.5% / 89.0%”等参考数字。实际结果产生后，才将数值及对应证据链接加入 README。
+首轮开发运行已完成：69 项测试通过，两种模式独立重建逐文件一致。合成测试集的任意告警统计为 TP=20、FP=0、FN=2、TN=4；两个 FN 是预先设计的弱时间扰动。来源三集未触发已启用规则，无独立真实异常标签，因此不计算真实召回率。开发运行带有完整源码快照，**不是干净代码提交的正式运行**。
 
-## 计划实现的最小闭环
+- [开发运行原始记录](reports/runs/20261206T120027371750+0800-day2/run.json)
+- [合成开发结果](reports/runs/20261206T120027371750+0800-day2/synthetic.summary.json)
+- [来源开发结果](reports/runs/20261206T120027371750+0800-day2/source.summary.json)
+- [正式实验索引](docs/experiments/README.md)与[运行证据索引](reports/runs/README.md)
 
-| 模块 | 拟实现内容 | 验收所需证据 |
-| --- | --- | --- |
-| 数据读取与检查 | 读取 episode、视频和可用状态；核验时间轴、字段、单位、缺失值 | 数据 manifest、字段审计、切分清单及异常样例 |
-| 分割与追踪 | 候选使用 Grounding DINO / SAM 2；保留对象 ID、mask 与追踪失败状态 | 少量人工检查帧、遮挡与漂移案例、原图和叠加图 |
-| 深度 | 先验证相对深度输出与可视化；度量深度单独标记来源和条件 | 有效像素统计、失败案例；有独立真值时才报告度量误差 |
-| 分层描述 | 候选使用 VLM 输出任务与阶段描述；做结构校验和可用状态一致性检查 | 结构化描述、来源帧、人工抽查记录和冲突告警 |
-| 时序质检 | 检查时间戳、帧缺失、mask 突变、可用状态连续性 | 故障注入配置、逐样本预测、混淆计数和误报分析 |
-| 多样性报告 | 统计已知任务、物体、场景、遮挡与光照分桶 | 分桶定义、计数、未知值占比与覆盖缺口 |
-| 几何扩展 | 在前提满足后探索反投影、OBB/ICP 相对位姿及几何告警 | 标定与尺度说明、独立验证、对称/遮挡/漂移失败案例 |
+## 快速复现
 
-VLM 生成的材质、动作或成功描述属于候选标签，须保留来源和置信状态。缺失的信号标为未知，不以默认值补成“正常”；复杂或恢复动作先保留并标记，不因耗时较长就删除。
-
-## 目录导航
-
-```text
-configs/                 配置约定，尚无可执行实验配置
-data/                    数据契约、来源清单和可公开样例约定
-docs/templates/          实验、运行元数据与日报模板
-docs/experiments/        实验记录索引约定
-reports/runs/            可公开的运行证据约定
-requirements/            环境与依赖记录约定
-scripts/                 后续命令入口约定
-src/embodied_data/       Python 包骨架，尚无算法实现
-tests/                   后续验证范围说明
-```
-
-- 数据来源、字段与切分要求：[data/README.md](data/README.md)。
-- 来源清单模板：[data/manifests/dataset.template.json](data/manifests/dataset.template.json)。
-- 实验记录：[docs/templates/experiment.md](docs/templates/experiment.md)；运行元数据：[docs/templates/run.json](docs/templates/run.json)；每日记录：[docs/templates/daily.md](docs/templates/daily.md)。
-- 实验索引：[docs/experiments/README.md](docs/experiments/README.md)；运行证据：[reports/runs/README.md](reports/runs/README.md)。
-- 后续执行入口：[scripts/README.md](scripts/README.md)；配置：[configs/README.md](configs/README.md)；环境：[requirements/README.md](requirements/README.md)。
-
-## 如何开始下一步
-
-目前没有可执行的训练、推理或评测命令；也没有“一键复现已完成实验”的承诺。下一步按以下顺序推进：
-
-1. 选定候选数据集的固定 revision，核实许可、实际文件大小、真机/仿真属性及字段，填写数据 manifest。
-2. 先检查少量完整 episode 的时间轴和模态，确定哪些功能有数据支持；记录缺失字段及不启用的模块。
-3. 按原始 episode 和采集场景确定开发/验证/测试边界，再生成抽帧、标签和异常副本。
-4. 实现数据检查器及代表性测试，先保留可解释的成功与失败案例，再接入第一个模型。
-5. 每接入一个模块，补齐真实执行命令、依赖锁定信息、输入输出说明、测试和实验记录；可运行后才把命令加入本文件。
-
-## 实验与提交证据
-
-每次正式实验先提交代码与配置为 A，在代码工作区干净的状态下运行，记录 A 的完整 SHA。数据、模型和被忽略的权重另记 revision 与哈希。随后将日志、指标、逐样本预测和分析提交为 B，由 B 引用 A。
-
-结果至少说明运行起止时间与时区、环境、输入清单、命令、随机种子、退出码、评价单位及限制。失败、超时和无效输入也保留记录。一个代码提交或一张截图不能单独证明实验通过。
-
-合成异常实验与真实异常抽查分开报告；按异常类型列出 TP、FP、FN 和样本数，并明确是在帧、事件还是 episode 层面评价。速度对比须使用相同输入、输出质量要求和计时边界，不能直接把模型吞吐换算成人工标注提效倍数。
-
-## 最小交付验收
-
-- 从固定数据清单恢复输入，并能解释字段来源、单位、许可和切分方式。
-- 一个真实运行的“读取 → 标注 → 告警 → 报告”小规模闭环，输出与源码提交对应。
-- 正常、缺失、遮挡/漂移及恢复动作等代表性案例有检查记录。
-- 合成异常基准与独立人工抽查分别报告，包含误报、漏报和未知情况。
-- 公开仓库中能定位配置、命令、日志、结果和失败分析；不上传凭据、无授权数据或大模型权重。
-- 几何扩展若前提不足，明确保留为未完成项，不以可视化效果替代精度验证。
-
-以上均为后续验收目标，当前尚未达成。
-
-## Day 1 骨架检查
-
-2026-12-06 已实际通过骨架检查：文件与模板、文档链接、Git 忽略规则。此结果不包含算法测试、训练或模型效果。
-
-在本仓库根目录运行：
+以下命令在仓库根目录逐条执行，每步检查退出码。已验证环境为 Windows 11、Python 3.14.6；锁文件只包含本次 Windows CPython 3.14 可用 wheel 的精确哈希，未宣称跨平台验证。
 
 ```powershell
-python scripts/check_scaffold.py
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --only-binary=:all: --require-hashes -r requirements/day2.lock.txt
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p 'test_*.py' -v
+.\.venv\Scripts\python.exe scripts/run_pipeline.py --mode synthetic --output data/processed/my-synthetic-run
 ```
 
-此命令只验证文件、模板、文档链接与 Git 忽略规则，不代表模型或算法验证。实际记录见 [运行产物](reports/runs/README.md)。
+本机实际安装显式使用了可信 Git CA 包，完整命令与依赖见[环境说明](requirements/README.md)。如证书验证失败，修正信任链，不关闭 TLS 校验。
+
+```powershell
+.\.venv\Scripts\python.exe scripts/fetch_dataset.py --ca-bundle "C:\Program Files\Git\mingw64\etc\ssl\certs\ca-bundle.crt"
+.\.venv\Scripts\python.exe scripts/run_pipeline.py --mode source --output data/processed/my-source-run
+```
+
+下载脚本固定 revision，核验文件大小及官方 Git blob/LFS 标识。后续流水线在运行前后再次核验输入。无需模型、GPU 或 API Token。已有输出目录不会覆盖；复跑时使用新目录。
+
+代码与配置提交后，在干净工作区执行正式记录器：
+
+```powershell
+.\.venv\Scripts\python.exe scripts/record_run.py --mode both
+```
+
+记录器运行测试、合成流水线及独立重建、来源流水线及独立重建、骨架检查，保存真实命令、时间、退出码、源码和输出哈希。开发时可显式加 `--allow-dirty`，这会标记非干净状态并保存源码快照。
+
+## 输入和判断逻辑
+
+来源：[`lerobot/aloha_sim_insertion_human`](https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/tree/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580)，revision `a7de9cf6a59d1ad641d4c8e17e4f586abfe70580`。MIT 数据卡与实际文件哈希见[来源清单](data/manifests/aloha_source.json)。
+
+来源为 50 FPS、640×480 RGB、各 14 维 state/action；单位未建立，不能把前三维叫末端 XYZ，也不计算米制速度/加速度/jerk。`next.done` 不等同任务成功。深度、内外参和 mask 均缺失。
+
+`gap_factor=1.5`：50 FPS 名义间隔 0.02 秒，实际相邻间隔大于约 0.03 秒报警；RGB 对齐容差为 0.002 秒。保留帧顺序和缺失情况，不排序、补零或删掉恢复动作来消除问题。规则和参数见[配置](configs/day2.json)。
+
+先按原始 group 哈希切分，再生成异常版本，避免同源泄漏。来源三组实际为 development=2、test=1、validation=0；没有可用于来源验证的独立 cohort。原创合成六个 parent 有意保证每个 split 两个，并不服从自然采样比例。
+
+合成名义 10 FPS，弱时间扰动把间隔从 0.10 秒增至 0.12 秒，未超过 0.15 秒检测阈值。保留其独立注入标签与 FN，不事后改标签或用测试集调阈值。指标按 episode-case / 异常类型归账，重复帧告警不重复计 TP；零分母为 null。
+
+## 阅读顺序与目录
+
+1. [逐步原理与十个面试追问](docs/day2_walkthrough.md)。
+2. [数据契约与来源边界](data/README.md)、[环境](requirements/README.md)、[命令与退出码](scripts/README.md)。
+3. [检查器](src/embodied_data/quality.py)、[注入和评价](src/embodied_data/benchmark.py)、[来源适配器](src/embodied_data/lerobot_adapter.py)、[测试](tests/README.md)。
+4. [失败/漏报分析](docs/bad_cases.md)、[设计决策](docs/decisions.md)、[Day 2 日报](docs/daily/2026-12-06-day2.md)。
+5. [实验模板](docs/templates/experiment.md)、[运行模板](docs/templates/run.json)、[每日模板](docs/templates/daily.md)。
+
+`data/raw`、`data/processed` 与 `.venv` 被忽略。原始表格/视频及来源逐帧派生结果留在本地；公开来源元数据、哈希、汇总和原创合成样例/预测。日志不以示例数字填充，不沿用准备材料的参考指标。
+
+## 后续阶段
+
+在今天的输入契约上增加少量人工核验帧，再分别接入分割追踪、语义候选标签及其失败检查。相对深度不能替代度量深度；没有尺度、内外参、坐标变换和独立真值，不能把 OBB/ICP 可视化叫准确 6D 位姿、接触或穿模检测。本阶段没有训练或业务提效倍数结论。
+
+正式证据采用“代码提交 A → 干净运行 → 引用 A 的结果提交 B → 推送并核对远端”。本次设计、代码、测试与文档由 AI 辅助实施；面试时按实际贡献说明，不将自动辅助生成的内容描述为独立手写或未做过的人工标注。

@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "mode": "source",
+  "source_type": "simulation",
+  "config": {
+    "gap_factor": 1.5,
+    "alignment_tolerance_s": 0.002
+  },
+  "config_sha256": "9d8893fb5c545eb953de8d23a1def12dfca656ccf683a38494f9ac3196e34831",
+  "input_sha256": {
+    "README.md": "f004390502a361d7c0b0f1159d4450b4f609733954598085ec793eab558eefc0",
+    "meta/info.json": "6dafe95948e161c394533acb8bc535eea76fc1a722b7071de4e9afed967fb7f4",
+    "meta/episodes.jsonl": "57ac720e519214ffbe2a9a67ace87dff61799960344ab8a9fe3f2d64e3cbe856",
+    "meta/tasks.jsonl": "09e46c419df295f8b6e7d2d6f9252e7e7395999c619fda7540d2fe2b70fef023",
+    "data/chunk-000/episode_000000.parquet": "2dd2ee999dbc8727df7183199050cd9deafc8f190cdcc571eab282b85faa14ce",
+    "data/chunk-000/episode_000001.parquet": "ca307ae42803f7eabda91a0381df48093897eb40d3d050d3b8f0f43665b36ef5",
+    "data/chunk-000/episode_000002.parquet": "fb79b9e15716137ae5c0f7ff9f2da8ad791f571409c98b539205c54d724bd65f",
+    "videos/chunk-000/observation.images.top/episode_000000.mp4": "5a57aade7d8510ef1cc8778f90cfa86749c95fa0c5a5e80cb166b2edd0f7189a",
+    "videos/chunk-000/observation.images.top/episode_000001.mp4": "26fb79228e3192bec4604f42e530ce58b452134244edb43907e4ab6941574b79",
+    "videos/chunk-000/observation.images.top/episode_000002.mp4": "158d47fc66e5c937b21709f46f673d746ae4bd73f203352ae560a60ef59fb853"
+  },
+  "episode_count": 3,
+  "original_episode_count": 3,
+  "frame_count": 1500,
+  "status_counts": {
+    "pass": 3
+  },
+  "alert_counts": {},
+  "check_status_counts": {
+    "action/pass": 3,
+    "alignment/pass": 3,
+    "frame_index/pass": 3,
+    "mask_tracking/not_evaluable": 3,
+    "metric_geometry/not_evaluable": 3,
+    "rgb/pass": 3,
+    "state/pass": 3,
+    "timestamp/pass": 3
+  },
+  "coverage": {
+    "split_case_counts": {
+      "development": 2,
+      "test": 1
+    },
+    "task_counts": {
+      "Insert the peg into the socket.": 3
+    },
+    "material_unknown": 3,
+    "lighting_unknown": 3,
+    "occlusion_unknown": 3,
+    "original_groups": 3
+  },
+  "source_audit": {
+    "schema_version": 1,
+    "dataset_id": "lerobot/aloha_sim_insertion_human",
+    "source_revision": "a7de9cf6a59d1ad641d4c8e17e4f586abfe70580",
+    "source_type": "simulation",
+    "episode_count": 3,
+    "source_feature_names": [
+      "observation.images.top",
+      "observation.state",
+      "action",
+      "episode_index",
+      "frame_index",
+      "timestamp",
+      "next.done",
+      "index",
+      "task_index"
+    ],
+    "source_state_names": [
+      "left_waist",
+      "left_shoulder",
+      "left_elbow",
+      "left_forearm_roll",
+      "left_wrist_angle",
+      "left_wrist_rotate",
+      "left_gripper",
+      "right_waist",
+      "right_shoulder",
+      "right_elbow",
+      "right_forearm_roll",
+      "right_wrist_angle",
+      "right_wrist_rotate",
+      "right_gripper"
+    ],
+    "source_action_names": [
+      "left_waist",
+      "left_shoulder",
+      "left_elbow",
+      "left_forearm_roll",
+      "left_wrist_angle",
+      "left_wrist_rotate",
+      "left_gripper",
+      "right_waist",
+      "right_shoulder",
+      "right_elbow",
+      "right_forearm_roll",
+      "right_wrist_angle",
+      "right_wrist_rotate",
+      "right_gripper"
+    ],
+    "source_integrity": "all_ten_files_verified_against_pinned_official_hashes",
+    "units_status": "unknown; no metric geometry or physical-speed claims",
+    "dependencies": {
+      "pyarrow": "26.0.1",
+      "av": "19.0.2"
+    },
+    "episodes": [
+      {
+        "episode_id": "aloha-000000",
+        "original_episode_index": 0,
+        "split": "development",
+        "parquet_rows": 500,
+        "metadata_frames": 500,
+        "metadata_length_matches": true,
+        "state_dimensions": {
+          "14": 500
+        },
+        "action_dimensions": {
+          "14": 500
+        },
+        "decoded_frames": 500,
+        "decoded_width": 640,
+        "decoded_height": 480,
+        "decoded_fps": 50.0,
+        "video_codec": "libdav1d",
+        "pts_available": 500,
+        "frame_sizes": [
+          {
+            "width": 640,
+            "height": 480,
+            "count": 500
+          }
+        ],
+        "rows_with_rgb": 500,
+        "known_columns": [
+          "observation.state",
+          "action",
+          "episode_index",
+          "frame_index",
+          "timestamp",
+          "next.done",
+          "index",
+          "task_index"
+        ],
+        "task_labels": [
+          "Insert the peg into the socket."
+        ],
+        "unknown_task_indices": 0,
+        "value_normalization": {}
+      },
+      {
+        "episode_id": "aloha-000001",
+        "original_episode_index": 1,
+        "split": "test",
+        "parquet_rows": 500,
+        "metadata_frames": 500,
+        "metadata_length_matches": true,
+        "state_dimensions": {
+          "14": 500
+        },
+        "action_dimensions": {
+          "14": 500
+        },
+        "decoded_frames": 500,
+        "decoded_width": 640,
+        "decoded_height": 480,
+        "decoded_fps": 50.0,
+        "video_codec": "libdav1d",
+        "pts_available": 500,
+        "frame_sizes": [
+          {
+            "width": 640,
+            "height": 480,
+            "count": 500
+          }
+        ],
+        "rows_with_rgb": 500,
+        "known_columns": [
+          "observation.state",
+          "action",
+          "episode_index",
+          "frame_index",
+          "timestamp",
+          "next.done",
+          "index",
+          "task_index"
+        ],
+        "task_labels": [
+          "Insert the peg into the socket."
+        ],
+        "unknown_task_indices": 0,
+        "value_normalization": {}
+      },
+      {
+        "episode_id": "aloha-000002",
+        "original_episode_index": 2,
+        "split": "development",
+        "parquet_rows": 500,
+        "metadata_frames": 500,
+        "metadata_length_matches": true,
+        "state_dimensions": {
+          "14": 500
+        },
+        "action_dimensions": {
+          "14": 500
+        },
+        "decoded_frames": 500,
+        "decoded_width": 640,
+        "decoded_height": 480,
+        "decoded_fps": 50.0,
+        "video_codec": "libdav1d",
+        "pts_available": 500,
+        "frame_sizes": [
+          {
+            "width": 640,
+            "height": 480,
+            "count": 500
+          }
+        ],
+        "rows_with_rgb": 500,
+        "known_columns": [
+          "observation.state",
+          "action",
+          "episode_index",
+          "frame_index",
+          "timestamp",
+          "next.done",
+          "index",
+          "task_index"
+        ],
+        "task_labels": [
+          "Insert the peg into the socket."
+        ],
+        "unknown_task_indices": 0,
+        "value_normalization": {}
+      }
+    ]
+  },
+  "benchmark": null,
+  "ground_truth_for_original_source": null,
+  "limitations": [
+    "Field/time pass does not establish task success, physical plausibility or safety.",
+    "Simulation, original synthetic fixtures and real robot data are distinct origins.",
+    "State/action units may be unknown; no physical speed, acceleration, jerk or XYZ is computed.",
+    "No segmentation, depth inference, calibration, contact or 6D pose module was run.",
+    "A frame-index or timestamp gap is evidence of a sequence inconsistency, not proof of sensor frame loss.",
+    "Source episodes have no independently reviewed anomaly truth; no real-anomaly recall is reported."
+  ],
+  "input_unchanged_during_run": true
+}

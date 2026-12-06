@@ -1,12 +1,19 @@
 # 第三方来源与许可
 
-本仓库的 MIT 许可适用于本仓库有权许可的原创代码与文档，不改变第三方代码、数据、模型或输出的许可。
+本仓库的 MIT 许可适用于本仓库有权许可的原创代码与文档，不改变第三方数据、软件、编解码库、模型或输出的许可。
 
-Day 1 尚未复制第三方实现、下载模型权重或纳入原始数据集。README 中提到的模型与框架是候选方案，不代表已经集成。
+## Day 2 实际使用的资源
 
-引入资源时记录以下实际信息，再公开允许分发的部分：
+| 资源 | 官方来源与固定版本 | 声明来源 | 本项目用途及公开方式 |
+| --- | --- | --- | --- |
+| ALOHA insertion human 仿真数据 | [LeRobot 固定数据卡](https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/blob/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/README.md)，revision `a7de9cf6a59d1ad641d4c8e17e4f586abfe70580` | 固定数据卡声明 `license: mit`；保留原来源与引用信息 | 下载前 3 个完整 episode，用于字段/时间审计；不提交源 Parquet、MP4、视频帧或逐帧向量，只公开必要摘要、获取方法与哈希 |
+| PyArrow | [PyPI 26.0.1](https://pypi.org/project/pyarrow/26.0.1/) | 安装包 METADATA：`Apache-2.0`，随包 `LICENSE.txt` / `NOTICE.txt` | 本地读取 Parquet；仓库保存版本和 wheel 哈希，不分发 wheel |
+| PyAV | [PyPI 19.0.2](https://pypi.org/project/av/19.0.2/) | 安装包 METADATA：`BSD-3-Clause`，随包 `LICENSE.txt` 与作者声明 | 本地 CPU 视频解码；编解码库自身声明仍适用，仓库不分发 wheel 或 DLL |
 
-| 资源 | 官方来源 | 固定版本/revision | 许可证/使用条款 | 本项目用途 | 是否允许再分发 |
-| --- | --- | --- | --- | --- | --- |
+数据卡中的结构示例仍写 v2.0，实际固定 revision 的 `meta/info.json` 写 v2.1；运行按经校验的实际文件解释。数据集中的 `sim` 表示仿真，不能写成真机采集。完整文件清单与官方预期标识见 [aloha_source.json](data/manifests/aloha_source.json)。
 
-数据和权重优先通过官方获取脚本与版本清单复现，不直接提交到 Git。
+实际[数据获取记录](reports/runs/day2-source-download/run.json)和[环境安装记录](reports/runs/day2-environment/run.json)已保存。原始输入留在被忽略的目录，源逐帧输出也不纳入公开仓库；公开原创合成 parent/注入 case 不复制第三方源轨迹，不能被宣传为真实机器人样本。
+
+## 后续资源
+
+Grounding DINO、SAM、Depth Anything、VLM、FoundationPose 等仍为候选方案，本阶段未下载或集成其模型权重。后续引入时分别记录官方来源、固定版本、代码/权重/数据的具体条款、用途和允许公开的范围；本项目 MIT 许可不替代这些条件。

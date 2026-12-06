@@ -1,5 +1,47 @@
-# 测试计划
+# Day 2 测试与验证边界
 
-Day 1 尚未实现算法测试；`scripts/check_scaffold.py` 是文件与模板检查，不计为模型测试。
+已实现字段/时间质检、原创异常基准、来源适配和 CLI 测试。完整原理与复现步骤见 [Day 2 教学](../docs/day2_walkthrough.md)，运行入口见 [scripts/README.md](../scripts/README.md)。
 
-后续针对数据契约、边界输入、评价指标与真实缺陷建立有判别力的测试。模型/训练实验单独记录，不用静态检查成功代替。失败、跳过和环境不可用应明确报告。
+| 测试文件 | 首轮记录的方法数 | 主要验证对象 |
+| --- | --- | --- |
+| [test_quality.py](test_quality.py) | 34 | 严格 metadata、无效测量、秒/毫秒、阈值边界、相邻比较复位、未知与缺失、来源隔离、输入不变 |
+| [test_benchmark.py](test_benchmark.py) | 21 | 实际注入编辑、独立真值、父数据保护、group/split、哈希、弱扰动漏报、case 级混淆计数与零分母 |
+| [test_adapter.py](test_adapter.py) | 8 | 来源解析与规范化边界、适配器输入及文件验证 |
+| [test_cli.py](test_cli.py) | 6 | 命令行成功/失败、输出保护、来源输出边界、复现相关行为 |
+
+数字是已记录版本中的测试方法数量，不是质量保证等级，也不包括每个方法内部的所有参数子例。后续代码改变后，以对应运行日志的实际数量为准。
+
+## 如何运行
+
+完整测试在项目根目录使用已准备好的环境执行：
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p 'test_*.py' -v
+```
+
+来源适配测试需要已安装的 PyArrow/PyAV；已核验轮子版本与哈希见 [day2.lock.txt](../requirements/day2.lock.txt)。锁定目标为 CPython 3.14 / Windows x86-64，不能无验证地外推到其他 Python/平台。
+
+单独运行质量规则测试可使用：
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p 'test_quality.py' -v
+```
+
+每次检查退出码和标准错误中的 unittest 总结。失败、跳过、超时或缺依赖应分别报告，不能仅以“命令启动了”认定通过。`scripts/check_scaffold.py` 另做文件/模板/链接检查，不计入算法测试。
+
+## 已执行的首轮开发验证
+
+[20261206T120027371750+0800-day2](../reports/runs/20261206T120027371750+0800-day2/run.json) 记录了六个步骤，均退出 0；[测试原始输出](../reports/runs/20261206T120027371750+0800-day2/tests.stderr.txt) 显示 **69 个测试通过**。
+
+该次同时执行了来源与 synthetic 流水线，并各自在新目录独立重建，产物文件哈希一致。来源记录为三个**仿真** episode，每集 500 帧，确实完成 RGB 解码；synthetic 为 78 个 case，其中测试 split 为 26 个。视频解码和实际数据集切片运行是额外集成证据，不能与只检查 Python 单元行为混为一谈。
+
+这次运行的 `working_tree_clean=false`，源码快照已归档；它是开发验证，不能写作已经完成干净源码提交复现。之后的正式运行应保留新的 run_id、源码 SHA 和独立结果，不覆盖本次记录。
+
+## 测试有意保留的限制
+
+- 弱时间扰动在默认阈值下应出现 `TIME_GAP` FN；测试验证这一限制，不要求所有注入异常都被检出。
+- 同一 case 的同类型多条告警只记一次；无正例或无预测正例时，相应指标为 `null` 并带原因。
+- 长静止和回退恢复动作不自动算作坏轨迹；状态是未完全确定物理单位的向量，未验证物理速度、加速度、jerk 或末端 XYZ。
+- 声明存在度量深度、标定或 mask 也不会使尚未实现的模块通过；几何和 mask 检查保持 `not_evaluable`。
+- 原创合成标签与来源数据的未知异常真值分开。没有真实异常标签，不报告真实异常 Precision/Recall。
+- 没有执行 SAM、VLM、深度推理、6D 位姿或机器人控制验证；三个来源 episode 与受控合成基准不能证明跨场景泛化。

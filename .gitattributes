@@ -3,3 +3,5 @@
 *.jpg binary
 *.jpeg binary
 *.mp4 binary
+# Preserve captured evidence bytes, including native stdout/stderr line endings.
+reports/runs/** -text whitespace=cr-at-eol

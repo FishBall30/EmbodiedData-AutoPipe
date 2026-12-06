@@ -1,1 +1,1 @@
-"""Project namespace only. Business algorithms are not implemented yet."""
+"""Episode ingestion and explicit field/time quality checks for learning workflows."""

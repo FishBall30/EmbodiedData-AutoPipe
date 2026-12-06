@@ -1,0 +1,57 @@
+{
+  "is_template": false,
+  "started_at": "2026-12-06T12:14:30.356727+08:00",
+  "scope": "Final documentation and exact algorithm input files; corrected path scope",
+  "code_commit": "240556a4d8bd648ddb24a8ed90ea3219d8df7cd8",
+  "working_tree_clean": false,
+  "checked_files": [
+    "scripts/check_scaffold.py",
+    "scripts/fetch_dataset.py",
+    "scripts/record_run.py",
+    "scripts/run_pipeline.py",
+    "src/embodied_data/__init__.py",
+    "src/embodied_data/benchmark.py",
+    "src/embodied_data/lerobot_adapter.py",
+    "src/embodied_data/quality.py",
+    "tests/test_adapter.py",
+    "tests/test_benchmark.py",
+    "tests/test_cli.py",
+    "tests/test_quality.py",
+    "configs/day2.json",
+    "requirements/day2.lock.txt",
+    "data/samples/episodes.json"
+  ],
+  "algorithm_hashes_equal_commit": {
+    "scripts/check_scaffold.py": true,
+    "scripts/fetch_dataset.py": true,
+    "scripts/record_run.py": true,
+    "scripts/run_pipeline.py": true,
+    "src/embodied_data/__init__.py": true,
+    "src/embodied_data/benchmark.py": true,
+    "src/embodied_data/lerobot_adapter.py": true,
+    "src/embodied_data/quality.py": true,
+    "tests/test_adapter.py": true,
+    "tests/test_benchmark.py": true,
+    "tests/test_cli.py": true,
+    "tests/test_quality.py": true,
+    "configs/day2.json": true,
+    "requirements/day2.lock.txt": true,
+    "data/samples/episodes.json": true
+  },
+  "scaffold_exit_code": 0,
+  "scaffold_result": {
+    "check": "day1_scaffold",
+    "status": "passed",
+    "checked_at": "2026-12-06T04:14:30.966744+00:00",
+    "python": "3.14.6",
+    "required_files_checked": 20,
+    "local_links_checked": 113,
+    "ignore_cases_checked": 11,
+    "errors": [],
+    "limitations": [
+      "No model, data download, training or algorithm evaluation was performed."
+    ]
+  },
+  "finished_at": "2026-12-06T12:14:30.977134+08:00",
+  "status": "completed"
+}

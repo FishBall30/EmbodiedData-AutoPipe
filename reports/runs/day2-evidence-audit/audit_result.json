@@ -1,0 +1,795 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-12-06T04:13:03.481574+00:00",
+  "audit_script_sha256": "932b08194f7e1c85d5b3185ee3dfb3aa9dc8076c0cbd5769f82ebe402b3269d7",
+  "tool_versions": {
+    "python": "3.14.6",
+    "os": "Windows-11-10.0.26200-SP0",
+    "git": "git version 2.53.0.windows.2"
+  },
+  "command": [
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+    "-B",
+    "reports/runs/day2-evidence-audit/audit_evidence.py"
+  ],
+  "run_id": "20261206T121040690143+0800-day2",
+  "code_commit": "240556a4d8bd648ddb24a8ed90ea3219d8df7cd8",
+  "checks": [
+    {
+      "name": "run_completion_and_historical_flags",
+      "passed": true,
+      "working_tree_clean": true,
+      "source_unchanged_during_run": true
+    },
+    {
+      "name": "source_manifest_matches_commit_blobs",
+      "passed": true,
+      "files_checked": 39,
+      "mismatches": [],
+      "missing_manifest_paths": [],
+      "extra_manifest_paths": []
+    },
+    {
+      "name": "manifest_files_still_match_at_audit",
+      "passed": true,
+      "files_checked": 39,
+      "mismatches": []
+    },
+    {
+      "name": "synthetic_artifact_hashes_and_rebuild",
+      "passed": true,
+      "files_checked": 82,
+      "mismatches": [],
+      "rebuild_identical": true
+    },
+    {
+      "name": "synthetic_public_summary_and_stdout",
+      "passed": true
+    },
+    {
+      "name": "synthetic_input_hashes",
+      "passed": true,
+      "files_checked": 1
+    },
+    {
+      "name": "source_artifact_hashes_and_rebuild",
+      "passed": true,
+      "files_checked": 6,
+      "mismatches": [],
+      "rebuild_identical": true
+    },
+    {
+      "name": "source_public_summary_and_stdout",
+      "passed": true
+    },
+    {
+      "name": "source_input_hashes",
+      "passed": true,
+      "files_checked": 10
+    },
+    {
+      "name": "six_steps_successful",
+      "passed": true,
+      "steps": [
+        {
+          "name": "tests",
+          "exit_code": 0
+        },
+        {
+          "name": "synthetic",
+          "exit_code": 0
+        },
+        {
+          "name": "synthetic_rebuild",
+          "exit_code": 0
+        },
+        {
+          "name": "source",
+          "exit_code": 0
+        },
+        {
+          "name": "source_rebuild",
+          "exit_code": 0
+        },
+        {
+          "name": "scaffold",
+          "exit_code": 0
+        }
+      ]
+    },
+    {
+      "name": "test_log_69_ok",
+      "passed": true,
+      "logged_test_count": 69,
+      "individual_ok_lines": 69
+    },
+    {
+      "name": "scaffold_stdout_success",
+      "passed": true
+    },
+    {
+      "name": "case_identity_and_group_isolation",
+      "passed": true,
+      "cases": 78,
+      "original_parents": 6,
+      "case_kinds": 13
+    },
+    {
+      "name": "all_saved_codes_in_audited_vocabulary",
+      "passed": true
+    },
+    {
+      "name": "independent_saved_label_prediction_confusion",
+      "passed": true
+    },
+    {
+      "name": "source_validation_explicit_zero",
+      "passed": true,
+      "split_case_counts": {
+        "development": 2,
+        "validation": 0,
+        "test": 1
+      }
+    },
+    {
+      "name": "source_counts_and_scope",
+      "passed": true
+    }
+  ],
+  "method": "Read saved files, hash bytes, read Git blobs, and independently count saved labels/predictions.",
+  "limitations": [
+    "No test suite, detector or full pipeline was rerun.",
+    "Clean-at-start and unchanged-during-run are recorded historical flags; present files and commit bytes are separately checked.",
+    "The audit does not establish real-anomaly truth or robot task success."
+  ],
+  "evidence_input_sha256": {
+    "run.json": "da79f484550de522b8a3ffd1e832c74425d9e7ee553c093363532cecb90fe0fd",
+    "source_manifest.json": "aab763858bccedbeae38a26c2828992abd2f546ca212c71fd013375e668eced2",
+    "synthetic.summary.json": "c67652a7e993f3c87478b0e9f17e53861c94877c9b7df3867e978158c6382542",
+    "source.summary.json": "74890917dfed28636d20b3483b2709579a52c52ec63ce4d7d5cefa61983031f3",
+    "synthetic/injection_manifest.jsonl": "657d5ffc7b7d939f2c461034728b3248b35eb1b830d9f678a24a357c9382ba31",
+    "synthetic/predictions.jsonl": "86150b814810772cd43d291b23b86bdacbbf1794a854d8b69bcda32597800541",
+    "tests.stderr.txt": "e250d990c1cdb37d6bc7c8db530d956f26b2d7a64ce779bbc71ef21512827736"
+  },
+  "independently_recomputed_confusion": {
+    "all": {
+      "cases": 78,
+      "by_type": {
+        "TIMESTAMP_INVALID": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "tn": 72,
+          "samples": 78,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "TIMESTAMP_DUPLICATE": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "tn": 72,
+          "samples": 78,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "TIMESTAMP_REVERSED": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "tn": 72,
+          "samples": 78,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "TIME_GAP": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 6,
+          "tn": 60,
+          "samples": 78,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "FRAME_INDEX_INVALID": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 78,
+          "samples": 78,
+          "precision": null,
+          "recall": null,
+          "precision_undefined_reason": "no_predicted_positives",
+          "recall_undefined_reason": "no_ground_truth_positives"
+        },
+        "FRAME_INDEX_ORDER": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 78,
+          "samples": 78,
+          "precision": null,
+          "recall": null,
+          "precision_undefined_reason": "no_predicted_positives",
+          "recall_undefined_reason": "no_ground_truth_positives"
+        },
+        "FRAME_GAP": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "tn": 72,
+          "samples": 78,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "STATE_SHAPE": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "tn": 72,
+          "samples": 78,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "STATE_INVALID": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "tn": 72,
+          "samples": 78,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "ACTION_SHAPE": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 78,
+          "samples": 78,
+          "precision": null,
+          "recall": null,
+          "precision_undefined_reason": "no_predicted_positives",
+          "recall_undefined_reason": "no_ground_truth_positives"
+        },
+        "ACTION_INVALID": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "tn": 72,
+          "samples": 78,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "RGB_MISSING": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "tn": 72,
+          "samples": 78,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "RGB_TIME_MISMATCH": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "tn": 72,
+          "samples": 78,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        }
+      },
+      "any_flag": {
+        "tp": 60,
+        "fp": 0,
+        "fn": 6,
+        "tn": 12,
+        "samples": 78,
+        "precision": 1.0,
+        "recall": 0.9090909090909091,
+        "precision_undefined_reason": null,
+        "recall_undefined_reason": null
+      }
+    },
+    "development": {
+      "cases": 26,
+      "by_type": {
+        "TIMESTAMP_INVALID": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "TIMESTAMP_DUPLICATE": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "TIMESTAMP_REVERSED": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "TIME_GAP": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 2,
+          "tn": 20,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "FRAME_INDEX_INVALID": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 26,
+          "samples": 26,
+          "precision": null,
+          "recall": null,
+          "precision_undefined_reason": "no_predicted_positives",
+          "recall_undefined_reason": "no_ground_truth_positives"
+        },
+        "FRAME_INDEX_ORDER": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 26,
+          "samples": 26,
+          "precision": null,
+          "recall": null,
+          "precision_undefined_reason": "no_predicted_positives",
+          "recall_undefined_reason": "no_ground_truth_positives"
+        },
+        "FRAME_GAP": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "STATE_SHAPE": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "STATE_INVALID": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "ACTION_SHAPE": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 26,
+          "samples": 26,
+          "precision": null,
+          "recall": null,
+          "precision_undefined_reason": "no_predicted_positives",
+          "recall_undefined_reason": "no_ground_truth_positives"
+        },
+        "ACTION_INVALID": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "RGB_MISSING": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "RGB_TIME_MISMATCH": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        }
+      },
+      "any_flag": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 2,
+        "tn": 4,
+        "samples": 26,
+        "precision": 1.0,
+        "recall": 0.9090909090909091,
+        "precision_undefined_reason": null,
+        "recall_undefined_reason": null
+      }
+    },
+    "validation": {
+      "cases": 26,
+      "by_type": {
+        "TIMESTAMP_INVALID": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "TIMESTAMP_DUPLICATE": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "TIMESTAMP_REVERSED": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "TIME_GAP": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 2,
+          "tn": 20,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "FRAME_INDEX_INVALID": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 26,
+          "samples": 26,
+          "precision": null,
+          "recall": null,
+          "precision_undefined_reason": "no_predicted_positives",
+          "recall_undefined_reason": "no_ground_truth_positives"
+        },
+        "FRAME_INDEX_ORDER": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 26,
+          "samples": 26,
+          "precision": null,
+          "recall": null,
+          "precision_undefined_reason": "no_predicted_positives",
+          "recall_undefined_reason": "no_ground_truth_positives"
+        },
+        "FRAME_GAP": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "STATE_SHAPE": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "STATE_INVALID": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "ACTION_SHAPE": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 26,
+          "samples": 26,
+          "precision": null,
+          "recall": null,
+          "precision_undefined_reason": "no_predicted_positives",
+          "recall_undefined_reason": "no_ground_truth_positives"
+        },
+        "ACTION_INVALID": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "RGB_MISSING": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "RGB_TIME_MISMATCH": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        }
+      },
+      "any_flag": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 2,
+        "tn": 4,
+        "samples": 26,
+        "precision": 1.0,
+        "recall": 0.9090909090909091,
+        "precision_undefined_reason": null,
+        "recall_undefined_reason": null
+      }
+    },
+    "test": {
+      "cases": 26,
+      "by_type": {
+        "TIMESTAMP_INVALID": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "TIMESTAMP_DUPLICATE": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "TIMESTAMP_REVERSED": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "TIME_GAP": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 2,
+          "tn": 20,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "FRAME_INDEX_INVALID": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 26,
+          "samples": 26,
+          "precision": null,
+          "recall": null,
+          "precision_undefined_reason": "no_predicted_positives",
+          "recall_undefined_reason": "no_ground_truth_positives"
+        },
+        "FRAME_INDEX_ORDER": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 26,
+          "samples": 26,
+          "precision": null,
+          "recall": null,
+          "precision_undefined_reason": "no_predicted_positives",
+          "recall_undefined_reason": "no_ground_truth_positives"
+        },
+        "FRAME_GAP": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "STATE_SHAPE": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "STATE_INVALID": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "ACTION_SHAPE": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 26,
+          "samples": 26,
+          "precision": null,
+          "recall": null,
+          "precision_undefined_reason": "no_predicted_positives",
+          "recall_undefined_reason": "no_ground_truth_positives"
+        },
+        "ACTION_INVALID": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "RGB_MISSING": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        },
+        "RGB_TIME_MISMATCH": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 24,
+          "samples": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "precision_undefined_reason": null,
+          "recall_undefined_reason": null
+        }
+      },
+      "any_flag": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 2,
+        "tn": 4,
+        "samples": 26,
+        "precision": 1.0,
+        "recall": 0.9090909090909091,
+        "precision_undefined_reason": null,
+        "recall_undefined_reason": null
+      }
+    }
+  },
+  "passed": true,
+  "finished_at_utc": "2026-12-06T04:13:04.550482+00:00",
+  "exit_code": 0
+}

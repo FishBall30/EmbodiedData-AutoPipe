@@ -1,0 +1,9 @@
+{
+  "recorded_at": "2026-12-06T12:14:30.356225+08:00",
+  "original_check": "git diff HEAD -- src scripts tests/test_*.py configs/day2.json requirements/day2.lock.txt data/samples/episodes.json",
+  "changed_paths_in_broad_check": [
+    "scripts/README.md"
+  ],
+  "cause": "The broad scripts directory includes scripts/README.md, which was intentionally updated to link formal results. This is a verification-scope mistake, not an algorithm source change.",
+  "correction": "Compare exact tracked .py files under src/scripts/tests plus config, lock and original fixture. Preserve the failed record; save a separate corrected run."
+}

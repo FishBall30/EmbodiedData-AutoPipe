@@ -19,3 +19,11 @@
 来源缺少深度、内外参与 mask，当前也未实现对应检查，报告保留 `not_evaluable`；不会把缺字段填成“几何正常”。材质、光照、遮挡信息未知，覆盖统计保留未知计数。来源 validation=0，不可据此开展来源验证集参数选择。
 
 首次安装、下载与开发运行都成功结束，没有观察到需要伪造补充的运行崩溃。单位测试中的坏 JSON、非法参数、损坏视频等是有意构造的防护案例，与真实运行失败记录分开。
+
+正式确认：[干净运行](../reports/runs/20261206T121040690143+0800-day2/run.json)在代码 A `240556a4d8bd648ddb24a8ed90ea3219d8df7cd8` 上复现同样漏报，测试集 case 为 synthetic-parent-004:subthreshold_gap, synthetic-parent-007:subthreshold_gap。全新克隆结果也一致。
+
+## Day 2 交付检查：检查路径过宽导致失败状态
+
+正式运行后更新结果文档，交付检查使用 `git diff HEAD -- src scripts ...` 判断算法是否改变，误将刻意更新的 `scripts/README.md` 算作算法代码修改。此步骤返回失败，但当次骨架/113 个文档链接检查通过，未发生算法测试失败。
+
+保留 `reports/runs/day2-delivery-check/run.json` 和 `diagnosis.json`。随后精确选择 src/scripts/tests 下的 Python 文件及配置、依赖锁和原创 fixture，共 15 个文件，与 A 的 Git blob 逐一比较 SHA-256，全部一致；再次文档检查通过，记录在 `reports/runs/day2-delivery-check-corrected/run.json`。未覆盖第一次记录或为了通过检查修改算法。

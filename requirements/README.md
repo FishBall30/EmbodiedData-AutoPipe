@@ -16,3 +16,5 @@ python -m venv .venv
 [环境安装记录](../reports/runs/day2-environment/run.json)含实际命令、起止时间与退出码。[首轮开发运行](../reports/runs/20261206T120027371750+0800-day2/run.json)记录 69 项测试通过、源字节未变及两条路径独立重建一致；该次工作区不干净，源码快照已归档，不能替代后续正式提交的验证。
 
 后续接入模型时再建立适用的模型环境、固定权重 revision 和框架/驱动版本，并执行实际验证；不能从这次 CPU 数据读取成功推定 GPU 或模型兼容。依赖、代码或平台改变后按影响复验，不承诺跨平台逐位一致。第三方声明见 [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md)。
+
+[全新克隆验证](../reports/runs/day2-clean-clone/verification.json)已实际重新创建 `.venv` 并按锁文件安装，69 项测试通过，全部流水线产物与[正式运行](../docs/experiments/20261206T121040690143+0800-day2.md)一致。

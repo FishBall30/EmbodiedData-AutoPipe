@@ -1,0 +1,24 @@
+{
+  "is_template": false,
+  "started_at": "2026-12-06T12:14:06.338239+08:00",
+  "scope": "Final documentation and public staged evidence; not a new algorithm experiment",
+  "code_commit": "240556a4d8bd648ddb24a8ed90ea3219d8df7cd8",
+  "working_tree_clean": false,
+  "scaffold_exit_code": 0,
+  "scaffold_result": {
+    "check": "day1_scaffold",
+    "status": "passed",
+    "checked_at": "2026-12-06T04:14:06.469148+00:00",
+    "python": "3.14.6",
+    "required_files_checked": 20,
+    "local_links_checked": 113,
+    "ignore_cases_checked": 11,
+    "errors": [],
+    "limitations": [
+      "No model, data download, training or algorithm evaluation was performed."
+    ]
+  },
+  "algorithm_sources_unchanged": false,
+  "finished_at": "2026-12-06T12:14:06.524448+08:00",
+  "status": "failed"
+}

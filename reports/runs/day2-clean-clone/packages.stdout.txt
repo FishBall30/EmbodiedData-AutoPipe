@@ -1,0 +1,1 @@
+[{"name": "av", "version": "19.0.2"}, {"name": "pip", "version": "26.1.2"}, {"name": "pyarrow", "version": "26.0.1"}]

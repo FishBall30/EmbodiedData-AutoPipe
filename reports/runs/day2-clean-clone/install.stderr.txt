@@ -1,0 +1,3 @@
+
+[notice] A new release of pip is available: 26.1.2 -> 26.3
+[notice] To update, run: C:\Users\43441\AppData\Local\Temp\embodied-day2-6zdkgdnj\EmbodiedData-AutoPipe\.venv\Scripts\python.exe -m pip install --upgrade pip

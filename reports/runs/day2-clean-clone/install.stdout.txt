@@ -1,0 +1,7 @@
+Collecting pyarrow==26.0.1 (from -r requirements/day2.lock.txt (line 2))
+  Using cached pyarrow-26.0.1-cp314-cp314-win_amd64.whl (29.8 MB)
+Collecting av==19.0.2 (from -r requirements/day2.lock.txt (line 3))
+  Using cached av-19.0.2-cp312-abi3-win_amd64.whl (28.2 MB)
+Installing collected packages: pyarrow, av
+
+Successfully installed av-19.0.2 pyarrow-26.0.1

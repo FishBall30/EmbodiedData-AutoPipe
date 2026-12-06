@@ -15,12 +15,12 @@
 | 报告 | 逐例告警、注入清单、混淆计数、覆盖与未知项、HTML | 材质/光照/遮挡未知；几何和 mask 为不可评估 |
 | 测试与复现 | 69 项单元/集成测试；两种模式各独立重建并比较文件哈希 | 运行状态及数量见真实日志，模型效果未评估 |
 
-首轮开发运行已完成：69 项测试通过，两种模式独立重建逐文件一致。合成测试集的任意告警统计为 TP=20、FP=0、FN=2、TN=4；两个 FN 是预先设计的弱时间扰动。来源三集未触发已启用规则，无独立真实异常标签，因此不计算真实召回率。开发运行带有完整源码快照，**不是干净代码提交的正式运行**。
+正式干净运行与全新克隆复现均已完成：69 项测试通过，synthetic 82 文件和 source 6 文件的 SHA-256 全部一致。合成测试集任意告警 TP=20、FP=0、FN=2、TN=4，Precision=100%、Recall=90.91%；两个 FN 为预先设计的弱时间扰动。来源三集没有触发已启用规则，但无独立真实异常标签，因此不报告真实召回率。
 
-- [开发运行原始记录](reports/runs/20261206T120027371750+0800-day2/run.json)
-- [合成开发结果](reports/runs/20261206T120027371750+0800-day2/synthetic.summary.json)
-- [来源开发结果](reports/runs/20261206T120027371750+0800-day2/source.summary.json)
-- [正式实验索引](docs/experiments/README.md)与[运行证据索引](reports/runs/README.md)
+- [正式实验与分母、限制](docs/experiments/20261206T121040690143+0800-day2.md)，源码 A：`240556a4d8bd648ddb24a8ed90ea3219d8df7cd8`。
+- [干净运行记录](reports/runs/20261206T121040690143+0800-day2/run.json)和[全新克隆验证](reports/runs/day2-clean-clone/verification.json)。
+- [来源汇总](reports/runs/20261206T121040690143+0800-day2/source.summary.json)、[合成汇总](reports/runs/20261206T121040690143+0800-day2/synthetic.summary.json)、[合成 HTML](reports/runs/20261206T121040690143+0800-day2/synthetic.report.html)。
+- [开发运行原始记录](reports/runs/20261206T120027371750+0800-day2/run.json)另保留未提交源码快照；[全部实验](docs/experiments/README.md)与[证据索引](reports/runs/README.md)。
 
 ## 快速复现
 

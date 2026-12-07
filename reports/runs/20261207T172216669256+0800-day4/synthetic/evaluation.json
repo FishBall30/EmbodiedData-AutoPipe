@@ -1,0 +1,1179 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "record_id": "review-synthetic-parent-000:perfect",
+      "episode_id": "review-synthetic-parent-000:perfect",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "binding_sha256": "ed7d4b9e528961be23a0f1cb5dacf5e7ab98909e84ab32c7be877e3749a1f872",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "visible",
+      "evaluation_status": "scored",
+      "excluded_reason": null,
+      "pixel_counts": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 14
+      },
+      "iou": 1.0,
+      "dice": 1.0,
+      "presence": "tp"
+    },
+    {
+      "record_id": "review-synthetic-parent-000:partial_overlap",
+      "episode_id": "review-synthetic-parent-000:partial_overlap",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "binding_sha256": "a251f031aabbde22c9ee7cd5435eab4af893d6db3c2b66a394f0ed35f23acdaf",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "partial",
+      "evaluation_status": "scored",
+      "excluded_reason": null,
+      "pixel_counts": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "tn": 13
+      },
+      "iou": 0.3333333333333333,
+      "dice": 0.5,
+      "presence": "tp"
+    },
+    {
+      "record_id": "review-synthetic-parent-000:disjoint",
+      "episode_id": "review-synthetic-parent-000:disjoint",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "binding_sha256": "c7f264f086c12ce6391ce9641851ce52aca8ae3a6e44c19b6ea7db2a9266a78d",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "visible",
+      "evaluation_status": "scored",
+      "excluded_reason": null,
+      "pixel_counts": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 2,
+        "tn": 12
+      },
+      "iou": 0.0,
+      "dice": 0.0,
+      "presence": "tp"
+    },
+    {
+      "record_id": "review-synthetic-parent-000:missed",
+      "episode_id": "review-synthetic-parent-000:missed",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "binding_sha256": "a2ae10a7563bce91cb2c36dc5239f44d9c6b293c12f6264a3dfbf9740b4d18c4",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "visible",
+      "evaluation_status": "scored",
+      "excluded_reason": null,
+      "pixel_counts": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 14
+      },
+      "iou": 0.0,
+      "dice": 0.0,
+      "presence": "fn"
+    },
+    {
+      "record_id": "review-synthetic-parent-000:absent_fp",
+      "episode_id": "review-synthetic-parent-000:absent_fp",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "binding_sha256": "7234114a5e6ea6f8209d6ea42108e4b4e514126cd48b0ccdb8d58700aea90b00",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "absent",
+      "evaluation_status": "scored",
+      "excluded_reason": null,
+      "pixel_counts": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "tn": 14
+      },
+      "iou": 0.0,
+      "dice": 0.0,
+      "presence": "fp"
+    },
+    {
+      "record_id": "review-synthetic-parent-000:absent_empty",
+      "episode_id": "review-synthetic-parent-000:absent_empty",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "binding_sha256": "72baa2560e62bd4c133acc6026b2faa6cb8400e831ef910c248ef5356b9e3ea3",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "absent",
+      "evaluation_status": "scored",
+      "excluded_reason": null,
+      "pixel_counts": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 16
+      },
+      "iou": null,
+      "dice": null,
+      "presence": "tn"
+    },
+    {
+      "record_id": "review-synthetic-parent-000:occluded",
+      "episode_id": "review-synthetic-parent-000:occluded",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "binding_sha256": "9f0d235f3592a18531b762341c97d855b04886f44227267e1f6fdd4ae1cd4f61",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "occluded",
+      "evaluation_status": "excluded",
+      "excluded_reason": "visibility_occluded",
+      "pixel_counts": null,
+      "iou": null,
+      "dice": null,
+      "presence": null
+    },
+    {
+      "record_id": "review-synthetic-parent-000:unknown",
+      "episode_id": "review-synthetic-parent-000:unknown",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "binding_sha256": "d99d225332d4cb520f762787a9b92b4d0c115a30989c5a966fe8fe26ca19dd68",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "unknown",
+      "evaluation_status": "excluded",
+      "excluded_reason": "visibility_unknown",
+      "pixel_counts": null,
+      "iou": null,
+      "dice": null,
+      "presence": null
+    },
+    {
+      "record_id": "review-synthetic-parent-000:pending",
+      "episode_id": "review-synthetic-parent-000:pending",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "binding_sha256": "bfdaa24ccb40f64fe2505234147833165e866570c4182e0962ff9529053dd721",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "pending",
+      "annotation_provenance_eligible": false,
+      "visibility": null,
+      "evaluation_status": "excluded",
+      "excluded_reason": "annotation_pending",
+      "pixel_counts": null,
+      "iou": null,
+      "dice": null,
+      "presence": null
+    },
+    {
+      "record_id": "review-synthetic-parent-000:candidate_copy",
+      "episode_id": "review-synthetic-parent-000:candidate_copy",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "binding_sha256": "057d0a26fc72aad7fa5936be8476143f656e8fce9cf882457b1ed360be5fcf0f",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": false,
+      "visibility": "visible",
+      "evaluation_status": "excluded",
+      "excluded_reason": "annotation_not_independent",
+      "pixel_counts": null,
+      "iou": null,
+      "dice": null,
+      "presence": null
+    },
+    {
+      "record_id": "review-synthetic-parent-000:ai_label",
+      "episode_id": "review-synthetic-parent-000:ai_label",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "binding_sha256": "6369038e24b6f09e679e687686fecf256d2f45209ae7b120dd70218a4143e8f0",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": false,
+      "visibility": "visible",
+      "evaluation_status": "excluded",
+      "excluded_reason": "annotation_not_independent",
+      "pixel_counts": null,
+      "iou": null,
+      "dice": null,
+      "presence": null
+    },
+    {
+      "record_id": "review-synthetic-parent-006:perfect",
+      "episode_id": "review-synthetic-parent-006:perfect",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "binding_sha256": "4eed873c48f8a84ad51f54b04839422eb35d93908067852c8e24cc1041951b79",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "visible",
+      "evaluation_status": "scored",
+      "excluded_reason": null,
+      "pixel_counts": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 14
+      },
+      "iou": 1.0,
+      "dice": 1.0,
+      "presence": "tp"
+    },
+    {
+      "record_id": "review-synthetic-parent-006:partial_overlap",
+      "episode_id": "review-synthetic-parent-006:partial_overlap",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "binding_sha256": "ca0b325bdc4c42e67919f5453a8214a03e629318d32605563f9e8e618b68bef6",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "partial",
+      "evaluation_status": "scored",
+      "excluded_reason": null,
+      "pixel_counts": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "tn": 13
+      },
+      "iou": 0.3333333333333333,
+      "dice": 0.5,
+      "presence": "tp"
+    },
+    {
+      "record_id": "review-synthetic-parent-006:disjoint",
+      "episode_id": "review-synthetic-parent-006:disjoint",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "binding_sha256": "5b4e7f9f4ae8a297100c27bb8cccd8cd10b185a57cac8476aab81ddc8f57c088",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "visible",
+      "evaluation_status": "scored",
+      "excluded_reason": null,
+      "pixel_counts": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 2,
+        "tn": 12
+      },
+      "iou": 0.0,
+      "dice": 0.0,
+      "presence": "tp"
+    },
+    {
+      "record_id": "review-synthetic-parent-006:missed",
+      "episode_id": "review-synthetic-parent-006:missed",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "binding_sha256": "b374e73f72ddd9b7fbb1091f63039a51b9ab2431c7c83a42ced65585a6c00418",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "visible",
+      "evaluation_status": "scored",
+      "excluded_reason": null,
+      "pixel_counts": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 14
+      },
+      "iou": 0.0,
+      "dice": 0.0,
+      "presence": "fn"
+    },
+    {
+      "record_id": "review-synthetic-parent-006:absent_fp",
+      "episode_id": "review-synthetic-parent-006:absent_fp",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "binding_sha256": "0b79bec17c9913323ad7ce73554c551f04188935d304333be25abcfb3afabc93",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "absent",
+      "evaluation_status": "scored",
+      "excluded_reason": null,
+      "pixel_counts": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "tn": 14
+      },
+      "iou": 0.0,
+      "dice": 0.0,
+      "presence": "fp"
+    },
+    {
+      "record_id": "review-synthetic-parent-006:absent_empty",
+      "episode_id": "review-synthetic-parent-006:absent_empty",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "binding_sha256": "c85040ea2338bdf2ebfc286da800d89cce16903ff93ec62e5f65ebc54f5a1cf9",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "absent",
+      "evaluation_status": "scored",
+      "excluded_reason": null,
+      "pixel_counts": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 16
+      },
+      "iou": null,
+      "dice": null,
+      "presence": "tn"
+    },
+    {
+      "record_id": "review-synthetic-parent-006:occluded",
+      "episode_id": "review-synthetic-parent-006:occluded",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "binding_sha256": "c81f31fa2eda52a89e0364d7ffebb41ebfe7d261c4448cc22cd50f0874d359d5",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "occluded",
+      "evaluation_status": "excluded",
+      "excluded_reason": "visibility_occluded",
+      "pixel_counts": null,
+      "iou": null,
+      "dice": null,
+      "presence": null
+    },
+    {
+      "record_id": "review-synthetic-parent-006:unknown",
+      "episode_id": "review-synthetic-parent-006:unknown",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "binding_sha256": "1fa93d80dc96809d4f66608dd34810eb4c8779eac750f8edfcfab0a87e88327c",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "unknown",
+      "evaluation_status": "excluded",
+      "excluded_reason": "visibility_unknown",
+      "pixel_counts": null,
+      "iou": null,
+      "dice": null,
+      "presence": null
+    },
+    {
+      "record_id": "review-synthetic-parent-006:pending",
+      "episode_id": "review-synthetic-parent-006:pending",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "binding_sha256": "94cd52d8f9c5430b468c1f0e00f68b1cf8cd21ca2aaf2a0f5e6a67ed0fc55b72",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "pending",
+      "annotation_provenance_eligible": false,
+      "visibility": null,
+      "evaluation_status": "excluded",
+      "excluded_reason": "annotation_pending",
+      "pixel_counts": null,
+      "iou": null,
+      "dice": null,
+      "presence": null
+    },
+    {
+      "record_id": "review-synthetic-parent-006:candidate_copy",
+      "episode_id": "review-synthetic-parent-006:candidate_copy",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "binding_sha256": "373fb084a6018cce5f0d92f7422aa32bc8fa661620f12bc264553748e378bbcd",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": false,
+      "visibility": "visible",
+      "evaluation_status": "excluded",
+      "excluded_reason": "annotation_not_independent",
+      "pixel_counts": null,
+      "iou": null,
+      "dice": null,
+      "presence": null
+    },
+    {
+      "record_id": "review-synthetic-parent-006:ai_label",
+      "episode_id": "review-synthetic-parent-006:ai_label",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "binding_sha256": "38116f07ea708dde14894150acc69cb3d8fcfaad86b89239ecaad60abe75968e",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": false,
+      "visibility": "visible",
+      "evaluation_status": "excluded",
+      "excluded_reason": "annotation_not_independent",
+      "pixel_counts": null,
+      "iou": null,
+      "dice": null,
+      "presence": null
+    },
+    {
+      "record_id": "review-synthetic-parent-001:perfect",
+      "episode_id": "review-synthetic-parent-001:perfect",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "binding_sha256": "6d7963d7386292c4c3595ebac7388d7f7dc06636d97de87c98ac28d46b576e75",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "visible",
+      "evaluation_status": "scored",
+      "excluded_reason": null,
+      "pixel_counts": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 14
+      },
+      "iou": 1.0,
+      "dice": 1.0,
+      "presence": "tp"
+    },
+    {
+      "record_id": "review-synthetic-parent-001:partial_overlap",
+      "episode_id": "review-synthetic-parent-001:partial_overlap",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "binding_sha256": "f0463c05ffd7c5cea6f66fa2f5f945e56d2c24eaebc43825bface65cb0c85146",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "partial",
+      "evaluation_status": "scored",
+      "excluded_reason": null,
+      "pixel_counts": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "tn": 13
+      },
+      "iou": 0.3333333333333333,
+      "dice": 0.5,
+      "presence": "tp"
+    },
+    {
+      "record_id": "review-synthetic-parent-001:disjoint",
+      "episode_id": "review-synthetic-parent-001:disjoint",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "binding_sha256": "4e38274f4acb324921b417de1c2c07bcc5255fbb52bd17e4bdbb0d3a6f5909d4",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "visible",
+      "evaluation_status": "scored",
+      "excluded_reason": null,
+      "pixel_counts": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 2,
+        "tn": 12
+      },
+      "iou": 0.0,
+      "dice": 0.0,
+      "presence": "tp"
+    },
+    {
+      "record_id": "review-synthetic-parent-001:missed",
+      "episode_id": "review-synthetic-parent-001:missed",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "binding_sha256": "6f7e8ff3ccd83e4de95a0fec4ce4e81b26d771d3a845f83a22df121b93eeafce",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "visible",
+      "evaluation_status": "scored",
+      "excluded_reason": null,
+      "pixel_counts": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 14
+      },
+      "iou": 0.0,
+      "dice": 0.0,
+      "presence": "fn"
+    },
+    {
+      "record_id": "review-synthetic-parent-001:absent_fp",
+      "episode_id": "review-synthetic-parent-001:absent_fp",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "binding_sha256": "6dff5b3e82e6b7ff7e945bb52947b928d40956d3daf8f88d1b130d489ef26889",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "absent",
+      "evaluation_status": "scored",
+      "excluded_reason": null,
+      "pixel_counts": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "tn": 14
+      },
+      "iou": 0.0,
+      "dice": 0.0,
+      "presence": "fp"
+    },
+    {
+      "record_id": "review-synthetic-parent-001:absent_empty",
+      "episode_id": "review-synthetic-parent-001:absent_empty",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "binding_sha256": "070de3328b0e2fe6fa4ea08932adaa78f9ef1e185e58e187443b8b41cb45ec2d",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "absent",
+      "evaluation_status": "scored",
+      "excluded_reason": null,
+      "pixel_counts": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 16
+      },
+      "iou": null,
+      "dice": null,
+      "presence": "tn"
+    },
+    {
+      "record_id": "review-synthetic-parent-001:occluded",
+      "episode_id": "review-synthetic-parent-001:occluded",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "binding_sha256": "e0101c1837a95b32c06c4551d8dae24d9a7f57b1c6cd8ef01962e3e947510eef",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "occluded",
+      "evaluation_status": "excluded",
+      "excluded_reason": "visibility_occluded",
+      "pixel_counts": null,
+      "iou": null,
+      "dice": null,
+      "presence": null
+    },
+    {
+      "record_id": "review-synthetic-parent-001:unknown",
+      "episode_id": "review-synthetic-parent-001:unknown",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "binding_sha256": "b503e9a2ab65a531fbe9674fe8605066847dc3c8e7d355a531667e050ac0805a",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": true,
+      "visibility": "unknown",
+      "evaluation_status": "excluded",
+      "excluded_reason": "visibility_unknown",
+      "pixel_counts": null,
+      "iou": null,
+      "dice": null,
+      "presence": null
+    },
+    {
+      "record_id": "review-synthetic-parent-001:pending",
+      "episode_id": "review-synthetic-parent-001:pending",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "binding_sha256": "86f809f9005bed0789d7372537c47b84be5f3e162cc19569297b0f32fc0f96cb",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "pending",
+      "annotation_provenance_eligible": false,
+      "visibility": null,
+      "evaluation_status": "excluded",
+      "excluded_reason": "annotation_pending",
+      "pixel_counts": null,
+      "iou": null,
+      "dice": null,
+      "presence": null
+    },
+    {
+      "record_id": "review-synthetic-parent-001:candidate_copy",
+      "episode_id": "review-synthetic-parent-001:candidate_copy",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "binding_sha256": "456e2f9e1cae7c69191be04688f6ab9179d03e92ea45a08613d9ae22fdf69e75",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": false,
+      "visibility": "visible",
+      "evaluation_status": "excluded",
+      "excluded_reason": "annotation_not_independent",
+      "pixel_counts": null,
+      "iou": null,
+      "dice": null,
+      "presence": null
+    },
+    {
+      "record_id": "review-synthetic-parent-001:ai_label",
+      "episode_id": "review-synthetic-parent-001:ai_label",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "binding_sha256": "7dae2a9c0f8c5dcdd9ddfdf7b9033ecf0554793ae9f098e56e0a8ef169d67212",
+      "review_status": "pending",
+      "review_verdict": null,
+      "reviewer_kind": null,
+      "annotation_status": "completed",
+      "annotation_provenance_eligible": false,
+      "visibility": "visible",
+      "evaluation_status": "excluded",
+      "excluded_reason": "annotation_not_independent",
+      "pixel_counts": null,
+      "iou": null,
+      "dice": null,
+      "presence": null
+    }
+  ],
+  "summary": {
+    "record_count": 33,
+    "review_counts": {
+      "pending": 33,
+      "completed": 0,
+      "human_completed": 0,
+      "ai_completed": 0
+    },
+    "annotation_counts": {
+      "completed": 30,
+      "pending": 3
+    },
+    "evaluation": {
+      "scored_records": 18,
+      "excluded_records": 15,
+      "exclusion_reasons": {
+        "annotation_not_independent": 6,
+        "annotation_pending": 3,
+        "visibility_occluded": 3,
+        "visibility_unknown": 3
+      },
+      "pixel_counts": {
+        "tp": 9,
+        "fp": 15,
+        "fn": 15,
+        "tn": 249
+      },
+      "micro_iou": {
+        "numerator": 9,
+        "denominator": 39,
+        "value": 0.23076923076923078,
+        "undefined_reason": null
+      },
+      "micro_dice": {
+        "numerator": 18,
+        "denominator": 48,
+        "value": 0.375,
+        "undefined_reason": null
+      },
+      "macro_iou": {
+        "numerator": 4.0,
+        "denominator": 15,
+        "value": 0.26666666666666666,
+        "undefined_reason": null
+      },
+      "macro_dice": {
+        "numerator": 4.5,
+        "denominator": 15,
+        "value": 0.3,
+        "undefined_reason": null
+      },
+      "macro_excluded_empty_union": 3,
+      "presence_counts": {
+        "tp": 9,
+        "fp": 3,
+        "fn": 3,
+        "tn": 3
+      },
+      "presence_precision": {
+        "numerator": 9,
+        "denominator": 12,
+        "value": 0.75,
+        "undefined_reason": null
+      },
+      "presence_recall": {
+        "numerator": 9,
+        "denominator": 12,
+        "value": 0.75,
+        "undefined_reason": null
+      }
+    },
+    "by_split": {
+      "development": {
+        "scored_records": 6,
+        "excluded_records": 5,
+        "exclusion_reasons": {
+          "annotation_not_independent": 2,
+          "annotation_pending": 1,
+          "visibility_occluded": 1,
+          "visibility_unknown": 1
+        },
+        "pixel_counts": {
+          "tp": 3,
+          "fp": 5,
+          "fn": 5,
+          "tn": 83
+        },
+        "micro_iou": {
+          "numerator": 3,
+          "denominator": 13,
+          "value": 0.23076923076923078,
+          "undefined_reason": null
+        },
+        "micro_dice": {
+          "numerator": 6,
+          "denominator": 16,
+          "value": 0.375,
+          "undefined_reason": null
+        },
+        "macro_iou": {
+          "numerator": 1.3333333333333333,
+          "denominator": 5,
+          "value": 0.26666666666666666,
+          "undefined_reason": null
+        },
+        "macro_dice": {
+          "numerator": 1.5,
+          "denominator": 5,
+          "value": 0.3,
+          "undefined_reason": null
+        },
+        "macro_excluded_empty_union": 1,
+        "presence_counts": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 1,
+          "tn": 1
+        },
+        "presence_precision": {
+          "numerator": 3,
+          "denominator": 4,
+          "value": 0.75,
+          "undefined_reason": null
+        },
+        "presence_recall": {
+          "numerator": 3,
+          "denominator": 4,
+          "value": 0.75,
+          "undefined_reason": null
+        }
+      },
+      "validation": {
+        "scored_records": 6,
+        "excluded_records": 5,
+        "exclusion_reasons": {
+          "annotation_not_independent": 2,
+          "annotation_pending": 1,
+          "visibility_occluded": 1,
+          "visibility_unknown": 1
+        },
+        "pixel_counts": {
+          "tp": 3,
+          "fp": 5,
+          "fn": 5,
+          "tn": 83
+        },
+        "micro_iou": {
+          "numerator": 3,
+          "denominator": 13,
+          "value": 0.23076923076923078,
+          "undefined_reason": null
+        },
+        "micro_dice": {
+          "numerator": 6,
+          "denominator": 16,
+          "value": 0.375,
+          "undefined_reason": null
+        },
+        "macro_iou": {
+          "numerator": 1.3333333333333333,
+          "denominator": 5,
+          "value": 0.26666666666666666,
+          "undefined_reason": null
+        },
+        "macro_dice": {
+          "numerator": 1.5,
+          "denominator": 5,
+          "value": 0.3,
+          "undefined_reason": null
+        },
+        "macro_excluded_empty_union": 1,
+        "presence_counts": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 1,
+          "tn": 1
+        },
+        "presence_precision": {
+          "numerator": 3,
+          "denominator": 4,
+          "value": 0.75,
+          "undefined_reason": null
+        },
+        "presence_recall": {
+          "numerator": 3,
+          "denominator": 4,
+          "value": 0.75,
+          "undefined_reason": null
+        }
+      },
+      "test": {
+        "scored_records": 6,
+        "excluded_records": 5,
+        "exclusion_reasons": {
+          "annotation_not_independent": 2,
+          "annotation_pending": 1,
+          "visibility_occluded": 1,
+          "visibility_unknown": 1
+        },
+        "pixel_counts": {
+          "tp": 3,
+          "fp": 5,
+          "fn": 5,
+          "tn": 83
+        },
+        "micro_iou": {
+          "numerator": 3,
+          "denominator": 13,
+          "value": 0.23076923076923078,
+          "undefined_reason": null
+        },
+        "micro_dice": {
+          "numerator": 6,
+          "denominator": 16,
+          "value": 0.375,
+          "undefined_reason": null
+        },
+        "macro_iou": {
+          "numerator": 1.3333333333333333,
+          "denominator": 5,
+          "value": 0.26666666666666666,
+          "undefined_reason": null
+        },
+        "macro_dice": {
+          "numerator": 1.5,
+          "denominator": 5,
+          "value": 0.3,
+          "undefined_reason": null
+        },
+        "macro_excluded_empty_union": 1,
+        "presence_counts": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 1,
+          "tn": 1
+        },
+        "presence_precision": {
+          "numerator": 3,
+          "denominator": 4,
+          "value": 0.75,
+          "undefined_reason": null
+        },
+        "presence_recall": {
+          "numerator": 3,
+          "denominator": 4,
+          "value": 0.75,
+          "undefined_reason": null
+        }
+      }
+    },
+    "by_source_type": {
+      "real": {
+        "scored_records": 0,
+        "excluded_records": 0,
+        "exclusion_reasons": {},
+        "pixel_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "micro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "micro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_excluded_empty_union": 0,
+        "presence_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "presence_precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        },
+        "presence_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        }
+      },
+      "simulation": {
+        "scored_records": 0,
+        "excluded_records": 0,
+        "exclusion_reasons": {},
+        "pixel_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "micro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "micro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_excluded_empty_union": 0,
+        "presence_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "presence_precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        },
+        "presence_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        }
+      },
+      "synthetic": {
+        "scored_records": 18,
+        "excluded_records": 15,
+        "exclusion_reasons": {
+          "annotation_not_independent": 6,
+          "annotation_pending": 3,
+          "visibility_occluded": 3,
+          "visibility_unknown": 3
+        },
+        "pixel_counts": {
+          "tp": 9,
+          "fp": 15,
+          "fn": 15,
+          "tn": 249
+        },
+        "micro_iou": {
+          "numerator": 9,
+          "denominator": 39,
+          "value": 0.23076923076923078,
+          "undefined_reason": null
+        },
+        "micro_dice": {
+          "numerator": 18,
+          "denominator": 48,
+          "value": 0.375,
+          "undefined_reason": null
+        },
+        "macro_iou": {
+          "numerator": 4.0,
+          "denominator": 15,
+          "value": 0.26666666666666666,
+          "undefined_reason": null
+        },
+        "macro_dice": {
+          "numerator": 4.5,
+          "denominator": 15,
+          "value": 0.3,
+          "undefined_reason": null
+        },
+        "macro_excluded_empty_union": 3,
+        "presence_counts": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 3,
+          "tn": 3
+        },
+        "presence_precision": {
+          "numerator": 9,
+          "denominator": 12,
+          "value": 0.75,
+          "undefined_reason": null
+        },
+        "presence_recall": {
+          "numerator": 9,
+          "denominator": 12,
+          "value": 0.75,
+          "undefined_reason": null
+        }
+      }
+    },
+    "metric_scope": "visible-pixel overlap and visible-mask presence, not object identity, metric geometry, or task success",
+    "independence_limit": "provenance eligibility is a recorded attestation, not automatic proof of human independence or label correctness",
+    "macro_policy": "one equal-weight object/frame per nonempty union; empty/empty excluded; micro pools eligible pixels",
+    "human_review_status": "pending"
+  }
+}

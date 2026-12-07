@@ -1,0 +1,144 @@
+{
+  "record": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\reports\\runs\\20261207T172216669256+0800-day4\\run.json",
+  "status": "completed",
+  "steps": [
+    {
+      "name": "tests",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "started_at": "2026-12-07T17:22:16.948270+08:00",
+      "stdout_path": "tests.stdout.txt",
+      "stderr_path": "tests.stderr.txt",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T17:22:20.362091+08:00",
+      "passed": true,
+      "tests_run": 180
+    },
+    {
+      "name": "legacy_synthetic",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\.venv\\Scripts\\python.exe",
+        "scripts/run_pipeline.py",
+        "--mode",
+        "synthetic",
+        "--output",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\data\\processed\\20261207T172216669256+0800-day4\\day2-synthetic"
+      ],
+      "started_at": "2026-12-07T17:22:20.362790+08:00",
+      "stdout_path": "legacy_synthetic.stdout.txt",
+      "stderr_path": "legacy_synthetic.stderr.txt",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T17:22:20.474833+08:00",
+      "passed": true
+    },
+    {
+      "name": "legacy_source",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\.venv\\Scripts\\python.exe",
+        "scripts/run_pipeline.py",
+        "--mode",
+        "source",
+        "--output",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\data\\processed\\20261207T172216669256+0800-day4\\day2-source"
+      ],
+      "started_at": "2026-12-07T17:22:20.479911+08:00",
+      "stdout_path": "legacy_source.stdout.txt",
+      "stderr_path": "legacy_source.stderr.txt",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T17:22:21.164707+08:00",
+      "passed": true
+    },
+    {
+      "name": "legacy_mask_synthetic",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\.venv\\Scripts\\python.exe",
+        "scripts/run_segmentation.py",
+        "--mode",
+        "synthetic",
+        "--output",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\data\\processed\\20261207T172216669256+0800-day4\\day3-synthetic"
+      ],
+      "started_at": "2026-12-07T17:22:21.166488+08:00",
+      "stdout_path": "legacy_mask_synthetic.stdout.txt",
+      "stderr_path": "legacy_mask_synthetic.stderr.txt",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T17:22:21.266432+08:00",
+      "passed": true
+    },
+    {
+      "name": "review_synthetic",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\.venv\\Scripts\\python.exe",
+        "scripts/run_review.py",
+        "--mode",
+        "synthetic",
+        "--output",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\reports\\runs\\20261207T172216669256+0800-day4\\synthetic"
+      ],
+      "started_at": "2026-12-07T17:22:21.267200+08:00",
+      "stdout_path": "review_synthetic.stdout.txt",
+      "stderr_path": "review_synthetic.stderr.txt",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T17:22:21.370598+08:00",
+      "passed": true
+    },
+    {
+      "name": "review_source",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\.venv\\Scripts\\python.exe",
+        "scripts/run_review.py",
+        "--mode",
+        "source",
+        "--output",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\data\\processed\\20261207T172216669256+0800-day4\\source"
+      ],
+      "started_at": "2026-12-07T17:22:21.373242+08:00",
+      "stdout_path": "review_source.stdout.txt",
+      "stderr_path": "review_source.stderr.txt",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T17:34:15.713832+08:00",
+      "passed": true
+    },
+    {
+      "name": "reevaluate_source",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\.venv\\Scripts\\python.exe",
+        "scripts/run_review.py",
+        "--mode",
+        "evaluate",
+        "--bundle",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\data\\processed\\20261207T172216669256+0800-day4\\source\\review_bundle.json",
+        "--output",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\data\\processed\\20261207T172216669256+0800-day4\\source-reevaluated"
+      ],
+      "started_at": "2026-12-07T17:34:15.752120+08:00",
+      "stdout_path": "reevaluate_source.stdout.txt",
+      "stderr_path": "reevaluate_source.stderr.txt",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T17:34:16.675657+08:00",
+      "passed": true
+    },
+    {
+      "name": "scaffold",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\.venv\\Scripts\\python.exe",
+        "scripts/check_scaffold.py"
+      ],
+      "started_at": "2026-12-07T17:34:16.678670+08:00",
+      "stdout_path": "scaffold.stdout.txt",
+      "stderr_path": "scaffold.stderr.txt",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T17:34:16.771596+08:00",
+      "passed": true
+    }
+  ]
+}

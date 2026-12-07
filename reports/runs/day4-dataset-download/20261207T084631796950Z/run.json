@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "status": "failed",
+  "started_at": "2026-12-07T08:46:31.800982+00:00",
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "dataset_id": "lerobot/aloha_sim_insertion_human",
+  "revision": "a7de9cf6a59d1ad641d4c8e17e4f586abfe70580",
+  "command": [
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+    "scripts/fetch_day4_dataset.py"
+  ],
+  "execution_snapshot_sha256": {
+    "fetch_day4_dataset.executed.py": "c86ef4db88af52ec2144c8c5dc7228a93062d4663fa274e52ca4cf3fb91dd10f",
+    "fetch_dataset.executed.py": "93a3a8b4c6f05db5ed8c0ed52e586eea1739a250bfbe177af94b7c28b2b1488c",
+    "day4_source.executed.py": "2df8325a049bbd9ad1994d58dfac14d7387b28d33bef55a7906ae968f47e7867",
+    "lerobot_adapter.executed.py": "ce6071b6597b00f998be209b67cc77de5db090ba30bf33040800e1e0a2889a35",
+    "aloha_day4_source.executed.json": "a9ca808de167214d5a46b0a69e9b2cc554f0b28e1c79adc3144bc02eb7071b3a"
+  },
+  "exit_code": 1,
+  "error_type": "TimeoutError",
+  "finished_at": "2026-12-07T08:47:54.609353+00:00"
+}

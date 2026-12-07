@@ -39,3 +39,11 @@
 - [最终交付检查](day3-delivery-check/run.json)：35 个非文档、非报告的执行/配置输入与 A 字节一致；文档/模板/忽略规则及空白检查通过，未发现 raw/processed/model/environment 等禁止公开路径。
 
 formal run 从 clone 原样拷回的 22 个报告文件已核验字节，ignored source/legacy 副本也已核验。源码在正式开始时干净；日志生成后出现 untracked reports 是预期证据，未宣称运行后整个 clone 仍干净。人工审核保持 pending，所有真值/准确率未知项按原运行保留；后续审核另存记录。
+
+## Day 4
+
+[开发完整运行](20261207T165552221549+0800-day4/run.json)保留源码快照与原始日志；[首次克隆编排](day4-clean-clone/run.json)保留模型网络失败；[同一新克隆恢复编排](day4-clean-clone-resumed/run.json)继续正式执行，绑定代码 A `46fc29bfe1590956b50aa1e9a8900bfb992b9bcb`。[来源下载与失败记录](day4-dataset-download/)、[定向验证](day4-preflight/)、[页面验证边界](day4-ui-check/result.json)均保留。完整分母、正式状态与限制见[Day4实验](../../docs/experiments/2026-12-07-day4.md)。
+
+[正式干净运行](20261207T172216669256+0800-day4/run.json)：180tests，158+6个Day4产物与开发一致，30份正式报告copy一致；初始模型请求网络失败后在同一全新clone有记录地恢复，原失败不改写。
+
+独立审计：保留[v1失败](day4-evidence-audit/audit_result.json)、[v2失败](day4-evidence-audit-v2/audit_result.json)，最终[v3实测10/10通过](day4-evidence-audit-v3/audit_result.json)；修复的是审计日志格式假设，实验输出未改写。

@@ -1,6 +1,6 @@
 # EmbodiedData-AutoPipe
 
-机器人操作数据的可追溯质检学习项目。**当前进入 Day 4 来源扩展、复核与独立像素评价流程，实际日期 2026-12-07。** 以下 Day 3 数字为历史已完成证据。 真实 SAM 2.1 CPU 推理已完成 39 帧、78 个 mask；干净提交上的全新克隆复验完成，123 项测试通过，59 个 Day 3 产物逐字节一致。Day 是阶段名称，不是回填的日历日期。
+机器人操作数据的可追溯质检学习项目。**Day 4 实现和正式克隆复现已完成，实际日期 2026-12-07。** 已核验十集共 5,000 原始帧，真实 SAM2 CPU 推理 50 帧/100 个候选；180 项测试通过，158 个 Day4 产物和6个重新评价产物逐字节重建一致。**人工审核/独立像素标签仍为 pending，真实 IoU/Dice 为 null。** Day 是阶段名称，不回填连续日期。
 
 Day 2 的来源、字段、时间与注入基准继续保留。Day 3 新增实际 SAM 视频传播、提示记录、标准库 mask 规则、独立原创 mask 基准及本地复核图。VLM、深度、几何、6D、训练与业务提效仍未实现或评测。
 
@@ -10,14 +10,18 @@ flowchart LR
     B --> C[首帧点提示与独立视频会话]
     C --> D[SAM2 传播及原尺寸掩码]
     D --> E[RLE 与二维质检]
-    E --> F[本地复核图及公开汇总]
-    G[独立原创 mask 注入] --> E
+    E --> F[候选复核页与哈希绑定表单]
+    B --> I[只含原图的盲标页]
+    I --> J[等待真实独立像素标注]
+    J --> K[IoU与Dice评价或缺标null]
+    D --> K
     F --> H[干净提交及重建证据]
+    K --> H
 ```
 
 ## Day 4：来源扩展与复核闭环
 
-按现有下一步扩展同一仿真任务的连续前 10 个完整 episode，每集固定 `[0,120,240,360,480]` 五个原始帧；复用固定 SAM2 tiny 生成 50 帧、100 个对象候选的协议，实际执行结果见后续实验记录。名义 2.4 秒采样与 Day3 的 0.8 秒不同，不能用告警数量变化直接宣称算法提升。原始 group 不改，development=6、validation=1、test=3；新增 episode 不等于新增场景，尚未达到原计划 50–100 集规模。
+按现有下一步扩展同一仿真任务的连续前 10 个完整 episode，每集固定 `[0,120,240,360,480]` 五个原始帧；复用固定 SAM2 tiny 生成 50 帧、100 个对象候选的协议，实际执行结果见[Day4实验记录](docs/experiments/2026-12-07-day4.md)。名义 2.4 秒采样与 Day3 的 0.8 秒不同，不能用告警数量变化直接宣称算法提升。原始 group 不改，development=6、validation=1、test=3；新增 episode 不等于新增场景，尚未达到原计划 50–100 集规模。
 
 新增 [严格复核与标注契约](src/embodied_data/review.py)、[运行与评价 CLI](scripts/run_review.py)、[十集固定来源](data/manifests/aloha_day4_source.json)和[逐步教程/面试追问](docs/day4_walkthrough.md)。每条审核绑定原图、帧、对象与候选哈希；定性审核与独立像素 GT 分开。AI/copy 标签不进入真实独立 GT 指标，完全遮挡/未知/缺标单列；空空 IoU/Dice 返回 null。默认 source 全部 pending，不能自动填成人已审核。
 
@@ -32,6 +36,8 @@ flowchart LR
 source 的 `local-review.html`、original RGB、overlay、`review_bundle.json`、审核/标注模板均在 ignored `data/processed`。真实填写后可用 `--mode evaluate` 重新评价已有 bundle；也可不传填写文件，验证 pending 保持不变，均无需再跑 SAM；具体命令见教程。公开 `summary.json/report.html` 仅含聚合信息，原创 synthetic 算例可完整公开。
 
 [记录器](scripts/record_day4.py)实际执行全测试、Day2 两模式回归、Day3 原创 mask 回归、Day4 两模式和骨架检查；[全新克隆验证](scripts/verify_day4_clone.py)继续“代码 A → 干净实验 → 结果 B”协议。旧 source SAM2 不在回归项中重跑，Day4 直接以新采样运行同一后端。人审与独立来源像素 GT 尚待真实输入，深度/标定/VLM/6D/训练/业务提效仍未完成。
+
+正式[运行记录](reports/runs/20261207T172216669256+0800-day4/run.json)与[原始测试日志](reports/runs/20261207T172216669256+0800-day4/tests.stderr.txt)绑定代码 A `46fc29bfe1590956b50aa1e9a8900bfb992b9bcb`；[首次克隆](reports/runs/day4-clean-clone/run.json)保留模型网络失败，[恢复记录](reports/runs/day4-clean-clone-resumed/run.json)在同一全新clone继续运行，未覆写失败。来源产生21条相邻IoU复核提示，未认定真实错误。[独立证据审计v3](reports/runs/day4-evidence-audit-v3/audit_result.json)10/10通过，前两次审计器解析失败及一条测试fixture资源警告均保留，全部限制见实验记录；浏览器工具拒绝file协议，HTML实际渲染/按钮交互尚未验证，CLI和页面内容隔离已有测试。
 
 ## Day 3：历史分割证据
 

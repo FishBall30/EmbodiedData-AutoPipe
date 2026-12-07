@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-07T09:35:54.937335+00:00",
+  "audit_script_sha256": "341a3094d88c20d14c5381c84a4fee7090ee7e7c29370d6ec835d680d5564ac2",
+  "reference_run_sha256": "2988a2142b9d00eff40309e34bc04d84ffb4db584f96571fa5c1287b085fa732",
+  "clone_run_sha256": "b328c1885c03a30eb3d326ffa87e416d3e375bde8327b5b9a5f2c7341a9c5e58",
+  "checks": [
+    {
+      "name": "execution_and_real_tests",
+      "passed": true,
+      "elapsed_seconds": 0.008270899999843095,
+      "details": {
+        "formal_steps": 8,
+        "clone_steps": 8,
+        "tests": 180,
+        "individual_test_headers": 180,
+        "successful_test_statuses": 180,
+        "resource_warning_lines": 1,
+        "raw_log_sha256": {
+          "tests.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "tests.stderr.txt": "3c0a2f6c6498f1f1cbe9514e173968f7878da4b57c19a04a6aa6389d5d966371",
+          "legacy_synthetic.stdout.txt": "f31361f2337e5c08f8778096f81902d05725dab06c4f86f9e01de3cee9e18ce6",
+          "legacy_synthetic.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "legacy_source.stdout.txt": "ed93f9a70b62a4121d79d5f980372f85beb6ca57a2c8c35f9155bd9b277377f4",
+          "legacy_source.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "legacy_mask_synthetic.stdout.txt": "95fcc0cb419dbe96e4ec2c6fe9a6f64b872db25adc654a1f2842af45bed0133f",
+          "legacy_mask_synthetic.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "review_synthetic.stdout.txt": "c220636fa197c238141630a4cc6b5dd6461fc5456f77c983e5da37f1c8bb40ee",
+          "review_synthetic.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "review_source.stdout.txt": "4e3a4cbb90067e5088d5af844bdba417ac65f10a73671e8f174d520119c19ea1",
+          "review_source.stderr.txt": "532d8504c5f9360e2df4e07c9f736f295a309340b55d142c3d8aeeba7e86a3c1",
+          "reevaluate_source.stdout.txt": "70682b79504845130228fa6188a5ed8dec70a588c42928e30cd3dc98e29f49cd",
+          "reevaluate_source.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "scaffold.stdout.txt": "de480ed877b25ae261931314d603099158a3ea45ce86f1676258312ee7e42171",
+          "scaffold.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "source_unchanged": true
+      }
+    },
+    {
+      "name": "Git_A_and_source_bytes",
+      "passed": true,
+      "elapsed_seconds": 3.1589187999998103,
+      "details": {
+        "code_commit": "46fc29bfe1590956b50aa1e9a8900bfb992b9bcb",
+        "git_blob_and_clone_files": 70,
+        "eol_only_mismatches": 0,
+        "current_main_document_bytes_not_used_as_code_A": true
+      }
+    },
+    {
+      "name": "resumed_bootstrap_and_preserved_failure",
+      "passed": false,
+      "elapsed_seconds": 0.035752599999796075
+    }
+  ],
+  "scope": "independent implementation and aggregate evidence review; not human pixel truth or formal IV&V",
+  "production_evaluators_imported": false,
+  "model_inference_performed": false,
+  "error": {
+    "type": "AuditFailure",
+    "message": "original model failure has no raw diagnostic"
+  },
+  "status": "failed",
+  "exit_code": 1,
+  "finished_at": "2026-12-07T09:35:58.146983+00:00",
+  "elapsed_seconds": 3.209646299999804,
+  "passed_checks": 2,
+  "total_checks": 10,
+  "audit_source_unchanged": true,
+  "raw_stdout_sha256": "67d1d8d86f3f47c290003cef325778d1a3f0e09c24814af9f8624571b5b6adc1",
+  "raw_stderr_sha256": "9c5f92f96fb71337272513449622633a82fbeeba1ccd67f5000fc0b6adab4f24"
+}

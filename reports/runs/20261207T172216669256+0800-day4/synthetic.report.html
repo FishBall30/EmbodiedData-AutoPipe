@@ -1,0 +1,474 @@
+<!doctype html><html lang='en'><meta charset='utf-8'><title>Day 4 review evidence</title><style>body{font:16px system-ui;max-width:1100px;margin:32px auto;padding:20px}pre{white-space:pre-wrap}</style><h1>Review and independent-mask evaluation summary</h1><p>Pending review is not acceptance. Synthetic metrics do not measure SAM2 accuracy.</p><pre>{
+  &quot;schema_version&quot;: 1,
+  &quot;mode&quot;: &quot;synthetic&quot;,
+  &quot;config_sha256&quot;: &quot;8f9e879cfdab1672d572f8dd39e6edaed68a5357e7935baf92c5d773250c6455&quot;,
+  &quot;is_model_training&quot;: false,
+  &quot;limitations&quot;: [
+    &quot;Review flags are not independent anomaly truth or physical failures.&quot;,
+    &quot;Independent source pixel accuracy requires actual eligible annotation; pending is not acceptance.&quot;,
+    &quot;Only sparse frames are modeled. More episodes of one task do not prove new scene coverage.&quot;,
+    &quot;No depth, calibration, VLM, physical velocity, 6D pose, or robot success evaluation.&quot;
+  ],
+  &quot;source_type&quot;: &quot;original_synthetic_masks&quot;,
+  &quot;model_inference_performed&quot;: false,
+  &quot;benchmark_expected&quot;: {
+    &quot;per_split&quot;: {
+      &quot;record_count&quot;: 11,
+      &quot;scored_records&quot;: 6,
+      &quot;excluded_records&quot;: 5,
+      &quot;pixel_counts&quot;: {
+        &quot;tp&quot;: 3,
+        &quot;fp&quot;: 5,
+        &quot;fn&quot;: 5,
+        &quot;tn&quot;: 83
+      },
+      &quot;presence_counts&quot;: {
+        &quot;tp&quot;: 3,
+        &quot;fp&quot;: 1,
+        &quot;fn&quot;: 1,
+        &quot;tn&quot;: 1
+      },
+      &quot;micro_iou&quot;: 0.23076923076923078,
+      &quot;micro_dice&quot;: 0.375,
+      &quot;macro_iou&quot;: 0.26666666666666666,
+      &quot;macro_dice&quot;: 0.3,
+      &quot;macro_denominator&quot;: 5
+    },
+    &quot;case_iou&quot;: {
+      &quot;perfect&quot;: 1.0,
+      &quot;partial_overlap&quot;: 0.3333333333333333,
+      &quot;disjoint&quot;: 0.0,
+      &quot;missed&quot;: 0.0,
+      &quot;absent_fp&quot;: 0.0,
+      &quot;absent_empty&quot;: null
+    },
+    &quot;label_scope&quot;: &quot;fixed original synthetic visible-pixel geometry; not RGB segmentation truth or model accuracy&quot;
+  },
+  &quot;evaluation&quot;: {
+    &quot;record_count&quot;: 33,
+    &quot;review_counts&quot;: {
+      &quot;pending&quot;: 33,
+      &quot;completed&quot;: 0,
+      &quot;human_completed&quot;: 0,
+      &quot;ai_completed&quot;: 0
+    },
+    &quot;annotation_counts&quot;: {
+      &quot;completed&quot;: 30,
+      &quot;pending&quot;: 3
+    },
+    &quot;evaluation&quot;: {
+      &quot;scored_records&quot;: 18,
+      &quot;excluded_records&quot;: 15,
+      &quot;exclusion_reasons&quot;: {
+        &quot;annotation_not_independent&quot;: 6,
+        &quot;annotation_pending&quot;: 3,
+        &quot;visibility_occluded&quot;: 3,
+        &quot;visibility_unknown&quot;: 3
+      },
+      &quot;pixel_counts&quot;: {
+        &quot;tp&quot;: 9,
+        &quot;fp&quot;: 15,
+        &quot;fn&quot;: 15,
+        &quot;tn&quot;: 249
+      },
+      &quot;micro_iou&quot;: {
+        &quot;numerator&quot;: 9,
+        &quot;denominator&quot;: 39,
+        &quot;value&quot;: 0.23076923076923078,
+        &quot;undefined_reason&quot;: null
+      },
+      &quot;micro_dice&quot;: {
+        &quot;numerator&quot;: 18,
+        &quot;denominator&quot;: 48,
+        &quot;value&quot;: 0.375,
+        &quot;undefined_reason&quot;: null
+      },
+      &quot;macro_iou&quot;: {
+        &quot;numerator&quot;: 4.0,
+        &quot;denominator&quot;: 15,
+        &quot;value&quot;: 0.26666666666666666,
+        &quot;undefined_reason&quot;: null
+      },
+      &quot;macro_dice&quot;: {
+        &quot;numerator&quot;: 4.5,
+        &quot;denominator&quot;: 15,
+        &quot;value&quot;: 0.3,
+        &quot;undefined_reason&quot;: null
+      },
+      &quot;macro_excluded_empty_union&quot;: 3,
+      &quot;presence_counts&quot;: {
+        &quot;tp&quot;: 9,
+        &quot;fp&quot;: 3,
+        &quot;fn&quot;: 3,
+        &quot;tn&quot;: 3
+      },
+      &quot;presence_precision&quot;: {
+        &quot;numerator&quot;: 9,
+        &quot;denominator&quot;: 12,
+        &quot;value&quot;: 0.75,
+        &quot;undefined_reason&quot;: null
+      },
+      &quot;presence_recall&quot;: {
+        &quot;numerator&quot;: 9,
+        &quot;denominator&quot;: 12,
+        &quot;value&quot;: 0.75,
+        &quot;undefined_reason&quot;: null
+      }
+    },
+    &quot;by_split&quot;: {
+      &quot;development&quot;: {
+        &quot;scored_records&quot;: 6,
+        &quot;excluded_records&quot;: 5,
+        &quot;exclusion_reasons&quot;: {
+          &quot;annotation_not_independent&quot;: 2,
+          &quot;annotation_pending&quot;: 1,
+          &quot;visibility_occluded&quot;: 1,
+          &quot;visibility_unknown&quot;: 1
+        },
+        &quot;pixel_counts&quot;: {
+          &quot;tp&quot;: 3,
+          &quot;fp&quot;: 5,
+          &quot;fn&quot;: 5,
+          &quot;tn&quot;: 83
+        },
+        &quot;micro_iou&quot;: {
+          &quot;numerator&quot;: 3,
+          &quot;denominator&quot;: 13,
+          &quot;value&quot;: 0.23076923076923078,
+          &quot;undefined_reason&quot;: null
+        },
+        &quot;micro_dice&quot;: {
+          &quot;numerator&quot;: 6,
+          &quot;denominator&quot;: 16,
+          &quot;value&quot;: 0.375,
+          &quot;undefined_reason&quot;: null
+        },
+        &quot;macro_iou&quot;: {
+          &quot;numerator&quot;: 1.3333333333333333,
+          &quot;denominator&quot;: 5,
+          &quot;value&quot;: 0.26666666666666666,
+          &quot;undefined_reason&quot;: null
+        },
+        &quot;macro_dice&quot;: {
+          &quot;numerator&quot;: 1.5,
+          &quot;denominator&quot;: 5,
+          &quot;value&quot;: 0.3,
+          &quot;undefined_reason&quot;: null
+        },
+        &quot;macro_excluded_empty_union&quot;: 1,
+        &quot;presence_counts&quot;: {
+          &quot;tp&quot;: 3,
+          &quot;fp&quot;: 1,
+          &quot;fn&quot;: 1,
+          &quot;tn&quot;: 1
+        },
+        &quot;presence_precision&quot;: {
+          &quot;numerator&quot;: 3,
+          &quot;denominator&quot;: 4,
+          &quot;value&quot;: 0.75,
+          &quot;undefined_reason&quot;: null
+        },
+        &quot;presence_recall&quot;: {
+          &quot;numerator&quot;: 3,
+          &quot;denominator&quot;: 4,
+          &quot;value&quot;: 0.75,
+          &quot;undefined_reason&quot;: null
+        }
+      },
+      &quot;validation&quot;: {
+        &quot;scored_records&quot;: 6,
+        &quot;excluded_records&quot;: 5,
+        &quot;exclusion_reasons&quot;: {
+          &quot;annotation_not_independent&quot;: 2,
+          &quot;annotation_pending&quot;: 1,
+          &quot;visibility_occluded&quot;: 1,
+          &quot;visibility_unknown&quot;: 1
+        },
+        &quot;pixel_counts&quot;: {
+          &quot;tp&quot;: 3,
+          &quot;fp&quot;: 5,
+          &quot;fn&quot;: 5,
+          &quot;tn&quot;: 83
+        },
+        &quot;micro_iou&quot;: {
+          &quot;numerator&quot;: 3,
+          &quot;denominator&quot;: 13,
+          &quot;value&quot;: 0.23076923076923078,
+          &quot;undefined_reason&quot;: null
+        },
+        &quot;micro_dice&quot;: {
+          &quot;numerator&quot;: 6,
+          &quot;denominator&quot;: 16,
+          &quot;value&quot;: 0.375,
+          &quot;undefined_reason&quot;: null
+        },
+        &quot;macro_iou&quot;: {
+          &quot;numerator&quot;: 1.3333333333333333,
+          &quot;denominator&quot;: 5,
+          &quot;value&quot;: 0.26666666666666666,
+          &quot;undefined_reason&quot;: null
+        },
+        &quot;macro_dice&quot;: {
+          &quot;numerator&quot;: 1.5,
+          &quot;denominator&quot;: 5,
+          &quot;value&quot;: 0.3,
+          &quot;undefined_reason&quot;: null
+        },
+        &quot;macro_excluded_empty_union&quot;: 1,
+        &quot;presence_counts&quot;: {
+          &quot;tp&quot;: 3,
+          &quot;fp&quot;: 1,
+          &quot;fn&quot;: 1,
+          &quot;tn&quot;: 1
+        },
+        &quot;presence_precision&quot;: {
+          &quot;numerator&quot;: 3,
+          &quot;denominator&quot;: 4,
+          &quot;value&quot;: 0.75,
+          &quot;undefined_reason&quot;: null
+        },
+        &quot;presence_recall&quot;: {
+          &quot;numerator&quot;: 3,
+          &quot;denominator&quot;: 4,
+          &quot;value&quot;: 0.75,
+          &quot;undefined_reason&quot;: null
+        }
+      },
+      &quot;test&quot;: {
+        &quot;scored_records&quot;: 6,
+        &quot;excluded_records&quot;: 5,
+        &quot;exclusion_reasons&quot;: {
+          &quot;annotation_not_independent&quot;: 2,
+          &quot;annotation_pending&quot;: 1,
+          &quot;visibility_occluded&quot;: 1,
+          &quot;visibility_unknown&quot;: 1
+        },
+        &quot;pixel_counts&quot;: {
+          &quot;tp&quot;: 3,
+          &quot;fp&quot;: 5,
+          &quot;fn&quot;: 5,
+          &quot;tn&quot;: 83
+        },
+        &quot;micro_iou&quot;: {
+          &quot;numerator&quot;: 3,
+          &quot;denominator&quot;: 13,
+          &quot;value&quot;: 0.23076923076923078,
+          &quot;undefined_reason&quot;: null
+        },
+        &quot;micro_dice&quot;: {
+          &quot;numerator&quot;: 6,
+          &quot;denominator&quot;: 16,
+          &quot;value&quot;: 0.375,
+          &quot;undefined_reason&quot;: null
+        },
+        &quot;macro_iou&quot;: {
+          &quot;numerator&quot;: 1.3333333333333333,
+          &quot;denominator&quot;: 5,
+          &quot;value&quot;: 0.26666666666666666,
+          &quot;undefined_reason&quot;: null
+        },
+        &quot;macro_dice&quot;: {
+          &quot;numerator&quot;: 1.5,
+          &quot;denominator&quot;: 5,
+          &quot;value&quot;: 0.3,
+          &quot;undefined_reason&quot;: null
+        },
+        &quot;macro_excluded_empty_union&quot;: 1,
+        &quot;presence_counts&quot;: {
+          &quot;tp&quot;: 3,
+          &quot;fp&quot;: 1,
+          &quot;fn&quot;: 1,
+          &quot;tn&quot;: 1
+        },
+        &quot;presence_precision&quot;: {
+          &quot;numerator&quot;: 3,
+          &quot;denominator&quot;: 4,
+          &quot;value&quot;: 0.75,
+          &quot;undefined_reason&quot;: null
+        },
+        &quot;presence_recall&quot;: {
+          &quot;numerator&quot;: 3,
+          &quot;denominator&quot;: 4,
+          &quot;value&quot;: 0.75,
+          &quot;undefined_reason&quot;: null
+        }
+      }
+    },
+    &quot;by_source_type&quot;: {
+      &quot;real&quot;: {
+        &quot;scored_records&quot;: 0,
+        &quot;excluded_records&quot;: 0,
+        &quot;exclusion_reasons&quot;: {},
+        &quot;pixel_counts&quot;: {
+          &quot;tp&quot;: 0,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 0
+        },
+        &quot;micro_iou&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;micro_dice&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_iou&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_dice&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_excluded_empty_union&quot;: 0,
+        &quot;presence_counts&quot;: {
+          &quot;tp&quot;: 0,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 0
+        },
+        &quot;presence_precision&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;zero_denominator&quot;
+        },
+        &quot;presence_recall&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;zero_denominator&quot;
+        }
+      },
+      &quot;simulation&quot;: {
+        &quot;scored_records&quot;: 0,
+        &quot;excluded_records&quot;: 0,
+        &quot;exclusion_reasons&quot;: {},
+        &quot;pixel_counts&quot;: {
+          &quot;tp&quot;: 0,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 0
+        },
+        &quot;micro_iou&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;micro_dice&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_iou&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_dice&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_excluded_empty_union&quot;: 0,
+        &quot;presence_counts&quot;: {
+          &quot;tp&quot;: 0,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 0
+        },
+        &quot;presence_precision&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;zero_denominator&quot;
+        },
+        &quot;presence_recall&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;zero_denominator&quot;
+        }
+      },
+      &quot;synthetic&quot;: {
+        &quot;scored_records&quot;: 18,
+        &quot;excluded_records&quot;: 15,
+        &quot;exclusion_reasons&quot;: {
+          &quot;annotation_not_independent&quot;: 6,
+          &quot;annotation_pending&quot;: 3,
+          &quot;visibility_occluded&quot;: 3,
+          &quot;visibility_unknown&quot;: 3
+        },
+        &quot;pixel_counts&quot;: {
+          &quot;tp&quot;: 9,
+          &quot;fp&quot;: 15,
+          &quot;fn&quot;: 15,
+          &quot;tn&quot;: 249
+        },
+        &quot;micro_iou&quot;: {
+          &quot;numerator&quot;: 9,
+          &quot;denominator&quot;: 39,
+          &quot;value&quot;: 0.23076923076923078,
+          &quot;undefined_reason&quot;: null
+        },
+        &quot;micro_dice&quot;: {
+          &quot;numerator&quot;: 18,
+          &quot;denominator&quot;: 48,
+          &quot;value&quot;: 0.375,
+          &quot;undefined_reason&quot;: null
+        },
+        &quot;macro_iou&quot;: {
+          &quot;numerator&quot;: 4.0,
+          &quot;denominator&quot;: 15,
+          &quot;value&quot;: 0.26666666666666666,
+          &quot;undefined_reason&quot;: null
+        },
+        &quot;macro_dice&quot;: {
+          &quot;numerator&quot;: 4.5,
+          &quot;denominator&quot;: 15,
+          &quot;value&quot;: 0.3,
+          &quot;undefined_reason&quot;: null
+        },
+        &quot;macro_excluded_empty_union&quot;: 3,
+        &quot;presence_counts&quot;: {
+          &quot;tp&quot;: 9,
+          &quot;fp&quot;: 3,
+          &quot;fn&quot;: 3,
+          &quot;tn&quot;: 3
+        },
+        &quot;presence_precision&quot;: {
+          &quot;numerator&quot;: 9,
+          &quot;denominator&quot;: 12,
+          &quot;value&quot;: 0.75,
+          &quot;undefined_reason&quot;: null
+        },
+        &quot;presence_recall&quot;: {
+          &quot;numerator&quot;: 9,
+          &quot;denominator&quot;: 12,
+          &quot;value&quot;: 0.75,
+          &quot;undefined_reason&quot;: null
+        }
+      }
+    },
+    &quot;metric_scope&quot;: &quot;visible-pixel overlap and visible-mask presence, not object identity, metric geometry, or task success&quot;,
+    &quot;independence_limit&quot;: &quot;provenance eligibility is a recorded attestation, not automatic proof of human independence or label correctness&quot;,
+    &quot;macro_policy&quot;: &quot;one equal-weight object/frame per nonempty union; empty/empty excluded; micro pools eligible pixels&quot;,
+    &quot;human_review_status&quot;: &quot;pending&quot;
+  },
+  &quot;benchmark_matches_expected&quot;: true,
+  &quot;synthetic_scope&quot;: &quot;Independent analytic mask/review cases; no source RGB or SAM2 accuracy claim.&quot;,
+  &quot;input_unchanged_during_run&quot;: true
+}</pre></html>

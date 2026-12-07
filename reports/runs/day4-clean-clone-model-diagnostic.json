@@ -1,0 +1,16 @@
+{
+  "scope": "one safe diagnostic request; does not reconstruct the earlier unrecorded URLError reason",
+  "source_url": "https://huggingface.co/facebook/sam2.1-hiera-tiny/resolve/de431c4043854a71d8101e17995dfe596bf101a5/config.json",
+  "started_at": "2026-12-07T09:15:53.405964+00:00",
+  "ca_bundle_sha256": "3e68a959493625de324485c7e0314e68688af96b6efdfd80fb7f99e804493459",
+  "tls_certificate_verification": true,
+  "tls_hostname_verification": true,
+  "http_status": 200,
+  "bytes_received": 5695,
+  "sha256": "860aff9751b139d83a4ad7df1e5535416fded533e0ead02625edbefcb9953cce",
+  "git_blob_sha1": "e8fa1e6d6d31299bba32d2f5759c2d156c8a6bd1",
+  "matches_official_bytes": true,
+  "status": "completed",
+  "finished_at": "2026-12-07T09:16:02.582817+00:00",
+  "elapsed_seconds": 9.176875199999813
+}

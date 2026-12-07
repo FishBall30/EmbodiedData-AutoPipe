@@ -1,0 +1,15 @@
+[main 46fc29b] feat: add day4 review contracts and ten-episode SAM2 pipeline
+ 22 files changed, 3037 insertions(+), 4 deletions(-)
+ create mode 100644 configs/day4.json
+ create mode 100644 configs/day4_source_prompts.json
+ create mode 100644 data/manifests/aloha_day4_source.json
+ create mode 100644 docs/day4_walkthrough.md
+ create mode 100644 scripts/fetch_day4_dataset.py
+ create mode 100644 scripts/record_day4.py
+ create mode 100644 scripts/run_review.py
+ create mode 100644 scripts/verify_day4_clone.py
+ create mode 100644 src/embodied_data/day4_source.py
+ create mode 100644 src/embodied_data/review.py
+ create mode 100644 tests/test_day4_source.py
+ create mode 100644 tests/test_review.py
+ create mode 100644 tests/test_review_pipeline.py

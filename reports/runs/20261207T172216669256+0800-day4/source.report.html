@@ -1,0 +1,1047 @@
+<!doctype html><html lang='en'><meta charset='utf-8'><title>Day 4 review evidence</title><style>body{font:16px system-ui;max-width:1100px;margin:32px auto;padding:20px}pre{white-space:pre-wrap}</style><h1>Review and independent-mask evaluation summary</h1><p>Pending review is not acceptance. Synthetic metrics do not measure SAM2 accuracy.</p><pre>{
+  &quot;schema_version&quot;: 1,
+  &quot;mode&quot;: &quot;source&quot;,
+  &quot;config_sha256&quot;: &quot;8f9e879cfdab1672d572f8dd39e6edaed68a5357e7935baf92c5d773250c6455&quot;,
+  &quot;is_model_training&quot;: false,
+  &quot;limitations&quot;: [
+    &quot;Review flags are not independent anomaly truth or physical failures.&quot;,
+    &quot;Independent source pixel accuracy requires actual eligible annotation; pending is not acceptance.&quot;,
+    &quot;Only sparse frames are modeled. More episodes of one task do not prove new scene coverage.&quot;,
+    &quot;No depth, calibration, VLM, physical velocity, 6D pose, or robot success evaluation.&quot;
+  ],
+  &quot;source_type&quot;: &quot;simulation&quot;,
+  &quot;source_revision&quot;: &quot;a7de9cf6a59d1ad641d4c8e17e4f586abfe70580&quot;,
+  &quot;input_sha256&quot;: {
+    &quot;README.md&quot;: &quot;f004390502a361d7c0b0f1159d4450b4f609733954598085ec793eab558eefc0&quot;,
+    &quot;data/chunk-000/episode_000000.parquet&quot;: &quot;2dd2ee999dbc8727df7183199050cd9deafc8f190cdcc571eab282b85faa14ce&quot;,
+    &quot;data/chunk-000/episode_000001.parquet&quot;: &quot;ca307ae42803f7eabda91a0381df48093897eb40d3d050d3b8f0f43665b36ef5&quot;,
+    &quot;data/chunk-000/episode_000002.parquet&quot;: &quot;fb79b9e15716137ae5c0f7ff9f2da8ad791f571409c98b539205c54d724bd65f&quot;,
+    &quot;data/chunk-000/episode_000003.parquet&quot;: &quot;27f1140d915838fc7db85f9350785639f2ba887bee9d4ef2da86c4a0464312f7&quot;,
+    &quot;data/chunk-000/episode_000004.parquet&quot;: &quot;1fa3cfba5f0d1c32ab1236290e286d8389d0a4bb1f3af31e18aba1efc06c0b98&quot;,
+    &quot;data/chunk-000/episode_000005.parquet&quot;: &quot;6d458b9f481fde21958b5844f974272fdb0a045593d58bb33c17452543ada02e&quot;,
+    &quot;data/chunk-000/episode_000006.parquet&quot;: &quot;63414657d78cb59c77f61590dc43eda82df6496500dd8cd000706c3b7c81db48&quot;,
+    &quot;data/chunk-000/episode_000007.parquet&quot;: &quot;d4d10e52ec5e5f07874e6ad2af5e25e4864bdf384273a4de282ff8d3fc5adaed&quot;,
+    &quot;data/chunk-000/episode_000008.parquet&quot;: &quot;52d6d131bb7a39da6682d7f5f03ea75b1ea18f3c8e29efa5947791213852c99e&quot;,
+    &quot;data/chunk-000/episode_000009.parquet&quot;: &quot;2fcff36af12166a2b573922da2af9612e68e69030555b1db0501384b379967b8&quot;,
+    &quot;meta/episodes.jsonl&quot;: &quot;57ac720e519214ffbe2a9a67ace87dff61799960344ab8a9fe3f2d64e3cbe856&quot;,
+    &quot;meta/info.json&quot;: &quot;6dafe95948e161c394533acb8bc535eea76fc1a722b7071de4e9afed967fb7f4&quot;,
+    &quot;meta/tasks.jsonl&quot;: &quot;09e46c419df295f8b6e7d2d6f9252e7e7395999c619fda7540d2fe2b70fef023&quot;,
+    &quot;videos/chunk-000/observation.images.top/episode_000000.mp4&quot;: &quot;5a57aade7d8510ef1cc8778f90cfa86749c95fa0c5a5e80cb166b2edd0f7189a&quot;,
+    &quot;videos/chunk-000/observation.images.top/episode_000001.mp4&quot;: &quot;26fb79228e3192bec4604f42e530ce58b452134244edb43907e4ab6941574b79&quot;,
+    &quot;videos/chunk-000/observation.images.top/episode_000002.mp4&quot;: &quot;158d47fc66e5c937b21709f46f673d746ae4bd73f203352ae560a60ef59fb853&quot;,
+    &quot;videos/chunk-000/observation.images.top/episode_000003.mp4&quot;: &quot;93301fe9f4edb23db670be238a936f4a6ebf1af16eed9bd353d7267fec881f34&quot;,
+    &quot;videos/chunk-000/observation.images.top/episode_000004.mp4&quot;: &quot;592cb66930533acd77dc94fa98203b8011aee6567937be61a99f9062072aa118&quot;,
+    &quot;videos/chunk-000/observation.images.top/episode_000005.mp4&quot;: &quot;932b9f3c9505ca2d6a3348dd1537de45656a67d46bc45fbe7d851d18b6a6dce1&quot;,
+    &quot;videos/chunk-000/observation.images.top/episode_000006.mp4&quot;: &quot;f1593573c86392cd73c1c2c984b01ce9399dc64196c86c960f3cf6177bc54785&quot;,
+    &quot;videos/chunk-000/observation.images.top/episode_000007.mp4&quot;: &quot;2b12e74974b3b69c3a4b37ede19abb270dea68825e880967d5f64ada1b94a7a5&quot;,
+    &quot;videos/chunk-000/observation.images.top/episode_000008.mp4&quot;: &quot;39887a00441d6cadcb7ef30d455cfaff3485e786cce5a8fddd2f73833e2aa095&quot;,
+    &quot;videos/chunk-000/observation.images.top/episode_000009.mp4&quot;: &quot;693388697c8580fb8f583e53c33327d176c2395bef6be2a8f35744fc18313c96&quot;
+  },
+  &quot;source_audit&quot;: {
+    &quot;schema_version&quot;: 1,
+    &quot;dataset_id&quot;: &quot;lerobot/aloha_sim_insertion_human&quot;,
+    &quot;source_revision&quot;: &quot;a7de9cf6a59d1ad641d4c8e17e4f586abfe70580&quot;,
+    &quot;source_type&quot;: &quot;simulation&quot;,
+    &quot;episode_count&quot;: 10,
+    &quot;source_feature_names&quot;: [
+      &quot;observation.images.top&quot;,
+      &quot;observation.state&quot;,
+      &quot;action&quot;,
+      &quot;episode_index&quot;,
+      &quot;frame_index&quot;,
+      &quot;timestamp&quot;,
+      &quot;next.done&quot;,
+      &quot;index&quot;,
+      &quot;task_index&quot;
+    ],
+    &quot;source_state_names&quot;: [
+      &quot;left_waist&quot;,
+      &quot;left_shoulder&quot;,
+      &quot;left_elbow&quot;,
+      &quot;left_forearm_roll&quot;,
+      &quot;left_wrist_angle&quot;,
+      &quot;left_wrist_rotate&quot;,
+      &quot;left_gripper&quot;,
+      &quot;right_waist&quot;,
+      &quot;right_shoulder&quot;,
+      &quot;right_elbow&quot;,
+      &quot;right_forearm_roll&quot;,
+      &quot;right_wrist_angle&quot;,
+      &quot;right_wrist_rotate&quot;,
+      &quot;right_gripper&quot;
+    ],
+    &quot;source_action_names&quot;: [
+      &quot;left_waist&quot;,
+      &quot;left_shoulder&quot;,
+      &quot;left_elbow&quot;,
+      &quot;left_forearm_roll&quot;,
+      &quot;left_wrist_angle&quot;,
+      &quot;left_wrist_rotate&quot;,
+      &quot;left_gripper&quot;,
+      &quot;right_waist&quot;,
+      &quot;right_shoulder&quot;,
+      &quot;right_elbow&quot;,
+      &quot;right_forearm_roll&quot;,
+      &quot;right_wrist_angle&quot;,
+      &quot;right_wrist_rotate&quot;,
+      &quot;right_gripper&quot;
+    ],
+    &quot;source_integrity&quot;: &quot;verified_against_official_manifest_before_and_after_generation&quot;,
+    &quot;units_status&quot;: &quot;unknown; no metric geometry or physical-speed claims&quot;,
+    &quot;dependencies&quot;: {
+      &quot;pyarrow&quot;: &quot;26.0.1&quot;,
+      &quot;av&quot;: &quot;19.0.2&quot;
+    },
+    &quot;episodes&quot;: [
+      {
+        &quot;episode_id&quot;: &quot;aloha-000000&quot;,
+        &quot;original_episode_index&quot;: 0,
+        &quot;split&quot;: &quot;development&quot;,
+        &quot;parquet_rows&quot;: 500,
+        &quot;metadata_frames&quot;: 500,
+        &quot;metadata_length_matches&quot;: true,
+        &quot;state_dimensions&quot;: {
+          &quot;14&quot;: 500
+        },
+        &quot;action_dimensions&quot;: {
+          &quot;14&quot;: 500
+        },
+        &quot;decoded_frames&quot;: 500,
+        &quot;decoded_width&quot;: 640,
+        &quot;decoded_height&quot;: 480,
+        &quot;decoded_fps&quot;: 50.0,
+        &quot;video_codec&quot;: &quot;libdav1d&quot;,
+        &quot;pts_available&quot;: 500,
+        &quot;frame_sizes&quot;: [
+          {
+            &quot;width&quot;: 640,
+            &quot;height&quot;: 480,
+            &quot;count&quot;: 500
+          }
+        ],
+        &quot;rows_with_rgb&quot;: 500,
+        &quot;known_columns&quot;: [
+          &quot;observation.state&quot;,
+          &quot;action&quot;,
+          &quot;episode_index&quot;,
+          &quot;frame_index&quot;,
+          &quot;timestamp&quot;,
+          &quot;next.done&quot;,
+          &quot;index&quot;,
+          &quot;task_index&quot;
+        ],
+        &quot;task_labels&quot;: [
+          &quot;Insert the peg into the socket.&quot;
+        ],
+        &quot;unknown_task_indices&quot;: 0,
+        &quot;value_normalization&quot;: {}
+      },
+      {
+        &quot;episode_id&quot;: &quot;aloha-000001&quot;,
+        &quot;original_episode_index&quot;: 1,
+        &quot;split&quot;: &quot;test&quot;,
+        &quot;parquet_rows&quot;: 500,
+        &quot;metadata_frames&quot;: 500,
+        &quot;metadata_length_matches&quot;: true,
+        &quot;state_dimensions&quot;: {
+          &quot;14&quot;: 500
+        },
+        &quot;action_dimensions&quot;: {
+          &quot;14&quot;: 500
+        },
+        &quot;decoded_frames&quot;: 500,
+        &quot;decoded_width&quot;: 640,
+        &quot;decoded_height&quot;: 480,
+        &quot;decoded_fps&quot;: 50.0,
+        &quot;video_codec&quot;: &quot;libdav1d&quot;,
+        &quot;pts_available&quot;: 500,
+        &quot;frame_sizes&quot;: [
+          {
+            &quot;width&quot;: 640,
+            &quot;height&quot;: 480,
+            &quot;count&quot;: 500
+          }
+        ],
+        &quot;rows_with_rgb&quot;: 500,
+        &quot;known_columns&quot;: [
+          &quot;observation.state&quot;,
+          &quot;action&quot;,
+          &quot;episode_index&quot;,
+          &quot;frame_index&quot;,
+          &quot;timestamp&quot;,
+          &quot;next.done&quot;,
+          &quot;index&quot;,
+          &quot;task_index&quot;
+        ],
+        &quot;task_labels&quot;: [
+          &quot;Insert the peg into the socket.&quot;
+        ],
+        &quot;unknown_task_indices&quot;: 0,
+        &quot;value_normalization&quot;: {}
+      },
+      {
+        &quot;episode_id&quot;: &quot;aloha-000002&quot;,
+        &quot;original_episode_index&quot;: 2,
+        &quot;split&quot;: &quot;development&quot;,
+        &quot;parquet_rows&quot;: 500,
+        &quot;metadata_frames&quot;: 500,
+        &quot;metadata_length_matches&quot;: true,
+        &quot;state_dimensions&quot;: {
+          &quot;14&quot;: 500
+        },
+        &quot;action_dimensions&quot;: {
+          &quot;14&quot;: 500
+        },
+        &quot;decoded_frames&quot;: 500,
+        &quot;decoded_width&quot;: 640,
+        &quot;decoded_height&quot;: 480,
+        &quot;decoded_fps&quot;: 50.0,
+        &quot;video_codec&quot;: &quot;libdav1d&quot;,
+        &quot;pts_available&quot;: 500,
+        &quot;frame_sizes&quot;: [
+          {
+            &quot;width&quot;: 640,
+            &quot;height&quot;: 480,
+            &quot;count&quot;: 500
+          }
+        ],
+        &quot;rows_with_rgb&quot;: 500,
+        &quot;known_columns&quot;: [
+          &quot;observation.state&quot;,
+          &quot;action&quot;,
+          &quot;episode_index&quot;,
+          &quot;frame_index&quot;,
+          &quot;timestamp&quot;,
+          &quot;next.done&quot;,
+          &quot;index&quot;,
+          &quot;task_index&quot;
+        ],
+        &quot;task_labels&quot;: [
+          &quot;Insert the peg into the socket.&quot;
+        ],
+        &quot;unknown_task_indices&quot;: 0,
+        &quot;value_normalization&quot;: {}
+      },
+      {
+        &quot;episode_id&quot;: &quot;aloha-000003&quot;,
+        &quot;original_episode_index&quot;: 3,
+        &quot;split&quot;: &quot;test&quot;,
+        &quot;parquet_rows&quot;: 500,
+        &quot;metadata_frames&quot;: 500,
+        &quot;metadata_length_matches&quot;: true,
+        &quot;state_dimensions&quot;: {
+          &quot;14&quot;: 500
+        },
+        &quot;action_dimensions&quot;: {
+          &quot;14&quot;: 500
+        },
+        &quot;decoded_frames&quot;: 500,
+        &quot;decoded_width&quot;: 640,
+        &quot;decoded_height&quot;: 480,
+        &quot;decoded_fps&quot;: 50.0,
+        &quot;video_codec&quot;: &quot;libdav1d&quot;,
+        &quot;pts_available&quot;: 500,
+        &quot;frame_sizes&quot;: [
+          {
+            &quot;width&quot;: 640,
+            &quot;height&quot;: 480,
+            &quot;count&quot;: 500
+          }
+        ],
+        &quot;rows_with_rgb&quot;: 500,
+        &quot;known_columns&quot;: [
+          &quot;observation.state&quot;,
+          &quot;action&quot;,
+          &quot;episode_index&quot;,
+          &quot;frame_index&quot;,
+          &quot;timestamp&quot;,
+          &quot;next.done&quot;,
+          &quot;index&quot;,
+          &quot;task_index&quot;
+        ],
+        &quot;task_labels&quot;: [
+          &quot;Insert the peg into the socket.&quot;
+        ],
+        &quot;unknown_task_indices&quot;: 0,
+        &quot;value_normalization&quot;: {}
+      },
+      {
+        &quot;episode_id&quot;: &quot;aloha-000004&quot;,
+        &quot;original_episode_index&quot;: 4,
+        &quot;split&quot;: &quot;development&quot;,
+        &quot;parquet_rows&quot;: 500,
+        &quot;metadata_frames&quot;: 500,
+        &quot;metadata_length_matches&quot;: true,
+        &quot;state_dimensions&quot;: {
+          &quot;14&quot;: 500
+        },
+        &quot;action_dimensions&quot;: {
+          &quot;14&quot;: 500
+        },
+        &quot;decoded_frames&quot;: 500,
+        &quot;decoded_width&quot;: 640,
+        &quot;decoded_height&quot;: 480,
+        &quot;decoded_fps&quot;: 50.0,
+        &quot;video_codec&quot;: &quot;libdav1d&quot;,
+        &quot;pts_available&quot;: 500,
+        &quot;frame_sizes&quot;: [
+          {
+            &quot;width&quot;: 640,
+            &quot;height&quot;: 480,
+            &quot;count&quot;: 500
+          }
+        ],
+        &quot;rows_with_rgb&quot;: 500,
+        &quot;known_columns&quot;: [
+          &quot;observation.state&quot;,
+          &quot;action&quot;,
+          &quot;episode_index&quot;,
+          &quot;frame_index&quot;,
+          &quot;timestamp&quot;,
+          &quot;next.done&quot;,
+          &quot;index&quot;,
+          &quot;task_index&quot;
+        ],
+        &quot;task_labels&quot;: [
+          &quot;Insert the peg into the socket.&quot;
+        ],
+        &quot;unknown_task_indices&quot;: 0,
+        &quot;value_normalization&quot;: {}
+      },
+      {
+        &quot;episode_id&quot;: &quot;aloha-000005&quot;,
+        &quot;original_episode_index&quot;: 5,
+        &quot;split&quot;: &quot;development&quot;,
+        &quot;parquet_rows&quot;: 500,
+        &quot;metadata_frames&quot;: 500,
+        &quot;metadata_length_matches&quot;: true,
+        &quot;state_dimensions&quot;: {
+          &quot;14&quot;: 500
+        },
+        &quot;action_dimensions&quot;: {
+          &quot;14&quot;: 500
+        },
+        &quot;decoded_frames&quot;: 500,
+        &quot;decoded_width&quot;: 640,
+        &quot;decoded_height&quot;: 480,
+        &quot;decoded_fps&quot;: 50.0,
+        &quot;video_codec&quot;: &quot;libdav1d&quot;,
+        &quot;pts_available&quot;: 500,
+        &quot;frame_sizes&quot;: [
+          {
+            &quot;width&quot;: 640,
+            &quot;height&quot;: 480,
+            &quot;count&quot;: 500
+          }
+        ],
+        &quot;rows_with_rgb&quot;: 500,
+        &quot;known_columns&quot;: [
+          &quot;observation.state&quot;,
+          &quot;action&quot;,
+          &quot;episode_index&quot;,
+          &quot;frame_index&quot;,
+          &quot;timestamp&quot;,
+          &quot;next.done&quot;,
+          &quot;index&quot;,
+          &quot;task_index&quot;
+        ],
+        &quot;task_labels&quot;: [
+          &quot;Insert the peg into the socket.&quot;
+        ],
+        &quot;unknown_task_indices&quot;: 0,
+        &quot;value_normalization&quot;: {}
+      },
+      {
+        &quot;episode_id&quot;: &quot;aloha-000006&quot;,
+        &quot;original_episode_index&quot;: 6,
+        &quot;split&quot;: &quot;validation&quot;,
+        &quot;parquet_rows&quot;: 500,
+        &quot;metadata_frames&quot;: 500,
+        &quot;metadata_length_matches&quot;: true,
+        &quot;state_dimensions&quot;: {
+          &quot;14&quot;: 500
+        },
+        &quot;action_dimensions&quot;: {
+          &quot;14&quot;: 500
+        },
+        &quot;decoded_frames&quot;: 500,
+        &quot;decoded_width&quot;: 640,
+        &quot;decoded_height&quot;: 480,
+        &quot;decoded_fps&quot;: 50.0,
+        &quot;video_codec&quot;: &quot;libdav1d&quot;,
+        &quot;pts_available&quot;: 500,
+        &quot;frame_sizes&quot;: [
+          {
+            &quot;width&quot;: 640,
+            &quot;height&quot;: 480,
+            &quot;count&quot;: 500
+          }
+        ],
+        &quot;rows_with_rgb&quot;: 500,
+        &quot;known_columns&quot;: [
+          &quot;observation.state&quot;,
+          &quot;action&quot;,
+          &quot;episode_index&quot;,
+          &quot;frame_index&quot;,
+          &quot;timestamp&quot;,
+          &quot;next.done&quot;,
+          &quot;index&quot;,
+          &quot;task_index&quot;
+        ],
+        &quot;task_labels&quot;: [
+          &quot;Insert the peg into the socket.&quot;
+        ],
+        &quot;unknown_task_indices&quot;: 0,
+        &quot;value_normalization&quot;: {}
+      },
+      {
+        &quot;episode_id&quot;: &quot;aloha-000007&quot;,
+        &quot;original_episode_index&quot;: 7,
+        &quot;split&quot;: &quot;test&quot;,
+        &quot;parquet_rows&quot;: 500,
+        &quot;metadata_frames&quot;: 500,
+        &quot;metadata_length_matches&quot;: true,
+        &quot;state_dimensions&quot;: {
+          &quot;14&quot;: 500
+        },
+        &quot;action_dimensions&quot;: {
+          &quot;14&quot;: 500
+        },
+        &quot;decoded_frames&quot;: 500,
+        &quot;decoded_width&quot;: 640,
+        &quot;decoded_height&quot;: 480,
+        &quot;decoded_fps&quot;: 50.0,
+        &quot;video_codec&quot;: &quot;libdav1d&quot;,
+        &quot;pts_available&quot;: 500,
+        &quot;frame_sizes&quot;: [
+          {
+            &quot;width&quot;: 640,
+            &quot;height&quot;: 480,
+            &quot;count&quot;: 500
+          }
+        ],
+        &quot;rows_with_rgb&quot;: 500,
+        &quot;known_columns&quot;: [
+          &quot;observation.state&quot;,
+          &quot;action&quot;,
+          &quot;episode_index&quot;,
+          &quot;frame_index&quot;,
+          &quot;timestamp&quot;,
+          &quot;next.done&quot;,
+          &quot;index&quot;,
+          &quot;task_index&quot;
+        ],
+        &quot;task_labels&quot;: [
+          &quot;Insert the peg into the socket.&quot;
+        ],
+        &quot;unknown_task_indices&quot;: 0,
+        &quot;value_normalization&quot;: {}
+      },
+      {
+        &quot;episode_id&quot;: &quot;aloha-000008&quot;,
+        &quot;original_episode_index&quot;: 8,
+        &quot;split&quot;: &quot;development&quot;,
+        &quot;parquet_rows&quot;: 500,
+        &quot;metadata_frames&quot;: 500,
+        &quot;metadata_length_matches&quot;: true,
+        &quot;state_dimensions&quot;: {
+          &quot;14&quot;: 500
+        },
+        &quot;action_dimensions&quot;: {
+          &quot;14&quot;: 500
+        },
+        &quot;decoded_frames&quot;: 500,
+        &quot;decoded_width&quot;: 640,
+        &quot;decoded_height&quot;: 480,
+        &quot;decoded_fps&quot;: 50.0,
+        &quot;video_codec&quot;: &quot;libdav1d&quot;,
+        &quot;pts_available&quot;: 500,
+        &quot;frame_sizes&quot;: [
+          {
+            &quot;width&quot;: 640,
+            &quot;height&quot;: 480,
+            &quot;count&quot;: 500
+          }
+        ],
+        &quot;rows_with_rgb&quot;: 500,
+        &quot;known_columns&quot;: [
+          &quot;observation.state&quot;,
+          &quot;action&quot;,
+          &quot;episode_index&quot;,
+          &quot;frame_index&quot;,
+          &quot;timestamp&quot;,
+          &quot;next.done&quot;,
+          &quot;index&quot;,
+          &quot;task_index&quot;
+        ],
+        &quot;task_labels&quot;: [
+          &quot;Insert the peg into the socket.&quot;
+        ],
+        &quot;unknown_task_indices&quot;: 0,
+        &quot;value_normalization&quot;: {}
+      },
+      {
+        &quot;episode_id&quot;: &quot;aloha-000009&quot;,
+        &quot;original_episode_index&quot;: 9,
+        &quot;split&quot;: &quot;development&quot;,
+        &quot;parquet_rows&quot;: 500,
+        &quot;metadata_frames&quot;: 500,
+        &quot;metadata_length_matches&quot;: true,
+        &quot;state_dimensions&quot;: {
+          &quot;14&quot;: 500
+        },
+        &quot;action_dimensions&quot;: {
+          &quot;14&quot;: 500
+        },
+        &quot;decoded_frames&quot;: 500,
+        &quot;decoded_width&quot;: 640,
+        &quot;decoded_height&quot;: 480,
+        &quot;decoded_fps&quot;: 50.0,
+        &quot;video_codec&quot;: &quot;libdav1d&quot;,
+        &quot;pts_available&quot;: 500,
+        &quot;frame_sizes&quot;: [
+          {
+            &quot;width&quot;: 640,
+            &quot;height&quot;: 480,
+            &quot;count&quot;: 500
+          }
+        ],
+        &quot;rows_with_rgb&quot;: 500,
+        &quot;known_columns&quot;: [
+          &quot;observation.state&quot;,
+          &quot;action&quot;,
+          &quot;episode_index&quot;,
+          &quot;frame_index&quot;,
+          &quot;timestamp&quot;,
+          &quot;next.done&quot;,
+          &quot;index&quot;,
+          &quot;task_index&quot;
+        ],
+        &quot;task_labels&quot;: [
+          &quot;Insert the peg into the socket.&quot;
+        ],
+        &quot;unknown_task_indices&quot;: 0,
+        &quot;value_normalization&quot;: {}
+      }
+    ]
+  },
+  &quot;model&quot;: {
+    &quot;model_id&quot;: &quot;facebook/sam2.1-hiera-tiny&quot;,
+    &quot;revision&quot;: &quot;de431c4043854a71d8101e17995dfe596bf101a5&quot;,
+    &quot;files&quot;: [
+      {
+        &quot;path&quot;: &quot;config.json&quot;,
+        &quot;size_bytes&quot;: 5695,
+        &quot;sha256&quot;: &quot;860aff9751b139d83a4ad7df1e5535416fded533e0ead02625edbefcb9953cce&quot;,
+        &quot;git_blob_sha1&quot;: &quot;e8fa1e6d6d31299bba32d2f5759c2d156c8a6bd1&quot;
+      },
+      {
+        &quot;path&quot;: &quot;preprocessor_config.json&quot;,
+        &quot;size_bytes&quot;: 683,
+        &quot;sha256&quot;: &quot;6ebf229ee259368ce4a8d4f2fe893a72b053023710853e257253939e601f583d&quot;,
+        &quot;git_blob_sha1&quot;: &quot;8499e53cb79bf1786a890021550e6994b9808f39&quot;
+      },
+      {
+        &quot;path&quot;: &quot;processor_config.json&quot;,
+        &quot;size_bytes&quot;: 95,
+        &quot;sha256&quot;: &quot;f8a68e865cfad115c1c2763f3d93eca7b1c622da06da2a9273eb437fb2389b6d&quot;,
+        &quot;git_blob_sha1&quot;: &quot;7556f607c3581a19f545de09d8b3fc98502b9f36&quot;
+      },
+      {
+        &quot;path&quot;: &quot;video_preprocessor_config.json&quot;,
+        &quot;size_bytes&quot;: 705,
+        &quot;sha256&quot;: &quot;9fccfe5f464ec38c2f236d0e6a68e95511c80c22132fc2fa4b9f7b65f24fad95&quot;,
+        &quot;git_blob_sha1&quot;: &quot;aceb9b5b612e726cea11ae4db21c0964629aac3a&quot;
+      },
+      {
+        &quot;path&quot;: &quot;model.safetensors&quot;,
+        &quot;size_bytes&quot;: 155908064,
+        &quot;sha256&quot;: &quot;48c14467e5cf9e51870511feb72c89688e82dd74523142c0538b663e193ac2a7&quot;,
+        &quot;git_blob_sha1&quot;: &quot;09816a33e15303d7936f39a452e297af96c491fe&quot;
+      }
+    ],
+    &quot;implementation&quot;: &quot;official Hugging Face Transformers Sam2VideoModel port; not the native facebookresearch/sam2 runtime&quot;,
+    &quot;torch&quot;: &quot;2.14.1+cpu&quot;,
+    &quot;torchvision&quot;: &quot;0.29.1+cpu&quot;,
+    &quot;transformers&quot;: &quot;4.57.6&quot;,
+    &quot;numpy&quot;: &quot;2.5.5&quot;,
+    &quot;device&quot;: &quot;cpu&quot;,
+    &quot;dtype&quot;: &quot;float32&quot;,
+    &quot;seed&quot;: 20261207,
+    &quot;threads&quot;: 1,
+    &quot;interop_threads&quot;: 1,
+    &quot;deterministic_algorithms&quot;: true,
+    &quot;attention&quot;: [
+      &quot;eager&quot;
+    ],
+    &quot;flash_sdp_enabled&quot;: false,
+    &quot;pretrained_loading_info&quot;: {
+      &quot;missing_keys&quot;: 0,
+      &quot;unexpected_keys&quot;: 0,
+      &quot;mismatched_keys&quot;: 0,
+      &quot;error_msgs&quot;: 0
+    },
+    &quot;session_scope&quot;: &quot;new independent video session for each track call&quot;,
+    &quot;mask_rule&quot;: &quot;postprocessed logit &gt; 0&quot;
+  },
+  &quot;model_inference_performed&quot;: true,
+  &quot;prompt_config_sha256&quot;: &quot;9b781248da623a9ea5302fbde7df1a15f96c9ea47b29f9455940e3f0d209509e&quot;,
+  &quot;prompt_source&quot;: &quot;Root AI visual inspection of actual decoded original frame 0; episodes 0-2 retain Day 3 points, episodes 3-9 selected from the full contact sheet with original-frame inspection of episodes 3/5/9. Not human ground truth or automatic object discovery.&quot;,
+  &quot;source_episode_count&quot;: 10,
+  &quot;source_frame_count&quot;: 5000,
+  &quot;sampled_frame_count&quot;: 50,
+  &quot;object_mask_count&quot;: 100,
+  &quot;episode_indices&quot;: [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  &quot;frame_indices&quot;: [
+    0,
+    120,
+    240,
+    360,
+    480
+  ],
+  &quot;group_split_counts&quot;: {
+    &quot;development&quot;: 6,
+    &quot;test&quot;: 3,
+    &quot;validation&quot;: 1
+  },
+  &quot;mask_quality&quot;: {
+    &quot;min_area_pixels&quot;: 4,
+    &quot;max_area_ratio&quot;: 4.0,
+    &quot;min_adjacent_iou&quot;: 0.05,
+    &quot;max_centroid_speed_diagonals_s&quot;: 0.5,
+    &quot;max_overlap_iou&quot;: 0.2
+  },
+  &quot;mask_qc_flags&quot;: {
+    &quot;area_change&quot;: 0,
+    &quot;empty_mask&quot;: 0,
+    &quot;high_centroid_speed&quot;: 0,
+    &quot;low_adjacent_iou&quot;: 21,
+    &quot;object_overlap&quot;: 0,
+    &quot;small_mask&quot;: 0
+  },
+  &quot;human_review_status&quot;: &quot;pending&quot;,
+  &quot;source_mask_accuracy&quot;: null,
+  &quot;source_anomaly_recall&quot;: null,
+  &quot;evaluation&quot;: {
+    &quot;record_count&quot;: 100,
+    &quot;review_counts&quot;: {
+      &quot;pending&quot;: 100,
+      &quot;completed&quot;: 0,
+      &quot;human_completed&quot;: 0,
+      &quot;ai_completed&quot;: 0
+    },
+    &quot;annotation_counts&quot;: {
+      &quot;pending&quot;: 100
+    },
+    &quot;evaluation&quot;: {
+      &quot;scored_records&quot;: 0,
+      &quot;excluded_records&quot;: 100,
+      &quot;exclusion_reasons&quot;: {
+        &quot;annotation_pending&quot;: 100
+      },
+      &quot;pixel_counts&quot;: {
+        &quot;tp&quot;: 0,
+        &quot;fp&quot;: 0,
+        &quot;fn&quot;: 0,
+        &quot;tn&quot;: 0
+      },
+      &quot;micro_iou&quot;: {
+        &quot;numerator&quot;: 0,
+        &quot;denominator&quot;: 0,
+        &quot;value&quot;: null,
+        &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+      },
+      &quot;micro_dice&quot;: {
+        &quot;numerator&quot;: 0,
+        &quot;denominator&quot;: 0,
+        &quot;value&quot;: null,
+        &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+      },
+      &quot;macro_iou&quot;: {
+        &quot;numerator&quot;: 0,
+        &quot;denominator&quot;: 0,
+        &quot;value&quot;: null,
+        &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+      },
+      &quot;macro_dice&quot;: {
+        &quot;numerator&quot;: 0,
+        &quot;denominator&quot;: 0,
+        &quot;value&quot;: null,
+        &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+      },
+      &quot;macro_excluded_empty_union&quot;: 0,
+      &quot;presence_counts&quot;: {
+        &quot;tp&quot;: 0,
+        &quot;fp&quot;: 0,
+        &quot;fn&quot;: 0,
+        &quot;tn&quot;: 0
+      },
+      &quot;presence_precision&quot;: {
+        &quot;numerator&quot;: 0,
+        &quot;denominator&quot;: 0,
+        &quot;value&quot;: null,
+        &quot;undefined_reason&quot;: &quot;zero_denominator&quot;
+      },
+      &quot;presence_recall&quot;: {
+        &quot;numerator&quot;: 0,
+        &quot;denominator&quot;: 0,
+        &quot;value&quot;: null,
+        &quot;undefined_reason&quot;: &quot;zero_denominator&quot;
+      }
+    },
+    &quot;by_split&quot;: {
+      &quot;development&quot;: {
+        &quot;scored_records&quot;: 0,
+        &quot;excluded_records&quot;: 60,
+        &quot;exclusion_reasons&quot;: {
+          &quot;annotation_pending&quot;: 60
+        },
+        &quot;pixel_counts&quot;: {
+          &quot;tp&quot;: 0,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 0
+        },
+        &quot;micro_iou&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;micro_dice&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_iou&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_dice&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_excluded_empty_union&quot;: 0,
+        &quot;presence_counts&quot;: {
+          &quot;tp&quot;: 0,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 0
+        },
+        &quot;presence_precision&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;zero_denominator&quot;
+        },
+        &quot;presence_recall&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;zero_denominator&quot;
+        }
+      },
+      &quot;validation&quot;: {
+        &quot;scored_records&quot;: 0,
+        &quot;excluded_records&quot;: 10,
+        &quot;exclusion_reasons&quot;: {
+          &quot;annotation_pending&quot;: 10
+        },
+        &quot;pixel_counts&quot;: {
+          &quot;tp&quot;: 0,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 0
+        },
+        &quot;micro_iou&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;micro_dice&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_iou&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_dice&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_excluded_empty_union&quot;: 0,
+        &quot;presence_counts&quot;: {
+          &quot;tp&quot;: 0,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 0
+        },
+        &quot;presence_precision&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;zero_denominator&quot;
+        },
+        &quot;presence_recall&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;zero_denominator&quot;
+        }
+      },
+      &quot;test&quot;: {
+        &quot;scored_records&quot;: 0,
+        &quot;excluded_records&quot;: 30,
+        &quot;exclusion_reasons&quot;: {
+          &quot;annotation_pending&quot;: 30
+        },
+        &quot;pixel_counts&quot;: {
+          &quot;tp&quot;: 0,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 0
+        },
+        &quot;micro_iou&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;micro_dice&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_iou&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_dice&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_excluded_empty_union&quot;: 0,
+        &quot;presence_counts&quot;: {
+          &quot;tp&quot;: 0,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 0
+        },
+        &quot;presence_precision&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;zero_denominator&quot;
+        },
+        &quot;presence_recall&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;zero_denominator&quot;
+        }
+      }
+    },
+    &quot;by_source_type&quot;: {
+      &quot;real&quot;: {
+        &quot;scored_records&quot;: 0,
+        &quot;excluded_records&quot;: 0,
+        &quot;exclusion_reasons&quot;: {},
+        &quot;pixel_counts&quot;: {
+          &quot;tp&quot;: 0,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 0
+        },
+        &quot;micro_iou&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;micro_dice&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_iou&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_dice&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_excluded_empty_union&quot;: 0,
+        &quot;presence_counts&quot;: {
+          &quot;tp&quot;: 0,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 0
+        },
+        &quot;presence_precision&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;zero_denominator&quot;
+        },
+        &quot;presence_recall&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;zero_denominator&quot;
+        }
+      },
+      &quot;simulation&quot;: {
+        &quot;scored_records&quot;: 0,
+        &quot;excluded_records&quot;: 100,
+        &quot;exclusion_reasons&quot;: {
+          &quot;annotation_pending&quot;: 100
+        },
+        &quot;pixel_counts&quot;: {
+          &quot;tp&quot;: 0,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 0
+        },
+        &quot;micro_iou&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;micro_dice&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_iou&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_dice&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_excluded_empty_union&quot;: 0,
+        &quot;presence_counts&quot;: {
+          &quot;tp&quot;: 0,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 0
+        },
+        &quot;presence_precision&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;zero_denominator&quot;
+        },
+        &quot;presence_recall&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;zero_denominator&quot;
+        }
+      },
+      &quot;synthetic&quot;: {
+        &quot;scored_records&quot;: 0,
+        &quot;excluded_records&quot;: 0,
+        &quot;exclusion_reasons&quot;: {},
+        &quot;pixel_counts&quot;: {
+          &quot;tp&quot;: 0,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 0
+        },
+        &quot;micro_iou&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;micro_dice&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_iou&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_dice&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;no_eligible_annotations&quot;
+        },
+        &quot;macro_excluded_empty_union&quot;: 0,
+        &quot;presence_counts&quot;: {
+          &quot;tp&quot;: 0,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 0
+        },
+        &quot;presence_precision&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;zero_denominator&quot;
+        },
+        &quot;presence_recall&quot;: {
+          &quot;numerator&quot;: 0,
+          &quot;denominator&quot;: 0,
+          &quot;value&quot;: null,
+          &quot;undefined_reason&quot;: &quot;zero_denominator&quot;
+        }
+      }
+    },
+    &quot;metric_scope&quot;: &quot;visible-pixel overlap and visible-mask presence, not object identity, metric geometry, or task success&quot;,
+    &quot;independence_limit&quot;: &quot;provenance eligibility is a recorded attestation, not automatic proof of human independence or label correctness&quot;,
+    &quot;macro_policy&quot;: &quot;one equal-weight object/frame per nonempty union; empty/empty excluded; micro pools eligible pixels&quot;,
+    &quot;human_review_status&quot;: &quot;pending&quot;
+  },
+  &quot;input_unchanged_during_run&quot;: true,
+  &quot;image_hash_scope&quot;: &quot;SHA256 of decoded original RGB24 C-order bytes; PNG file hashes recorded separately.&quot;,
+  &quot;sampling&quot;: &quot;Five original frames per episode; actual decoded PTS, nominal 2.4 s spacing, not full-video inference.&quot;
+}</pre></html>

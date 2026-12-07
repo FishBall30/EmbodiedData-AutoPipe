@@ -1,0 +1,13 @@
+{
+  "status": "completed",
+  "started_at": "2026-12-07T08:44:52.578674+00:00",
+  "finished_at": "2026-12-07T08:44:54.860297+00:00",
+  "source_url": "https://huggingface.co/api/datasets/lerobot/aloha_sim_insertion_human/tree/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580?recursive=true&expand=false&limit=1000",
+  "tree_sha256": "0bc6231a893daa8d2f8aba39e4624a9b0fa6a937e0b29adbb75fe28fdcf4cecf",
+  "selected_files": 24,
+  "selected_bytes": 18225409,
+  "license_declared_by_fixed_card": "MIT",
+  "card_git_blob_sha1_matches_official": true,
+  "tls_verification": true,
+  "manifest_sha256": "a9ca808de167214d5a46b0a69e9b2cc554f0b28e1c79adc3144bc02eb7071b3a"
+}

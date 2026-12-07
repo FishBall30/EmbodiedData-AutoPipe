@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "mode": "synthetic",
+  "bundle_sha256": "b728c299848b9fbbd29965afd037744fd33bccfd9bedfc3dbf1a365d505dc884",
+  "images": [],
+  "image_hash_scope": "Synthetic source descriptions, not real RGB images."
+}

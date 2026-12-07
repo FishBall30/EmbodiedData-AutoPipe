@@ -1,0 +1,129 @@
+{
+  "started_at": "2026-12-07T17:07:36.307073+08:00",
+  "status": "failed",
+  "code_commit": "46fc29bfe1590956b50aa1e9a8900bfb992b9bcb",
+  "reference_run": "20261207T165552221549+0800-day4",
+  "reference_run_sha256": "6014365987ede70ea03192930af6ebbdaf9a010c403cf0026ef955c1b641f3ba",
+  "reference_working_tree_clean": false,
+  "reference_role": "artifact comparison only; formal source identity comes from the clean clone run",
+  "orchestrator_sha256": "bb55a4576b906adb1044a39b272face04894a5e66d13b16357a10d40100cd5fa",
+  "clone_path": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051",
+  "steps": [
+    {
+      "name": "clone",
+      "command": [
+        "git",
+        "clone",
+        "--no-checkout",
+        "https://github.com/FishBall30/EmbodiedData-AutoPipe.git",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe",
+      "started_at": "2026-12-07T17:07:36.334468+08:00",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T17:07:39.859576+08:00"
+    },
+    {
+      "name": "checkout",
+      "command": [
+        "git",
+        "checkout",
+        "--detach",
+        "46fc29bfe1590956b50aa1e9a8900bfb992b9bcb"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051",
+      "started_at": "2026-12-07T17:07:39.859947+08:00",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T17:07:40.067780+08:00"
+    },
+    {
+      "name": "venv",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+        "-m",
+        "venv",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\.venv"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051",
+      "started_at": "2026-12-07T17:07:40.099931+08:00",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T17:07:42.575809+08:00"
+    },
+    {
+      "name": "environment",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\.venv\\Scripts\\python.exe",
+        "scripts/setup_day3.py",
+        "--output",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\day4-clean-clone\\environment",
+        "--ca-bundle",
+        "C:\\Program Files\\Git\\mingw64\\etc\\ssl\\certs\\ca-bundle.crt"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051",
+      "started_at": "2026-12-07T17:07:42.576273+08:00",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T17:08:33.124272+08:00"
+    },
+    {
+      "name": "data",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\.venv\\Scripts\\python.exe",
+        "scripts/fetch_dataset.py",
+        "--timeout",
+        "90",
+        "--max-seconds",
+        "600",
+        "--ca-bundle",
+        "C:\\Program Files\\Git\\mingw64\\etc\\ssl\\certs\\ca-bundle.crt"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051",
+      "started_at": "2026-12-07T17:08:33.124726+08:00",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T17:10:13.762215+08:00"
+    },
+    {
+      "name": "expanded_data",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\.venv\\Scripts\\python.exe",
+        "scripts/fetch_day4_dataset.py",
+        "--output",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\day4-clean-clone\\expanded-data",
+        "--timeout",
+        "90",
+        "--max-seconds",
+        "1200",
+        "--ca-bundle",
+        "C:\\Program Files\\Git\\mingw64\\etc\\ssl\\certs\\ca-bundle.crt"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051",
+      "started_at": "2026-12-07T17:10:13.762636+08:00",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T17:13:41.457875+08:00"
+    },
+    {
+      "name": "model",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\.venv\\Scripts\\python.exe",
+        "scripts/fetch_model.py",
+        "--output",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\day4-clean-clone\\model",
+        "--ca-bundle",
+        "C:\\Program Files\\Git\\mingw64\\etc\\ssl\\certs\\ca-bundle.crt"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051",
+      "started_at": "2026-12-07T17:13:41.458386+08:00",
+      "exit_code": 1,
+      "finished_at": "2026-12-07T17:13:49.649755+08:00"
+    }
+  ],
+  "matches": {},
+  "fresh_environment": true,
+  "fresh_data": true,
+  "fresh_model": false,
+  "exit_code": 1,
+  "error": {
+    "type": "RuntimeError",
+    "message": "model failed; outputs preserved"
+  },
+  "finished_at": "2026-12-07T17:13:49.650296+08:00"
+}

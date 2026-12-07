@@ -1,0 +1,21 @@
+test_blind_page_never_contains_candidate_image_or_pixel_mask (test_review_pipeline.ReviewPipelineTests.test_blind_page_never_contains_candidate_image_or_pixel_mask) ... ok
+test_bundle_and_original_image_tampering_are_rejected (test_review_pipeline.ReviewPipelineTests.test_bundle_and_original_image_tampering_are_rejected) ... ok
+test_cli_argument_failure_is_nonzero (test_review_pipeline.ReviewPipelineTests.test_cli_argument_failure_is_nonzero) ... ok
+test_evaluation_inputs_and_output_are_local_and_do_not_overwrite (test_review_pipeline.ReviewPipelineTests.test_evaluation_inputs_and_output_are_local_and_do_not_overwrite) ... ok
+test_false_synthetic_provenance_cannot_bypass_source_image_validation (test_review_pipeline.ReviewPipelineTests.test_false_synthetic_provenance_cannot_bypass_source_image_validation) ... ok
+test_fixed_configuration_rejects_bool_and_reordered_or_missing_episode (test_review_pipeline.ReviewPipelineTests.test_fixed_configuration_rejects_bool_and_reordered_or_missing_episode) ... ok
+test_model_omissions_wrong_ids_and_nonboolean_masks_are_rejected (test_review_pipeline.ReviewPipelineTests.test_model_omissions_wrong_ids_and_nonboolean_masks_are_rejected) ... ok
+test_pending_source_evaluation_preserves_inputs_and_has_null_accuracy (test_review_pipeline.ReviewPipelineTests.test_pending_source_evaluation_preserves_inputs_and_has_null_accuracy) ... ok
+test_prompt_manifest_binding_and_exact_coverage (test_review_pipeline.ReviewPipelineTests.test_prompt_manifest_binding_and_exact_coverage) ... ok
+test_records_use_original_frame_and_rgb_hash (test_review_pipeline.ReviewPipelineTests.test_records_use_original_frame_and_rgb_hash) ... ok
+test_review_binding_mismatch_is_rejected_without_output (test_review_pipeline.ReviewPipelineTests.test_review_binding_mismatch_is_rejected_without_output) ... ok
+test_self_consistent_bundle_with_wrong_image_dimensions_is_rejected (test_review_pipeline.ReviewPipelineTests.test_self_consistent_bundle_with_wrong_image_dimensions_is_rejected) ... ok
+test_source_output_outside_ignored_directory_is_rejected_before_loading (test_review_pipeline.ReviewPipelineTests.test_source_output_outside_ignored_directory_is_rejected_before_loading) ... ok
+test_supplied_review_does_not_promote_pixels_and_omitted_annotation_is_retained (test_review_pipeline.ReviewPipelineTests.test_supplied_review_does_not_promote_pixels_and_omitted_annotation_is_retained) ... ok
+test_synthetic_arithmetic_cannot_silently_change (test_review_pipeline.ReviewPipelineTests.test_synthetic_arithmetic_cannot_silently_change) ... ok
+test_synthetic_cli_runs_from_other_cwd_and_refuses_overwrite (test_review_pipeline.ReviewPipelineTests.test_synthetic_cli_runs_from_other_cwd_and_refuses_overwrite) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.427s
+
+OK

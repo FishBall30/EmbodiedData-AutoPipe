@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "mode": "evaluate",
+  "original_mode": "source",
+  "bundle_sha256": "a3bd0ec4b24c7830130b6239b05042114b93004961b9e11765a60b70fb27ad59",
+  "evaluation": {
+    "record_count": 100,
+    "review_counts": {
+      "pending": 100,
+      "completed": 0,
+      "human_completed": 0,
+      "ai_completed": 0
+    },
+    "annotation_counts": {
+      "pending": 100
+    },
+    "evaluation": {
+      "scored_records": 0,
+      "excluded_records": 100,
+      "exclusion_reasons": {
+        "annotation_pending": 100
+      },
+      "pixel_counts": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0
+      },
+      "micro_iou": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "undefined_reason": "no_eligible_annotations"
+      },
+      "micro_dice": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "undefined_reason": "no_eligible_annotations"
+      },
+      "macro_iou": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "undefined_reason": "no_eligible_annotations"
+      },
+      "macro_dice": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "undefined_reason": "no_eligible_annotations"
+      },
+      "macro_excluded_empty_union": 0,
+      "presence_counts": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0
+      },
+      "presence_precision": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "undefined_reason": "zero_denominator"
+      },
+      "presence_recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "undefined_reason": "zero_denominator"
+      }
+    },
+    "by_split": {
+      "development": {
+        "scored_records": 0,
+        "excluded_records": 60,
+        "exclusion_reasons": {
+          "annotation_pending": 60
+        },
+        "pixel_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "micro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "micro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_excluded_empty_union": 0,
+        "presence_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "presence_precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        },
+        "presence_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        }
+      },
+      "validation": {
+        "scored_records": 0,
+        "excluded_records": 10,
+        "exclusion_reasons": {
+          "annotation_pending": 10
+        },
+        "pixel_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "micro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "micro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_excluded_empty_union": 0,
+        "presence_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "presence_precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        },
+        "presence_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        }
+      },
+      "test": {
+        "scored_records": 0,
+        "excluded_records": 30,
+        "exclusion_reasons": {
+          "annotation_pending": 30
+        },
+        "pixel_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "micro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "micro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_excluded_empty_union": 0,
+        "presence_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "presence_precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        },
+        "presence_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        }
+      }
+    },
+    "by_source_type": {
+      "real": {
+        "scored_records": 0,
+        "excluded_records": 0,
+        "exclusion_reasons": {},
+        "pixel_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "micro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "micro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_excluded_empty_union": 0,
+        "presence_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "presence_precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        },
+        "presence_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        }
+      },
+      "simulation": {
+        "scored_records": 0,
+        "excluded_records": 100,
+        "exclusion_reasons": {
+          "annotation_pending": 100
+        },
+        "pixel_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "micro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "micro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_excluded_empty_union": 0,
+        "presence_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "presence_precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        },
+        "presence_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        }
+      },
+      "synthetic": {
+        "scored_records": 0,
+        "excluded_records": 0,
+        "exclusion_reasons": {},
+        "pixel_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "micro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "micro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_excluded_empty_union": 0,
+        "presence_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "presence_precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        },
+        "presence_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        }
+      }
+    },
+    "metric_scope": "visible-pixel overlap and visible-mask presence, not object identity, metric geometry, or task success",
+    "independence_limit": "provenance eligibility is a recorded attestation, not automatic proof of human independence or label correctness",
+    "macro_policy": "one equal-weight object/frame per nonempty union; empty/empty excluded; micro pools eligible pixels",
+    "human_review_status": "pending"
+  },
+  "model_inference_performed": false,
+  "is_model_training": false,
+  "input_unchanged_during_run": true,
+  "limitations": [
+    "Completed JSON records are provenance attestations, not proof of human behavior.",
+    "Qualitative approval is not pixel truth; only eligible independent annotations enter pixel metrics.",
+    "No candidate or original input is modified; missing submissions retain bundle defaults."
+  ]
+}

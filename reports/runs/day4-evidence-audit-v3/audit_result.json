@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-07T09:36:46.794512+00:00",
+  "audit_script_sha256": "f69ef2db6ed919f723f23e1b68ebb5fcc1780466bef689239f80266b775a9797",
+  "reference_run_sha256": "2988a2142b9d00eff40309e34bc04d84ffb4db584f96571fa5c1287b085fa732",
+  "clone_run_sha256": "b328c1885c03a30eb3d326ffa87e416d3e375bde8327b5b9a5f2c7341a9c5e58",
+  "checks": [
+    {
+      "name": "execution_and_real_tests",
+      "passed": true,
+      "elapsed_seconds": 0.009459899999910704,
+      "details": {
+        "formal_steps": 8,
+        "clone_steps": 8,
+        "tests": 180,
+        "individual_test_headers": 180,
+        "successful_test_statuses": 180,
+        "resource_warning_lines": 1,
+        "raw_log_sha256": {
+          "tests.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "tests.stderr.txt": "3c0a2f6c6498f1f1cbe9514e173968f7878da4b57c19a04a6aa6389d5d966371",
+          "legacy_synthetic.stdout.txt": "f31361f2337e5c08f8778096f81902d05725dab06c4f86f9e01de3cee9e18ce6",
+          "legacy_synthetic.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "legacy_source.stdout.txt": "ed93f9a70b62a4121d79d5f980372f85beb6ca57a2c8c35f9155bd9b277377f4",
+          "legacy_source.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "legacy_mask_synthetic.stdout.txt": "95fcc0cb419dbe96e4ec2c6fe9a6f64b872db25adc654a1f2842af45bed0133f",
+          "legacy_mask_synthetic.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "review_synthetic.stdout.txt": "c220636fa197c238141630a4cc6b5dd6461fc5456f77c983e5da37f1c8bb40ee",
+          "review_synthetic.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "review_source.stdout.txt": "4e3a4cbb90067e5088d5af844bdba417ac65f10a73671e8f174d520119c19ea1",
+          "review_source.stderr.txt": "532d8504c5f9360e2df4e07c9f736f295a309340b55d142c3d8aeeba7e86a3c1",
+          "reevaluate_source.stdout.txt": "70682b79504845130228fa6188a5ed8dec70a588c42928e30cd3dc98e29f49cd",
+          "reevaluate_source.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "scaffold.stdout.txt": "de480ed877b25ae261931314d603099158a3ea45ce86f1676258312ee7e42171",
+          "scaffold.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "source_unchanged": true
+      }
+    },
+    {
+      "name": "Git_A_and_source_bytes",
+      "passed": true,
+      "elapsed_seconds": 2.622609199999715,
+      "details": {
+        "code_commit": "46fc29bfe1590956b50aa1e9a8900bfb992b9bcb",
+        "git_blob_and_clone_files": 70,
+        "eol_only_mismatches": 0,
+        "current_main_document_bytes_not_used_as_code_A": true
+      }
+    },
+    {
+      "name": "resumed_bootstrap_and_preserved_failure",
+      "passed": true,
+      "elapsed_seconds": 0.13270819999979722,
+      "details": {
+        "resumed": true,
+        "distinct_clones": 1,
+        "preserved_failed_model_attempts": 1,
+        "first_failed_model_files": 0,
+        "first_failed_error_type": "URLError",
+        "original_failed_wrapper_sha256": "49d423a25b9af6f48c00b24a477eeaa8fca8ed51d270b24578095aa30df82902",
+        "original_failed_model_receipt_sha256": "e7207c8c6c935adf38bfa4a2acbbb74eb353c511d07cc9281097d07335f590a0",
+        "original_failure_outer_log_sha256": {
+          "model.stdout.txt": "6a0a35dc992f6b1066ca8ca607cb7deed5063f3b72d20fb1585ca8afab9b4902",
+          "model.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "model/stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "model/stderr.txt": "bf91f71f9bdc3372f4a1c6b24d4b2d6a8eadeb1d871d483d8db299072217e60d"
+        },
+        "inherited_bootstrap_steps": 6,
+        "bootstrap_raw_logs_copied": 12,
+        "bootstrap_receipt_files": {
+          "environment": 7,
+          "expanded-data": 8
+        },
+        "retry_model_files_freshly_downloaded": 5,
+        "retry_evidence_files_copied": 6,
+        "retry_invocation_sha256": "dcad6819a1a1856896598bc54086144aa38366df4dbd89d545cca37cea604028",
+        "scope": "same freshly created clone/environment continued after a preserved model download failure; no second clone claimed"
+      }
+    },
+    {
+      "name": "actual_assets_and_fresh_environment",
+      "passed": true,
+      "elapsed_seconds": 0.5777898999999707,
+      "details": {
+        "source_assets": 24,
+        "model_assets": 5,
+        "locked_dependencies": 27,
+        "fresh_environment_data_model": true,
+        "model_loading_complete": true,
+        "no_model_inference_performed_by_audit": true
+      }
+    },
+    {
+      "name": "all_artifact_reproducibility",
+      "passed": true,
+      "elapsed_seconds": 0.40082070000016756,
+      "details": {
+        "artifact_counts": {
+          "synthetic": 8,
+          "source": 150
+        },
+        "formal_report_copy_files": 30,
+        "development_formal_clone_bytes_identical": true
+      }
+    },
+    {
+      "name": "independent_synthetic_pixel_arithmetic",
+      "passed": true,
+      "elapsed_seconds": 0.0034889999997176346,
+      "details": {
+        "cases": 33,
+        "scored": 18,
+        "excluded": 15,
+        "macro_denominator": 15,
+        "per_split_pixel_counts": {
+          "tp": 3,
+          "fp": 5,
+          "fn": 5,
+          "tn": 83
+        },
+        "micro_iou": 0.23076923076923078,
+        "micro_dice": 0.375,
+        "macro_iou": 0.26666666666666666,
+        "macro_dice": 0.3,
+        "scope": "synthetic arithmetic only; not SAM2 accuracy"
+      }
+    },
+    {
+      "name": "source_masks_bindings_and_pending_truth",
+      "passed": true,
+      "elapsed_seconds": 0.012686999999914406,
+      "details": {
+        "episodes": 10,
+        "sampled_frames": 50,
+        "decoded_masks": 100,
+        "pending_reviews": 100,
+        "pending_annotations": 100,
+        "source_accuracy": null,
+        "mask_area_range_pixels": [
+          89,
+          1106
+        ],
+        "independence_limit": "JSON attestation cannot establish human independence; no human truth supplied"
+      }
+    },
+    {
+      "name": "independent_video_RGB_PTS_redecode",
+      "passed": true,
+      "elapsed_seconds": 3.7319856999997683,
+      "details": {
+        "independently_decoded_original_frames": 5000,
+        "selected_frames": 50,
+        "RGB_PNG_PTS_and_record_bindings_verified": 100,
+        "source_group_split_counts": {
+          "development": 6,
+          "test": 3,
+          "validation": 1
+        },
+        "geometry_and_human_truth_not_inferred": true
+      }
+    },
+    {
+      "name": "pending_source_reevaluation",
+      "passed": true,
+      "elapsed_seconds": 0.024521899999854213,
+      "details": {
+        "artifacts": 6,
+        "pending_evaluation_bytes_identical": true,
+        "verified_image_files": 100,
+        "human_inputs_submitted": false,
+        "model_rerun": false
+      }
+    },
+    {
+      "name": "historical_regressions",
+      "passed": true,
+      "elapsed_seconds": 0.18593570000030013,
+      "details": {
+        "Day2_artifacts": 88,
+        "Day3_synthetic_artifacts": 4,
+        "Day3_source_SAM2_not_rerun": true
+      }
+    }
+  ],
+  "scope": "independent implementation and aggregate evidence review; not human pixel truth or formal IV&V",
+  "production_evaluators_imported": false,
+  "model_inference_performed": false,
+  "prior_audit_attempts": [
+    {
+      "path": "reports/runs/day4-evidence-audit/audit_result.json",
+      "sha256": "ae1855858794eaa755bd9d10db5b0ae0e3c7f6600bb47ca19193dcd6b3bd73c3",
+      "status": "failed",
+      "exit_code": 1,
+      "error": {
+        "type": "AuditFailure",
+        "message": "individual passed test count mismatch"
+      },
+      "preserved_raw_stdout_sha256": "707ceea8d515ec611340a344420bd6dc4f7c0b4a348bb254e4236b87de96a638",
+      "preserved_raw_stderr_sha256": "32a281ff389400c382de9e8e6f90d2825c00ffced49e184bd049cf74a7f52acb"
+    },
+    {
+      "path": "reports/runs/day4-evidence-audit-v2/audit_result.json",
+      "sha256": "253ea5255946b0b41f5a3b58d3f8867d6a0e8ab4a94d729b70e77cf7b52a9200",
+      "status": "failed",
+      "exit_code": 1,
+      "error": {
+        "type": "AuditFailure",
+        "message": "original model failure has no raw diagnostic"
+      },
+      "preserved_raw_stdout_sha256": "67d1d8d86f3f47c290003cef325778d1a3f0e09c24814af9f8624571b5b6adc1",
+      "preserved_raw_stderr_sha256": "9c5f92f96fb71337272513449622633a82fbeeba1ccd67f5000fc0b6adab4f24"
+    }
+  ],
+  "status": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-07T09:36:54.508597+00:00",
+  "elapsed_seconds": 7.71408479999991,
+  "passed_checks": 10,
+  "total_checks": 10,
+  "audit_source_unchanged": true,
+  "raw_stdout_sha256": "b14873d6e6a92fc9b497ad6d671a33b6ff1c4e39d279ce6c14aa9591ec48f232",
+  "raw_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

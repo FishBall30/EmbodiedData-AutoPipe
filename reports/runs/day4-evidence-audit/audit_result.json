@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-07T09:34:45.812938+00:00",
+  "audit_script_sha256": "b31663b79059b073de045ff4938a9895bb54b391a50ce5bd7b73be03fc24f094",
+  "reference_run_sha256": "2988a2142b9d00eff40309e34bc04d84ffb4db584f96571fa5c1287b085fa732",
+  "clone_run_sha256": "b328c1885c03a30eb3d326ffa87e416d3e375bde8327b5b9a5f2c7341a9c5e58",
+  "checks": [
+    {
+      "name": "execution_and_real_tests",
+      "passed": false,
+      "elapsed_seconds": 0.0005463000002237095
+    }
+  ],
+  "scope": "independent implementation and aggregate evidence review; not human pixel truth or formal IV&V",
+  "production_evaluators_imported": false,
+  "model_inference_performed": false,
+  "error": {
+    "type": "AuditFailure",
+    "message": "individual passed test count mismatch"
+  },
+  "status": "failed",
+  "exit_code": 1,
+  "finished_at": "2026-12-07T09:34:45.819126+00:00",
+  "elapsed_seconds": 0.006178399999953399,
+  "passed_checks": 0,
+  "total_checks": 10,
+  "audit_source_unchanged": true,
+  "raw_stdout_sha256": "707ceea8d515ec611340a344420bd6dc4f7c0b4a348bb254e4236b87de96a638",
+  "raw_stderr_sha256": "32a281ff389400c382de9e8e6f90d2825c00ffced49e184bd049cf74a7f52acb"
+}

@@ -1,0 +1,29 @@
+{
+  "started_at": "2026-12-07T09:38:26.837517+00:00",
+  "script_sha256": "73b361c114aa0a183babfb41fb7cb40b83a29b5e91d26bae3294ce8b77170fef",
+  "primary_audit_result_sha256": "216036b7eab5943de4c2cd0cf7c8d55f12522f0cad2cbc061ab3646fac90609e",
+  "scope": "All 27 exact-version and 2 direct-wheel requirements; verify locked install receipt and recorded installed versions, not re-download wheels.",
+  "status": "completed",
+  "exit_code": 0,
+  "requirements_checked": 29,
+  "exact_version_requirements": 27,
+  "direct_wheel_requirements": 2,
+  "direct_wheels": {
+    "torch": {
+      "version": "2.14.1+cpu",
+      "sha256": "a93db7947d53caab62c2436205a60ddf9c3150c2e09eb9b24610c1c3f4cbaf99"
+    },
+    "torchvision": {
+      "version": "0.29.1+cpu",
+      "sha256": "502a45b518f801e4b2689e63c4d2085995e257c54002bc5a0e602093db95405d"
+    }
+  },
+  "environment_receipt_sha256": "81bcf078a9cd98b93c2acb4883ad693773e40cc2b77d12804df66cc0e684f33a",
+  "clone_and_formal_package_versions_match": true,
+  "bootstrap_require_hashes": true,
+  "finished_at": "2026-12-07T09:38:26.862269+00:00",
+  "elapsed_seconds": 0.024768899999799032,
+  "source_unchanged": true,
+  "raw_stdout_sha256": "cc11b03aa4248dbbb9958e0d4781f5cd5f1015e00f9139d34fa2bf5d5cdedcbf",
+  "raw_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

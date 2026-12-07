@@ -1,0 +1,1 @@
+{"status": "failed", "error_type": "TimeoutError", "detail": "download failed; preserve partial inputs and this receipt"}

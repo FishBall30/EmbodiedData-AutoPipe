@@ -1,0 +1,305 @@
+{"event": "file_verified", "path": "README.md", "size_bytes": 4138, "sha256": "f004390502a361d7c0b0f1159d4450b4f609733954598085ec793eab558eefc0", "git_blob_sha1": "df7a0da4b692210206d8a3639eeb346a1e526a21", "verified": true, "action": "reused_verified", "started_at": "2026-12-07T08:52:04.159309+00:00", "finished_at": "2026-12-07T08:52:04.159461+00:00"}
+{"event": "file_verified", "path": "data/chunk-000/episode_000000.parquet", "size_bytes": 64723, "sha256": "2dd2ee999dbc8727df7183199050cd9deafc8f190cdcc571eab282b85faa14ce", "git_blob_sha1": "10e42f8bceb051776b82bef0ac90dab2707105b0", "verified": true, "action": "reused_verified", "started_at": "2026-12-07T08:52:04.159631+00:00", "finished_at": "2026-12-07T08:52:04.159765+00:00"}
+{"event": "file_verified", "path": "data/chunk-000/episode_000001.parquet", "size_bytes": 64162, "sha256": "ca307ae42803f7eabda91a0381df48093897eb40d3d050d3b8f0f43665b36ef5", "git_blob_sha1": "8ad623a0c620e29b8887c2e43efe97dc893ddd67", "verified": true, "action": "reused_verified", "started_at": "2026-12-07T08:52:04.159978+00:00", "finished_at": "2026-12-07T08:52:04.160088+00:00"}
+{"event": "file_verified", "path": "data/chunk-000/episode_000002.parquet", "size_bytes": 64599, "sha256": "fb79b9e15716137ae5c0f7ff9f2da8ad791f571409c98b539205c54d724bd65f", "git_blob_sha1": "f600d2a31b58f66f68dc3c6d6d608a429a20a2b7", "verified": true, "action": "reused_verified", "started_at": "2026-12-07T08:52:04.160186+00:00", "finished_at": "2026-12-07T08:52:04.160291+00:00"}
+{"event": "file_verified", "path": "data/chunk-000/episode_000003.parquet", "size_bytes": 64701, "sha256": "27f1140d915838fc7db85f9350785639f2ba887bee9d4ef2da86c4a0464312f7", "git_blob_sha1": "f75b43d474d5c0ba0af6617df68af1665bc134ee", "verified": true, "action": "reused_verified", "started_at": "2026-12-07T08:52:04.160415+00:00", "finished_at": "2026-12-07T08:52:04.160513+00:00"}
+{"event": "file_verified", "path": "data/chunk-000/episode_000004.parquet", "size_bytes": 65817, "sha256": "1fa3cfba5f0d1c32ab1236290e286d8389d0a4bb1f3af31e18aba1efc06c0b98", "git_blob_sha1": "7589f7d06b62003d178e4ce11b8bf05122afdab5", "verified": true, "action": "reused_verified", "started_at": "2026-12-07T08:52:04.160599+00:00", "finished_at": "2026-12-07T08:52:04.160697+00:00"}
+{"event": "file_verified", "path": "data/chunk-000/episode_000005.parquet", "size_bytes": 64736, "sha256": "6d458b9f481fde21958b5844f974272fdb0a045593d58bb33c17452543ada02e", "git_blob_sha1": "8b470176cdaf9dd2e6234649850b0fbba26b3834", "verified": true, "action": "reused_verified", "started_at": "2026-12-07T08:52:04.160780+00:00", "finished_at": "2026-12-07T08:52:04.160878+00:00"}
+{"event": "file_verified", "path": "data/chunk-000/episode_000006.parquet", "size_bytes": 64710, "sha256": "63414657d78cb59c77f61590dc43eda82df6496500dd8cd000706c3b7c81db48", "git_blob_sha1": "a679589a58b8484cf9433249a580205566722373", "verified": true, "action": "reused_verified", "started_at": "2026-12-07T08:52:04.160962+00:00", "finished_at": "2026-12-07T08:52:04.161055+00:00"}
+{"event": "file_verified", "path": "data/chunk-000/episode_000007.parquet", "size_bytes": 65799, "sha256": "d4d10e52ec5e5f07874e6ad2af5e25e4864bdf384273a4de282ff8d3fc5adaed", "git_blob_sha1": "abc4f285966debf3f8c6801b643450ff4fb1af12", "verified": true, "action": "reused_verified", "started_at": "2026-12-07T08:52:04.161138+00:00", "finished_at": "2026-12-07T08:52:04.161236+00:00"}
+{"event": "file_verified", "path": "data/chunk-000/episode_000008.parquet", "size_bytes": 65768, "sha256": "52d6d131bb7a39da6682d7f5f03ea75b1ea18f3c8e29efa5947791213852c99e", "git_blob_sha1": "3c64fcf865e240790c0eff8fe898753486395288", "verified": true, "action": "reused_verified", "started_at": "2026-12-07T08:52:04.161320+00:00", "finished_at": "2026-12-07T08:52:04.161415+00:00"}
+{"event": "file_verified", "path": "data/chunk-000/episode_000009.parquet", "size_bytes": 65969, "sha256": "2fcff36af12166a2b573922da2af9612e68e69030555b1db0501384b379967b8", "git_blob_sha1": "e2f084cff57364d0a2f614e517adce52ac95ec32", "verified": true, "action": "reused_verified", "started_at": "2026-12-07T08:52:04.161498+00:00", "finished_at": "2026-12-07T08:52:04.161595+00:00"}
+{"event": "file_verified", "path": "meta/episodes.jsonl", "size_bytes": 4140, "sha256": "57ac720e519214ffbe2a9a67ace87dff61799960344ab8a9fe3f2d64e3cbe856", "git_blob_sha1": "be225654eb753e43b5677ad68acc74ba6070f2b2", "verified": true, "action": "reused_verified", "started_at": "2026-12-07T08:52:04.161699+00:00", "finished_at": "2026-12-07T08:52:04.161749+00:00"}
+{"event": "connection_attempt", "attempt": 1, "started_at": "2026-12-07T08:52:04.162039+00:00", "status": "connected", "finished_at": "2026-12-07T08:52:05.680355+00:00", "path": "meta/info.json"}
+{"event": "file_verified", "path": "meta/info.json", "size_bytes": 3369, "sha256": "6dafe95948e161c394533acb8bc535eea76fc1a722b7071de4e9afed967fb7f4", "git_blob_sha1": "9937499a3e6dde897ca96cbfbca2b6b8f587ec56", "verified": true, "action": "downloaded", "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/meta/info.json", "started_at": "2026-12-07T08:52:04.161864+00:00", "finished_at": "2026-12-07T08:52:05.689722+00:00"}
+{"event": "connection_attempt", "attempt": 1, "started_at": "2026-12-07T08:52:05.690178+00:00", "status": "connected", "finished_at": "2026-12-07T08:52:12.387139+00:00", "path": "meta/tasks.jsonl"}
+{"event": "file_verified", "path": "meta/tasks.jsonl", "size_bytes": 61, "sha256": "09e46c419df295f8b6e7d2d6f9252e7e7395999c619fda7540d2fe2b70fef023", "git_blob_sha1": "87784f765c5d19345c2d7473dbfe2ef3a3fbccb0", "verified": true, "action": "downloaded", "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/meta/tasks.jsonl", "started_at": "2026-12-07T08:52:05.690073+00:00", "finished_at": "2026-12-07T08:52:12.387832+00:00"}
+{"event": "connection_attempt", "attempt": 1, "started_at": "2026-12-07T08:52:12.388423+00:00", "status": "connected", "finished_at": "2026-12-07T08:52:20.483163+00:00", "path": "videos/chunk-000/observation.images.top/episode_000000.mp4"}
+{"event": "file_verified", "path": "videos/chunk-000/observation.images.top/episode_000000.mp4", "size_bytes": 1788513, "sha256": "5a57aade7d8510ef1cc8778f90cfa86749c95fa0c5a5e80cb166b2edd0f7189a", "git_blob_sha1": "4e18db4270b1d9229af26fb03c7475aa529a5f01", "verified": true, "action": "downloaded", "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000000.mp4", "started_at": "2026-12-07T08:52:12.388185+00:00", "finished_at": "2026-12-07T08:52:34.579997+00:00"}
+{"event": "connection_attempt", "attempt": 1, "started_at": "2026-12-07T08:52:34.580648+00:00", "status": "connected", "finished_at": "2026-12-07T08:52:35.913549+00:00", "path": "videos/chunk-000/observation.images.top/episode_000001.mp4"}
+{"event": "file_verified", "path": "videos/chunk-000/observation.images.top/episode_000001.mp4", "size_bytes": 1797879, "sha256": "26fb79228e3192bec4604f42e530ce58b452134244edb43907e4ab6941574b79", "git_blob_sha1": "b91bc1929ec0c61ea14c023983e96e5262150189", "verified": true, "action": "downloaded", "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000001.mp4", "started_at": "2026-12-07T08:52:34.580512+00:00", "finished_at": "2026-12-07T08:52:36.518204+00:00"}
+{"event": "connection_attempt", "attempt": 1, "started_at": "2026-12-07T08:52:36.518569+00:00", "status": "connected", "finished_at": "2026-12-07T08:52:38.179321+00:00", "path": "videos/chunk-000/observation.images.top/episode_000002.mp4"}
+{"event": "file_verified", "path": "videos/chunk-000/observation.images.top/episode_000002.mp4", "size_bytes": 1737258, "sha256": "158d47fc66e5c937b21709f46f673d746ae4bd73f203352ae560a60ef59fb853", "git_blob_sha1": "2d54041ff19e4646746683680bbaf726fe03f8b5", "verified": true, "action": "downloaded", "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000002.mp4", "started_at": "2026-12-07T08:52:36.518485+00:00", "finished_at": "2026-12-07T08:52:38.929925+00:00"}
+{"event": "connection_attempt", "attempt": 1, "started_at": "2026-12-07T08:52:38.930410+00:00", "status": "connected", "finished_at": "2026-12-07T08:52:52.163207+00:00", "path": "videos/chunk-000/observation.images.top/episode_000003.mp4"}
+{"event": "file_verified", "path": "videos/chunk-000/observation.images.top/episode_000003.mp4", "size_bytes": 1765726, "sha256": "93301fe9f4edb23db670be238a936f4a6ebf1af16eed9bd353d7267fec881f34", "git_blob_sha1": "6a4691df38bd6b8c9edf26d325e2baa3cd29d66b", "verified": true, "action": "downloaded", "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000003.mp4", "started_at": "2026-12-07T08:52:38.930323+00:00", "finished_at": "2026-12-07T08:52:53.351439+00:00"}
+{"event": "connection_attempt", "attempt": 1, "started_at": "2026-12-07T08:52:53.351830+00:00", "status": "connected", "finished_at": "2026-12-07T08:52:55.685965+00:00", "path": "videos/chunk-000/observation.images.top/episode_000004.mp4"}
+{"event": "file_verified", "path": "videos/chunk-000/observation.images.top/episode_000004.mp4", "size_bytes": 1820457, "sha256": "592cb66930533acd77dc94fa98203b8011aee6567937be61a99f9062072aa118", "git_blob_sha1": "7a9a6b736772d0c990c0857cd4ce741e70598b65", "verified": true, "action": "downloaded", "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000004.mp4", "started_at": "2026-12-07T08:52:53.351744+00:00", "finished_at": "2026-12-07T08:53:00.052372+00:00"}
+{"event": "connection_attempt", "attempt": 1, "started_at": "2026-12-07T08:53:00.052795+00:00", "status": "connected", "finished_at": "2026-12-07T08:53:12.327321+00:00", "path": "videos/chunk-000/observation.images.top/episode_000005.mp4"}
+{"event": "file_verified", "path": "videos/chunk-000/observation.images.top/episode_000005.mp4", "size_bytes": 1719073, "sha256": "932b9f3c9505ca2d6a3348dd1537de45656a67d46bc45fbe7d851d18b6a6dce1", "git_blob_sha1": "c91b4b16eae57b9f0c51429e8c7e8cb20bc02c35", "verified": true, "action": "downloaded", "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000005.mp4", "started_at": "2026-12-07T08:53:00.052700+00:00", "finished_at": "2026-12-07T08:53:24.876873+00:00"}
+{"event": "connection_attempt", "attempt": 1, "started_at": "2026-12-07T08:53:24.877239+00:00", "status": "connected", "finished_at": "2026-12-07T08:53:26.288072+00:00", "path": "videos/chunk-000/observation.images.top/episode_000006.mp4"}
+{"event": "file_verified", "path": "videos/chunk-000/observation.images.top/episode_000006.mp4", "size_bytes": 1762401, "sha256": "f1593573c86392cd73c1c2c984b01ce9399dc64196c86c960f3cf6177bc54785", "git_blob_sha1": "181444f320ccf306a080f0806d2f6e0b60778ffd", "verified": true, "action": "downloaded", "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000006.mp4", "started_at": "2026-12-07T08:53:24.877166+00:00", "finished_at": "2026-12-07T08:53:26.951224+00:00"}
+{"event": "connection_attempt", "attempt": 1, "started_at": "2026-12-07T08:53:26.951937+00:00", "status": "connected", "finished_at": "2026-12-07T08:53:35.285992+00:00", "path": "videos/chunk-000/observation.images.top/episode_000007.mp4"}
+{"event": "file_verified", "path": "videos/chunk-000/observation.images.top/episode_000007.mp4", "size_bytes": 1717125, "sha256": "2b12e74974b3b69c3a4b37ede19abb270dea68825e880967d5f64ada1b94a7a5", "git_blob_sha1": "c044179db9f0896ce24c2c021ca1ca01b34d2380", "verified": true, "action": "downloaded", "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000007.mp4", "started_at": "2026-12-07T08:53:26.951814+00:00", "finished_at": "2026-12-07T08:53:57.685820+00:00"}
+{"event": "connection_attempt", "attempt": 1, "started_at": "2026-12-07T08:53:57.686224+00:00", "status": "connected", "finished_at": "2026-12-07T08:53:59.746784+00:00", "path": "videos/chunk-000/observation.images.top/episode_000008.mp4"}
+{"event": "file_verified", "path": "videos/chunk-000/observation.images.top/episode_000008.mp4", "size_bytes": 1720137, "sha256": "39887a00441d6cadcb7ef30d455cfaff3485e786cce5a8fddd2f73833e2aa095", "git_blob_sha1": "afbdf68fe87b0e786150bb1ef951b11e6e670788", "verified": true, "action": "downloaded", "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000008.mp4", "started_at": "2026-12-07T08:53:57.686126+00:00", "finished_at": "2026-12-07T08:54:00.548290+00:00"}
+{"event": "connection_attempt", "attempt": 1, "started_at": "2026-12-07T08:54:00.548963+00:00", "status": "connected", "finished_at": "2026-12-07T08:54:12.301532+00:00", "path": "videos/chunk-000/observation.images.top/episode_000009.mp4"}
+{"event": "file_verified", "path": "videos/chunk-000/observation.images.top/episode_000009.mp4", "size_bytes": 1734148, "sha256": "693388697c8580fb8f583e53c33327d176c2395bef6be2a8f35744fc18313c96", "git_blob_sha1": "824a5efc202a83833f26e42eadc6b86fbdf3c122", "verified": true, "action": "downloaded", "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000009.mp4", "started_at": "2026-12-07T08:54:00.548834+00:00", "finished_at": "2026-12-07T08:54:13.235284+00:00"}
+{
+  "schema_version": 1,
+  "dataset_id": "lerobot/aloha_sim_insertion_human",
+  "revision": "a7de9cf6a59d1ad641d4c8e17e4f586abfe70580",
+  "source_type": "simulation",
+  "started_at": "2026-12-07T08:52:04.159106+00:00",
+  "finished_at": "2026-12-07T08:54:13.235332+00:00",
+  "status": "verified",
+  "tls_certificate_verification": true,
+  "tls_hostname_verification": true,
+  "manifest_sha256": "a9ca808de167214d5a46b0a69e9b2cc554f0b28e1c79adc3144bc02eb7071b3a",
+  "license_declared_by_dataset_card": "MIT",
+  "files": [
+    {
+      "path": "README.md",
+      "size_bytes": 4138,
+      "sha256": "f004390502a361d7c0b0f1159d4450b4f609733954598085ec793eab558eefc0",
+      "git_blob_sha1": "df7a0da4b692210206d8a3639eeb346a1e526a21",
+      "verified": true,
+      "action": "reused_verified",
+      "started_at": "2026-12-07T08:52:04.159309+00:00",
+      "finished_at": "2026-12-07T08:52:04.159461+00:00"
+    },
+    {
+      "path": "data/chunk-000/episode_000000.parquet",
+      "size_bytes": 64723,
+      "sha256": "2dd2ee999dbc8727df7183199050cd9deafc8f190cdcc571eab282b85faa14ce",
+      "git_blob_sha1": "10e42f8bceb051776b82bef0ac90dab2707105b0",
+      "verified": true,
+      "action": "reused_verified",
+      "started_at": "2026-12-07T08:52:04.159631+00:00",
+      "finished_at": "2026-12-07T08:52:04.159765+00:00"
+    },
+    {
+      "path": "data/chunk-000/episode_000001.parquet",
+      "size_bytes": 64162,
+      "sha256": "ca307ae42803f7eabda91a0381df48093897eb40d3d050d3b8f0f43665b36ef5",
+      "git_blob_sha1": "8ad623a0c620e29b8887c2e43efe97dc893ddd67",
+      "verified": true,
+      "action": "reused_verified",
+      "started_at": "2026-12-07T08:52:04.159978+00:00",
+      "finished_at": "2026-12-07T08:52:04.160088+00:00"
+    },
+    {
+      "path": "data/chunk-000/episode_000002.parquet",
+      "size_bytes": 64599,
+      "sha256": "fb79b9e15716137ae5c0f7ff9f2da8ad791f571409c98b539205c54d724bd65f",
+      "git_blob_sha1": "f600d2a31b58f66f68dc3c6d6d608a429a20a2b7",
+      "verified": true,
+      "action": "reused_verified",
+      "started_at": "2026-12-07T08:52:04.160186+00:00",
+      "finished_at": "2026-12-07T08:52:04.160291+00:00"
+    },
+    {
+      "path": "data/chunk-000/episode_000003.parquet",
+      "size_bytes": 64701,
+      "sha256": "27f1140d915838fc7db85f9350785639f2ba887bee9d4ef2da86c4a0464312f7",
+      "git_blob_sha1": "f75b43d474d5c0ba0af6617df68af1665bc134ee",
+      "verified": true,
+      "action": "reused_verified",
+      "started_at": "2026-12-07T08:52:04.160415+00:00",
+      "finished_at": "2026-12-07T08:52:04.160513+00:00"
+    },
+    {
+      "path": "data/chunk-000/episode_000004.parquet",
+      "size_bytes": 65817,
+      "sha256": "1fa3cfba5f0d1c32ab1236290e286d8389d0a4bb1f3af31e18aba1efc06c0b98",
+      "git_blob_sha1": "7589f7d06b62003d178e4ce11b8bf05122afdab5",
+      "verified": true,
+      "action": "reused_verified",
+      "started_at": "2026-12-07T08:52:04.160599+00:00",
+      "finished_at": "2026-12-07T08:52:04.160697+00:00"
+    },
+    {
+      "path": "data/chunk-000/episode_000005.parquet",
+      "size_bytes": 64736,
+      "sha256": "6d458b9f481fde21958b5844f974272fdb0a045593d58bb33c17452543ada02e",
+      "git_blob_sha1": "8b470176cdaf9dd2e6234649850b0fbba26b3834",
+      "verified": true,
+      "action": "reused_verified",
+      "started_at": "2026-12-07T08:52:04.160780+00:00",
+      "finished_at": "2026-12-07T08:52:04.160878+00:00"
+    },
+    {
+      "path": "data/chunk-000/episode_000006.parquet",
+      "size_bytes": 64710,
+      "sha256": "63414657d78cb59c77f61590dc43eda82df6496500dd8cd000706c3b7c81db48",
+      "git_blob_sha1": "a679589a58b8484cf9433249a580205566722373",
+      "verified": true,
+      "action": "reused_verified",
+      "started_at": "2026-12-07T08:52:04.160962+00:00",
+      "finished_at": "2026-12-07T08:52:04.161055+00:00"
+    },
+    {
+      "path": "data/chunk-000/episode_000007.parquet",
+      "size_bytes": 65799,
+      "sha256": "d4d10e52ec5e5f07874e6ad2af5e25e4864bdf384273a4de282ff8d3fc5adaed",
+      "git_blob_sha1": "abc4f285966debf3f8c6801b643450ff4fb1af12",
+      "verified": true,
+      "action": "reused_verified",
+      "started_at": "2026-12-07T08:52:04.161138+00:00",
+      "finished_at": "2026-12-07T08:52:04.161236+00:00"
+    },
+    {
+      "path": "data/chunk-000/episode_000008.parquet",
+      "size_bytes": 65768,
+      "sha256": "52d6d131bb7a39da6682d7f5f03ea75b1ea18f3c8e29efa5947791213852c99e",
+      "git_blob_sha1": "3c64fcf865e240790c0eff8fe898753486395288",
+      "verified": true,
+      "action": "reused_verified",
+      "started_at": "2026-12-07T08:52:04.161320+00:00",
+      "finished_at": "2026-12-07T08:52:04.161415+00:00"
+    },
+    {
+      "path": "data/chunk-000/episode_000009.parquet",
+      "size_bytes": 65969,
+      "sha256": "2fcff36af12166a2b573922da2af9612e68e69030555b1db0501384b379967b8",
+      "git_blob_sha1": "e2f084cff57364d0a2f614e517adce52ac95ec32",
+      "verified": true,
+      "action": "reused_verified",
+      "started_at": "2026-12-07T08:52:04.161498+00:00",
+      "finished_at": "2026-12-07T08:52:04.161595+00:00"
+    },
+    {
+      "path": "meta/episodes.jsonl",
+      "size_bytes": 4140,
+      "sha256": "57ac720e519214ffbe2a9a67ace87dff61799960344ab8a9fe3f2d64e3cbe856",
+      "git_blob_sha1": "be225654eb753e43b5677ad68acc74ba6070f2b2",
+      "verified": true,
+      "action": "reused_verified",
+      "started_at": "2026-12-07T08:52:04.161699+00:00",
+      "finished_at": "2026-12-07T08:52:04.161749+00:00"
+    },
+    {
+      "path": "meta/info.json",
+      "size_bytes": 3369,
+      "sha256": "6dafe95948e161c394533acb8bc535eea76fc1a722b7071de4e9afed967fb7f4",
+      "git_blob_sha1": "9937499a3e6dde897ca96cbfbca2b6b8f587ec56",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/meta/info.json",
+      "started_at": "2026-12-07T08:52:04.161864+00:00",
+      "finished_at": "2026-12-07T08:52:05.689722+00:00"
+    },
+    {
+      "path": "meta/tasks.jsonl",
+      "size_bytes": 61,
+      "sha256": "09e46c419df295f8b6e7d2d6f9252e7e7395999c619fda7540d2fe2b70fef023",
+      "git_blob_sha1": "87784f765c5d19345c2d7473dbfe2ef3a3fbccb0",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/meta/tasks.jsonl",
+      "started_at": "2026-12-07T08:52:05.690073+00:00",
+      "finished_at": "2026-12-07T08:52:12.387832+00:00"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000000.mp4",
+      "size_bytes": 1788513,
+      "sha256": "5a57aade7d8510ef1cc8778f90cfa86749c95fa0c5a5e80cb166b2edd0f7189a",
+      "git_blob_sha1": "4e18db4270b1d9229af26fb03c7475aa529a5f01",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000000.mp4",
+      "started_at": "2026-12-07T08:52:12.388185+00:00",
+      "finished_at": "2026-12-07T08:52:34.579997+00:00"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000001.mp4",
+      "size_bytes": 1797879,
+      "sha256": "26fb79228e3192bec4604f42e530ce58b452134244edb43907e4ab6941574b79",
+      "git_blob_sha1": "b91bc1929ec0c61ea14c023983e96e5262150189",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000001.mp4",
+      "started_at": "2026-12-07T08:52:34.580512+00:00",
+      "finished_at": "2026-12-07T08:52:36.518204+00:00"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000002.mp4",
+      "size_bytes": 1737258,
+      "sha256": "158d47fc66e5c937b21709f46f673d746ae4bd73f203352ae560a60ef59fb853",
+      "git_blob_sha1": "2d54041ff19e4646746683680bbaf726fe03f8b5",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000002.mp4",
+      "started_at": "2026-12-07T08:52:36.518485+00:00",
+      "finished_at": "2026-12-07T08:52:38.929925+00:00"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000003.mp4",
+      "size_bytes": 1765726,
+      "sha256": "93301fe9f4edb23db670be238a936f4a6ebf1af16eed9bd353d7267fec881f34",
+      "git_blob_sha1": "6a4691df38bd6b8c9edf26d325e2baa3cd29d66b",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000003.mp4",
+      "started_at": "2026-12-07T08:52:38.930323+00:00",
+      "finished_at": "2026-12-07T08:52:53.351439+00:00"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000004.mp4",
+      "size_bytes": 1820457,
+      "sha256": "592cb66930533acd77dc94fa98203b8011aee6567937be61a99f9062072aa118",
+      "git_blob_sha1": "7a9a6b736772d0c990c0857cd4ce741e70598b65",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000004.mp4",
+      "started_at": "2026-12-07T08:52:53.351744+00:00",
+      "finished_at": "2026-12-07T08:53:00.052372+00:00"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000005.mp4",
+      "size_bytes": 1719073,
+      "sha256": "932b9f3c9505ca2d6a3348dd1537de45656a67d46bc45fbe7d851d18b6a6dce1",
+      "git_blob_sha1": "c91b4b16eae57b9f0c51429e8c7e8cb20bc02c35",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000005.mp4",
+      "started_at": "2026-12-07T08:53:00.052700+00:00",
+      "finished_at": "2026-12-07T08:53:24.876873+00:00"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000006.mp4",
+      "size_bytes": 1762401,
+      "sha256": "f1593573c86392cd73c1c2c984b01ce9399dc64196c86c960f3cf6177bc54785",
+      "git_blob_sha1": "181444f320ccf306a080f0806d2f6e0b60778ffd",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000006.mp4",
+      "started_at": "2026-12-07T08:53:24.877166+00:00",
+      "finished_at": "2026-12-07T08:53:26.951224+00:00"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000007.mp4",
+      "size_bytes": 1717125,
+      "sha256": "2b12e74974b3b69c3a4b37ede19abb270dea68825e880967d5f64ada1b94a7a5",
+      "git_blob_sha1": "c044179db9f0896ce24c2c021ca1ca01b34d2380",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000007.mp4",
+      "started_at": "2026-12-07T08:53:26.951814+00:00",
+      "finished_at": "2026-12-07T08:53:57.685820+00:00"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000008.mp4",
+      "size_bytes": 1720137,
+      "sha256": "39887a00441d6cadcb7ef30d455cfaff3485e786cce5a8fddd2f73833e2aa095",
+      "git_blob_sha1": "afbdf68fe87b0e786150bb1ef951b11e6e670788",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000008.mp4",
+      "started_at": "2026-12-07T08:53:57.686126+00:00",
+      "finished_at": "2026-12-07T08:54:00.548290+00:00"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000009.mp4",
+      "size_bytes": 1734148,
+      "sha256": "693388697c8580fb8f583e53c33327d176c2395bef6be2a8f35744fc18313c96",
+      "git_blob_sha1": "824a5efc202a83833f26e42eadc6b86fbdf3c122",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000009.mp4",
+      "started_at": "2026-12-07T08:54:00.548834+00:00",
+      "finished_at": "2026-12-07T08:54:13.235284+00:00"
+    }
+  ],
+  "total_verified_bytes": 18225409,
+  "record_action": "created_download_record"
+}

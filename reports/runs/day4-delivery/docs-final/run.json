@@ -1,0 +1,9 @@
+{
+  "command": [
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+    "scripts/check_scaffold.py"
+  ],
+  "started_at": "2026-12-07T09:38:11.614056+00:00",
+  "exit_code": 0,
+  "finished_at": "2026-12-07T09:38:11.704378+00:00"
+}

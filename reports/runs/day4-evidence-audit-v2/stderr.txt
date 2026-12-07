@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\reports\runs\day4-evidence-audit-v2\audit.py", line 651, in main
+    details = function()
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\reports\runs\day4-evidence-audit-v2\audit.py", line 287, in resumed_bootstrap_provenance
+    require((previous_path.parent / "model.stderr.txt").stat().st_size > 0,
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            "original model failure has no raw diagnostic")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\reports\runs\day4-evidence-audit-v2\audit.py", line 39, in require
+    raise AuditFailure(message)
+AuditFailure: original model failure has no raw diagnostic

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "started_at": "2026-12-07T09:16:45.937678+00:00",
+  "command": [
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051\\.venv\\Scripts\\python.exe",
+    "scripts/fetch_model.py",
+    "--output",
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\day4-clean-clone-model-retry1",
+    "--ca-bundle",
+    "C:/Program Files/Git/mingw64/etc/ssl/certs/ca-bundle.crt",
+    "--timeout",
+    "600"
+  ],
+  "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day4-clone-20261207T170736307051",
+  "timeout_seconds": 660,
+  "attempts": 1,
+  "script_sha256": "b11bb6e99a963a4516cf15add8cbd58a7d6ceb3c1d05cc171e81c55b61722e92",
+  "manifest_sha256": "2d1ddf9ea565ad2701ed31dca915d36301a9db656b5df833d18c4f07c9044bc7",
+  "exit_code": 0,
+  "finished_at": "2026-12-07T09:21:51.033896+00:00",
+  "stdout_sha256": "275b0c8aed1d91a646dceca05292301901ebc6e80e67a185098390b94cbc1683",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "source_script_unchanged": true
+}

@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "started_at": "2026-12-07T08:54:22.785449+00:00",
+  "command": [
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+    "-B",
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\day4-dataset-download\\source-smoke-v1\\smoke.py",
+    "--worker"
+  ],
+  "script_sha256": "ab29d66c9beebda4d11530f409020c90adcee547596dfc9d8bd517d103864c68",
+  "execution_snapshot_sha256": {
+    "day4_source.py.executed": "2df8325a049bbd9ad1994d58dfac14d7387b28d33bef55a7906ae968f47e7867",
+    "lerobot_adapter.py.executed": "ce6071b6597b00f998be209b67cc77de5db090ba30bf33040800e1e0a2889a35",
+    "aloha_day4_source.json.executed": "a9ca808de167214d5a46b0a69e9b2cc554f0b28e1c79adc3144bc02eb7071b3a"
+  },
+  "exit_code": 0,
+  "finished_at": "2026-12-07T08:54:25.291904+00:00"
+}

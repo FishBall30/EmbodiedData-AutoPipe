@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\reports\runs\day4-evidence-audit\audit.py", line 642, in main
+    details = function()
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\reports\runs\day4-evidence-audit\audit.py", line 213, in execution
+    require(sum(bool(re.match(r"test_.* \.\.\. ok$", line)) for line in log.splitlines()) == tests["tests_run"], "individual passed test count mismatch")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\reports\runs\day4-evidence-audit\audit.py", line 39, in require
+    raise AuditFailure(message)
+AuditFailure: individual passed test count mismatch

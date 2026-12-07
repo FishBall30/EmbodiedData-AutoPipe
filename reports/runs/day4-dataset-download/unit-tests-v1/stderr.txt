@@ -1,0 +1,16 @@
+test_fetch_refuses_escape_and_does_not_overwrite_corruption (test_day4_source.Day4IntegrityAndFetchTests.test_fetch_refuses_escape_and_does_not_overwrite_corruption) ... ok
+test_fetch_reuses_verified_files_without_network_and_preserves_receipt (test_day4_source.Day4IntegrityAndFetchTests.test_fetch_reuses_verified_files_without_network_and_preserves_receipt) ... ok
+test_verifier_checks_all_24_and_detects_new_episode_tampering (test_day4_source.Day4IntegrityAndFetchTests.test_verifier_checks_all_24_and_detects_new_episode_tampering) ... ok
+test_fixed_contiguous_manifest_and_old_subset_identifiers (test_day4_source.Day4ManifestTests.test_fixed_contiguous_manifest_and_old_subset_identifiers) ... ok
+test_manifest_rejects_bool_episode_and_missing_or_duplicate_file (test_day4_source.Day4ManifestTests.test_manifest_rejects_bool_episode_and_missing_or_duplicate_file) ... ok
+test_manifest_rejects_traversal_size_and_malformed_hash (test_day4_source.Day4ManifestTests.test_manifest_rejects_traversal_size_and_malformed_hash) ... ok
+test_manifest_rejects_wrong_revision_or_source_identity (test_day4_source.Day4ManifestTests.test_manifest_rejects_wrong_revision_or_source_identity) ... ok
+test_last_episode_mismatch_or_missing_column_is_rejected (test_day4_source.Day4ReaderTests.test_last_episode_mismatch_or_missing_column_is_rejected) ... ok
+test_missing_new_episode_metadata_fails (test_day4_source.Day4ReaderTests.test_missing_new_episode_metadata_fails) ... ok
+test_new_episode_missing_rgb_and_nonfinite_remain_unknown (test_day4_source.Day4ReaderTests.test_new_episode_missing_rgb_and_nonfinite_remain_unknown) ... ok
+test_ten_actual_decodes_keep_first_three_behavior_and_split (test_day4_source.Day4ReaderTests.test_ten_actual_decodes_keep_first_three_behavior_and_split) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.775s
+
+OK

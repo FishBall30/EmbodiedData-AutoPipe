@@ -1,0 +1,2073 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "record_id": "review-synthetic-parent-000:perfect",
+      "episode_id": "review-synthetic-parent-000:perfect",
+      "original_episode_id": "review-synthetic-parent-000",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "frame_index": 0,
+      "timestamp": 0.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "8be63568d36cdf0aa32d783efcc52b4157e2e4748958b16b8847f0a99f8d62c7",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "ed7d4b9e528961be23a0f1cb5dacf5e7ab98909e84ab32c7be877e3749a1f872"
+    },
+    {
+      "record_id": "review-synthetic-parent-000:partial_overlap",
+      "episode_id": "review-synthetic-parent-000:partial_overlap",
+      "original_episode_id": "review-synthetic-parent-000",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "frame_index": 1,
+      "timestamp": 1.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "b02051de2c0a7e6424e2908898129cc00972cbdd109f8f01180407e5fe80fb66",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          1,
+          2,
+          13
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "6651423fadbe0ca7dd0ed92199a285e8086f4d26089ea46d340b02e595abe3bc",
+      "binding_sha256": "a251f031aabbde22c9ee7cd5435eab4af893d6db3c2b66a394f0ed35f23acdaf"
+    },
+    {
+      "record_id": "review-synthetic-parent-000:disjoint",
+      "episode_id": "review-synthetic-parent-000:disjoint",
+      "original_episode_id": "review-synthetic-parent-000",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "frame_index": 2,
+      "timestamp": 2.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "7ca3a9d413bccf5e37765e1c95560fe657bdee52792fb8db519dc52ac511e0f6",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          2,
+          2,
+          12
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "b105345367c8ba8dba469315e8506c4bedd596c6ee2162cef82d4c3987d6ef10",
+      "binding_sha256": "c7f264f086c12ce6391ce9641851ce52aca8ae3a6e44c19b6ea7db2a9266a78d"
+    },
+    {
+      "record_id": "review-synthetic-parent-000:missed",
+      "episode_id": "review-synthetic-parent-000:missed",
+      "original_episode_id": "review-synthetic-parent-000",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "frame_index": 3,
+      "timestamp": 3.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "5062146a4481f98a38369c9fcd473616fa4f7b410d3ee9a44d501173a53dac5f",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          16
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "8c7380ba3cb6422e2683e4d6464fea52da1eb0f65fc692643383696eff5d4fc0",
+      "binding_sha256": "a2ae10a7563bce91cb2c36dc5239f44d9c6b293c12f6264a3dfbf9740b4d18c4"
+    },
+    {
+      "record_id": "review-synthetic-parent-000:absent_fp",
+      "episode_id": "review-synthetic-parent-000:absent_fp",
+      "original_episode_id": "review-synthetic-parent-000",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "frame_index": 4,
+      "timestamp": 4.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "3304b9d37b0684b0797931bb3086f0e4d48cda4d2f9b3667701289549c8f386c",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "7234114a5e6ea6f8209d6ea42108e4b4e514126cd48b0ccdb8d58700aea90b00"
+    },
+    {
+      "record_id": "review-synthetic-parent-000:absent_empty",
+      "episode_id": "review-synthetic-parent-000:absent_empty",
+      "original_episode_id": "review-synthetic-parent-000",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "frame_index": 5,
+      "timestamp": 5.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "2d5944349d1516972b443e86a59f3897232b06f4d473c73497123f24f782cf1f",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          16
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "8c7380ba3cb6422e2683e4d6464fea52da1eb0f65fc692643383696eff5d4fc0",
+      "binding_sha256": "72baa2560e62bd4c133acc6026b2faa6cb8400e831ef910c248ef5356b9e3ea3"
+    },
+    {
+      "record_id": "review-synthetic-parent-000:occluded",
+      "episode_id": "review-synthetic-parent-000:occluded",
+      "original_episode_id": "review-synthetic-parent-000",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "frame_index": 6,
+      "timestamp": 6.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "b16d9440cd7632f948850c191271f6279a1c28ccbaf030fbfd0c70c1895b60c4",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "9f0d235f3592a18531b762341c97d855b04886f44227267e1f6fdd4ae1cd4f61"
+    },
+    {
+      "record_id": "review-synthetic-parent-000:unknown",
+      "episode_id": "review-synthetic-parent-000:unknown",
+      "original_episode_id": "review-synthetic-parent-000",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "frame_index": 7,
+      "timestamp": 7.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "b7c1ea01f1e57eb5fd70f88f16fb96aff456f30de18f495bcd4d7819083e214f",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "d99d225332d4cb520f762787a9b92b4d0c115a30989c5a966fe8fe26ca19dd68"
+    },
+    {
+      "record_id": "review-synthetic-parent-000:pending",
+      "episode_id": "review-synthetic-parent-000:pending",
+      "original_episode_id": "review-synthetic-parent-000",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "frame_index": 8,
+      "timestamp": 8.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "3be2df63bb3ba16d875b56de8a3b43bd644c2c83f5231c898d3b79c5d3432fbf",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "bfdaa24ccb40f64fe2505234147833165e866570c4182e0962ff9529053dd721"
+    },
+    {
+      "record_id": "review-synthetic-parent-000:candidate_copy",
+      "episode_id": "review-synthetic-parent-000:candidate_copy",
+      "original_episode_id": "review-synthetic-parent-000",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "frame_index": 9,
+      "timestamp": 9.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "78693592840034ee2b33ffac569d4f42788a2e0a97e8c569056d412e9eb064be",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "057d0a26fc72aad7fa5936be8476143f656e8fce9cf882457b1ed360be5fcf0f"
+    },
+    {
+      "record_id": "review-synthetic-parent-000:ai_label",
+      "episode_id": "review-synthetic-parent-000:ai_label",
+      "original_episode_id": "review-synthetic-parent-000",
+      "group_id": "review-synthetic-parent-000",
+      "split": "development",
+      "source_type": "synthetic",
+      "frame_index": 10,
+      "timestamp": 10.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "1159afe16e04b7bc29cb080a743d47d0b12914178aacdd9406e47ee836941d8c",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "6369038e24b6f09e679e687686fecf256d2f45209ae7b120dd70218a4143e8f0"
+    },
+    {
+      "record_id": "review-synthetic-parent-006:perfect",
+      "episode_id": "review-synthetic-parent-006:perfect",
+      "original_episode_id": "review-synthetic-parent-006",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "frame_index": 0,
+      "timestamp": 0.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "5a6ce1a53d89666bf0861e3841dd37b58178ed93c614397de8e4aff914a6a572",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "4eed873c48f8a84ad51f54b04839422eb35d93908067852c8e24cc1041951b79"
+    },
+    {
+      "record_id": "review-synthetic-parent-006:partial_overlap",
+      "episode_id": "review-synthetic-parent-006:partial_overlap",
+      "original_episode_id": "review-synthetic-parent-006",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "frame_index": 1,
+      "timestamp": 1.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "1046bcfa09c247c94c56cc5feef2af47ad254383ae4c6b20ca446f9c37e57cd6",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          1,
+          2,
+          13
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "6651423fadbe0ca7dd0ed92199a285e8086f4d26089ea46d340b02e595abe3bc",
+      "binding_sha256": "ca0b325bdc4c42e67919f5453a8214a03e629318d32605563f9e8e618b68bef6"
+    },
+    {
+      "record_id": "review-synthetic-parent-006:disjoint",
+      "episode_id": "review-synthetic-parent-006:disjoint",
+      "original_episode_id": "review-synthetic-parent-006",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "frame_index": 2,
+      "timestamp": 2.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "a274c8c0d920c2979e30bf7621c1b101d9d7eaa86d7e9b0e45c6c9a301c0d440",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          2,
+          2,
+          12
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "b105345367c8ba8dba469315e8506c4bedd596c6ee2162cef82d4c3987d6ef10",
+      "binding_sha256": "5b4e7f9f4ae8a297100c27bb8cccd8cd10b185a57cac8476aab81ddc8f57c088"
+    },
+    {
+      "record_id": "review-synthetic-parent-006:missed",
+      "episode_id": "review-synthetic-parent-006:missed",
+      "original_episode_id": "review-synthetic-parent-006",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "frame_index": 3,
+      "timestamp": 3.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "2748599698d4fb3b93b317c4c17fcffd2390c5e9db8474f18d599f640dbb1dff",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          16
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "8c7380ba3cb6422e2683e4d6464fea52da1eb0f65fc692643383696eff5d4fc0",
+      "binding_sha256": "b374e73f72ddd9b7fbb1091f63039a51b9ab2431c7c83a42ced65585a6c00418"
+    },
+    {
+      "record_id": "review-synthetic-parent-006:absent_fp",
+      "episode_id": "review-synthetic-parent-006:absent_fp",
+      "original_episode_id": "review-synthetic-parent-006",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "frame_index": 4,
+      "timestamp": 4.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "33eeb637535d32eb74a15be4c8ee604000098b3cbaf919e9aea3cea09f5f37a6",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "0b79bec17c9913323ad7ce73554c551f04188935d304333be25abcfb3afabc93"
+    },
+    {
+      "record_id": "review-synthetic-parent-006:absent_empty",
+      "episode_id": "review-synthetic-parent-006:absent_empty",
+      "original_episode_id": "review-synthetic-parent-006",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "frame_index": 5,
+      "timestamp": 5.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "1a7e89508cbbae409e6ecb13c740d00f62aa1707f7dac5b153a722b002f30a59",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          16
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "8c7380ba3cb6422e2683e4d6464fea52da1eb0f65fc692643383696eff5d4fc0",
+      "binding_sha256": "c85040ea2338bdf2ebfc286da800d89cce16903ff93ec62e5f65ebc54f5a1cf9"
+    },
+    {
+      "record_id": "review-synthetic-parent-006:occluded",
+      "episode_id": "review-synthetic-parent-006:occluded",
+      "original_episode_id": "review-synthetic-parent-006",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "frame_index": 6,
+      "timestamp": 6.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "51ba5d45823dc9c45326d3f34aab2ff054f5f369132b557646c414849154ae4a",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "c81f31fa2eda52a89e0364d7ffebb41ebfe7d261c4448cc22cd50f0874d359d5"
+    },
+    {
+      "record_id": "review-synthetic-parent-006:unknown",
+      "episode_id": "review-synthetic-parent-006:unknown",
+      "original_episode_id": "review-synthetic-parent-006",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "frame_index": 7,
+      "timestamp": 7.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "1be6ef49ece4125f3e90ead4f0e11ca29c969e104540283b5d366e6070b9099f",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "1fa93d80dc96809d4f66608dd34810eb4c8779eac750f8edfcfab0a87e88327c"
+    },
+    {
+      "record_id": "review-synthetic-parent-006:pending",
+      "episode_id": "review-synthetic-parent-006:pending",
+      "original_episode_id": "review-synthetic-parent-006",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "frame_index": 8,
+      "timestamp": 8.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "76e7a7307e4f2ed6ef44b07455aa720f92281e39268a7b7d863dbb99f7ab6e8a",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "94cd52d8f9c5430b468c1f0e00f68b1cf8cd21ca2aaf2a0f5e6a67ed0fc55b72"
+    },
+    {
+      "record_id": "review-synthetic-parent-006:candidate_copy",
+      "episode_id": "review-synthetic-parent-006:candidate_copy",
+      "original_episode_id": "review-synthetic-parent-006",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "frame_index": 9,
+      "timestamp": 9.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "61d6c24927e18f40494f2b95f2b1b8446b995c02149dac60d7c96a0511ed3aa6",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "373fb084a6018cce5f0d92f7422aa32bc8fa661620f12bc264553748e378bbcd"
+    },
+    {
+      "record_id": "review-synthetic-parent-006:ai_label",
+      "episode_id": "review-synthetic-parent-006:ai_label",
+      "original_episode_id": "review-synthetic-parent-006",
+      "group_id": "review-synthetic-parent-006",
+      "split": "validation",
+      "source_type": "synthetic",
+      "frame_index": 10,
+      "timestamp": 10.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "afa0f6b696afb5206a0baf92aa7ef4c4f0025586865b0eab9a15c73a3526d880",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "38116f07ea708dde14894150acc69cb3d8fcfaad86b89239ecaad60abe75968e"
+    },
+    {
+      "record_id": "review-synthetic-parent-001:perfect",
+      "episode_id": "review-synthetic-parent-001:perfect",
+      "original_episode_id": "review-synthetic-parent-001",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "frame_index": 0,
+      "timestamp": 0.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "39d44b657132b37a04d8dbb52a829482af4f6ee9728f6879c16c230a092dbeb0",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "6d7963d7386292c4c3595ebac7388d7f7dc06636d97de87c98ac28d46b576e75"
+    },
+    {
+      "record_id": "review-synthetic-parent-001:partial_overlap",
+      "episode_id": "review-synthetic-parent-001:partial_overlap",
+      "original_episode_id": "review-synthetic-parent-001",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "frame_index": 1,
+      "timestamp": 1.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "a83dc60df4b9da66637c91922e72f3a27cd67b6c9a91097bfa137b82d4a137d9",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          1,
+          2,
+          13
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "6651423fadbe0ca7dd0ed92199a285e8086f4d26089ea46d340b02e595abe3bc",
+      "binding_sha256": "f0463c05ffd7c5cea6f66fa2f5f945e56d2c24eaebc43825bface65cb0c85146"
+    },
+    {
+      "record_id": "review-synthetic-parent-001:disjoint",
+      "episode_id": "review-synthetic-parent-001:disjoint",
+      "original_episode_id": "review-synthetic-parent-001",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "frame_index": 2,
+      "timestamp": 2.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "f3a37c6cb73012e01eb8e38ac1fad220bf2cb2d8a6f112741f9f1b7c207d88ff",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          2,
+          2,
+          12
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "b105345367c8ba8dba469315e8506c4bedd596c6ee2162cef82d4c3987d6ef10",
+      "binding_sha256": "4e38274f4acb324921b417de1c2c07bcc5255fbb52bd17e4bdbb0d3a6f5909d4"
+    },
+    {
+      "record_id": "review-synthetic-parent-001:missed",
+      "episode_id": "review-synthetic-parent-001:missed",
+      "original_episode_id": "review-synthetic-parent-001",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "frame_index": 3,
+      "timestamp": 3.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "a2482f93ed1778c13df822031a007e61d2df0cc09d3f9bba1a8efaddef856c7c",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          16
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "8c7380ba3cb6422e2683e4d6464fea52da1eb0f65fc692643383696eff5d4fc0",
+      "binding_sha256": "6f7e8ff3ccd83e4de95a0fec4ce4e81b26d771d3a845f83a22df121b93eeafce"
+    },
+    {
+      "record_id": "review-synthetic-parent-001:absent_fp",
+      "episode_id": "review-synthetic-parent-001:absent_fp",
+      "original_episode_id": "review-synthetic-parent-001",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "frame_index": 4,
+      "timestamp": 4.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "40a4b548230d92030b75adb6ad1c4fd7ba68611a43b43c8b5a33bb98f4c48f05",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "6dff5b3e82e6b7ff7e945bb52947b928d40956d3daf8f88d1b130d489ef26889"
+    },
+    {
+      "record_id": "review-synthetic-parent-001:absent_empty",
+      "episode_id": "review-synthetic-parent-001:absent_empty",
+      "original_episode_id": "review-synthetic-parent-001",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "frame_index": 5,
+      "timestamp": 5.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "fcec285d59ec156c74e53077000b572e474cd53844ca887115e49af688506d2c",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          16
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "8c7380ba3cb6422e2683e4d6464fea52da1eb0f65fc692643383696eff5d4fc0",
+      "binding_sha256": "070de3328b0e2fe6fa4ea08932adaa78f9ef1e185e58e187443b8b41cb45ec2d"
+    },
+    {
+      "record_id": "review-synthetic-parent-001:occluded",
+      "episode_id": "review-synthetic-parent-001:occluded",
+      "original_episode_id": "review-synthetic-parent-001",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "frame_index": 6,
+      "timestamp": 6.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "7f3cfdeef6e8c7c696bb3048071d3aac11a78f925036cd30c39a4f41963a5978",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "e0101c1837a95b32c06c4551d8dae24d9a7f57b1c6cd8ef01962e3e947510eef"
+    },
+    {
+      "record_id": "review-synthetic-parent-001:unknown",
+      "episode_id": "review-synthetic-parent-001:unknown",
+      "original_episode_id": "review-synthetic-parent-001",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "frame_index": 7,
+      "timestamp": 7.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "6e92ee38c9095766e4efd7be1d2294caae7a49ae8e65360e990dbe5e7fd9cd96",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "b503e9a2ab65a531fbe9674fe8605066847dc3c8e7d355a531667e050ac0805a"
+    },
+    {
+      "record_id": "review-synthetic-parent-001:pending",
+      "episode_id": "review-synthetic-parent-001:pending",
+      "original_episode_id": "review-synthetic-parent-001",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "frame_index": 8,
+      "timestamp": 8.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "383d82147502ed408cf68f2e1c1d7ba60081cf77d04248058bc9cfd05db715e1",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "86f809f9005bed0789d7372537c47b84be5f3e162cc19569297b0f32fc0f96cb"
+    },
+    {
+      "record_id": "review-synthetic-parent-001:candidate_copy",
+      "episode_id": "review-synthetic-parent-001:candidate_copy",
+      "original_episode_id": "review-synthetic-parent-001",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "frame_index": 9,
+      "timestamp": 9.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "82260fcac219fb34682e39fc10b96f30d63224977e51195886f528574569c96b",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "456e2f9e1cae7c69191be04688f6ab9179d03e92ea45a08613d9ae22fdf69e75"
+    },
+    {
+      "record_id": "review-synthetic-parent-001:ai_label",
+      "episode_id": "review-synthetic-parent-001:ai_label",
+      "original_episode_id": "review-synthetic-parent-001",
+      "group_id": "review-synthetic-parent-001",
+      "split": "test",
+      "source_type": "synthetic",
+      "frame_index": 10,
+      "timestamp": 10.0,
+      "width": 4,
+      "height": 4,
+      "object_id": 1,
+      "image_sha256": "8d6368ddfda85fe47ca76a37e8c260de0b51cb5a71bb9e1c22a9a1ea14b7ca00",
+      "candidate_mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "candidate_origin": "synthetic",
+      "candidate_mask_sha256": "db0dd79a726f2f1fc4ae7aa60de458b2fd61627d674145afed6fd9ded28db1fa",
+      "binding_sha256": "7dae2a9c0f8c5dcdd9ddfdf7b9033ecf0554793ae9f098e56e0a8ef169d67212"
+    }
+  ],
+  "reviews": [
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:perfect",
+      "binding_sha256": "ed7d4b9e528961be23a0f1cb5dacf5e7ab98909e84ab32c7be877e3749a1f872",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:partial_overlap",
+      "binding_sha256": "a251f031aabbde22c9ee7cd5435eab4af893d6db3c2b66a394f0ed35f23acdaf",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:disjoint",
+      "binding_sha256": "c7f264f086c12ce6391ce9641851ce52aca8ae3a6e44c19b6ea7db2a9266a78d",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:missed",
+      "binding_sha256": "a2ae10a7563bce91cb2c36dc5239f44d9c6b293c12f6264a3dfbf9740b4d18c4",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:absent_fp",
+      "binding_sha256": "7234114a5e6ea6f8209d6ea42108e4b4e514126cd48b0ccdb8d58700aea90b00",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:absent_empty",
+      "binding_sha256": "72baa2560e62bd4c133acc6026b2faa6cb8400e831ef910c248ef5356b9e3ea3",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:occluded",
+      "binding_sha256": "9f0d235f3592a18531b762341c97d855b04886f44227267e1f6fdd4ae1cd4f61",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:unknown",
+      "binding_sha256": "d99d225332d4cb520f762787a9b92b4d0c115a30989c5a966fe8fe26ca19dd68",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:pending",
+      "binding_sha256": "bfdaa24ccb40f64fe2505234147833165e866570c4182e0962ff9529053dd721",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:candidate_copy",
+      "binding_sha256": "057d0a26fc72aad7fa5936be8476143f656e8fce9cf882457b1ed360be5fcf0f",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:ai_label",
+      "binding_sha256": "6369038e24b6f09e679e687686fecf256d2f45209ae7b120dd70218a4143e8f0",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:perfect",
+      "binding_sha256": "4eed873c48f8a84ad51f54b04839422eb35d93908067852c8e24cc1041951b79",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:partial_overlap",
+      "binding_sha256": "ca0b325bdc4c42e67919f5453a8214a03e629318d32605563f9e8e618b68bef6",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:disjoint",
+      "binding_sha256": "5b4e7f9f4ae8a297100c27bb8cccd8cd10b185a57cac8476aab81ddc8f57c088",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:missed",
+      "binding_sha256": "b374e73f72ddd9b7fbb1091f63039a51b9ab2431c7c83a42ced65585a6c00418",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:absent_fp",
+      "binding_sha256": "0b79bec17c9913323ad7ce73554c551f04188935d304333be25abcfb3afabc93",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:absent_empty",
+      "binding_sha256": "c85040ea2338bdf2ebfc286da800d89cce16903ff93ec62e5f65ebc54f5a1cf9",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:occluded",
+      "binding_sha256": "c81f31fa2eda52a89e0364d7ffebb41ebfe7d261c4448cc22cd50f0874d359d5",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:unknown",
+      "binding_sha256": "1fa93d80dc96809d4f66608dd34810eb4c8779eac750f8edfcfab0a87e88327c",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:pending",
+      "binding_sha256": "94cd52d8f9c5430b468c1f0e00f68b1cf8cd21ca2aaf2a0f5e6a67ed0fc55b72",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:candidate_copy",
+      "binding_sha256": "373fb084a6018cce5f0d92f7422aa32bc8fa661620f12bc264553748e378bbcd",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:ai_label",
+      "binding_sha256": "38116f07ea708dde14894150acc69cb3d8fcfaad86b89239ecaad60abe75968e",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:perfect",
+      "binding_sha256": "6d7963d7386292c4c3595ebac7388d7f7dc06636d97de87c98ac28d46b576e75",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:partial_overlap",
+      "binding_sha256": "f0463c05ffd7c5cea6f66fa2f5f945e56d2c24eaebc43825bface65cb0c85146",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:disjoint",
+      "binding_sha256": "4e38274f4acb324921b417de1c2c07bcc5255fbb52bd17e4bdbb0d3a6f5909d4",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:missed",
+      "binding_sha256": "6f7e8ff3ccd83e4de95a0fec4ce4e81b26d771d3a845f83a22df121b93eeafce",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:absent_fp",
+      "binding_sha256": "6dff5b3e82e6b7ff7e945bb52947b928d40956d3daf8f88d1b130d489ef26889",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:absent_empty",
+      "binding_sha256": "070de3328b0e2fe6fa4ea08932adaa78f9ef1e185e58e187443b8b41cb45ec2d",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:occluded",
+      "binding_sha256": "e0101c1837a95b32c06c4551d8dae24d9a7f57b1c6cd8ef01962e3e947510eef",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:unknown",
+      "binding_sha256": "b503e9a2ab65a531fbe9674fe8605066847dc3c8e7d355a531667e050ac0805a",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:pending",
+      "binding_sha256": "86f809f9005bed0789d7372537c47b84be5f3e162cc19569297b0f32fc0f96cb",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:candidate_copy",
+      "binding_sha256": "456e2f9e1cae7c69191be04688f6ab9179d03e92ea45a08613d9ae22fdf69e75",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:ai_label",
+      "binding_sha256": "7dae2a9c0f8c5dcdd9ddfdf7b9033ecf0554793ae9f098e56e0a8ef169d67212",
+      "status": "pending",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "verdict": null,
+      "reviewed_at": null,
+      "notes": ""
+    }
+  ],
+  "annotations": [
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:perfect",
+      "binding_sha256": "ed7d4b9e528961be23a0f1cb5dacf5e7ab98909e84ab32c7be877e3749a1f872",
+      "status": "completed",
+      "visibility": "visible",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:perfect",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:partial_overlap",
+      "binding_sha256": "a251f031aabbde22c9ee7cd5435eab4af893d6db3c2b66a394f0ed35f23acdaf",
+      "status": "completed",
+      "visibility": "partial",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:partial_overlap",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:disjoint",
+      "binding_sha256": "c7f264f086c12ce6391ce9641851ce52aca8ae3a6e44c19b6ea7db2a9266a78d",
+      "status": "completed",
+      "visibility": "visible",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:disjoint",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:missed",
+      "binding_sha256": "a2ae10a7563bce91cb2c36dc5239f44d9c6b293c12f6264a3dfbf9740b4d18c4",
+      "status": "completed",
+      "visibility": "visible",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:missed",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:absent_fp",
+      "binding_sha256": "7234114a5e6ea6f8209d6ea42108e4b4e514126cd48b0ccdb8d58700aea90b00",
+      "status": "completed",
+      "visibility": "absent",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          16
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:absent_fp",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:absent_empty",
+      "binding_sha256": "72baa2560e62bd4c133acc6026b2faa6cb8400e831ef910c248ef5356b9e3ea3",
+      "status": "completed",
+      "visibility": "absent",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          16
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:absent_empty",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:occluded",
+      "binding_sha256": "9f0d235f3592a18531b762341c97d855b04886f44227267e1f6fdd4ae1cd4f61",
+      "status": "completed",
+      "visibility": "occluded",
+      "mask": null,
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:occluded",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:unknown",
+      "binding_sha256": "d99d225332d4cb520f762787a9b92b4d0c115a30989c5a966fe8fe26ca19dd68",
+      "status": "completed",
+      "visibility": "unknown",
+      "mask": null,
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:unknown",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:pending",
+      "binding_sha256": "bfdaa24ccb40f64fe2505234147833165e866570c4182e0962ff9529053dd721",
+      "status": "pending",
+      "visibility": null,
+      "mask": null,
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": null,
+        "annotator_kind": null,
+        "independence_attested": null,
+        "method": null,
+        "saw_candidate": null,
+        "source_reference": null
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:candidate_copy",
+      "binding_sha256": "057d0a26fc72aad7fa5936be8476143f656e8fce9cf882457b1ed360be5fcf0f",
+      "status": "completed",
+      "visibility": "visible",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "candidate_copy",
+        "source_reference": "synthetic:hand-counted-4x4:candidate_copy",
+        "saw_candidate": true,
+        "independence_attested": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-000:ai_label",
+      "binding_sha256": "6369038e24b6f09e679e687686fecf256d2f45209ae7b120dd70218a4143e8f0",
+      "status": "completed",
+      "visibility": "visible",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "ai",
+        "method": "ai_generated",
+        "source_reference": "synthetic:hand-counted-4x4:ai_label",
+        "saw_candidate": false,
+        "independence_attested": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:perfect",
+      "binding_sha256": "4eed873c48f8a84ad51f54b04839422eb35d93908067852c8e24cc1041951b79",
+      "status": "completed",
+      "visibility": "visible",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:perfect",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:partial_overlap",
+      "binding_sha256": "ca0b325bdc4c42e67919f5453a8214a03e629318d32605563f9e8e618b68bef6",
+      "status": "completed",
+      "visibility": "partial",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:partial_overlap",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:disjoint",
+      "binding_sha256": "5b4e7f9f4ae8a297100c27bb8cccd8cd10b185a57cac8476aab81ddc8f57c088",
+      "status": "completed",
+      "visibility": "visible",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:disjoint",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:missed",
+      "binding_sha256": "b374e73f72ddd9b7fbb1091f63039a51b9ab2431c7c83a42ced65585a6c00418",
+      "status": "completed",
+      "visibility": "visible",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:missed",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:absent_fp",
+      "binding_sha256": "0b79bec17c9913323ad7ce73554c551f04188935d304333be25abcfb3afabc93",
+      "status": "completed",
+      "visibility": "absent",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          16
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:absent_fp",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:absent_empty",
+      "binding_sha256": "c85040ea2338bdf2ebfc286da800d89cce16903ff93ec62e5f65ebc54f5a1cf9",
+      "status": "completed",
+      "visibility": "absent",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          16
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:absent_empty",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:occluded",
+      "binding_sha256": "c81f31fa2eda52a89e0364d7ffebb41ebfe7d261c4448cc22cd50f0874d359d5",
+      "status": "completed",
+      "visibility": "occluded",
+      "mask": null,
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:occluded",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:unknown",
+      "binding_sha256": "1fa93d80dc96809d4f66608dd34810eb4c8779eac750f8edfcfab0a87e88327c",
+      "status": "completed",
+      "visibility": "unknown",
+      "mask": null,
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:unknown",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:pending",
+      "binding_sha256": "94cd52d8f9c5430b468c1f0e00f68b1cf8cd21ca2aaf2a0f5e6a67ed0fc55b72",
+      "status": "pending",
+      "visibility": null,
+      "mask": null,
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": null,
+        "annotator_kind": null,
+        "independence_attested": null,
+        "method": null,
+        "saw_candidate": null,
+        "source_reference": null
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:candidate_copy",
+      "binding_sha256": "373fb084a6018cce5f0d92f7422aa32bc8fa661620f12bc264553748e378bbcd",
+      "status": "completed",
+      "visibility": "visible",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "candidate_copy",
+        "source_reference": "synthetic:hand-counted-4x4:candidate_copy",
+        "saw_candidate": true,
+        "independence_attested": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-006:ai_label",
+      "binding_sha256": "38116f07ea708dde14894150acc69cb3d8fcfaad86b89239ecaad60abe75968e",
+      "status": "completed",
+      "visibility": "visible",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "ai",
+        "method": "ai_generated",
+        "source_reference": "synthetic:hand-counted-4x4:ai_label",
+        "saw_candidate": false,
+        "independence_attested": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:perfect",
+      "binding_sha256": "6d7963d7386292c4c3595ebac7388d7f7dc06636d97de87c98ac28d46b576e75",
+      "status": "completed",
+      "visibility": "visible",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:perfect",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:partial_overlap",
+      "binding_sha256": "f0463c05ffd7c5cea6f66fa2f5f945e56d2c24eaebc43825bface65cb0c85146",
+      "status": "completed",
+      "visibility": "partial",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:partial_overlap",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:disjoint",
+      "binding_sha256": "4e38274f4acb324921b417de1c2c07bcc5255fbb52bd17e4bdbb0d3a6f5909d4",
+      "status": "completed",
+      "visibility": "visible",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:disjoint",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:missed",
+      "binding_sha256": "6f7e8ff3ccd83e4de95a0fec4ce4e81b26d771d3a845f83a22df121b93eeafce",
+      "status": "completed",
+      "visibility": "visible",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:missed",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:absent_fp",
+      "binding_sha256": "6dff5b3e82e6b7ff7e945bb52947b928d40956d3daf8f88d1b130d489ef26889",
+      "status": "completed",
+      "visibility": "absent",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          16
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:absent_fp",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:absent_empty",
+      "binding_sha256": "070de3328b0e2fe6fa4ea08932adaa78f9ef1e185e58e187443b8b41cb45ec2d",
+      "status": "completed",
+      "visibility": "absent",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          16
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:absent_empty",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:occluded",
+      "binding_sha256": "e0101c1837a95b32c06c4551d8dae24d9a7f57b1c6cd8ef01962e3e947510eef",
+      "status": "completed",
+      "visibility": "occluded",
+      "mask": null,
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:occluded",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:unknown",
+      "binding_sha256": "b503e9a2ab65a531fbe9674fe8605066847dc3c8e7d355a531667e050ac0805a",
+      "status": "completed",
+      "visibility": "unknown",
+      "mask": null,
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "synthetic_geometry",
+        "source_reference": "synthetic:hand-counted-4x4:unknown",
+        "saw_candidate": false,
+        "independence_attested": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:pending",
+      "binding_sha256": "86f809f9005bed0789d7372537c47b84be5f3e162cc19569297b0f32fc0f96cb",
+      "status": "pending",
+      "visibility": null,
+      "mask": null,
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": null,
+        "annotator_kind": null,
+        "independence_attested": null,
+        "method": null,
+        "saw_candidate": null,
+        "source_reference": null
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:candidate_copy",
+      "binding_sha256": "456e2f9e1cae7c69191be04688f6ab9179d03e92ea45a08613d9ae22fdf69e75",
+      "status": "completed",
+      "visibility": "visible",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "synthetic",
+        "method": "candidate_copy",
+        "source_reference": "synthetic:hand-counted-4x4:candidate_copy",
+        "saw_candidate": true,
+        "independence_attested": false
+      }
+    },
+    {
+      "schema_version": 1,
+      "record_id": "review-synthetic-parent-001:ai_label",
+      "binding_sha256": "7dae2a9c0f8c5dcdd9ddfdf7b9033ecf0554793ae9f098e56e0a8ef169d67212",
+      "status": "completed",
+      "visibility": "visible",
+      "mask": {
+        "size": [
+          4,
+          4
+        ],
+        "counts": [
+          0,
+          2,
+          14
+        ]
+      },
+      "annotated_at": null,
+      "provenance": {
+        "annotator_id": "synthetic-geometry-generator-v1",
+        "annotator_kind": "ai",
+        "method": "ai_generated",
+        "source_reference": "synthetic:hand-counted-4x4:ai_label",
+        "saw_candidate": false,
+        "independence_attested": false
+      }
+    }
+  ]
+}

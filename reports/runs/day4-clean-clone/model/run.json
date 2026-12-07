@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-07T09:13:41.585863+00:00",
+  "status": "failed",
+  "model_id": "facebook/sam2.1-hiera-tiny",
+  "revision": "de431c4043854a71d8101e17995dfe596bf101a5",
+  "script_sha256": "b11bb6e99a963a4516cf15add8cbd58a7d6ceb3c1d05cc171e81c55b61722e92",
+  "manifest_sha256": "2d1ddf9ea565ad2701ed31dca915d36301a9db656b5df833d18c4f07c9044bc7",
+  "files": [],
+  "tls_certificate_verification": true,
+  "tls_hostname_verification": true,
+  "ca_bundle_sha256": "3e68a959493625de324485c7e0314e68688af96b6efdfd80fb7f99e804493459",
+  "exit_code": 1,
+  "error_type": "URLError",
+  "finished_at": "2026-12-07T09:13:49.619081+00:00"
+}

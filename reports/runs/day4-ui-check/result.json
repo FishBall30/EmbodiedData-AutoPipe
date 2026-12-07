@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-12-07T09:09:12.748626+00:00",
+  "status": "browser_render_not_verified",
+  "attempted_url_scheme": "file",
+  "tool": "mcp__cua_repl.createBrowserTab",
+  "result": "Blocked by browser URL security policy; only HTTP/HTTPS allowed. No alternate browser surface or workaround attempted.",
+  "completed_checks": [
+    "Unit checks for original/candidate separation and escaped form contents",
+    "Local PNG visual inspection of prompt frames and one generated overlay"
+  ],
+  "not_verified": [
+    "Browser rendering of HTML pages",
+    "Interactive JSON download button in a real browser"
+  ],
+  "human_review_performed": false
+}

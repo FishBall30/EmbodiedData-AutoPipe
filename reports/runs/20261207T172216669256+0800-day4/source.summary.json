@@ -1,0 +1,1047 @@
+{
+  "schema_version": 1,
+  "mode": "source",
+  "config_sha256": "8f9e879cfdab1672d572f8dd39e6edaed68a5357e7935baf92c5d773250c6455",
+  "is_model_training": false,
+  "limitations": [
+    "Review flags are not independent anomaly truth or physical failures.",
+    "Independent source pixel accuracy requires actual eligible annotation; pending is not acceptance.",
+    "Only sparse frames are modeled. More episodes of one task do not prove new scene coverage.",
+    "No depth, calibration, VLM, physical velocity, 6D pose, or robot success evaluation."
+  ],
+  "source_type": "simulation",
+  "source_revision": "a7de9cf6a59d1ad641d4c8e17e4f586abfe70580",
+  "input_sha256": {
+    "README.md": "f004390502a361d7c0b0f1159d4450b4f609733954598085ec793eab558eefc0",
+    "data/chunk-000/episode_000000.parquet": "2dd2ee999dbc8727df7183199050cd9deafc8f190cdcc571eab282b85faa14ce",
+    "data/chunk-000/episode_000001.parquet": "ca307ae42803f7eabda91a0381df48093897eb40d3d050d3b8f0f43665b36ef5",
+    "data/chunk-000/episode_000002.parquet": "fb79b9e15716137ae5c0f7ff9f2da8ad791f571409c98b539205c54d724bd65f",
+    "data/chunk-000/episode_000003.parquet": "27f1140d915838fc7db85f9350785639f2ba887bee9d4ef2da86c4a0464312f7",
+    "data/chunk-000/episode_000004.parquet": "1fa3cfba5f0d1c32ab1236290e286d8389d0a4bb1f3af31e18aba1efc06c0b98",
+    "data/chunk-000/episode_000005.parquet": "6d458b9f481fde21958b5844f974272fdb0a045593d58bb33c17452543ada02e",
+    "data/chunk-000/episode_000006.parquet": "63414657d78cb59c77f61590dc43eda82df6496500dd8cd000706c3b7c81db48",
+    "data/chunk-000/episode_000007.parquet": "d4d10e52ec5e5f07874e6ad2af5e25e4864bdf384273a4de282ff8d3fc5adaed",
+    "data/chunk-000/episode_000008.parquet": "52d6d131bb7a39da6682d7f5f03ea75b1ea18f3c8e29efa5947791213852c99e",
+    "data/chunk-000/episode_000009.parquet": "2fcff36af12166a2b573922da2af9612e68e69030555b1db0501384b379967b8",
+    "meta/episodes.jsonl": "57ac720e519214ffbe2a9a67ace87dff61799960344ab8a9fe3f2d64e3cbe856",
+    "meta/info.json": "6dafe95948e161c394533acb8bc535eea76fc1a722b7071de4e9afed967fb7f4",
+    "meta/tasks.jsonl": "09e46c419df295f8b6e7d2d6f9252e7e7395999c619fda7540d2fe2b70fef023",
+    "videos/chunk-000/observation.images.top/episode_000000.mp4": "5a57aade7d8510ef1cc8778f90cfa86749c95fa0c5a5e80cb166b2edd0f7189a",
+    "videos/chunk-000/observation.images.top/episode_000001.mp4": "26fb79228e3192bec4604f42e530ce58b452134244edb43907e4ab6941574b79",
+    "videos/chunk-000/observation.images.top/episode_000002.mp4": "158d47fc66e5c937b21709f46f673d746ae4bd73f203352ae560a60ef59fb853",
+    "videos/chunk-000/observation.images.top/episode_000003.mp4": "93301fe9f4edb23db670be238a936f4a6ebf1af16eed9bd353d7267fec881f34",
+    "videos/chunk-000/observation.images.top/episode_000004.mp4": "592cb66930533acd77dc94fa98203b8011aee6567937be61a99f9062072aa118",
+    "videos/chunk-000/observation.images.top/episode_000005.mp4": "932b9f3c9505ca2d6a3348dd1537de45656a67d46bc45fbe7d851d18b6a6dce1",
+    "videos/chunk-000/observation.images.top/episode_000006.mp4": "f1593573c86392cd73c1c2c984b01ce9399dc64196c86c960f3cf6177bc54785",
+    "videos/chunk-000/observation.images.top/episode_000007.mp4": "2b12e74974b3b69c3a4b37ede19abb270dea68825e880967d5f64ada1b94a7a5",
+    "videos/chunk-000/observation.images.top/episode_000008.mp4": "39887a00441d6cadcb7ef30d455cfaff3485e786cce5a8fddd2f73833e2aa095",
+    "videos/chunk-000/observation.images.top/episode_000009.mp4": "693388697c8580fb8f583e53c33327d176c2395bef6be2a8f35744fc18313c96"
+  },
+  "source_audit": {
+    "schema_version": 1,
+    "dataset_id": "lerobot/aloha_sim_insertion_human",
+    "source_revision": "a7de9cf6a59d1ad641d4c8e17e4f586abfe70580",
+    "source_type": "simulation",
+    "episode_count": 10,
+    "source_feature_names": [
+      "observation.images.top",
+      "observation.state",
+      "action",
+      "episode_index",
+      "frame_index",
+      "timestamp",
+      "next.done",
+      "index",
+      "task_index"
+    ],
+    "source_state_names": [
+      "left_waist",
+      "left_shoulder",
+      "left_elbow",
+      "left_forearm_roll",
+      "left_wrist_angle",
+      "left_wrist_rotate",
+      "left_gripper",
+      "right_waist",
+      "right_shoulder",
+      "right_elbow",
+      "right_forearm_roll",
+      "right_wrist_angle",
+      "right_wrist_rotate",
+      "right_gripper"
+    ],
+    "source_action_names": [
+      "left_waist",
+      "left_shoulder",
+      "left_elbow",
+      "left_forearm_roll",
+      "left_wrist_angle",
+      "left_wrist_rotate",
+      "left_gripper",
+      "right_waist",
+      "right_shoulder",
+      "right_elbow",
+      "right_forearm_roll",
+      "right_wrist_angle",
+      "right_wrist_rotate",
+      "right_gripper"
+    ],
+    "source_integrity": "verified_against_official_manifest_before_and_after_generation",
+    "units_status": "unknown; no metric geometry or physical-speed claims",
+    "dependencies": {
+      "pyarrow": "26.0.1",
+      "av": "19.0.2"
+    },
+    "episodes": [
+      {
+        "episode_id": "aloha-000000",
+        "original_episode_index": 0,
+        "split": "development",
+        "parquet_rows": 500,
+        "metadata_frames": 500,
+        "metadata_length_matches": true,
+        "state_dimensions": {
+          "14": 500
+        },
+        "action_dimensions": {
+          "14": 500
+        },
+        "decoded_frames": 500,
+        "decoded_width": 640,
+        "decoded_height": 480,
+        "decoded_fps": 50.0,
+        "video_codec": "libdav1d",
+        "pts_available": 500,
+        "frame_sizes": [
+          {
+            "width": 640,
+            "height": 480,
+            "count": 500
+          }
+        ],
+        "rows_with_rgb": 500,
+        "known_columns": [
+          "observation.state",
+          "action",
+          "episode_index",
+          "frame_index",
+          "timestamp",
+          "next.done",
+          "index",
+          "task_index"
+        ],
+        "task_labels": [
+          "Insert the peg into the socket."
+        ],
+        "unknown_task_indices": 0,
+        "value_normalization": {}
+      },
+      {
+        "episode_id": "aloha-000001",
+        "original_episode_index": 1,
+        "split": "test",
+        "parquet_rows": 500,
+        "metadata_frames": 500,
+        "metadata_length_matches": true,
+        "state_dimensions": {
+          "14": 500
+        },
+        "action_dimensions": {
+          "14": 500
+        },
+        "decoded_frames": 500,
+        "decoded_width": 640,
+        "decoded_height": 480,
+        "decoded_fps": 50.0,
+        "video_codec": "libdav1d",
+        "pts_available": 500,
+        "frame_sizes": [
+          {
+            "width": 640,
+            "height": 480,
+            "count": 500
+          }
+        ],
+        "rows_with_rgb": 500,
+        "known_columns": [
+          "observation.state",
+          "action",
+          "episode_index",
+          "frame_index",
+          "timestamp",
+          "next.done",
+          "index",
+          "task_index"
+        ],
+        "task_labels": [
+          "Insert the peg into the socket."
+        ],
+        "unknown_task_indices": 0,
+        "value_normalization": {}
+      },
+      {
+        "episode_id": "aloha-000002",
+        "original_episode_index": 2,
+        "split": "development",
+        "parquet_rows": 500,
+        "metadata_frames": 500,
+        "metadata_length_matches": true,
+        "state_dimensions": {
+          "14": 500
+        },
+        "action_dimensions": {
+          "14": 500
+        },
+        "decoded_frames": 500,
+        "decoded_width": 640,
+        "decoded_height": 480,
+        "decoded_fps": 50.0,
+        "video_codec": "libdav1d",
+        "pts_available": 500,
+        "frame_sizes": [
+          {
+            "width": 640,
+            "height": 480,
+            "count": 500
+          }
+        ],
+        "rows_with_rgb": 500,
+        "known_columns": [
+          "observation.state",
+          "action",
+          "episode_index",
+          "frame_index",
+          "timestamp",
+          "next.done",
+          "index",
+          "task_index"
+        ],
+        "task_labels": [
+          "Insert the peg into the socket."
+        ],
+        "unknown_task_indices": 0,
+        "value_normalization": {}
+      },
+      {
+        "episode_id": "aloha-000003",
+        "original_episode_index": 3,
+        "split": "test",
+        "parquet_rows": 500,
+        "metadata_frames": 500,
+        "metadata_length_matches": true,
+        "state_dimensions": {
+          "14": 500
+        },
+        "action_dimensions": {
+          "14": 500
+        },
+        "decoded_frames": 500,
+        "decoded_width": 640,
+        "decoded_height": 480,
+        "decoded_fps": 50.0,
+        "video_codec": "libdav1d",
+        "pts_available": 500,
+        "frame_sizes": [
+          {
+            "width": 640,
+            "height": 480,
+            "count": 500
+          }
+        ],
+        "rows_with_rgb": 500,
+        "known_columns": [
+          "observation.state",
+          "action",
+          "episode_index",
+          "frame_index",
+          "timestamp",
+          "next.done",
+          "index",
+          "task_index"
+        ],
+        "task_labels": [
+          "Insert the peg into the socket."
+        ],
+        "unknown_task_indices": 0,
+        "value_normalization": {}
+      },
+      {
+        "episode_id": "aloha-000004",
+        "original_episode_index": 4,
+        "split": "development",
+        "parquet_rows": 500,
+        "metadata_frames": 500,
+        "metadata_length_matches": true,
+        "state_dimensions": {
+          "14": 500
+        },
+        "action_dimensions": {
+          "14": 500
+        },
+        "decoded_frames": 500,
+        "decoded_width": 640,
+        "decoded_height": 480,
+        "decoded_fps": 50.0,
+        "video_codec": "libdav1d",
+        "pts_available": 500,
+        "frame_sizes": [
+          {
+            "width": 640,
+            "height": 480,
+            "count": 500
+          }
+        ],
+        "rows_with_rgb": 500,
+        "known_columns": [
+          "observation.state",
+          "action",
+          "episode_index",
+          "frame_index",
+          "timestamp",
+          "next.done",
+          "index",
+          "task_index"
+        ],
+        "task_labels": [
+          "Insert the peg into the socket."
+        ],
+        "unknown_task_indices": 0,
+        "value_normalization": {}
+      },
+      {
+        "episode_id": "aloha-000005",
+        "original_episode_index": 5,
+        "split": "development",
+        "parquet_rows": 500,
+        "metadata_frames": 500,
+        "metadata_length_matches": true,
+        "state_dimensions": {
+          "14": 500
+        },
+        "action_dimensions": {
+          "14": 500
+        },
+        "decoded_frames": 500,
+        "decoded_width": 640,
+        "decoded_height": 480,
+        "decoded_fps": 50.0,
+        "video_codec": "libdav1d",
+        "pts_available": 500,
+        "frame_sizes": [
+          {
+            "width": 640,
+            "height": 480,
+            "count": 500
+          }
+        ],
+        "rows_with_rgb": 500,
+        "known_columns": [
+          "observation.state",
+          "action",
+          "episode_index",
+          "frame_index",
+          "timestamp",
+          "next.done",
+          "index",
+          "task_index"
+        ],
+        "task_labels": [
+          "Insert the peg into the socket."
+        ],
+        "unknown_task_indices": 0,
+        "value_normalization": {}
+      },
+      {
+        "episode_id": "aloha-000006",
+        "original_episode_index": 6,
+        "split": "validation",
+        "parquet_rows": 500,
+        "metadata_frames": 500,
+        "metadata_length_matches": true,
+        "state_dimensions": {
+          "14": 500
+        },
+        "action_dimensions": {
+          "14": 500
+        },
+        "decoded_frames": 500,
+        "decoded_width": 640,
+        "decoded_height": 480,
+        "decoded_fps": 50.0,
+        "video_codec": "libdav1d",
+        "pts_available": 500,
+        "frame_sizes": [
+          {
+            "width": 640,
+            "height": 480,
+            "count": 500
+          }
+        ],
+        "rows_with_rgb": 500,
+        "known_columns": [
+          "observation.state",
+          "action",
+          "episode_index",
+          "frame_index",
+          "timestamp",
+          "next.done",
+          "index",
+          "task_index"
+        ],
+        "task_labels": [
+          "Insert the peg into the socket."
+        ],
+        "unknown_task_indices": 0,
+        "value_normalization": {}
+      },
+      {
+        "episode_id": "aloha-000007",
+        "original_episode_index": 7,
+        "split": "test",
+        "parquet_rows": 500,
+        "metadata_frames": 500,
+        "metadata_length_matches": true,
+        "state_dimensions": {
+          "14": 500
+        },
+        "action_dimensions": {
+          "14": 500
+        },
+        "decoded_frames": 500,
+        "decoded_width": 640,
+        "decoded_height": 480,
+        "decoded_fps": 50.0,
+        "video_codec": "libdav1d",
+        "pts_available": 500,
+        "frame_sizes": [
+          {
+            "width": 640,
+            "height": 480,
+            "count": 500
+          }
+        ],
+        "rows_with_rgb": 500,
+        "known_columns": [
+          "observation.state",
+          "action",
+          "episode_index",
+          "frame_index",
+          "timestamp",
+          "next.done",
+          "index",
+          "task_index"
+        ],
+        "task_labels": [
+          "Insert the peg into the socket."
+        ],
+        "unknown_task_indices": 0,
+        "value_normalization": {}
+      },
+      {
+        "episode_id": "aloha-000008",
+        "original_episode_index": 8,
+        "split": "development",
+        "parquet_rows": 500,
+        "metadata_frames": 500,
+        "metadata_length_matches": true,
+        "state_dimensions": {
+          "14": 500
+        },
+        "action_dimensions": {
+          "14": 500
+        },
+        "decoded_frames": 500,
+        "decoded_width": 640,
+        "decoded_height": 480,
+        "decoded_fps": 50.0,
+        "video_codec": "libdav1d",
+        "pts_available": 500,
+        "frame_sizes": [
+          {
+            "width": 640,
+            "height": 480,
+            "count": 500
+          }
+        ],
+        "rows_with_rgb": 500,
+        "known_columns": [
+          "observation.state",
+          "action",
+          "episode_index",
+          "frame_index",
+          "timestamp",
+          "next.done",
+          "index",
+          "task_index"
+        ],
+        "task_labels": [
+          "Insert the peg into the socket."
+        ],
+        "unknown_task_indices": 0,
+        "value_normalization": {}
+      },
+      {
+        "episode_id": "aloha-000009",
+        "original_episode_index": 9,
+        "split": "development",
+        "parquet_rows": 500,
+        "metadata_frames": 500,
+        "metadata_length_matches": true,
+        "state_dimensions": {
+          "14": 500
+        },
+        "action_dimensions": {
+          "14": 500
+        },
+        "decoded_frames": 500,
+        "decoded_width": 640,
+        "decoded_height": 480,
+        "decoded_fps": 50.0,
+        "video_codec": "libdav1d",
+        "pts_available": 500,
+        "frame_sizes": [
+          {
+            "width": 640,
+            "height": 480,
+            "count": 500
+          }
+        ],
+        "rows_with_rgb": 500,
+        "known_columns": [
+          "observation.state",
+          "action",
+          "episode_index",
+          "frame_index",
+          "timestamp",
+          "next.done",
+          "index",
+          "task_index"
+        ],
+        "task_labels": [
+          "Insert the peg into the socket."
+        ],
+        "unknown_task_indices": 0,
+        "value_normalization": {}
+      }
+    ]
+  },
+  "model": {
+    "model_id": "facebook/sam2.1-hiera-tiny",
+    "revision": "de431c4043854a71d8101e17995dfe596bf101a5",
+    "files": [
+      {
+        "path": "config.json",
+        "size_bytes": 5695,
+        "sha256": "860aff9751b139d83a4ad7df1e5535416fded533e0ead02625edbefcb9953cce",
+        "git_blob_sha1": "e8fa1e6d6d31299bba32d2f5759c2d156c8a6bd1"
+      },
+      {
+        "path": "preprocessor_config.json",
+        "size_bytes": 683,
+        "sha256": "6ebf229ee259368ce4a8d4f2fe893a72b053023710853e257253939e601f583d",
+        "git_blob_sha1": "8499e53cb79bf1786a890021550e6994b9808f39"
+      },
+      {
+        "path": "processor_config.json",
+        "size_bytes": 95,
+        "sha256": "f8a68e865cfad115c1c2763f3d93eca7b1c622da06da2a9273eb437fb2389b6d",
+        "git_blob_sha1": "7556f607c3581a19f545de09d8b3fc98502b9f36"
+      },
+      {
+        "path": "video_preprocessor_config.json",
+        "size_bytes": 705,
+        "sha256": "9fccfe5f464ec38c2f236d0e6a68e95511c80c22132fc2fa4b9f7b65f24fad95",
+        "git_blob_sha1": "aceb9b5b612e726cea11ae4db21c0964629aac3a"
+      },
+      {
+        "path": "model.safetensors",
+        "size_bytes": 155908064,
+        "sha256": "48c14467e5cf9e51870511feb72c89688e82dd74523142c0538b663e193ac2a7",
+        "git_blob_sha1": "09816a33e15303d7936f39a452e297af96c491fe"
+      }
+    ],
+    "implementation": "official Hugging Face Transformers Sam2VideoModel port; not the native facebookresearch/sam2 runtime",
+    "torch": "2.14.1+cpu",
+    "torchvision": "0.29.1+cpu",
+    "transformers": "4.57.6",
+    "numpy": "2.5.5",
+    "device": "cpu",
+    "dtype": "float32",
+    "seed": 20261207,
+    "threads": 1,
+    "interop_threads": 1,
+    "deterministic_algorithms": true,
+    "attention": [
+      "eager"
+    ],
+    "flash_sdp_enabled": false,
+    "pretrained_loading_info": {
+      "missing_keys": 0,
+      "unexpected_keys": 0,
+      "mismatched_keys": 0,
+      "error_msgs": 0
+    },
+    "session_scope": "new independent video session for each track call",
+    "mask_rule": "postprocessed logit > 0"
+  },
+  "model_inference_performed": true,
+  "prompt_config_sha256": "9b781248da623a9ea5302fbde7df1a15f96c9ea47b29f9455940e3f0d209509e",
+  "prompt_source": "Root AI visual inspection of actual decoded original frame 0; episodes 0-2 retain Day 3 points, episodes 3-9 selected from the full contact sheet with original-frame inspection of episodes 3/5/9. Not human ground truth or automatic object discovery.",
+  "source_episode_count": 10,
+  "source_frame_count": 5000,
+  "sampled_frame_count": 50,
+  "object_mask_count": 100,
+  "episode_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "frame_indices": [
+    0,
+    120,
+    240,
+    360,
+    480
+  ],
+  "group_split_counts": {
+    "development": 6,
+    "test": 3,
+    "validation": 1
+  },
+  "mask_quality": {
+    "min_area_pixels": 4,
+    "max_area_ratio": 4.0,
+    "min_adjacent_iou": 0.05,
+    "max_centroid_speed_diagonals_s": 0.5,
+    "max_overlap_iou": 0.2
+  },
+  "mask_qc_flags": {
+    "area_change": 0,
+    "empty_mask": 0,
+    "high_centroid_speed": 0,
+    "low_adjacent_iou": 21,
+    "object_overlap": 0,
+    "small_mask": 0
+  },
+  "human_review_status": "pending",
+  "source_mask_accuracy": null,
+  "source_anomaly_recall": null,
+  "evaluation": {
+    "record_count": 100,
+    "review_counts": {
+      "pending": 100,
+      "completed": 0,
+      "human_completed": 0,
+      "ai_completed": 0
+    },
+    "annotation_counts": {
+      "pending": 100
+    },
+    "evaluation": {
+      "scored_records": 0,
+      "excluded_records": 100,
+      "exclusion_reasons": {
+        "annotation_pending": 100
+      },
+      "pixel_counts": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0
+      },
+      "micro_iou": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "undefined_reason": "no_eligible_annotations"
+      },
+      "micro_dice": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "undefined_reason": "no_eligible_annotations"
+      },
+      "macro_iou": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "undefined_reason": "no_eligible_annotations"
+      },
+      "macro_dice": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "undefined_reason": "no_eligible_annotations"
+      },
+      "macro_excluded_empty_union": 0,
+      "presence_counts": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0
+      },
+      "presence_precision": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "undefined_reason": "zero_denominator"
+      },
+      "presence_recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "undefined_reason": "zero_denominator"
+      }
+    },
+    "by_split": {
+      "development": {
+        "scored_records": 0,
+        "excluded_records": 60,
+        "exclusion_reasons": {
+          "annotation_pending": 60
+        },
+        "pixel_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "micro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "micro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_excluded_empty_union": 0,
+        "presence_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "presence_precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        },
+        "presence_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        }
+      },
+      "validation": {
+        "scored_records": 0,
+        "excluded_records": 10,
+        "exclusion_reasons": {
+          "annotation_pending": 10
+        },
+        "pixel_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "micro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "micro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_excluded_empty_union": 0,
+        "presence_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "presence_precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        },
+        "presence_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        }
+      },
+      "test": {
+        "scored_records": 0,
+        "excluded_records": 30,
+        "exclusion_reasons": {
+          "annotation_pending": 30
+        },
+        "pixel_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "micro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "micro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_excluded_empty_union": 0,
+        "presence_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "presence_precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        },
+        "presence_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        }
+      }
+    },
+    "by_source_type": {
+      "real": {
+        "scored_records": 0,
+        "excluded_records": 0,
+        "exclusion_reasons": {},
+        "pixel_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "micro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "micro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_excluded_empty_union": 0,
+        "presence_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "presence_precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        },
+        "presence_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        }
+      },
+      "simulation": {
+        "scored_records": 0,
+        "excluded_records": 100,
+        "exclusion_reasons": {
+          "annotation_pending": 100
+        },
+        "pixel_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "micro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "micro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_excluded_empty_union": 0,
+        "presence_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "presence_precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        },
+        "presence_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        }
+      },
+      "synthetic": {
+        "scored_records": 0,
+        "excluded_records": 0,
+        "exclusion_reasons": {},
+        "pixel_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "micro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "micro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_iou": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_dice": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "no_eligible_annotations"
+        },
+        "macro_excluded_empty_union": 0,
+        "presence_counts": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "presence_precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        },
+        "presence_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "undefined_reason": "zero_denominator"
+        }
+      }
+    },
+    "metric_scope": "visible-pixel overlap and visible-mask presence, not object identity, metric geometry, or task success",
+    "independence_limit": "provenance eligibility is a recorded attestation, not automatic proof of human independence or label correctness",
+    "macro_policy": "one equal-weight object/frame per nonempty union; empty/empty excluded; micro pools eligible pixels",
+    "human_review_status": "pending"
+  },
+  "input_unchanged_during_run": true,
+  "image_hash_scope": "SHA256 of decoded original RGB24 C-order bytes; PNG file hashes recorded separately.",
+  "sampling": "Five original frames per episode; actual decoded PTS, nominal 2.4 s spacing, not full-video inference."
+}

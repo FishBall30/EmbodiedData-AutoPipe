@@ -65,3 +65,9 @@ Day 2 已有规则质检的漏报证据；Day 3 增加真实 SAM 视频推理的
 本地 `data/processed/20261207T111046136039+0800-day3/source/` 保留逐帧质量记录、mask、叠加图及 `review-sheet.png` / `review.template.json`，不进入公开数据副本。`human_review_status=pending`，没有像素 GT，`source_mask_accuracy` 与 `source_anomaly_recall` 为 null。下一步由用户按对象定义逐条复核并记录不确定项；AI 已看提示或摘要不能冒充用户审核。
 
 以上计数先在带快照的开发运行获得，随后已由[全新克隆正式运行](../reports/runs/day3-clean-clone/run.json)确认：代码 A `bebd108853c017f64794257c9fd87ed8c8596964`，123 tests 通过，Day3 的 59 个产物逐字节一致。此前本段“仍在进行”的文字是归档后的陈旧状态，Day4 对照既有正式证据纠正；没有改写原始运行日志。
+
+## Day 4：扩大稀疏采样后的21条复核提示
+
+[开发完整汇总](../reports/runs/20261207T165552221549+0800-day4/source.summary.json)记录50帧100个mask，21条low_adjacent_iou，其余规则0。采样由0.8秒变为名义2.4秒，真实位移、可见区域变化、遮挡和跟踪错误都可能影响相邻IoU；不能把数量增加叫模型退步，也不能把21条直接当真错。100条review/annotation均pending，缺GT的来源像素指标保持null。
+
+人工给synthetic图标注时曾可省略时间；开发运行结束后的审查发现这个契约边界，在代码A中收紧并新增既有测试的子例，保留修复前开发快照与修复后的测试证据。本轮解析synthetic算例不是人工标签，因此对应算例不伪造标注时刻；实际来源也没有虚构人审。

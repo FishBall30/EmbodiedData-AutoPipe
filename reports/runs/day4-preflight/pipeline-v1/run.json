@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "purpose": "development targeted pipeline tests; snapshot includes uncommitted Day4 work",
+  "command": [
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_review_pipeline.py",
+    "-v"
+  ],
+  "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe",
+  "started_at": "2026-12-07T16:54:21.201711+08:00",
+  "finished_at": "2026-12-07T16:54:21.755761+08:00",
+  "elapsed_seconds": 0.5539551000000529,
+  "exit_code": 0,
+  "status": "completed",
+  "source_sha256": {
+    "scripts/run_review.py": "269188014608b8efdded2fd2f7d9f365e4ae49239cdc53c72d97e544fdb98593",
+    "scripts/run_segmentation.py": "c6c5f702576304f91fdcc82d2222767c0d37bb503ac5c4c21ac4b271260ff6d4",
+    "tests/test_review_pipeline.py": "eeb33617513a01df12feecd2429c9261984a565d49248ca8b82608c7c4569993",
+    "src/embodied_data/__init__.py": "8054f78e1a8999aa1be60ebf3fbc5697159aeae49498d34a770d30ab8b8e8348",
+    "src/embodied_data/review.py": "138cc0730cf1786d40f6c496c6d6ab1f9ebec7d5f57fb9a47d3b54014764d02c",
+    "src/embodied_data/mask_quality.py": "6548359e15a7ad04951fce4dce3ba429152395bffaba7085a4aadf805995c0e3",
+    "src/embodied_data/mask_benchmark.py": "eb618309bde2e2b1fce0cdbe64a0762a0234e8e3bef12efa6e4ba9255dc1b385",
+    "src/embodied_data/benchmark.py": "11bd27a85c9d814efc37a8cd0b78e16be800d1550f5ba710bcdf0e8fe6ebddd1",
+    "src/embodied_data/quality.py": "3508163d5828cbe764b985059bda234987b6f988dfd8ac7fc0dd5bcd72d61df3",
+    "src/embodied_data/lerobot_adapter.py": "ce6071b6597b00f998be209b67cc77de5db090ba30bf33040800e1e0a2889a35",
+    "configs/day4.json": "8f9e879cfdab1672d572f8dd39e6edaed68a5357e7935baf92c5d773250c6455",
+    "configs/day3_source_prompts.json": "3e8fd21769a1270627ac53eb728e89eace6e8106da5a4c0e8bfc7a19442c71f7"
+  },
+  "source_unchanged_during_run": true,
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "4f834cee9d18bd85edd2316635589ed6818f59efbbe1112c78e03a6b2c08e518"
+}

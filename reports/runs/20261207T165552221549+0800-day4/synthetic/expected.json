@@ -1,0 +1,33 @@
+{
+  "per_split": {
+    "record_count": 11,
+    "scored_records": 6,
+    "excluded_records": 5,
+    "pixel_counts": {
+      "tp": 3,
+      "fp": 5,
+      "fn": 5,
+      "tn": 83
+    },
+    "presence_counts": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 1,
+      "tn": 1
+    },
+    "micro_iou": 0.23076923076923078,
+    "micro_dice": 0.375,
+    "macro_iou": 0.26666666666666666,
+    "macro_dice": 0.3,
+    "macro_denominator": 5
+  },
+  "case_iou": {
+    "perfect": 1.0,
+    "partial_overlap": 0.3333333333333333,
+    "disjoint": 0.0,
+    "missed": 0.0,
+    "absent_fp": 0.0,
+    "absent_empty": null
+  },
+  "label_scope": "fixed original synthetic visible-pixel geometry; not RGB segmentation truth or model accuracy"
+}

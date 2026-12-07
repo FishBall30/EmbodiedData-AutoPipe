@@ -1,0 +1,40 @@
+{
+  "status": "completed",
+  "actual_source_decoding": true,
+  "model_inference_performed": false,
+  "episode_count": 10,
+  "parquet_rows": 5000,
+  "decoded_video_frames": 5000,
+  "splits": {
+    "development": 6,
+    "test": 3,
+    "validation": 1
+  },
+  "source_input_files": 24,
+  "source_unchanged_during_run": true,
+  "first_three_inputs_and_normalized_outputs_unchanged": true,
+  "dependencies": {
+    "pyarrow": "26.0.1",
+    "av": "19.0.2",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0"
+  },
+  "local_only_directory": "data/processed/day4-prompt-inspection",
+  "local_only_outputs_sha256": {
+    "contact-sheet.png": "d0544ebe06006d6b76f3d20b72f9d9a87bae163386bbc5a29e8f01ceec6cb7f4",
+    "episode-0.png": "0b37dddc28081b0a37861b29d91f1afa518d2a62d001b092863932053cfd30fb",
+    "episode-1.png": "82019e724bff284d3e80bd11556396cfc0f4925d00f34523bdaa1b893c5ba27e",
+    "episode-2.png": "414578a22a5dcad41f2940055844ad312d17f7d0a7e7831676aecd7a608316b4",
+    "episode-3.png": "fd4e8824e896205ba31b62328802ca8069ddfd26087bb82e41d10eae65131df4",
+    "episode-4.png": "2498f56480cd8c81d9faf9d1fa9595a8ed402cbdb2a9d890bfa60158c82a84cc",
+    "episode-5.png": "340024b6c8681137987db4d242ac1aadf0139679e191c361a98d21b1d84df914",
+    "episode-6.png": "c836fb76caef982b014f854bb8153c06c09609cf9f2338fbc3672dcf6823819c",
+    "episode-7.png": "155052ad53c4c33b1aca80edbc12336d7a79b4f7643c293c144761e3ffa9f810",
+    "episode-8.png": "67ccf7570bf06d828aae409e63fb9846b5ad84a81b08d8457915f70fa031a86f",
+    "episode-9.png": "df710ddfabeac67a907bddfe21fe76fcb997125a6e8e1426d2da0f9fe87641a6",
+    "first_frames.json": "f5d4d39066c5099ab002bd6156296288bf431e87a48ec39db60f7968db8ea29b"
+  },
+  "first_frame_count": 10,
+  "human_review_status": "pending",
+  "elapsed_seconds": 2.319951599999854
+}

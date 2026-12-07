@@ -1,0 +1,20 @@
+{
+  "purpose": "development prompt config validation; no model inference or human annotation",
+  "started_at": "2026-12-07T16:55:36.140100+08:00",
+  "finished_at": "2026-12-07T16:55:36.197974+08:00",
+  "elapsed_seconds": 0.05785680000008142,
+  "command": [
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+    "-c",
+    "import json,sys; from pathlib import Path; sys.path.insert(0,str(Path('scripts').resolve())); from run_review import load_prompts; p=load_prompts(Path('configs/day4_source_prompts.json')); f=json.loads(Path('data/processed/day4-prompt-inspection/first_frames.json').read_text(encoding='utf-8'))['frames']; old=json.loads(Path('configs/day3_source_prompts.json').read_text(encoding='utf-8')); assert all(e['rgb_sha256']==f[e['episode_index']]['rgb_sha256'] for e in p['episodes']); assert all(e['prompts']==old['episodes'][e['episode_index']]['prompts'] for e in p['episodes'][:3]); print(json.dumps({'validated_episodes':len(p['episodes']),'positive_points':sum(len(e['prompts']) for e in p['episodes']),'actual_rgb_hashes_match':True,'legacy_three_prompt_parameters_unchanged':True,'human_review_status':p['human_review_status'],'prompt_source':p['prompt_source']}))"
+  ],
+  "exit_code": 0,
+  "status": "completed",
+  "source_sha256": {
+    "configs/day4_source_prompts.json": "9b781248da623a9ea5302fbde7df1a15f96c9ea47b29f9455940e3f0d209509e",
+    "configs/day3_source_prompts.json": "3e8fd21769a1270627ac53eb728e89eace6e8106da5a4c0e8bfc7a19442c71f7",
+    "scripts/run_review.py": "269188014608b8efdded2fd2f7d9f365e4ae49239cdc53c72d97e544fdb98593"
+  },
+  "source_unchanged_during_run": true,
+  "prompt_inspection_metadata_sha256": "f5d4d39066c5099ab002bd6156296288bf431e87a48ec39db60f7968db8ea29b"
+}

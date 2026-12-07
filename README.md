@@ -1,6 +1,6 @@
 # EmbodiedData-AutoPipe
 
-机器人操作数据的可追溯质检学习项目。**当前为 Day 3 稀疏视频分割候选与 2D 复核流程，实际日期 2026-12-07。** 真实 SAM 2.1 CPU 推理已完成 39 帧、78 个 mask；干净提交上的全新克隆复验完成，123 项测试通过，59 个 Day 3 产物逐字节一致。Day 是阶段名称，不是回填的日历日期。
+机器人操作数据的可追溯质检学习项目。**当前进入 Day 4 来源扩展、复核与独立像素评价流程，实际日期 2026-12-07。** 以下 Day 3 数字为历史已完成证据。 真实 SAM 2.1 CPU 推理已完成 39 帧、78 个 mask；干净提交上的全新克隆复验完成，123 项测试通过，59 个 Day 3 产物逐字节一致。Day 是阶段名称，不是回填的日历日期。
 
 Day 2 的来源、字段、时间与注入基准继续保留。Day 3 新增实际 SAM 视频传播、提示记录、标准库 mask 规则、独立原创 mask 基准及本地复核图。VLM、深度、几何、6D、训练与业务提效仍未实现或评测。
 
@@ -15,7 +15,25 @@ flowchart LR
     F --> H[干净提交及重建证据]
 ```
 
-## Day 3：先运行，再理解边界
+## Day 4：来源扩展与复核闭环
+
+按现有下一步扩展同一仿真任务的连续前 10 个完整 episode，每集固定 `[0,120,240,360,480]` 五个原始帧；复用固定 SAM2 tiny 生成 50 帧、100 个对象候选的协议，实际执行结果见后续实验记录。名义 2.4 秒采样与 Day3 的 0.8 秒不同，不能用告警数量变化直接宣称算法提升。原始 group 不改，development=6、validation=1、test=3；新增 episode 不等于新增场景，尚未达到原计划 50–100 集规模。
+
+新增 [严格复核与标注契约](src/embodied_data/review.py)、[运行与评价 CLI](scripts/run_review.py)、[十集固定来源](data/manifests/aloha_day4_source.json)和[逐步教程/面试追问](docs/day4_walkthrough.md)。每条审核绑定原图、帧、对象与候选哈希；定性审核与独立像素 GT 分开。AI/copy 标签不进入真实独立 GT 指标，完全遮挡/未知/缺标单列；空空 IoU/Dice 返回 null。默认 source 全部 pending，不能自动填成人已审核。
+
+使用 Day3 已锁定环境；安装、模型获取与首次环境创建见下方历史入口。运行 source 前获取扩展来源，使用尚不存在的输出目录：
+
+```powershell
+.\.venv\Scripts\python.exe scripts/fetch_day4_dataset.py --ca-bundle "C:/Program Files/Git/mingw64/etc/ssl/certs/ca-bundle.crt"
+.\.venv\Scripts\python.exe scripts/run_review.py --mode synthetic --output data/processed/my-day4-synthetic
+.\.venv\Scripts\python.exe scripts/run_review.py --mode source --output data/processed/my-day4-source
+```
+
+source 的 `local-review.html`、original RGB、overlay、`review_bundle.json`、审核/标注模板均在 ignored `data/processed`。真实填写后可用 `--mode evaluate` 重新评价已有 bundle；也可不传填写文件，验证 pending 保持不变，均无需再跑 SAM；具体命令见教程。公开 `summary.json/report.html` 仅含聚合信息，原创 synthetic 算例可完整公开。
+
+[记录器](scripts/record_day4.py)实际执行全测试、Day2 两模式回归、Day3 原创 mask 回归、Day4 两模式和骨架检查；[全新克隆验证](scripts/verify_day4_clone.py)继续“代码 A → 干净实验 → 结果 B”协议。旧 source SAM2 不在回归项中重跑，Day4 直接以新采样运行同一后端。人审与独立来源像素 GT 尚待真实输入，深度/标定/VLM/6D/训练/业务提效仍未完成。
+
+## Day 3：历史分割证据
 
 先读 [Day 3 教程与面试追问](docs/day3_walkthrough.md)。模型为 `facebook/sam2.1-hiera-tiny`，固定 revision `de431c4043854a71d8101e17995dfe596bf101a5`；使用官方 Transformers `Sam2VideoModel` 移植实现，不是原生 SAM 仓库运行时。环境固定 Transformers 4.57.6、torch 2.14.1+cpu、torchvision 0.29.1+cpu，CPU float32、单线程、eager attention；每集独立推理状态，原图后处理 logits `> 0` 得到二值候选。[模型清单](data/manifests/sam2_model.json) · [后端](src/embodied_data/sam2_backend.py)
 
@@ -118,6 +136,6 @@ python -m venv .venv
 
 ## 后续阶段
 
-下一阶段增加有记录的用户复核、独立像素标注及新原始组/场景，再比较模型与语义标签。相对深度不能替代度量深度；没有尺度、内外参、坐标变换和独立真值，不能把 OBB/ICP 可视化叫准确 6D 位姿、接触或穿模检测。本阶段没有训练或业务提效倍数结论。
+Day4 已为有记录的用户复核、独立像素标注和新原始 episode 组建立入口；下一步由用户实际审核并获得独立标签，再扩展新场景、比较模型与语义标签。相对深度不能替代度量深度；没有尺度、内外参、坐标变换和独立真值，不能把 OBB/ICP 可视化叫准确 6D 位姿、接触或穿模检测。本阶段没有训练或业务提效倍数结论。
 
 正式证据采用“代码提交 A → 干净运行 → 引用 A 的结果提交 B → 推送并核对远端”。本次设计、代码、测试与文档由 AI 辅助实施；面试时按实际贡献说明，不将自动辅助生成的内容描述为独立手写或未做过的人工标注。

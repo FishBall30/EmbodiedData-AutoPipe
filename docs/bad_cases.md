@@ -64,4 +64,4 @@ Day 2 已有规则质检的漏报证据；Day 3 增加真实 SAM 视频推理的
 
 本地 `data/processed/20261207T111046136039+0800-day3/source/` 保留逐帧质量记录、mask、叠加图及 `review-sheet.png` / `review.template.json`，不进入公开数据副本。`human_review_status=pending`，没有像素 GT，`source_mask_accuracy` 与 `source_anomaly_recall` 为 null。下一步由用户按对象定义逐条复核并记录不确定项；AI 已看提示或摘要不能冒充用户审核。
 
-当前以上完整计数均来自带快照的开发运行。源码 A `bebd108853c017f64794257c9fd87ed8c8596964` 已推送；[全新克隆正式运行](../reports/runs/day3-clean-clone/run.json)仍在进行，将新建环境、重新获取来源和模型，直接在干净 A 上运行记录器并与开发产物比较。尚未把它标为正式验证完成。
+以上计数先在带快照的开发运行获得，随后已由[全新克隆正式运行](../reports/runs/day3-clean-clone/run.json)确认：代码 A `bebd108853c017f64794257c9fd87ed8c8596964`，123 tests 通过，Day3 的 59 个产物逐字节一致。此前本段“仍在进行”的文字是归档后的陈旧状态，Day4 对照既有正式证据纠正；没有改写原始运行日志。

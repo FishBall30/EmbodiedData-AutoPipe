@@ -34,3 +34,7 @@ python -m venv .venv
 Day 3 的模型环境见本页开头；不能从 Day 2 的 CPU 数据读取成功推定 GPU 或模型兼容。依赖、代码或平台改变后按影响复验，不承诺跨平台逐位一致。第三方声明见 [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md)。
 
 [全新克隆验证](../reports/runs/day2-clean-clone/verification.json)已实际重新创建 `.venv` 并按锁文件安装，69 项测试通过，全部流水线产物与[正式运行](../docs/experiments/20261206T121040690143+0800-day2.md)一致。
+
+## Day 4 继续使用已验证环境
+
+Day4 未新增第三方依赖，复用 [day3.lock.txt](day3.lock.txt) 和 setup_day3.py 的精确 Windows CPython3.14 CPU 环境。不要复制 RoleRec-LLM 的 torch 版本；本仓 SAM2 后端严格要求自己的配套 torch/torchvision。正式克隆仍新建 `.venv` 安装锁文件并执行真实模型，不用主仓环境充当独立安装。

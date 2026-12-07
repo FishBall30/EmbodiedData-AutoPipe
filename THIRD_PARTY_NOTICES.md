@@ -23,3 +23,7 @@ Day 2 尚未下载模型权重。Day 3 实际引入的 SAM2 见下文；Groundin
 模型为[官方 facebook/sam2.1-hiera-tiny](https://huggingface.co/facebook/sam2.1-hiera-tiny/tree/de431c4043854a71d8101e17995dfe596bf101a5)，固定revision `de431c4043854a71d8101e17995dfe596bf101a5`，模型卡声明Apache-2.0。实际五文件及官方标识/本地SHA-256见 [模型清单](data/manifests/sam2_model.json)。权重保留本地，通过官方下载脚本重建，不提交Git。
 
 推理使用Transformers 4.57.6 的官方Sam2Video移植实现，原始算法来源[Meta SAM 2](https://github.com/facebookresearch/sam2)。本仓没有重新实现基础视觉网络或训练这些权重；自行实现来源适配、mask契约、质检、受控测试与证据链。完整Python依赖及wheel哈希见 [day3.lock.txt](requirements/day3.lock.txt)，各包许可随安装包提供。
+
+## Day 4 使用范围
+
+继续使用上述固定 ALOHA 数据和 SAM2 模型，数据扩为同一任务连续前十集；仍仅公开必要元数据/提示/哈希与汇总，不提交原视频、来源像素mask或审核文件。没有引入新模型或第三方运行依赖；独立原创评价算例与来源数据分开。

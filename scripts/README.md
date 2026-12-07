@@ -80,3 +80,9 @@ source 没有独立异常真值，不报告真实异常召回率。synthetic 的
 `--config`选择采样与规则配置，`--prompts`选择固定来源提示，`--data-dir`/`--model-dir`指定已校验本地路径。默认分别为configs/day3.json、configs/day3_source_prompts.json、data/raw/aloha-v21、checkpoints/sam2-tiny。
 
 正式代码提交后运行 `.venv/Scripts/python.exe scripts/record_day3.py --mode both`。开发可加`--allow-dirty`保留源码快照。它执行全部测试、Day2两模式逐文件回归、新的合成基准和真实模型候选、骨架检查，保存实际命令/时刻/退出码/hash。`verify_day3_clone.py --code-commit <已推送A完整SHA> --reference-run <成功开发run.json> --output <新公开记录目录> --ca-bundle <可信CA>`从GitHub新克隆、建新环境、重新获取数据和模型，在干净状态调用record_day3.py完成正式测试/回归/两模式推理，再与开发产物比较字节；正式记录身份来自clone中的A，开发记录只作对照。报告原样复制回主仓并核验，来源逐帧仍在ignored目录。
+
+## Day 4 来源扩展、复核和重评
+
+[fetch_day4_dataset.py](fetch_day4_dataset.py) 在独立 ignored 目录获取连续前十集，旧三集入口不变。复用 setup_day3.py 与 day3.lock.txt 环境，未新增依赖。[run_review.py](run_review.py) 的 source/synthetic 模式生成候选和待填写模板；evaluate 模式校验填写后的 review/annotation，对已有 bundle 重新评价而不加载模型。具体参数、输入路径和人审步骤见 [Day4 教程](../docs/day4_walkthrough.md)。成功退出 0，处理失败非零；已有输出不覆盖。
+
+[record_day4.py](record_day4.py) 记录全测试、Day2两模式、Day3合成回归、Day4两模式及骨架检查。--allow-dirty仅开发留档。代码A推送后用 verify_day4_clone.py --code-commit <A完整SHA> --reference-run <成功开发run.json> --output <新证据目录> --ca-bundle <可信CA> 建全新clone和环境、下载固定输入并正式执行；新输出逐字节对照开发产物，源码和输入前后校验。

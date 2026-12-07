@@ -1,0 +1,9 @@
+{"check": "reference_execution", "passed": true}
+{"check": "source_manifest_vs_git_A_bytes", "passed": true}
+{"check": "original_source_and_model_files", "passed": true}
+{"check": "saved_artifact_hashes_and_public_boundary", "passed": true}
+{"check": "independent_synthetic_confusion_and_mask_math", "passed": true}
+{"check": "source_pts_masks_and_prompt_consistency", "passed": true}
+{"check": "day2_88_file_regression", "passed": true}
+{"check": "fresh_clone_59_file_reproduction", "passed": true}
+{"status": "completed", "exit_code": 0, "result": "reports/runs/day3-evidence-audit/audit_result.json"}

@@ -1,0 +1,108 @@
+{
+  "record": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740\\reports\\runs\\20261207T112525845844+0800-day3\\run.json",
+  "status": "completed",
+  "steps": [
+    {
+      "name": "tests",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "started_at": "2026-12-07T11:25:26.011221+08:00",
+      "stdout_path": "tests.stdout.txt",
+      "stderr_path": "tests.stderr.txt",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T11:25:28.139859+08:00",
+      "passed": true,
+      "tests_run": 123
+    },
+    {
+      "name": "legacy_synthetic",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740\\.venv\\Scripts\\python.exe",
+        "scripts/run_pipeline.py",
+        "--mode",
+        "synthetic",
+        "--output",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740\\data\\processed\\20261207T112525845844+0800-day3\\day2-synthetic"
+      ],
+      "started_at": "2026-12-07T11:25:28.140429+08:00",
+      "stdout_path": "legacy_synthetic.stdout.txt",
+      "stderr_path": "legacy_synthetic.stderr.txt",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T11:25:28.225085+08:00",
+      "passed": true
+    },
+    {
+      "name": "mask_synthetic",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740\\.venv\\Scripts\\python.exe",
+        "scripts/run_segmentation.py",
+        "--mode",
+        "synthetic",
+        "--output",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740\\reports\\runs\\20261207T112525845844+0800-day3\\synthetic"
+      ],
+      "started_at": "2026-12-07T11:25:28.228935+08:00",
+      "stdout_path": "mask_synthetic.stdout.txt",
+      "stderr_path": "mask_synthetic.stderr.txt",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T11:25:28.318324+08:00",
+      "passed": true
+    },
+    {
+      "name": "legacy_source",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740\\.venv\\Scripts\\python.exe",
+        "scripts/run_pipeline.py",
+        "--mode",
+        "source",
+        "--output",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740\\data\\processed\\20261207T112525845844+0800-day3\\day2-source"
+      ],
+      "started_at": "2026-12-07T11:25:28.319502+08:00",
+      "stdout_path": "legacy_source.stdout.txt",
+      "stderr_path": "legacy_source.stderr.txt",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T11:25:28.956825+08:00",
+      "passed": true
+    },
+    {
+      "name": "mask_source",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740\\.venv\\Scripts\\python.exe",
+        "scripts/run_segmentation.py",
+        "--mode",
+        "source",
+        "--output",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740\\data\\processed\\20261207T112525845844+0800-day3\\source"
+      ],
+      "started_at": "2026-12-07T11:25:28.958137+08:00",
+      "stdout_path": "mask_source.stdout.txt",
+      "stderr_path": "mask_source.stderr.txt",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T11:36:19.215899+08:00",
+      "passed": true
+    },
+    {
+      "name": "scaffold",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740\\.venv\\Scripts\\python.exe",
+        "scripts/check_scaffold.py"
+      ],
+      "started_at": "2026-12-07T11:36:19.223033+08:00",
+      "stdout_path": "scaffold.stdout.txt",
+      "stderr_path": "scaffold.stderr.txt",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T11:36:19.350087+08:00",
+      "passed": true
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # 失败案例
 
-本项目尚无业务模型运行记录；Day 2 已有规则质检的漏报证据。程序执行成功与异常全部检出是两个不同结论。
+Day 2 已有规则质检的漏报证据；Day 3 增加真实 SAM 视频推理的接口故障、合成 mask 漏报和待复核候选。程序执行成功、异常全部检出与分割准确是不同结论。
 
 新增案例时记录：case_id、来源 run_id、代码 SHA、输入/数据版本、预期行为、实际输出、复现命令、已确认原因或待验证假设、修复与复验结果。保留原始失败证据，不用重跑成功覆盖第一次失败。
 
@@ -27,3 +27,41 @@
 正式运行后更新结果文档，交付检查使用 `git diff HEAD -- src scripts ...` 判断算法是否改变，误将刻意更新的 `scripts/README.md` 算作算法代码修改。此步骤返回失败，但当次骨架/113 个文档链接检查通过，未发生算法测试失败。
 
 保留 `reports/runs/day2-delivery-check/run.json` 和 `diagnosis.json`。随后精确选择 src/scripts/tests 下的 Python 文件及配置、依赖锁和原创 fixture，共 15 个文件，与 A 的 Git blob 逐一比较 SHA-256，全部一致；再次文档检查通过，记录在 `reports/runs/day2-delivery-check-corrected/run.json`。未覆盖第一次记录或为了通过检查修改算法。
+
+## Day 3：三个实际接口问题与四次失败冒烟
+
+以下是 2026-12-07 真实加载官方固定 SAM 2.1 tiny、在 CPU 上处理 development episode 0 的帧 0/40/80 时遇到的失败，不是故意构造的负对照。模型 revision 为 `de431c4043854a71d8101e17995dfe596bf101a5`，实际实现是 Transformers 4.57.6 的视频接口。每次日志分别保留脚本/后端/模型清单哈希、实际时间和退出码；v1–v4 退出 1，v5 退出 0。
+
+| 问题 | 实际证据 | 处理与结论 |
+| --- | --- | --- |
+| 传播接口不接受参数 | [v1 stderr](../reports/runs/day3-environment/sam2-smoke-v1/stderr.txt)：`propagate_in_video_iterator()` 拒绝 `show_progress_bar` | 按锁定版本的真实签名调用，移除不存在的关键字；不能从其他版本或示例猜 API |
+| 读取不存在的返回字段 | [v2 stderr](../reports/runs/day3-environment/sam2-smoke-v2/stderr.txt)：`Sam2VideoSegmentationOutput` 没有 `object_ids` | 从实际 session 读取对象 ID，并与保存的预期顺序和 mask 形状核对；输出对象并不包含想当然的全部字段 |
+| 可变列表别名破坏预期 ID | [v3 stderr](../reports/runs/day3-environment/sam2-smoke-v3/stderr.txt)先触发通用输出检查；[v4 stderr](../reports/runs/day3-environment/sam2-smoke-v4/stderr.txt)细化为 `actual_ids=[1,2]`、`expected_ids=[]` | 实际 mask 形状为 `[2,1,480,640]` 且 logits 有限；问题是调用方的预期列表被清空，不是这次证据证明了模型丢对象或输出 NaN |
+
+第三类问题的已核验根因：处理器把传入的 `obj_ids` 列表直接存入 `inference_session.obj_with_new_inputs`，后续模型前向按对象执行 `remove`。调用方若把自己的预期 `ids` 原对象传进去，模型处理后自己的参照列表也会改变。当前 [后端](../src/embodied_data/sam2_backend.py)传入 `list(ids)`，让待处理列表与调用方预期独立，再核对 `session.obj_ids`、样本序号、对象数量、形状和有限值。不能用删掉校验来掩盖这个问题。
+
+[v1](../reports/runs/day3-environment/sam2-smoke-v1/run.json)、[v2](../reports/runs/day3-environment/sam2-smoke-v2/run.json)、[v3](../reports/runs/day3-environment/sam2-smoke-v3/run.json)、[v4](../reports/runs/day3-environment/sam2-smoke-v4/run.json)失败记录均保留。[v5](../reports/runs/day3-environment/sam2-smoke-v5/run.json)修复后完成 3 帧、6 个 mask，见[实际输出](../reports/runs/day3-environment/sam2-smoke-v5/stdout.txt)。随后完整[开发归档](../reports/runs/20261207T111046136039+0800-day3/run.json)也通过，不能把后来的成功覆盖为“从未失败”。
+
+这类修复证明接口与状态关联按本次契约工作。对象 ID 集合正确仍不能证明视觉语义身份始终正确，程序校验无法替代逐帧观察或独立像素标注。
+
+## Day 3：面积恰为阈值的独立注入保留 FN
+
+来源为 [开发运行 synthetic 汇总](../reports/runs/20261207T111046136039+0800-day3/synthetic.summary.json)。该次 `working_tree_clean=false`，实际源码由基线 `8f3dcc90f6fbe2a6be3cbce1aca67769982b18bb` 加同目录 `source_snapshot` 标识；不能只用旧 HEAD 描述 Day 3 实现。
+
+六个原创 parent 各生成十种二值 mask case，共 60 例、每 split 20 例。`unknown_time` 每 split 两例的真值为未知，不计入混淆矩阵，也不当作正常负例。其余每 split 18 例按 case/告警类型归账，重复帧告警只计一次。
+
+`subthreshold_area_burst` 将中心矩形从 4×4 改为 8×8，前景面积 16→64，独立标签为 `area_change`。相邻面积比为 `max(A1,A2)/min(A1,A2)=4`，而预先固定规则是严格 `ratio > 4`，因此不告警。每 split 两个这样的 case 都作为 FN 保留；不是输入没改，也不是后来删掉真值以提高指标。
+
+实际测试 split 的任意告警 TP=10、FP=0、FN=2、TN=6，Precision=10/10=100%，Recall=10/12=83.33%；`area_change` 类型为 TP=4、FP=0、FN=2、TN=12，Recall=4/6=66.67%。原始 [cases](../reports/runs/20261207T111046136039+0800-day3/synthetic/cases.jsonl)与[predictions](../reports/runs/20261207T111046136039+0800-day3/synthetic/predictions.jsonl)可复算。case 使用重复的原创分析图形，不是 18 个独立真实机器人异常，更不是 SAM 分割准确率。
+
+处理：保留严格阈值与首轮负结果，不用来源 test 或合成最终 test 反调阈值。若后续需要更灵敏的复核规则，应先说明实际复核成本和标签定义，在新的开发/验证协议中选择，再独立评价。
+
+## Day 3：七个相邻 IoU 候选尚未取得错误真值
+
+[完整开发来源汇总](../reports/runs/20261207T111046136039+0800-day3/source.summary.json)实际处理三集各 13 个采样帧，共 39 帧、78 个对象 mask；每集两条轨迹有 24 个有效相邻比较，共 72 个。`low_adjacent_iou` 共 7 条，episode 0/1/2 分别为 4/2/1；empty/small/area-change/high-speed/overlap 五项告警均为 0。六个初始提示点都被对应候选包含，只支持“满足给定正点”，不支持整体边界正确。
+
+七条记录触发的是相邻候选 IoU 严格小于 0.05，**不能写成七个已确认跟踪错误、七次真实异常或物理碰撞**。名义间隔 0.8 秒的稀疏采样下，正常位移、可见区域变化、遮挡与分割漂移都可能造成低 IoU；当前证据不能逐条确定原因。其他规则为零也不意味着这些候选已经通过人工审核。
+
+本地 `data/processed/20261207T111046136039+0800-day3/source/` 保留逐帧质量记录、mask、叠加图及 `review-sheet.png` / `review.template.json`，不进入公开数据副本。`human_review_status=pending`，没有像素 GT，`source_mask_accuracy` 与 `source_anomaly_recall` 为 null。下一步由用户按对象定义逐条复核并记录不确定项；AI 已看提示或摘要不能冒充用户审核。
+
+当前以上完整计数均来自带快照的开发运行。源码 A `bebd108853c017f64794257c9fd87ed8c8596964` 已推送；[全新克隆正式运行](../reports/runs/day3-clean-clone/run.json)仍在进行，将新建环境、重新获取来源和模型，直接在干净 A 上运行记录器并与开发产物比较。尚未把它标为正式验证完成。

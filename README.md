@@ -1,14 +1,25 @@
 # EmbodiedData-AutoPipe
 
-机器人操作数据的可追溯质检学习项目。**当前为 Day 3 稀疏视频分割候选与 2D 复核流程，实际日期 2026-12-07。** 真实 SAM 2.1 CPU 开发运行已完成 39 帧、78 个 mask，123 项测试通过；干净提交上的正式克隆复验待执行。Day 是阶段名称，不是回填的日历日期。
+机器人操作数据的可追溯质检学习项目。**当前为 Day 3 稀疏视频分割候选与 2D 复核流程，实际日期 2026-12-07。** 真实 SAM 2.1 CPU 推理已完成 39 帧、78 个 mask；干净提交上的全新克隆复验完成，123 项测试通过，59 个 Day 3 产物逐字节一致。Day 是阶段名称，不是回填的日历日期。
 
 Day 2 的来源、字段、时间与注入基准继续保留。Day 3 新增实际 SAM 视频传播、提示记录、标准库 mask 规则、独立原创 mask 基准及本地复核图。VLM、深度、几何、6D、训练与业务提效仍未实现或评测。
+
+```mermaid
+flowchart LR
+    A[固定来源视频与模型哈希] --> B[采样 RGB 与真实 PTS]
+    B --> C[首帧点提示与独立视频会话]
+    C --> D[SAM2 传播及原尺寸掩码]
+    D --> E[RLE 与二维质检]
+    E --> F[本地复核图及公开汇总]
+    G[独立原创 mask 注入] --> E
+    F --> H[干净提交及重建证据]
+```
 
 ## Day 3：先运行，再理解边界
 
 先读 [Day 3 教程与面试追问](docs/day3_walkthrough.md)。模型为 `facebook/sam2.1-hiera-tiny`，固定 revision `de431c4043854a71d8101e17995dfe596bf101a5`；使用官方 Transformers `Sam2VideoModel` 移植实现，不是原生 SAM 仓库运行时。环境固定 Transformers 4.57.6、torch 2.14.1+cpu、torchvision 0.29.1+cpu，CPU float32、单线程、eager attention；每集独立推理状态，原图后处理 logits `> 0` 得到二值候选。[模型清单](data/manifests/sam2_model.json) · [后端](src/embodied_data/sam2_backend.py)
 
-[配置](configs/day3.json)对原有三集各取原始帧 `0..480`、步长 40，共 13×3=39 帧、两个对象共 78 个 mask 的目标输出。名义间隔 0.8 秒，实际计算取解码 PTS；这是稀疏输入，不是对全部 1,500 帧做分割。来源仍为仿真，分组仍是 development=2、validation=0、test=1，没有扩大场景覆盖。
+[配置](configs/day3.json)对原有三集各取原始帧 `0..480`、步长 40，实际得到 13×3=39 帧、两个对象共 78 个 mask。名义间隔 0.8 秒，实际计算取解码 PTS；这是稀疏输入，不是对全部 1,500 帧做分割。来源仍为仿真，分组仍是 development=2、validation=0、test=1，没有扩大场景覆盖。
 
 [初始提示](configs/day3_source_prompts.json)为 AI 辅助观察首帧后选择的点坐标，object 1/2 分别描述红色/蓝色可见对象，不能冒充独立人工真值或自动语义识别。没有来源像素级 GT，`human_review_status=pending`；相邻 IoU、面积变化、图像质心 px/s 与对角线/s、同帧重叠只提示复核，不报告真实 IoU 准确率或真实异常召回。ID 保持一致也不证明视觉身份始终正确。
 
@@ -26,17 +37,17 @@ Set-Location D:\learning\interview_prep\projects\EmbodiedData-AutoPipe
 
 每条命令后立即检查 `$LASTEXITCODE`。安装/模型获取默认 CA 路径为本机可信 Git CA 包；其他机器用 `--ca-bundle` 指定实际可信文件，不关闭 TLS。`run_segmentation.py` 完成返回 0，处理失败返回 2；失败目录保留，不覆盖重试。source 输出必须在本仓库被忽略的 `data/processed` 下，包含逐集 `frame_map.json`、`prompts.json`、`masks.jsonl`、`quality.json`、叠加图，以及本地 `review-sheet.png` / `review.template.json`；公开只保留汇总与哈希。
 
-[原创 mask 基准](src/embodied_data/mask_benchmark.py)由 6 个 parent×10 case=60 例组成，每 split 20 例；每 split 两个 `unknown_time` 的真值未知，从混淆计数排除。面积 16→64 的独立注入标签保留，而规则为严格 `ratio > 4`，因此协议预期每 split 保留两例 FN。这个预期不是已执行成绩，也不是 SAM 准确率；正式计数待运行确认。
+[原创 mask 基准](src/embodied_data/mask_benchmark.py)由 6 个 parent×10 case=60 例组成，每 split 20 例；每 split 两个 `unknown_time` 的真值未知，从混淆计数排除。面积 16→64 的独立注入标签保留，而规则为严格 `ratio > 4`，实际每 split 保留两例 FN。test 的 18 个可评价 case 为 TP=10、FP=0、FN=2、TN=6，Precision=100%、Recall=83.33%；其余 2 个 unknown case 排除。这是规则算例成绩，不是 SAM 准确率。
 
-当前证据：[真实模型冒烟](reports/runs/day3-environment/sam2-smoke-v5/run.json)及[原始输出](reports/runs/day3-environment/sam2-smoke-v5/stdout.txt)确认 development episode 0 的帧 0/40/80 输出 6 个候选 mask。它不替代完整 Day 3 验收。**正式测试数、39 帧完整结果、合成实测指标及独立克隆比较：待正式运行填入。**
+正式证据：[实验记录与限制](docs/experiments/20261207T112525845844+0800-day3.md)、[干净运行](reports/runs/20261207T112525845844+0800-day3/run.json)、[全新克隆](reports/runs/day3-clean-clone/run.json)。来源 39 帧/78 个候选中出现 7 条低相邻 IoU 提示（各集 4/2/1），其余规则为 0，初始点一致性 6/6；没有独立来源准确率。Day 2 的 88 个产物回归一致。开发、4 次失败冒烟和成功冒烟仍保留，人工复核 pending。
 
 源码与配置提交 A 并 push 后，直接在新克隆、新环境中执行正式验收，与成功开发运行比较：
 
 ```powershell
-.\.venv\Scripts\python.exe scripts/verify_day3_clone.py --code-commit <A完整SHA> --reference-run reports/runs/20261207T111046136039+0800-day3/run.json --output reports/runs/day3-clean-clone --ca-bundle "C:/Program Files/Git/mingw64/etc/ssl/certs/ca-bundle.crt"
+.\.venv\Scripts\python.exe scripts/verify_day3_clone.py --code-commit bebd108853c017f64794257c9fd87ed8c8596964 --reference-run reports/runs/20261207T111046136039+0800-day3/run.json --output reports/runs/my-day3-clean-clone --ca-bundle "C:/Program Files/Git/mingw64/etc/ssl/certs/ca-bundle.crt"
 ```
 
-[归档器](scripts/record_day3.py)保存全部测试、Day 2 两模式逐产物回归、Day 3 两模式、骨架检查及真实退出码；`--allow-dirty` 仅用于带源码快照的开发记录。[独立克隆验证器](scripts/verify_day3_clone.py)按 `--code-commit`、`--reference-run`、`--output`、`--ca-bundle` 指定已推送的 A、成功开发对照、新日志目录与可信 CA，从 GitHub 新克隆、新环境、新下载数据和权重，在干净状态调用 record_day3.py 执行正式测试、回归和模型推理，并比较开发产物。正式身份来自新克隆中的干净运行，开发记录只作产物比较；新增报告导致运行后工作区有证据文件，不称为整树仍干净。成功后结果提交 B 引用 A，不先宣称复验完成。
+[归档器](scripts/record_day3.py)保存全部测试、Day 2 两模式逐产物回归、Day 3 两模式、骨架检查及真实退出码；`--allow-dirty` 仅用于带源码快照的开发记录。[独立克隆验证器](scripts/verify_day3_clone.py)按 `--code-commit`、`--reference-run`、`--output`、`--ca-bundle` 指定已推送的 A、成功开发对照、新日志目录与可信 CA，从 GitHub 新克隆、新环境、新下载数据和权重，在干净状态调用 record_day3.py 执行正式测试、回归和模型推理，并比较开发产物。正式身份来自新克隆中的干净运行，开发记录只作产物比较；新增报告导致运行后工作区有证据文件，不称为整树仍干净。结果提交 B 引用 A，原始运行记录不回填 B 自己的 SHA。
 
 ## Day 2 已完成的历史证据
 
@@ -107,6 +118,6 @@ python -m venv .venv
 
 ## 后续阶段
 
-完成当前候选流程的正式验收后，增加有记录的用户复核、独立像素标注及新原始组/场景，再比较模型与语义标签。相对深度不能替代度量深度；没有尺度、内外参、坐标变换和独立真值，不能把 OBB/ICP 可视化叫准确 6D 位姿、接触或穿模检测。本阶段没有训练或业务提效倍数结论。
+下一阶段增加有记录的用户复核、独立像素标注及新原始组/场景，再比较模型与语义标签。相对深度不能替代度量深度；没有尺度、内外参、坐标变换和独立真值，不能把 OBB/ICP 可视化叫准确 6D 位姿、接触或穿模检测。本阶段没有训练或业务提效倍数结论。
 
 正式证据采用“代码提交 A → 干净运行 → 引用 A 的结果提交 B → 推送并核对远端”。本次设计、代码、测试与文档由 AI 辅助实施；面试时按实际贡献说明，不将自动辅助生成的内容描述为独立手写或未做过的人工标注。

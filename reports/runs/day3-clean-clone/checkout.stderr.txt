@@ -1,0 +1,1 @@
+HEAD is now at bebd108 feat: add day3 SAM2 video masks and reproducible quality checks

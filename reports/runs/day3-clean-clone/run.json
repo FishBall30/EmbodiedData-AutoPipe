@@ -1,0 +1,202 @@
+{
+  "started_at": "2026-12-07T11:23:39.582769+08:00",
+  "status": "completed",
+  "code_commit": "bebd108853c017f64794257c9fd87ed8c8596964",
+  "reference_run": "20261207T111046136039+0800-day3",
+  "reference_working_tree_clean": false,
+  "reference_role": "artifact comparison only; formal source identity comes from the clean clone run",
+  "orchestrator_sha256": "9acc377857ce633bce187d84d212d389c2e16c9550cf9f2d9a43d788a7ba0b3c",
+  "clone_path": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740",
+  "steps": [
+    {
+      "name": "clone",
+      "command": [
+        "git",
+        "clone",
+        "--no-checkout",
+        "https://github.com/FishBall30/EmbodiedData-AutoPipe.git",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe",
+      "started_at": "2026-12-07T11:23:39.624097+08:00",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T11:23:44.877599+08:00"
+    },
+    {
+      "name": "checkout",
+      "command": [
+        "git",
+        "checkout",
+        "--detach",
+        "bebd108853c017f64794257c9fd87ed8c8596964"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740",
+      "started_at": "2026-12-07T11:23:44.878007+08:00",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T11:23:45.023053+08:00"
+    },
+    {
+      "name": "venv",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+        "-m",
+        "venv",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740\\.venv"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740",
+      "started_at": "2026-12-07T11:23:45.052713+08:00",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T11:23:47.400194+08:00"
+    },
+    {
+      "name": "environment",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740\\.venv\\Scripts\\python.exe",
+        "scripts/setup_day3.py",
+        "--output",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\day3-clean-clone\\environment",
+        "--ca-bundle",
+        "C:\\Program Files\\Git\\mingw64\\etc\\ssl\\certs\\ca-bundle.crt"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740",
+      "started_at": "2026-12-07T11:23:47.400640+08:00",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T11:24:42.216982+08:00"
+    },
+    {
+      "name": "data",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740\\.venv\\Scripts\\python.exe",
+        "scripts/fetch_dataset.py",
+        "--ca-bundle",
+        "C:\\Program Files\\Git\\mingw64\\etc\\ssl\\certs\\ca-bundle.crt"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740",
+      "started_at": "2026-12-07T11:24:42.217537+08:00",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T11:25:03.524478+08:00"
+    },
+    {
+      "name": "model",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740\\.venv\\Scripts\\python.exe",
+        "scripts/fetch_model.py",
+        "--output",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\day3-clean-clone\\model",
+        "--ca-bundle",
+        "C:\\Program Files\\Git\\mingw64\\etc\\ssl\\certs\\ca-bundle.crt"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740",
+      "started_at": "2026-12-07T11:25:03.524985+08:00",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T11:25:25.661489+08:00"
+    },
+    {
+      "name": "formal_run",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740\\.venv\\Scripts\\python.exe",
+        "scripts/record_day3.py",
+        "--mode",
+        "both"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740",
+      "started_at": "2026-12-07T11:25:25.710349+08:00",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T11:36:19.484984+08:00"
+    }
+  ],
+  "matches": {
+    "synthetic": {
+      "artifacts_compared": 4,
+      "all_bytes_identical": true,
+      "mismatches": [],
+      "artifacts_sha256": {
+        "cases.jsonl": "0ccabf2cd9c11731b7b7fc859a03a8eec6136a532f8b0acb0722fc072607bc8c",
+        "predictions.jsonl": "49845a0b085007365b321af39dcab777a9d9261c47e4e8994660f53a9bf4842f",
+        "report.html": "5b492457bcbd277dc4078adefb653786ae867278c1db2f707be58588187daea9",
+        "summary.json": "0e3820614f5ae6b56ef6154f3740012cbe52596bbe20c3bfde90b1ec6305c513"
+      }
+    },
+    "source": {
+      "artifacts_compared": 55,
+      "all_bytes_identical": true,
+      "mismatches": [],
+      "artifacts_sha256": {
+        "episode-000000/frame_map.json": "ee9d9acb4f4d208de30ca9094ed03a337e6ae0c4edd3cc07865d0b413b2d068f",
+        "episode-000000/masks.jsonl": "8a16ad939aa496da5a04cd9b3cc2f26f69646ddf082088367ab11985b93787ca",
+        "episode-000000/overlays/frame-0000.png": "33328d741aa404f397d060e05cfbfa25cc28fc3ac989308f6b251980851349b7",
+        "episode-000000/overlays/frame-0040.png": "975edd853a3c51bb0919dc07082ad05a2000828ae19e9f4714e2a8ccbb84bcf4",
+        "episode-000000/overlays/frame-0080.png": "fde9d75e3bb06eee04d4ce05bb524318860570142db470cf6148cde32099d5b0",
+        "episode-000000/overlays/frame-0120.png": "bfc1a77385a0b34f564e9093721fd8141e7903c4c6a798105dae1c9b62ed0a10",
+        "episode-000000/overlays/frame-0160.png": "aab66f8c1dc1136a2246fe9f53fe7a29cbcb37a5f811dfd589db70ac1c68e51d",
+        "episode-000000/overlays/frame-0200.png": "6c8b22fca5b61ee237affdefa852ce294596dbd67b3bf7f531a339b0d0fcb91b",
+        "episode-000000/overlays/frame-0240.png": "063ebb23e5c081a809006ca924f6e07126c19dc6a08065e3f9d749730a3d77bc",
+        "episode-000000/overlays/frame-0280.png": "9ac990b5663b48c26c46d668ebbb62b9114ec974d0a9adb728c4bfe6eed5fc40",
+        "episode-000000/overlays/frame-0320.png": "cb92d86d44e0f7eae7e40ae271d381ccc6aa57dfff14834555ccc1e7a4431f8d",
+        "episode-000000/overlays/frame-0360.png": "8aac93f6b9d13ab57df43533baaedb30a4f189be8e633433b837edb8cc1259ee",
+        "episode-000000/overlays/frame-0400.png": "416573cedff8dbef78a2c93989a6156d41a6ad70a8429e2252800ab7fff78e0b",
+        "episode-000000/overlays/frame-0440.png": "7df4e6c69297bbeaee6051931e1691d4e0e9e220e2f57c9d9fb64600b7dafee5",
+        "episode-000000/overlays/frame-0480.png": "09394b47cba014d71f067a79043551299b8f472d23e9dd09aab91832c246194f",
+        "episode-000000/prompts.json": "63ef7b4cd0ceb4a8d4a84ff4b60d0514ea93502f3de15579106eca86d0fbd9c4",
+        "episode-000000/quality.json": "771a4b5884f48a42a74c798696615e9eb74ab9ed54a1f04cf825345f1b9c8a97",
+        "episode-000001/frame_map.json": "c842cdd93058e42a73824d1d748042d53b34ab666d4f5534fdd436acfe8e421b",
+        "episode-000001/masks.jsonl": "3af29ce1b39e8593640a33fd6765527799b7049e364f55f9f242b47136df4c2d",
+        "episode-000001/overlays/frame-0000.png": "fa7ae6bb3f5fade235b887ef52819b54d2b5f0302d1ee9791a78e6166341c458",
+        "episode-000001/overlays/frame-0040.png": "60fc7f1255850892df58b883f715e3058fb02cc3ee2bcd1d3fe108b6af38dafb",
+        "episode-000001/overlays/frame-0080.png": "e5876c728dcf3992ca142cf218708c8d2abaaa724c0c082306578ec428aa2c8f",
+        "episode-000001/overlays/frame-0120.png": "a0a70d374567f0086f814283b481e2c444aa3dea2ad453bf1180be7d2c6f703c",
+        "episode-000001/overlays/frame-0160.png": "cfd484a3790a22616f210700373777cceb5ab41fbec2581b51b012b916248840",
+        "episode-000001/overlays/frame-0200.png": "061996d82eb30c756c0f1cf749f111b698ac86ec9c19519bc681ee9dd8588ea3",
+        "episode-000001/overlays/frame-0240.png": "0b57fc00a171c421e7901301236566b2104aae618aaf36bae20e532c0ae7035f",
+        "episode-000001/overlays/frame-0280.png": "5386edcf2eaade3ab8275fd056eb012454e06bbaa63d8abbd4a71cec97b4aa6e",
+        "episode-000001/overlays/frame-0320.png": "1f9572f4805b483a9deecb6f5f4caba93e4292df71d1587274207921540b34b1",
+        "episode-000001/overlays/frame-0360.png": "e7923f3cf3808dde172c772557df3af7be4968191478dbb6706b352d7a9bf505",
+        "episode-000001/overlays/frame-0400.png": "de88d932618f91e6421a26cb41cf68e97e7449edda743c2f203f509375243a96",
+        "episode-000001/overlays/frame-0440.png": "8673fdc272fcba96aaa92897ad350e3963163a8db8716c40bb518ccdd65058d0",
+        "episode-000001/overlays/frame-0480.png": "11848b2325d234ef9bf29e4a7e0d0cc24e702b1a18f22031a1d18472442b0ed8",
+        "episode-000001/prompts.json": "8dd2323066e072ce61e0c105a44eb9be054e472db2720c06d03bed6d163e0891",
+        "episode-000001/quality.json": "b58cad35c4827461a6ebc181083bed0c48421ae8c818c7d52fb9a2fbfcbc6b6f",
+        "episode-000002/frame_map.json": "3de942b98fe925f570030a85469abb7798f5cad590c87781f0fbb5564089302a",
+        "episode-000002/masks.jsonl": "9769e69ea66aace20244220b8671862314b5356fd2a66f9374f020c4b7c4769a",
+        "episode-000002/overlays/frame-0000.png": "0c24ce2bf90b1d4e77c3e5bbb34c3bef1f615108a168408d3004a1bbeec62db2",
+        "episode-000002/overlays/frame-0040.png": "c0dcfcf7c3ab2f4e1c6a62a8c010619223822a9ebf674c92539736f03ea04688",
+        "episode-000002/overlays/frame-0080.png": "12fb34ecf3bab21ed2859a5a07757276861b41ba0b398307f7a3aaf6461cf5ef",
+        "episode-000002/overlays/frame-0120.png": "a90dd1acbf6c443fb3d0661863fc462164c6ea9fb2ec67aa24bc660ddc450954",
+        "episode-000002/overlays/frame-0160.png": "46caaa2cdfba4fe75e2920b1c80fab53baedb0c1ed0fdc00dee18259cad71cb0",
+        "episode-000002/overlays/frame-0200.png": "9d2bfaeafd6fd88f35c7b29964a33f085db3507d01d6a0117aef8e7b301b1cfc",
+        "episode-000002/overlays/frame-0240.png": "3190c0f97650328e8a425d1c45f3cd0337587bd5516d1f98ae91c7b4f047cba2",
+        "episode-000002/overlays/frame-0280.png": "efbba833ad0c4234330fea2830abc4ab8d0860981f7226982d4a9ffbfa94cb4b",
+        "episode-000002/overlays/frame-0320.png": "eb88f944673fb3b07bf44b640b41063e72c8699155dc5a43ae9edf4c178b8ef2",
+        "episode-000002/overlays/frame-0360.png": "816d187a1c4860661510d5ccc4fb4ac057593eb32934763968db25b102a3a266",
+        "episode-000002/overlays/frame-0400.png": "3371d8c401ca1430faec717e7dc9d90c14b5b93ae521ffce481f8f9284dd698d",
+        "episode-000002/overlays/frame-0440.png": "c4801226f505178c301ce2830f5a3e21ddb831ce39d7832aeacde6af858694f4",
+        "episode-000002/overlays/frame-0480.png": "a52a25d5bb83ba59be3cf73d76090c0ac7bb590521eeaaba75ef32d3f1d3a0a9",
+        "episode-000002/prompts.json": "07974e465ff1c39ffd96fef560f04201277374b2957352410da0bef008e7ef6c",
+        "episode-000002/quality.json": "5220013be8160f1613e046c19aff489674245c9f85ff2151ec03909915467b7f",
+        "report.html": "38194401acf19bea72005933bfe6967cf6f2373809bacad4fac73c6757d853fc",
+        "review-sheet.png": "b6d3d48378b714334f4eca111972eeec1f78a8623e92ccd12ff21e6c5da604de",
+        "review.template.json": "33c11439df0199e5f3d0194b44a6b0ed55ad2a237945bd4901be90451b972b6a",
+        "summary.json": "35f27149fa71f0b26834daacb186521713cf4804c8c858709515468a26feebfe"
+      }
+    }
+  },
+  "fresh_environment": true,
+  "fresh_data": true,
+  "fresh_model": true,
+  "clone_working_tree_clean_before_formal_run": true,
+  "formal_run": "20261207T112525845844+0800-day3",
+  "formal_report_copy": {
+    "files": 22,
+    "all_bytes_identical": true
+  },
+  "formal_run_origin": "fresh_clone",
+  "tests_run": 123,
+  "legacy_copies": {
+    "synthetic": true,
+    "source": true
+  },
+  "source_unchanged_after_formal_run": true,
+  "after_run_note": "New reports are intentionally untracked evidence; no claim of a wholly clean tree after recording.",
+  "exit_code": 0,
+  "finished_at": "2026-12-07T11:36:19.655440+08:00"
+}

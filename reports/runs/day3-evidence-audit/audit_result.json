@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "is_template": false,
+  "status": "completed",
+  "started_at": "2026-12-07T03:36:42.004879+00:00",
+  "audit_script_sha256": "add59c8e608d32c4bce421543c0648b03102a3b802f44696e0852536643e2a09",
+  "code_commit": "bebd108853c017f64794257c9fd87ed8c8596964",
+  "reference_run": "reports/runs/20261207T112525845844+0800-day3/run.json",
+  "reference_run_sha256": "362338008c943aba6cb108bce8ce820b38f4c7d99ad272298aecc17b8cd108e7",
+  "clone_run": "reports/runs/day3-clean-clone/run.json",
+  "clone_run_sha256": "05861a7051b960fb2fc9998679c5c44eb78d9ef9a3c38aabe34d4191e7436fb4",
+  "checks": [
+    {
+      "name": "reference_execution",
+      "passed": true,
+      "started_at": "2026-12-07T03:36:42.125829+00:00",
+      "finished_at": "2026-12-07T03:36:42.137346+00:00",
+      "details": {
+        "steps": 6,
+        "actual_tests_passed": 123,
+        "raw_log_sha256": {
+          "tests/stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "tests/stderr": "c18d38f326061bb66d19bac5625e0c85a6bb6946be22bbcb734c08ed056dac35",
+          "legacy_synthetic/stdout": "f31361f2337e5c08f8778096f81902d05725dab06c4f86f9e01de3cee9e18ce6",
+          "legacy_synthetic/stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "mask_synthetic/stdout": "95fcc0cb419dbe96e4ec2c6fe9a6f64b872db25adc654a1f2842af45bed0133f",
+          "mask_synthetic/stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "legacy_source/stdout": "ed93f9a70b62a4121d79d5f980372f85beb6ca57a2c8c35f9155bd9b277377f4",
+          "legacy_source/stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "mask_source/stdout": "ee36c63085c2d5db3c37179411929524edeb320afb96bdb97f554fed53edee65",
+          "mask_source/stderr": "365fa8913cedcffe76b74585614abcefb865be88aeb16b642ef62ca0eba5076f",
+          "scaffold/stdout": "8ec4c2446e9f9eedb1750b6d8fd0f73bb69d1f4023dbfaee77d834c2e91197e3",
+          "scaffold/stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "source_unchanged_recorded": true,
+        "formal_execution_inside_fresh_clone": true
+      }
+    },
+    {
+      "name": "source_manifest_vs_git_A_bytes",
+      "passed": true,
+      "started_at": "2026-12-07T03:36:42.137533+00:00",
+      "finished_at": "2026-12-07T03:36:43.355488+00:00",
+      "details": {
+        "files": 55,
+        "byte_equal_files": 55,
+        "eol_only_difference_paths": [],
+        "other_difference_paths": [],
+        "all_bytes_identical": true,
+        "comparison_target": "Git A blob bytes, not current working-tree documentation"
+      }
+    },
+    {
+      "name": "original_source_and_model_files",
+      "passed": true,
+      "started_at": "2026-12-07T03:36:43.355599+00:00",
+      "finished_at": "2026-12-07T03:36:43.668229+00:00",
+      "details": {
+        "source_files": 10,
+        "source_bytes": 5528842,
+        "model_files": 5,
+        "model_bytes": 155915242,
+        "all_input_sha256_and_available_official_blob_ids_match": true
+      }
+    },
+    {
+      "name": "saved_artifact_hashes_and_public_boundary",
+      "passed": true,
+      "started_at": "2026-12-07T03:36:43.668321+00:00",
+      "finished_at": "2026-12-07T03:36:43.704706+00:00",
+      "details": {
+        "artifact_counts": {
+          "synthetic": 4,
+          "source": 55
+        },
+        "total_files": 59,
+        "all_sha256_match": true,
+        "source_media_and_masks_remain_in_ignored_storage": true
+      }
+    },
+    {
+      "name": "independent_synthetic_confusion_and_mask_math",
+      "passed": true,
+      "started_at": "2026-12-07T03:36:43.704767+00:00",
+      "finished_at": "2026-12-07T03:36:43.780745+00:00",
+      "details": {
+        "parents": 6,
+        "cases": 60,
+        "independently_checked_mask_records": 360,
+        "excluded_unknown_truth": {
+          "development": 2,
+          "validation": 2,
+          "test": 2
+        },
+        "confusion_counts": {
+          "development": {
+            "any_flag": {
+              "tp": 10,
+              "fp": 0,
+              "fn": 2,
+              "tn": 6
+            },
+            "empty_mask": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "tn": 16
+            },
+            "small_mask": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "tn": 16
+            },
+            "area_change": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "tn": 12
+            },
+            "low_adjacent_iou": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "tn": 14
+            },
+            "high_centroid_speed": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "tn": 14
+            },
+            "object_overlap": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "tn": 16
+            }
+          },
+          "validation": {
+            "any_flag": {
+              "tp": 10,
+              "fp": 0,
+              "fn": 2,
+              "tn": 6
+            },
+            "empty_mask": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "tn": 16
+            },
+            "small_mask": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "tn": 16
+            },
+            "area_change": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "tn": 12
+            },
+            "low_adjacent_iou": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "tn": 14
+            },
+            "high_centroid_speed": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "tn": 14
+            },
+            "object_overlap": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "tn": 16
+            }
+          },
+          "test": {
+            "any_flag": {
+              "tp": 10,
+              "fp": 0,
+              "fn": 2,
+              "tn": 6
+            },
+            "empty_mask": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "tn": 16
+            },
+            "small_mask": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "tn": 16
+            },
+            "area_change": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "tn": 12
+            },
+            "low_adjacent_iou": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "tn": 14
+            },
+            "high_centroid_speed": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "tn": 14
+            },
+            "object_overlap": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "tn": 16
+            }
+          }
+        },
+        "truth_verified_against_actual_mask_edits": true,
+        "scope": "Repeated analytic cases, not independent SAM2 accuracy or visual-generalization samples."
+      }
+    },
+    {
+      "name": "source_pts_masks_and_prompt_consistency",
+      "passed": true,
+      "started_at": "2026-12-07T03:36:43.780923+00:00",
+      "finished_at": "2026-12-07T03:36:46.069363+00:00",
+      "details": {
+        "original_video_frames_decoded_again": 1500,
+        "selected_pts_and_rgb_hashes_verified": 39,
+        "independently_decoded_mask_records": 78,
+        "flags_count": {
+          "empty_mask": 0,
+          "small_mask": 0,
+          "area_change": 0,
+          "low_adjacent_iou": 7,
+          "high_centroid_speed": 0,
+          "object_overlap": 0
+        },
+        "initial_prompt_points": 6,
+        "initial_prompt_points_respected": 6,
+        "human_review_status": "pending",
+        "segmentation_accuracy": null,
+        "source_anomaly_recall": null,
+        "decoder": "PyAV 19.0.2",
+        "geometry": "Manual flat-byte RLE/pixel arithmetic; no project detector imported"
+      }
+    },
+    {
+      "name": "day2_88_file_regression",
+      "passed": true,
+      "started_at": "2026-12-07T03:36:46.069468+00:00",
+      "finished_at": "2026-12-07T03:36:46.172082+00:00",
+      "details": {
+        "baseline_code_commit": "240556a4d8bd648ddb24a8ed90ea3219d8df7cd8",
+        "artifact_counts": {
+          "synthetic": 82,
+          "source": 6
+        },
+        "total_files": 88,
+        "all_bytes_identical": true
+      }
+    },
+    {
+      "name": "fresh_clone_59_file_reproduction",
+      "passed": true,
+      "started_at": "2026-12-07T03:36:46.172144+00:00",
+      "finished_at": "2026-12-07T03:36:46.625187+00:00",
+      "details": {
+        "steps": 7,
+        "actual_tests_passed": 123,
+        "source_files_verified": 55,
+        "fresh_data_downloaded_files": 10,
+        "fresh_model_downloaded_files": 5,
+        "environment_started_with_bootstrap_packages_only": true,
+        "hash_checked_wheel_install": true,
+        "artifact_counts": {
+          "synthetic": 4,
+          "source": 55
+        },
+        "all_59_artifacts_byte_identical": true,
+        "formal_execution_inside_fresh_clone": true,
+        "clone_actual_head_and_unchanged_source_verified": true,
+        "clean_before_formal_run_with_only_new_evidence_afterwards": true,
+        "comparison_to_dirty_development_is_artifact_reproducibility_only": true,
+        "raw_log_sha256": {
+          "clone/stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "clone/stderr": "a7c0472050013d944d4f36351ed846bc40506e2a5ce4ad737d5acaf9d971d494",
+          "checkout/stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "checkout/stderr": "871b7bd3c8d2cc69cfdf0433f3c4bb1ee94eaad989d2606fb929602467d76205",
+          "venv/stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "venv/stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "environment/stdout": "a046996bc87ee6dd4cae141bab4c358487e80bc6baf0f7d81c435887d2cf01e7",
+          "environment/stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "data/stdout": "12b8988eec0f5de633c3fea7296f385bde2b30c3ce42a1528276b3b6a6f0bcc0",
+          "data/stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "model/stdout": "4a97c08c4eff3da2f3c2493275cb6d36736324955da70a7a8e3eabb53960f539",
+          "model/stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "formal_run/stdout": "a84dc4a1502a718bf32b37686fba1b231296063d7397f98f8b2bfe2e8e1ca8d7",
+          "formal_run/stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    }
+  ],
+  "scope": "Independent file/hash/arithmetic audit; no model inference or project QC import.",
+  "publication_scope": "Aggregate counts and evidence hashes only; no source images, RLE, prompts or per-frame coordinates.",
+  "exit_code": 0,
+  "finished_at": "2026-12-07T03:36:46.625269+00:00",
+  "elapsed_seconds": 4.6203763000667095,
+  "audit_inputs_unchanged_during_execution": true,
+  "stdout_sha256": "25e1c9d890b7bbe7ad3aec128df3cdbdcb26bd9bc60090425e2f65d8bfd11fd0",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

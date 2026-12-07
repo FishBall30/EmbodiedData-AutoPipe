@@ -28,3 +28,14 @@
 - [day2-evidence-audit](day2-evidence-audit/audit_result.json)：17 项独立证据检查通过，直接从现存标签/预测复算混淆计数，不调用检测器。
 - [day2-delivery-check](day2-delivery-check/run.json)：初次交付检查因路径范围包含 `scripts/README.md` 返回失败；诊断随目录保留。
 - [day2-delivery-check-corrected](day2-delivery-check-corrected/run.json)：精确核对 15 个算法/配置输入文件与 A 的字节哈希一致，113 个文档链接检查通过。
+
+## Day 3 实际记录
+
+- [环境安装](day3-environment/20261207T025541784150Z/run.json)与[固定模型获取](day3-model-download/20261207T025746937802Z/run.json)：保留安装/下载原始输出、29 项 wheel 锁、5 个模型文件校验及原执行代码快照。
+- [冒烟 v1](day3-environment/sam2-smoke-v1/run.json)、[v2](day3-environment/sam2-smoke-v2/run.json)、[v3](day3-environment/sam2-smoke-v3/run.json)、[v4](day3-environment/sam2-smoke-v4/run.json)均真实失败；[v5](day3-environment/sam2-smoke-v5/run.json)修复 API 和可变列表别名问题后成功。失败代码和 stderr 未覆盖。
+- [开发完整运行](20261207T111046136039+0800-day3/run.json)：123 tests，39 帧/78 mask；非干净，55 文件源码快照完整保留，执行中未变。
+- [正式干净运行](20261207T112525845844+0800-day3/run.json)：来源为 [全新克隆验收](day3-clean-clone/run.json)，代码 A `bebd108853c017f64794257c9fd87ed8c8596964`；新环境、新数据、新模型实际完成 123 tests、真实推理和旧功能回归。Day 3 的 59 个产物与开发结果逐字节一致，Day 2 的 88 个产物与历史结果一致。
+- [独立审计](day3-evidence-audit/audit_result.json)：8/8 通过；不调用 SAM 或质检模块，独立核验源码、输入、原视频 PTS/RGB、mask 几何、合成统计、公开范围与克隆证据。实际审计脚本和 stdout/stderr 同目录。
+- [最终交付检查](day3-delivery-check/run.json)：35 个非文档、非报告的执行/配置输入与 A 字节一致；文档/模板/忽略规则及空白检查通过，未发现 raw/processed/model/environment 等禁止公开路径。
+
+formal run 从 clone 原样拷回的 22 个报告文件已核验字节，ignored source/legacy 副本也已核验。源码在正式开始时干净；日志生成后出现 untracked reports 是预期证据，未宣称运行后整个 clone 仍干净。人工审核保持 pending，所有真值/准确率未知项按原运行保留；后续审核另存记录。

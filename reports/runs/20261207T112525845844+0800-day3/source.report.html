@@ -1,0 +1,285 @@
+<!doctype html><html lang='en'><meta charset='utf-8'><title>Day 3 segmentation evidence</title><style>body{font:16px system-ui;max-width:1100px;margin:32px auto;padding:20px}pre{white-space:pre-wrap;background:#f4f6fa;padding:20px}</style><h1>SAM2 candidate and mask-QC summary</h1><p>Stability flags are review candidates, not ground-truth segmentation accuracy or task failure.</p><pre>{
+  &quot;schema_version&quot;: 1,
+  &quot;mode&quot;: &quot;source&quot;,
+  &quot;config_sha256&quot;: &quot;94e427c6a522fe3e5f4a98db8559380d281d92fb3ba189e6cc1043334e109301&quot;,
+  &quot;mask_quality&quot;: {
+    &quot;min_area_pixels&quot;: 4,
+    &quot;max_area_ratio&quot;: 4.0,
+    &quot;min_adjacent_iou&quot;: 0.05,
+    &quot;max_centroid_speed_diagonals_s&quot;: 0.5,
+    &quot;max_overlap_iou&quot;: 0.2
+  },
+  &quot;is_model_training&quot;: false,
+  &quot;limitations&quot;: [
+    &quot;Two-dimensional candidate masks, not metric geometry/contact/6D pose.&quot;,
+    &quot;Temporal IoU is consistency, not accuracy against independent object masks.&quot;,
+    &quot;Rule flags request review; real motion, occlusion and recovery can trigger them.&quot;,
+    &quot;No source ground-truth masks or anomaly labels; no real accuracy/recall claim.&quot;
+  ],
+  &quot;source_type&quot;: &quot;simulation&quot;,
+  &quot;model_inference_performed&quot;: true,
+  &quot;source_revision&quot;: &quot;a7de9cf6a59d1ad641d4c8e17e4f586abfe70580&quot;,
+  &quot;input_sha256&quot;: {
+    &quot;README.md&quot;: &quot;f004390502a361d7c0b0f1159d4450b4f609733954598085ec793eab558eefc0&quot;,
+    &quot;meta/info.json&quot;: &quot;6dafe95948e161c394533acb8bc535eea76fc1a722b7071de4e9afed967fb7f4&quot;,
+    &quot;meta/episodes.jsonl&quot;: &quot;57ac720e519214ffbe2a9a67ace87dff61799960344ab8a9fe3f2d64e3cbe856&quot;,
+    &quot;meta/tasks.jsonl&quot;: &quot;09e46c419df295f8b6e7d2d6f9252e7e7395999c619fda7540d2fe2b70fef023&quot;,
+    &quot;data/chunk-000/episode_000000.parquet&quot;: &quot;2dd2ee999dbc8727df7183199050cd9deafc8f190cdcc571eab282b85faa14ce&quot;,
+    &quot;data/chunk-000/episode_000001.parquet&quot;: &quot;ca307ae42803f7eabda91a0381df48093897eb40d3d050d3b8f0f43665b36ef5&quot;,
+    &quot;data/chunk-000/episode_000002.parquet&quot;: &quot;fb79b9e15716137ae5c0f7ff9f2da8ad791f571409c98b539205c54d724bd65f&quot;,
+    &quot;videos/chunk-000/observation.images.top/episode_000000.mp4&quot;: &quot;5a57aade7d8510ef1cc8778f90cfa86749c95fa0c5a5e80cb166b2edd0f7189a&quot;,
+    &quot;videos/chunk-000/observation.images.top/episode_000001.mp4&quot;: &quot;26fb79228e3192bec4604f42e530ce58b452134244edb43907e4ab6941574b79&quot;,
+    &quot;videos/chunk-000/observation.images.top/episode_000002.mp4&quot;: &quot;158d47fc66e5c937b21709f46f673d746ae4bd73f203352ae560a60ef59fb853&quot;
+  },
+  &quot;prompt_config_sha256&quot;: &quot;3e8fd21769a1270627ac53eb728e89eace6e8106da5a4c0e8bfc7a19442c71f7&quot;,
+  &quot;model&quot;: {
+    &quot;model_id&quot;: &quot;facebook/sam2.1-hiera-tiny&quot;,
+    &quot;revision&quot;: &quot;de431c4043854a71d8101e17995dfe596bf101a5&quot;,
+    &quot;files&quot;: [
+      {
+        &quot;path&quot;: &quot;config.json&quot;,
+        &quot;size_bytes&quot;: 5695,
+        &quot;sha256&quot;: &quot;860aff9751b139d83a4ad7df1e5535416fded533e0ead02625edbefcb9953cce&quot;,
+        &quot;git_blob_sha1&quot;: &quot;e8fa1e6d6d31299bba32d2f5759c2d156c8a6bd1&quot;
+      },
+      {
+        &quot;path&quot;: &quot;preprocessor_config.json&quot;,
+        &quot;size_bytes&quot;: 683,
+        &quot;sha256&quot;: &quot;6ebf229ee259368ce4a8d4f2fe893a72b053023710853e257253939e601f583d&quot;,
+        &quot;git_blob_sha1&quot;: &quot;8499e53cb79bf1786a890021550e6994b9808f39&quot;
+      },
+      {
+        &quot;path&quot;: &quot;processor_config.json&quot;,
+        &quot;size_bytes&quot;: 95,
+        &quot;sha256&quot;: &quot;f8a68e865cfad115c1c2763f3d93eca7b1c622da06da2a9273eb437fb2389b6d&quot;,
+        &quot;git_blob_sha1&quot;: &quot;7556f607c3581a19f545de09d8b3fc98502b9f36&quot;
+      },
+      {
+        &quot;path&quot;: &quot;video_preprocessor_config.json&quot;,
+        &quot;size_bytes&quot;: 705,
+        &quot;sha256&quot;: &quot;9fccfe5f464ec38c2f236d0e6a68e95511c80c22132fc2fa4b9f7b65f24fad95&quot;,
+        &quot;git_blob_sha1&quot;: &quot;aceb9b5b612e726cea11ae4db21c0964629aac3a&quot;
+      },
+      {
+        &quot;path&quot;: &quot;model.safetensors&quot;,
+        &quot;size_bytes&quot;: 155908064,
+        &quot;sha256&quot;: &quot;48c14467e5cf9e51870511feb72c89688e82dd74523142c0538b663e193ac2a7&quot;,
+        &quot;git_blob_sha1&quot;: &quot;09816a33e15303d7936f39a452e297af96c491fe&quot;
+      }
+    ],
+    &quot;implementation&quot;: &quot;official Hugging Face Transformers Sam2VideoModel port; not the native facebookresearch/sam2 runtime&quot;,
+    &quot;torch&quot;: &quot;2.14.1+cpu&quot;,
+    &quot;torchvision&quot;: &quot;0.29.1+cpu&quot;,
+    &quot;transformers&quot;: &quot;4.57.6&quot;,
+    &quot;numpy&quot;: &quot;2.5.5&quot;,
+    &quot;device&quot;: &quot;cpu&quot;,
+    &quot;dtype&quot;: &quot;float32&quot;,
+    &quot;seed&quot;: 20261207,
+    &quot;threads&quot;: 1,
+    &quot;interop_threads&quot;: 1,
+    &quot;deterministic_algorithms&quot;: true,
+    &quot;attention&quot;: [
+      &quot;eager&quot;
+    ],
+    &quot;flash_sdp_enabled&quot;: false,
+    &quot;pretrained_loading_info&quot;: {
+      &quot;missing_keys&quot;: 0,
+      &quot;unexpected_keys&quot;: 0,
+      &quot;mismatched_keys&quot;: 0,
+      &quot;error_msgs&quot;: 0
+    },
+    &quot;session_scope&quot;: &quot;new independent video session for each track call&quot;,
+    &quot;mask_rule&quot;: &quot;postprocessed logit &gt; 0&quot;
+  },
+  &quot;source_episode_count&quot;: 3,
+  &quot;sampled_frame_count&quot;: 39,
+  &quot;object_mask_count&quot;: 78,
+  &quot;frame_indices&quot;: [
+    0,
+    40,
+    80,
+    120,
+    160,
+    200,
+    240,
+    280,
+    320,
+    360,
+    400,
+    440,
+    480
+  ],
+  &quot;input_unchanged_during_run&quot;: true,
+  &quot;mask_qc_flags&quot;: {
+    &quot;area_change&quot;: 0,
+    &quot;empty_mask&quot;: 0,
+    &quot;high_centroid_speed&quot;: 0,
+    &quot;low_adjacent_iou&quot;: 7,
+    &quot;object_overlap&quot;: 0,
+    &quot;small_mask&quot;: 0
+  },
+  &quot;episodes&quot;: [
+    {
+      &quot;episode_index&quot;: 0,
+      &quot;group_id&quot;: &quot;aloha-000000&quot;,
+      &quot;split&quot;: &quot;development&quot;,
+      &quot;initial_prompt_points&quot;: 2,
+      &quot;initial_prompt_points_respected&quot;: 2,
+      &quot;prompt_check_scope&quot;: &quot;candidate obeys supplied point labels; not segmentation ground truth&quot;,
+      &quot;frame_count&quot;: 13,
+      &quot;object_count&quot;: 2,
+      &quot;record_count&quot;: 26,
+      &quot;review_candidate_records&quot;: 4,
+      &quot;flags_count&quot;: {
+        &quot;empty_mask&quot;: 0,
+        &quot;small_mask&quot;: 0,
+        &quot;area_change&quot;: 0,
+        &quot;low_adjacent_iou&quot;: 4,
+        &quot;high_centroid_speed&quot;: 0,
+        &quot;object_overlap&quot;: 0
+      },
+      &quot;checks&quot;: {
+        &quot;area&quot;: {
+          &quot;evaluated&quot;: 26,
+          &quot;not_evaluable&quot;: 0
+        },
+        &quot;adjacent_iou&quot;: {
+          &quot;evaluated&quot;: 24,
+          &quot;not_evaluable&quot;: 2
+        },
+        &quot;area_ratio&quot;: {
+          &quot;evaluated&quot;: 24,
+          &quot;not_evaluable&quot;: 2
+        },
+        &quot;centroid_speed&quot;: {
+          &quot;evaluated&quot;: 24,
+          &quot;not_evaluable&quot;: 2
+        },
+        &quot;overlap&quot;: {
+          &quot;evaluated&quot;: 13,
+          &quot;not_evaluable&quot;: 0
+        }
+      },
+      &quot;ground_truth&quot;: &quot;unknown&quot;,
+      &quot;segmentation_accuracy&quot;: null,
+      &quot;robot_task_success&quot;: null,
+      &quot;coordinate_convention&quot;: &quot;pixel centers (x+0.5,y+0.5); half-open xyxy boxes&quot;,
+      &quot;speed_units&quot;: [
+        &quot;pixels/second&quot;,
+        &quot;image_diagonals/second&quot;
+      ],
+      &quot;flag_count_unit&quot;: &quot;one flag per frame/object; overlap pair can flag both objects&quot;,
+      &quot;check_count_unit&quot;: &quot;frame/object except overlap, which counts unordered object pairs&quot;
+    },
+    {
+      &quot;episode_index&quot;: 1,
+      &quot;group_id&quot;: &quot;aloha-000001&quot;,
+      &quot;split&quot;: &quot;test&quot;,
+      &quot;initial_prompt_points&quot;: 2,
+      &quot;initial_prompt_points_respected&quot;: 2,
+      &quot;prompt_check_scope&quot;: &quot;candidate obeys supplied point labels; not segmentation ground truth&quot;,
+      &quot;frame_count&quot;: 13,
+      &quot;object_count&quot;: 2,
+      &quot;record_count&quot;: 26,
+      &quot;review_candidate_records&quot;: 2,
+      &quot;flags_count&quot;: {
+        &quot;empty_mask&quot;: 0,
+        &quot;small_mask&quot;: 0,
+        &quot;area_change&quot;: 0,
+        &quot;low_adjacent_iou&quot;: 2,
+        &quot;high_centroid_speed&quot;: 0,
+        &quot;object_overlap&quot;: 0
+      },
+      &quot;checks&quot;: {
+        &quot;area&quot;: {
+          &quot;evaluated&quot;: 26,
+          &quot;not_evaluable&quot;: 0
+        },
+        &quot;adjacent_iou&quot;: {
+          &quot;evaluated&quot;: 24,
+          &quot;not_evaluable&quot;: 2
+        },
+        &quot;area_ratio&quot;: {
+          &quot;evaluated&quot;: 24,
+          &quot;not_evaluable&quot;: 2
+        },
+        &quot;centroid_speed&quot;: {
+          &quot;evaluated&quot;: 24,
+          &quot;not_evaluable&quot;: 2
+        },
+        &quot;overlap&quot;: {
+          &quot;evaluated&quot;: 13,
+          &quot;not_evaluable&quot;: 0
+        }
+      },
+      &quot;ground_truth&quot;: &quot;unknown&quot;,
+      &quot;segmentation_accuracy&quot;: null,
+      &quot;robot_task_success&quot;: null,
+      &quot;coordinate_convention&quot;: &quot;pixel centers (x+0.5,y+0.5); half-open xyxy boxes&quot;,
+      &quot;speed_units&quot;: [
+        &quot;pixels/second&quot;,
+        &quot;image_diagonals/second&quot;
+      ],
+      &quot;flag_count_unit&quot;: &quot;one flag per frame/object; overlap pair can flag both objects&quot;,
+      &quot;check_count_unit&quot;: &quot;frame/object except overlap, which counts unordered object pairs&quot;
+    },
+    {
+      &quot;episode_index&quot;: 2,
+      &quot;group_id&quot;: &quot;aloha-000002&quot;,
+      &quot;split&quot;: &quot;development&quot;,
+      &quot;initial_prompt_points&quot;: 2,
+      &quot;initial_prompt_points_respected&quot;: 2,
+      &quot;prompt_check_scope&quot;: &quot;candidate obeys supplied point labels; not segmentation ground truth&quot;,
+      &quot;frame_count&quot;: 13,
+      &quot;object_count&quot;: 2,
+      &quot;record_count&quot;: 26,
+      &quot;review_candidate_records&quot;: 1,
+      &quot;flags_count&quot;: {
+        &quot;empty_mask&quot;: 0,
+        &quot;small_mask&quot;: 0,
+        &quot;area_change&quot;: 0,
+        &quot;low_adjacent_iou&quot;: 1,
+        &quot;high_centroid_speed&quot;: 0,
+        &quot;object_overlap&quot;: 0
+      },
+      &quot;checks&quot;: {
+        &quot;area&quot;: {
+          &quot;evaluated&quot;: 26,
+          &quot;not_evaluable&quot;: 0
+        },
+        &quot;adjacent_iou&quot;: {
+          &quot;evaluated&quot;: 24,
+          &quot;not_evaluable&quot;: 2
+        },
+        &quot;area_ratio&quot;: {
+          &quot;evaluated&quot;: 24,
+          &quot;not_evaluable&quot;: 2
+        },
+        &quot;centroid_speed&quot;: {
+          &quot;evaluated&quot;: 24,
+          &quot;not_evaluable&quot;: 2
+        },
+        &quot;overlap&quot;: {
+          &quot;evaluated&quot;: 13,
+          &quot;not_evaluable&quot;: 0
+        }
+      },
+      &quot;ground_truth&quot;: &quot;unknown&quot;,
+      &quot;segmentation_accuracy&quot;: null,
+      &quot;robot_task_success&quot;: null,
+      &quot;coordinate_convention&quot;: &quot;pixel centers (x+0.5,y+0.5); half-open xyxy boxes&quot;,
+      &quot;speed_units&quot;: [
+        &quot;pixels/second&quot;,
+        &quot;image_diagonals/second&quot;
+      ],
+      &quot;flag_count_unit&quot;: &quot;one flag per frame/object; overlap pair can flag both objects&quot;,
+      &quot;check_count_unit&quot;: &quot;frame/object except overlap, which counts unordered object pairs&quot;
+    }
+  ],
+  &quot;prompt_source&quot;: &quot;AI-assisted visual observation of original frame 0; not independent human annotation&quot;,
+  &quot;human_review_status&quot;: &quot;pending&quot;,
+  &quot;source_mask_accuracy&quot;: null,
+  &quot;source_anomaly_recall&quot;: null,
+  &quot;sampling&quot;: &quot;Original frame indices, actual decoded PTS; this is sparse video, not all 1500 frames.&quot;,
+  &quot;prompt_protocol&quot;: &quot;Two positive initial-frame object prompts per clip; prompt-conditioned inference, not autonomous object discovery.&quot;
+}</pre></html>

@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-07T03:23:47.534866+00:00",
+  "status": "completed",
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "script_sha256": "84c56e93fc85357f869d2b7b0977163a81b8c7a5404a7df133d03c8bcdf2acf9",
+  "ca_bundle_sha256": "3e68a959493625de324485c7e0314e68688af96b6efdfd80fb7f99e804493459",
+  "tls_verification": true,
+  "versions_before": {
+    "pip": "26.1.2"
+  },
+  "steps": [
+    {
+      "name": "install",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "install",
+        "--only-binary=:all:",
+        "--index-url",
+        "https://pypi.org/simple",
+        "--cert",
+        "C:\\Program Files\\Git\\mingw64\\etc\\ssl\\certs\\ca-bundle.crt",
+        "--require-hashes",
+        "-r",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740\\requirements\\day3.lock.txt"
+      ],
+      "started_at": "2026-12-07T03:23:47.543829+00:00",
+      "stdout": "install.stdout.txt",
+      "stderr": "install.stderr.txt",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T03:24:35.854522+00:00"
+    },
+    {
+      "name": "pip_check",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "started_at": "2026-12-07T03:24:35.855026+00:00",
+      "stdout": "pip_check.stdout.txt",
+      "stderr": "pip_check.stderr.txt",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T03:24:36.260150+00:00"
+    },
+    {
+      "name": "import_smoke",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\day3-clone-20261207T112339582740\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-c",
+        "import json,torch,torchvision,transformers,numpy,PIL,av,pyarrow; from transformers import Sam2VideoModel,Sam2VideoProcessor; print(json.dumps({'torch':torch.__version__,'torchvision':torchvision.__version__,'transformers':transformers.__version__,'numpy':numpy.__version__,'pillow':PIL.__version__,'av':av.__version__,'pyarrow':pyarrow.__version__,'cuda_available':torch.cuda.is_available(),'sam2_video_import':True}))"
+      ],
+      "started_at": "2026-12-07T03:24:36.260432+00:00",
+      "stdout": "import_smoke.stdout.txt",
+      "stderr": "import_smoke.stderr.txt",
+      "exit_code": 0,
+      "finished_at": "2026-12-07T03:24:42.126995+00:00"
+    }
+  ],
+  "lock_sha256": "8c7abc312def456bc1f918dd893f11c5fb78630b6f69b2374542eb309ad3216d",
+  "exit_code": 0,
+  "finished_at": "2026-12-07T03:24:42.127366+00:00",
+  "versions_after": {
+    "Jinja2": "3.1.6",
+    "MarkupSafe": "3.0.4",
+    "PyYAML": "6.0.4",
+    "av": "19.0.2",
+    "certifi": "2026.11.20",
+    "charset-normalizer": "3.5.3",
+    "colorama": "0.4.6",
+    "filelock": "4.3.3",
+    "fsspec": "2026.9.0",
+    "huggingface-hub": "0.36.0",
+    "idna": "3.21",
+    "mpmath": "1.3.0",
+    "networkx": "3.7",
+    "numpy": "2.5.5",
+    "packaging": "26.4",
+    "pillow": "13.0.0",
+    "pip": "26.1.2",
+    "pyarrow": "26.0.1",
+    "regex": "2026.12.6",
+    "requests": "2.34.2",
+    "safetensors": "0.8.0",
+    "setuptools": "84.2.1",
+    "sympy": "1.14.0",
+    "tokenizers": "0.22.2",
+    "torch": "2.14.1+cpu",
+    "torchvision": "0.29.1+cpu",
+    "tqdm": "4.70.1",
+    "transformers": "4.57.6",
+    "typing_extensions": "4.16.0",
+    "urllib3": "2.8.0"
+  }
+}

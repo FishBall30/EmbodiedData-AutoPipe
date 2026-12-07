@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-07T03:01:58.324737+00:00",
+  "status": "completed",
+  "model_id": "facebook/sam2.1-hiera-tiny",
+  "revision": "de431c4043854a71d8101e17995dfe596bf101a5",
+  "script_sha256": "b11bb6e99a963a4516cf15add8cbd58a7d6ceb3c1d05cc171e81c55b61722e92",
+  "manifest_sha256": "2d1ddf9ea565ad2701ed31dca915d36301a9db656b5df833d18c4f07c9044bc7",
+  "files": [
+    {
+      "path": "config.json",
+      "size_bytes": 5695,
+      "sha256": "860aff9751b139d83a4ad7df1e5535416fded533e0ead02625edbefcb9953cce",
+      "git_blob_sha1": "e8fa1e6d6d31299bba32d2f5759c2d156c8a6bd1",
+      "action": "reused_verified",
+      "source_url": "https://huggingface.co/facebook/sam2.1-hiera-tiny/resolve/de431c4043854a71d8101e17995dfe596bf101a5/config.json",
+      "started_at": "2026-12-07T03:01:58.339137+00:00",
+      "finished_at": "2026-12-07T03:01:58.339955+00:00"
+    },
+    {
+      "path": "preprocessor_config.json",
+      "size_bytes": 683,
+      "sha256": "6ebf229ee259368ce4a8d4f2fe893a72b053023710853e257253939e601f583d",
+      "git_blob_sha1": "8499e53cb79bf1786a890021550e6994b9808f39",
+      "action": "reused_verified",
+      "source_url": "https://huggingface.co/facebook/sam2.1-hiera-tiny/resolve/de431c4043854a71d8101e17995dfe596bf101a5/preprocessor_config.json",
+      "started_at": "2026-12-07T03:01:58.340391+00:00",
+      "finished_at": "2026-12-07T03:01:58.341146+00:00"
+    },
+    {
+      "path": "processor_config.json",
+      "size_bytes": 95,
+      "sha256": "f8a68e865cfad115c1c2763f3d93eca7b1c622da06da2a9273eb437fb2389b6d",
+      "git_blob_sha1": "7556f607c3581a19f545de09d8b3fc98502b9f36",
+      "action": "reused_verified",
+      "source_url": "https://huggingface.co/facebook/sam2.1-hiera-tiny/resolve/de431c4043854a71d8101e17995dfe596bf101a5/processor_config.json",
+      "started_at": "2026-12-07T03:01:58.348750+00:00",
+      "finished_at": "2026-12-07T03:01:58.349620+00:00"
+    },
+    {
+      "path": "video_preprocessor_config.json",
+      "size_bytes": 705,
+      "sha256": "9fccfe5f464ec38c2f236d0e6a68e95511c80c22132fc2fa4b9f7b65f24fad95",
+      "git_blob_sha1": "aceb9b5b612e726cea11ae4db21c0964629aac3a",
+      "action": "reused_verified",
+      "source_url": "https://huggingface.co/facebook/sam2.1-hiera-tiny/resolve/de431c4043854a71d8101e17995dfe596bf101a5/video_preprocessor_config.json",
+      "started_at": "2026-12-07T03:01:58.349947+00:00",
+      "finished_at": "2026-12-07T03:01:58.350685+00:00"
+    },
+    {
+      "path": "model.safetensors",
+      "size_bytes": 155908064,
+      "sha256": "48c14467e5cf9e51870511feb72c89688e82dd74523142c0538b663e193ac2a7",
+      "git_blob_sha1": "09816a33e15303d7936f39a452e297af96c491fe",
+      "action": "reused_verified",
+      "source_url": "https://huggingface.co/facebook/sam2.1-hiera-tiny/resolve/de431c4043854a71d8101e17995dfe596bf101a5/model.safetensors",
+      "started_at": "2026-12-07T03:01:58.350936+00:00",
+      "finished_at": "2026-12-07T03:01:58.571724+00:00"
+    }
+  ],
+  "tls_certificate_verification": true,
+  "tls_hostname_verification": true,
+  "ca_bundle_sha256": "3e68a959493625de324485c7e0314e68688af96b6efdfd80fb7f99e804493459",
+  "exit_code": 0,
+  "finished_at": "2026-12-07T03:01:58.572097+00:00"
+}

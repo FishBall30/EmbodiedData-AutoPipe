@@ -1,0 +1,15 @@
+propagate in video:   0%|          | 0/3 [00:00<?, ?it/s]propagate in video:   0%|          | 0/3 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\reports\runs\day3-environment\sam2-smoke-v4\smoke.py", line 85, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\reports\runs\day3-environment\sam2-smoke-v4\smoke.py", line 62, in main
+    worker()
+    ~~~~~~^^
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\reports\runs\day3-environment\sam2-smoke-v4\smoke.py", line 41, in worker
+    outputs = tracker.track(frames, prompts)
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\src\embodied_data\sam2_backend.py", line 144, in track
+    raise RuntimeError("model output validation failed: " + json.dumps({"actual_ids": actual_ids,
+        "expected_ids": ids, "mask_shape": list(masks.shape), "expected_shape": [len(ids), 1, height, width],
+        "finite": bool(torch.isfinite(masks).all()), "sample_index": index}))
+RuntimeError: model output validation failed: {"actual_ids": [1, 2], "expected_ids": [], "mask_shape": [2, 1, 480, 640], "expected_shape": [0, 1, 480, 640], "finite": true, "sample_index": 0}

@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "mode": "synthetic",
+  "config_sha256": "94e427c6a522fe3e5f4a98db8559380d281d92fb3ba189e6cc1043334e109301",
+  "mask_quality": {
+    "min_area_pixels": 4,
+    "max_area_ratio": 4.0,
+    "min_adjacent_iou": 0.05,
+    "max_centroid_speed_diagonals_s": 0.5,
+    "max_overlap_iou": 0.2
+  },
+  "is_model_training": false,
+  "limitations": [
+    "Two-dimensional candidate masks, not metric geometry/contact/6D pose.",
+    "Temporal IoU is consistency, not accuracy against independent object masks.",
+    "Rule flags request review; real motion, occlusion and recovery can trigger them.",
+    "No source ground-truth masks or anomaly labels; no real accuracy/recall claim."
+  ],
+  "source_type": "original_synthetic_masks",
+  "model_inference_performed": false,
+  "input_sha256": {
+    "data/samples/episodes.json": "81d0d0d38a367da126fbb05821d26e3fd439f2fda28af77c2131428a5d07a76c"
+  },
+  "original_parent_count": 6,
+  "case_count": 60,
+  "benchmark": {
+    "development": {
+      "cases": 20,
+      "excluded_unknown_truth": 2,
+      "unit": "case and alert type; repeated frames counted once",
+      "metrics": {
+        "any_flag": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 2,
+          "tn": 6,
+          "precision": 1.0,
+          "recall": 0.8333333333333334
+        },
+        "empty_mask": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 16,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "small_mask": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 16,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "area_change": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 2,
+          "tn": 12,
+          "precision": 1.0,
+          "recall": 0.6666666666666666
+        },
+        "low_adjacent_iou": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "tn": 14,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "high_centroid_speed": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "tn": 14,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "object_overlap": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 16,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      }
+    },
+    "validation": {
+      "cases": 20,
+      "excluded_unknown_truth": 2,
+      "unit": "case and alert type; repeated frames counted once",
+      "metrics": {
+        "any_flag": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 2,
+          "tn": 6,
+          "precision": 1.0,
+          "recall": 0.8333333333333334
+        },
+        "empty_mask": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 16,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "small_mask": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 16,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "area_change": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 2,
+          "tn": 12,
+          "precision": 1.0,
+          "recall": 0.6666666666666666
+        },
+        "low_adjacent_iou": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "tn": 14,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "high_centroid_speed": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "tn": 14,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "object_overlap": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 16,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      }
+    },
+    "test": {
+      "cases": 20,
+      "excluded_unknown_truth": 2,
+      "unit": "case and alert type; repeated frames counted once",
+      "metrics": {
+        "any_flag": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 2,
+          "tn": 6,
+          "precision": 1.0,
+          "recall": 0.8333333333333334
+        },
+        "empty_mask": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 16,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "small_mask": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 16,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "area_change": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 2,
+          "tn": 12,
+          "precision": 1.0,
+          "recall": 0.6666666666666666
+        },
+        "low_adjacent_iou": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "tn": 14,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "high_centroid_speed": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "tn": 14,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "object_overlap": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 16,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      }
+    }
+  },
+  "input_unchanged_during_run": true,
+  "synthetic_scope": "Small repeated analytic rectangles verify QC logic; not a SAM2 accuracy benchmark."
+}

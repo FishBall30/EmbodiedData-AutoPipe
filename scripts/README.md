@@ -65,3 +65,18 @@ source 没有独立异常真值，不报告真实异常召回率。synthetic 的
 [首轮 Day 2 开发记录](../reports/runs/20261206T120027371750+0800-day2/run.json) 的六步均退出 0；69 个测试通过，两个模式的独立重建文件哈希一致。该次是有源码快照的 **非干净开发运行**。这份记录不替代后续干净源码提交上的正式运行。
 
 [正式干净运行与独立克隆](../docs/experiments/20261206T121040690143+0800-day2.md)已完成，保留全部命令、stdout/stderr 和哈希；开发记录仍单独存档。
+
+## Day 3 分割候选与mask质检
+
+安装模型环境和固定权重后执行：
+
+```powershell
+.venv/Scripts/python.exe scripts/run_segmentation.py --mode synthetic --output data/processed/my-day3-masks
+.venv/Scripts/python.exe scripts/run_segmentation.py --mode source --output data/processed/my-day3-source
+```
+
+输出目录必须尚不存在。synthetic是独立原创mask规则基准，不调用SAM；source验证官方数据和模型后运行真实SAM2视频传播。source仅允许写本仓data/processed，逐帧mask/RGB叠加图及review-sheet留本地；stdout和report.html只含汇总。缺少数据/权重、非法配置/提示、输出对象或帧缺失均非零退出，不生成成功summary。
+
+`--config`选择采样与规则配置，`--prompts`选择固定来源提示，`--data-dir`/`--model-dir`指定已校验本地路径。默认分别为configs/day3.json、configs/day3_source_prompts.json、data/raw/aloha-v21、checkpoints/sam2-tiny。
+
+正式代码提交后运行 `.venv/Scripts/python.exe scripts/record_day3.py --mode both`。开发可加`--allow-dirty`保留源码快照。它执行全部测试、Day2两模式逐文件回归、新的合成基准和真实模型候选、骨架检查，保存实际命令/时刻/退出码/hash。`verify_day3_clone.py --code-commit <已推送A完整SHA> --reference-run <成功开发run.json> --output <新公开记录目录> --ca-bundle <可信CA>`从GitHub新克隆、建新环境、重新获取数据和模型，在干净状态调用record_day3.py完成正式测试/回归/两模式推理，再与开发产物比较字节；正式记录身份来自clone中的A，开发记录只作对照。报告原样复制回主仓并核验，来源逐帧仍在ignored目录。

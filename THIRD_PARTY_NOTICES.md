@@ -16,4 +16,10 @@
 
 ## 后续资源
 
-Grounding DINO、SAM、Depth Anything、VLM、FoundationPose 等仍为候选方案，本阶段未下载或集成其模型权重。后续引入时分别记录官方来源、固定版本、代码/权重/数据的具体条款、用途和允许公开的范围；本项目 MIT 许可不替代这些条件。
+Day 2 尚未下载模型权重。Day 3 实际引入的 SAM2 见下文；Grounding DINO、Depth Anything、VLM、FoundationPose 等仍为后续候选。后续引入时分别记录官方来源、固定版本、代码/权重/数据的具体条款、用途和允许公开的范围；本项目 MIT 许可不替代这些条件。
+
+## Day 3 模型与实现来源
+
+模型为[官方 facebook/sam2.1-hiera-tiny](https://huggingface.co/facebook/sam2.1-hiera-tiny/tree/de431c4043854a71d8101e17995dfe596bf101a5)，固定revision `de431c4043854a71d8101e17995dfe596bf101a5`，模型卡声明Apache-2.0。实际五文件及官方标识/本地SHA-256见 [模型清单](data/manifests/sam2_model.json)。权重保留本地，通过官方下载脚本重建，不提交Git。
+
+推理使用Transformers 4.57.6 的官方Sam2Video移植实现，原始算法来源[Meta SAM 2](https://github.com/facebookresearch/sam2)。本仓没有重新实现基础视觉网络或训练这些权重；自行实现来源适配、mask契约、质检、受控测试与证据链。完整Python依赖及wheel哈希见 [day3.lock.txt](requirements/day3.lock.txt)，各包许可随安装包提供。

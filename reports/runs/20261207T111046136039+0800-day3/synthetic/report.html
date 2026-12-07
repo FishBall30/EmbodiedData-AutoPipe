@@ -1,0 +1,219 @@
+<!doctype html><html lang='en'><meta charset='utf-8'><title>Day 3 segmentation evidence</title><style>body{font:16px system-ui;max-width:1100px;margin:32px auto;padding:20px}pre{white-space:pre-wrap;background:#f4f6fa;padding:20px}</style><h1>SAM2 candidate and mask-QC summary</h1><p>Stability flags are review candidates, not ground-truth segmentation accuracy or task failure.</p><pre>{
+  &quot;schema_version&quot;: 1,
+  &quot;mode&quot;: &quot;synthetic&quot;,
+  &quot;config_sha256&quot;: &quot;94e427c6a522fe3e5f4a98db8559380d281d92fb3ba189e6cc1043334e109301&quot;,
+  &quot;mask_quality&quot;: {
+    &quot;min_area_pixels&quot;: 4,
+    &quot;max_area_ratio&quot;: 4.0,
+    &quot;min_adjacent_iou&quot;: 0.05,
+    &quot;max_centroid_speed_diagonals_s&quot;: 0.5,
+    &quot;max_overlap_iou&quot;: 0.2
+  },
+  &quot;is_model_training&quot;: false,
+  &quot;limitations&quot;: [
+    &quot;Two-dimensional candidate masks, not metric geometry/contact/6D pose.&quot;,
+    &quot;Temporal IoU is consistency, not accuracy against independent object masks.&quot;,
+    &quot;Rule flags request review; real motion, occlusion and recovery can trigger them.&quot;,
+    &quot;No source ground-truth masks or anomaly labels; no real accuracy/recall claim.&quot;
+  ],
+  &quot;source_type&quot;: &quot;original_synthetic_masks&quot;,
+  &quot;model_inference_performed&quot;: false,
+  &quot;input_sha256&quot;: {
+    &quot;data/samples/episodes.json&quot;: &quot;81d0d0d38a367da126fbb05821d26e3fd439f2fda28af77c2131428a5d07a76c&quot;
+  },
+  &quot;original_parent_count&quot;: 6,
+  &quot;case_count&quot;: 60,
+  &quot;benchmark&quot;: {
+    &quot;development&quot;: {
+      &quot;cases&quot;: 20,
+      &quot;excluded_unknown_truth&quot;: 2,
+      &quot;unit&quot;: &quot;case and alert type; repeated frames counted once&quot;,
+      &quot;metrics&quot;: {
+        &quot;any_flag&quot;: {
+          &quot;tp&quot;: 10,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 2,
+          &quot;tn&quot;: 6,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 0.8333333333333334
+        },
+        &quot;empty_mask&quot;: {
+          &quot;tp&quot;: 2,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 16,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 1.0
+        },
+        &quot;small_mask&quot;: {
+          &quot;tp&quot;: 2,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 16,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 1.0
+        },
+        &quot;area_change&quot;: {
+          &quot;tp&quot;: 4,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 2,
+          &quot;tn&quot;: 12,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 0.6666666666666666
+        },
+        &quot;low_adjacent_iou&quot;: {
+          &quot;tp&quot;: 4,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 14,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 1.0
+        },
+        &quot;high_centroid_speed&quot;: {
+          &quot;tp&quot;: 4,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 14,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 1.0
+        },
+        &quot;object_overlap&quot;: {
+          &quot;tp&quot;: 2,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 16,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 1.0
+        }
+      }
+    },
+    &quot;validation&quot;: {
+      &quot;cases&quot;: 20,
+      &quot;excluded_unknown_truth&quot;: 2,
+      &quot;unit&quot;: &quot;case and alert type; repeated frames counted once&quot;,
+      &quot;metrics&quot;: {
+        &quot;any_flag&quot;: {
+          &quot;tp&quot;: 10,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 2,
+          &quot;tn&quot;: 6,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 0.8333333333333334
+        },
+        &quot;empty_mask&quot;: {
+          &quot;tp&quot;: 2,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 16,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 1.0
+        },
+        &quot;small_mask&quot;: {
+          &quot;tp&quot;: 2,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 16,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 1.0
+        },
+        &quot;area_change&quot;: {
+          &quot;tp&quot;: 4,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 2,
+          &quot;tn&quot;: 12,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 0.6666666666666666
+        },
+        &quot;low_adjacent_iou&quot;: {
+          &quot;tp&quot;: 4,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 14,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 1.0
+        },
+        &quot;high_centroid_speed&quot;: {
+          &quot;tp&quot;: 4,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 14,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 1.0
+        },
+        &quot;object_overlap&quot;: {
+          &quot;tp&quot;: 2,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 16,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 1.0
+        }
+      }
+    },
+    &quot;test&quot;: {
+      &quot;cases&quot;: 20,
+      &quot;excluded_unknown_truth&quot;: 2,
+      &quot;unit&quot;: &quot;case and alert type; repeated frames counted once&quot;,
+      &quot;metrics&quot;: {
+        &quot;any_flag&quot;: {
+          &quot;tp&quot;: 10,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 2,
+          &quot;tn&quot;: 6,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 0.8333333333333334
+        },
+        &quot;empty_mask&quot;: {
+          &quot;tp&quot;: 2,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 16,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 1.0
+        },
+        &quot;small_mask&quot;: {
+          &quot;tp&quot;: 2,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 16,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 1.0
+        },
+        &quot;area_change&quot;: {
+          &quot;tp&quot;: 4,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 2,
+          &quot;tn&quot;: 12,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 0.6666666666666666
+        },
+        &quot;low_adjacent_iou&quot;: {
+          &quot;tp&quot;: 4,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 14,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 1.0
+        },
+        &quot;high_centroid_speed&quot;: {
+          &quot;tp&quot;: 4,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 14,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 1.0
+        },
+        &quot;object_overlap&quot;: {
+          &quot;tp&quot;: 2,
+          &quot;fp&quot;: 0,
+          &quot;fn&quot;: 0,
+          &quot;tn&quot;: 16,
+          &quot;precision&quot;: 1.0,
+          &quot;recall&quot;: 1.0
+        }
+      }
+    }
+  },
+  &quot;input_unchanged_during_run&quot;: true,
+  &quot;synthetic_scope&quot;: &quot;Small repeated analytic rectangles verify QC logic; not a SAM2 accuracy benchmark.&quot;
+}</pre></html>

@@ -1,0 +1,112 @@
+# EmbodiedData-AutoPipe
+
+机器人操作数据的可追溯质检学习项目。**当前为 Day 3 稀疏视频分割候选与 2D 复核流程，实际日期 2026-12-07。** 真实 SAM 2.1 CPU 冒烟已完成 3 帧、6 个 mask；完整正式运行与全新克隆复验仍待完成。Day 是阶段名称，不是回填的日历日期。
+
+Day 2 的来源、字段、时间与注入基准继续保留。Day 3 新增实际 SAM 视频传播、提示记录、标准库 mask 规则、独立原创 mask 基准及本地复核图。VLM、深度、几何、6D、训练与业务提效仍未实现或评测。
+
+## Day 3：先运行，再理解边界
+
+先读 [Day 3 教程与面试追问](docs/day3_walkthrough.md)。模型为 `facebook/sam2.1-hiera-tiny`，固定 revision `de431c4043854a71d8101e17995dfe596bf101a5`；使用官方 Transformers `Sam2VideoModel` 移植实现，不是原生 SAM 仓库运行时。环境固定 Transformers 4.57.6、torch 2.14.1+cpu、torchvision 0.29.1+cpu，CPU float32、单线程、eager attention；每集独立推理状态，原图后处理 logits `> 0` 得到二值候选。[模型清单](data/manifests/sam2_model.json) · [后端](src/embodied_data/sam2_backend.py)
+
+[配置](configs/day3.json)对原有三集各取原始帧 `0..480`、步长 40，共 13×3=39 帧、两个对象共 78 个 mask 的目标输出。名义间隔 0.8 秒，实际计算取解码 PTS；这是稀疏输入，不是对全部 1,500 帧做分割。来源仍为仿真，分组仍是 development=2、validation=0、test=1，没有扩大场景覆盖。
+
+[初始提示](configs/day3_source_prompts.json)为 AI 辅助观察首帧后选择的点坐标，object 1/2 分别描述红色/蓝色可见对象，不能冒充独立人工真值或自动语义识别。没有来源像素级 GT，`human_review_status=pending`；相邻 IoU、面积变化、图像质心 px/s 与对角线/s、同帧重叠只提示复核，不报告真实 IoU 准确率或真实异常召回。ID 保持一致也不证明视觉身份始终正确。
+
+以下命令在本仓库根目录逐条执行；使用 Windows x64 Python 3.14 环境，已有 `.venv` 时复用，首次使用先创建它。来源数据已存在时下载脚本会核验；所有输出目录必须尚不存在。
+
+```powershell
+Set-Location D:\learning\interview_prep\projects\EmbodiedData-AutoPipe
+.\.venv\Scripts\python.exe scripts/setup_day3.py
+.\.venv\Scripts\python.exe scripts/fetch_model.py
+.\.venv\Scripts\python.exe scripts/fetch_dataset.py --ca-bundle "C:\Program Files\Git\mingw64\etc\ssl\certs\ca-bundle.crt"
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p 'test_*.py' -v
+.\.venv\Scripts\python.exe scripts/run_segmentation.py --mode synthetic --output data/processed/day3-mask-synthetic-manual
+.\.venv\Scripts\python.exe scripts/run_segmentation.py --mode source --output data/processed/day3-mask-source-manual
+```
+
+每条命令后立即检查 `$LASTEXITCODE`。安装/模型获取默认 CA 路径为本机可信 Git CA 包；其他机器用 `--ca-bundle` 指定实际可信文件，不关闭 TLS。`run_segmentation.py` 完成返回 0，处理失败返回 2；失败目录保留，不覆盖重试。source 输出必须在本仓库被忽略的 `data/processed` 下，包含逐集 `frame_map.json`、`prompts.json`、`masks.jsonl`、`quality.json`、叠加图，以及本地 `review-sheet.png` / `review.template.json`；公开只保留汇总与哈希。
+
+[原创 mask 基准](src/embodied_data/mask_benchmark.py)由 6 个 parent×10 case=60 例组成，每 split 20 例；每 split 两个 `unknown_time` 的真值未知，从混淆计数排除。面积 16→64 的独立注入标签保留，而规则为严格 `ratio > 4`，因此协议预期每 split 保留两例 FN。这个预期不是已执行成绩，也不是 SAM 准确率；正式计数待运行确认。
+
+当前证据：[真实模型冒烟](reports/runs/day3-environment/sam2-smoke-v5/run.json)及[原始输出](reports/runs/day3-environment/sam2-smoke-v5/stdout.txt)确认 development episode 0 的帧 0/40/80 输出 6 个候选 mask。它不替代完整 Day 3 验收。**正式测试数、39 帧完整结果、合成实测指标及独立克隆比较：待正式运行填入。**
+
+源码与配置提交 A 后，从干净工作区执行：
+
+```powershell
+.\.venv\Scripts\python.exe scripts/record_day3.py --mode both
+```
+
+[归档器](scripts/record_day3.py)保存全部测试、Day 2 两模式逐产物回归、Day 3 两模式、骨架检查及真实退出码；`--allow-dirty` 仅用于带源码快照的开发记录。随后 [独立克隆验证器](scripts/verify_day3_clone.py)按 `--reference-run`、`--output`、`--ca-bundle` 指定已成功的干净记录、新日志目录与可信 CA，从 GitHub 新克隆、新环境、新下载数据和权重，实际再次运行模型并比较产物。成功后结果提交 B 引用 A，不先宣称复验完成。
+
+## Day 2 已完成的历史证据
+
+| 内容 | 当前实现 | 结论边界 |
+| --- | --- | --- |
+| 固定来源 | LeRobot ALOHA 仿真插入任务，固定 v2.1 revision，前三个完整 episode | 3 集共 1,500 帧，只作流程验证，不是真机采集 |
+| 读取与审计 | 10 个源文件校验；PyArrow 读取；PyAV 实际解码 RGB 与 PTS | 不按 FPS 编造视频时间轴；保留原始输入 |
+| 字段与时间 | 时间戳、帧 ID、state/action 形状和有限值、RGB 缺失与时间对齐 | 无告警仅表示启用规则未发现问题，不证明任务成功 |
+| 合成评测 | 6 个原创 parent × 13 个 case = 78；各 split 26 个 | 受控注入标签独立于检测器；不是来源数据真实异常标签 |
+| 报告 | 逐例告警、注入清单、混淆计数、覆盖与未知项、HTML | 材质/光照/遮挡未知；几何和 mask 为不可评估 |
+| 测试与复现 | 69 项单元/集成测试；两种模式各独立重建并比较文件哈希 | 运行状态及数量见真实日志，模型效果未评估 |
+
+正式干净运行与全新克隆复现均已完成：69 项测试通过，synthetic 82 文件和 source 6 文件的 SHA-256 全部一致。合成测试集任意告警 TP=20、FP=0、FN=2、TN=4，Precision=100%、Recall=90.91%；两个 FN 为预先设计的弱时间扰动。来源三集没有触发已启用规则，但无独立真实异常标签，因此不报告真实召回率。
+
+- [正式实验与分母、限制](docs/experiments/20261206T121040690143+0800-day2.md)，源码 A：`240556a4d8bd648ddb24a8ed90ea3219d8df7cd8`。
+- [干净运行记录](reports/runs/20261206T121040690143+0800-day2/run.json)和[全新克隆验证](reports/runs/day2-clean-clone/verification.json)。
+- [来源汇总](reports/runs/20261206T121040690143+0800-day2/source.summary.json)、[合成汇总](reports/runs/20261206T121040690143+0800-day2/synthetic.summary.json)、[合成 HTML](reports/runs/20261206T121040690143+0800-day2/synthetic.report.html)。
+- [开发运行原始记录](reports/runs/20261206T120027371750+0800-day2/run.json)另保留未提交源码快照；[全部实验](docs/experiments/README.md)与[证据索引](reports/runs/README.md)。
+
+## Day 2 入口（保留）
+
+以下保留 Day 2 数据流水线命令。Day 2 锁文件只含当时的数据读取依赖；运行当前全部测试需先完成上述 Day 3 安装。已验证平台为 Windows 11、Python 3.14.6；未宣称跨平台验证。
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --only-binary=:all: --require-hashes -r requirements/day2.lock.txt
+.\.venv\Scripts\python.exe scripts/run_pipeline.py --mode synthetic --output data/processed/my-synthetic-run
+```
+
+本机实际安装显式使用了可信 Git CA 包，完整命令与依赖见[环境说明](requirements/README.md)。如证书验证失败，修正信任链，不关闭 TLS 校验。
+
+```powershell
+.\.venv\Scripts\python.exe scripts/fetch_dataset.py --ca-bundle "C:\Program Files\Git\mingw64\etc\ssl\certs\ca-bundle.crt"
+.\.venv\Scripts\python.exe scripts/run_pipeline.py --mode source --output data/processed/my-source-run
+```
+
+下载脚本固定 revision，核验文件大小及官方 Git blob/LFS 标识。后续流水线在运行前后再次核验输入。无需模型、GPU 或 API Token。已有输出目录不会覆盖；复跑时使用新目录。
+
+代码与配置提交后，在干净工作区执行正式记录器：
+
+```powershell
+.\.venv\Scripts\python.exe scripts/record_run.py --mode both
+```
+
+记录器运行测试、合成流水线及独立重建、来源流水线及独立重建、骨架检查，保存真实命令、时间、退出码、源码和输出哈希。开发时可显式加 `--allow-dirty`，这会标记非干净状态并保存源码快照。
+
+## 输入和判断逻辑
+
+来源：[`lerobot/aloha_sim_insertion_human`](https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/tree/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580)，revision `a7de9cf6a59d1ad641d4c8e17e4f586abfe70580`。MIT 数据卡与实际文件哈希见[来源清单](data/manifests/aloha_source.json)。
+
+来源为 50 FPS、640×480 RGB、各 14 维 state/action；单位未建立，不能把前三维叫末端 XYZ，也不计算米制速度/加速度/jerk。`next.done` 不等同任务成功。深度、内外参和 mask 均缺失。
+
+`gap_factor=1.5`：50 FPS 名义间隔 0.02 秒，实际相邻间隔大于约 0.03 秒报警；RGB 对齐容差为 0.002 秒。保留帧顺序和缺失情况，不排序、补零或删掉恢复动作来消除问题。规则和参数见[配置](configs/day2.json)。
+
+先按原始 group 哈希切分，再生成异常版本，避免同源泄漏。来源三组实际为 development=2、test=1、validation=0；没有可用于来源验证的独立 cohort。原创合成六个 parent 有意保证每个 split 两个，并不服从自然采样比例。
+
+合成名义 10 FPS，弱时间扰动把间隔从 0.10 秒增至 0.12 秒，未超过 0.15 秒检测阈值。保留其独立注入标签与 FN，不事后改标签或用测试集调阈值。指标按 episode-case / 异常类型归账，重复帧告警不重复计 TP；零分母为 null。
+
+## 阅读顺序与目录
+
+1. [Day 3 分割候选与复核](docs/day3_walkthrough.md)、[Day 2 字段与时间原理](docs/day2_walkthrough.md)。
+2. [数据契约与来源边界](data/README.md)、[环境](requirements/README.md)、[命令与退出码](scripts/README.md)。
+3. [检查器](src/embodied_data/quality.py)、[注入和评价](src/embodied_data/benchmark.py)、[来源适配器](src/embodied_data/lerobot_adapter.py)、[测试](tests/README.md)。
+4. [失败/漏报分析](docs/bad_cases.md)、[设计决策](docs/decisions.md)、[Day 2 日报](docs/daily/2026-12-06-day2.md)。
+5. [实验模板](docs/templates/experiment.md)、[运行模板](docs/templates/run.json)、[每日模板](docs/templates/daily.md)。
+
+`data/raw`、`data/processed` 与 `.venv` 被忽略。原始表格/视频及来源逐帧派生结果留在本地；公开来源元数据、哈希、汇总和原创合成样例/预测。日志不以示例数字填充，不沿用准备材料的参考指标。
+
+## 后续阶段
+
+完成当前候选流程的正式验收后，增加有记录的用户复核、独立像素标注及新原始组/场景，再比较模型与语义标签。相对深度不能替代度量深度；没有尺度、内外参、坐标变换和独立真值，不能把 OBB/ICP 可视化叫准确 6D 位姿、接触或穿模检测。本阶段没有训练或业务提效倍数结论。
+
+正式证据采用“代码提交 A → 干净运行 → 引用 A 的结果提交 B → 推送并核对远端”。本次设计、代码、测试与文档由 AI 辅助实施；面试时按实际贡献说明，不将自动辅助生成的内容描述为独立手写或未做过的人工标注。

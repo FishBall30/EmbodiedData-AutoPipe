@@ -1,0 +1,13 @@
+propagate in video:   0%|          | 0/3 [00:00<?, ?it/s]propagate in video:   0%|          | 0/3 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\reports\runs\day3-environment\sam2-smoke-v3\smoke.py", line 85, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\reports\runs\day3-environment\sam2-smoke-v3\smoke.py", line 62, in main
+    worker()
+    ~~~~~~^^
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\reports\runs\day3-environment\sam2-smoke-v3\smoke.py", line 41, in worker
+    outputs = tracker.track(frames, prompts)
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\src\embodied_data\sam2_backend.py", line 144, in track
+    raise RuntimeError("model returned inconsistent object IDs, mask dimensions or nonfinite logits")
+RuntimeError: model returned inconsistent object IDs, mask dimensions or nonfinite logits

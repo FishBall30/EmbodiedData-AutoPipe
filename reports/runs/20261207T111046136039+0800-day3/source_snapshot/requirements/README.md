@@ -1,0 +1,36 @@
+# 已验证环境与依赖
+
+## Day 3 模型环境
+
+Day 3 在本仓独立 `.venv` 内安装 Windows x64 / Python 3.14 CPU 环境：PyTorch 2.14.1+cpu、torchvision 0.29.1+cpu、Transformers 4.57.6、NumPy 2.5.5、Pillow 13.0.0，并保留 PyArrow 26.0.1、PyAV 19.0.2。完整传递依赖和 wheel SHA-256 见 [day3.lock.txt](day3.lock.txt)。这是配套的 CPU torch/torchvision 版本，不沿用另一项目的 torch 版本推定二进制兼容。
+
+```powershell
+python -m venv .venv
+.venv/Scripts/python.exe scripts/setup_day3.py --ca-bundle 'C:/Program Files/Git/mingw64/etc/ssl/certs/ca-bundle.crt'
+.venv/Scripts/python.exe scripts/fetch_model.py --ca-bundle 'C:/Program Files/Git/mingw64/etc/ssl/certs/ca-bundle.crt'
+```
+
+普通复现使用已提交锁文件，不使用维护参数 `--resolve-lock`。setup 和模型下载均支持 `--output <新日志目录>`；默认日志在 reports/runs/day3-environment 与 day3-model-download。模型放在 ignored checkpoints/sam2-tiny，通过固定 Hugging Face revision、官方文件标识与实际 SHA-256 验证；仅加载本地 safetensors，不执行远端自定义代码。
+
+本次运行官方 Transformers 的 SAM2 视频实现移植版，未安装原生 facebookresearch/sam2 CUDA 扩展。采用 CPU、float32、单线程、eager attention、固定种子；实际推理及跨目录重建结果以 Day 3 实验记录为准，不承诺跨平台逐位一致。机器虽有 GPU，本阶段不声明 GPU 吞吐或 CUDA 训练。
+
+## Day 2 历史环境
+
+Day 2 使用独立 `.venv`：**Windows x86-64、Python 3.14.6、PyArrow 26.0.1、PyAV 19.0.2**。PyArrow 读取 Parquet；PyAV 使用 CPU 实际解码视频及 PTS。本阶段没有安装或调用 PyTorch、GPU 模型、SAM、深度模型或 VLM；结构检查和原创合成逻辑使用 Python 标准库。
+
+[day2.lock.txt](day2.lock.txt)固定两项包版本及已验证的 CPython 3.14 / Windows x86-64 wheel SHA-256。该锁文件不自动适用于其他 Python、操作系统或架构。
+
+在新的 Windows 环境中，先确认 `python --version` 为对应版本，再于仓库根目录执行：
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --index-url https://pypi.org/simple --only-binary=:all: --require-hashes -r requirements/day2.lock.txt
+```
+
+本机安装时显式追加了 `--cert "C:\Program Files\Git\mingw64\etc\ssl\certs\ca-bundle.crt"`，使用已安装的可信 CA bundle。数据下载脚本对应参数为 `--ca-bundle`；均保留证书链与主机名验证。其他机器按实际信任环境配置，不复制不存在的路径、不关闭 TLS 验证。
+
+[环境安装记录](../reports/runs/day2-environment/run.json)含实际命令、起止时间与退出码。[首轮开发运行](../reports/runs/20261206T120027371750+0800-day2/run.json)记录 69 项测试通过、源字节未变及两条路径独立重建一致；该次工作区不干净，源码快照已归档，不能替代后续正式提交的验证。
+
+Day 3 的模型环境见本页开头；不能从 Day 2 的 CPU 数据读取成功推定 GPU 或模型兼容。依赖、代码或平台改变后按影响复验，不承诺跨平台逐位一致。第三方声明见 [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md)。
+
+[全新克隆验证](../reports/runs/day2-clean-clone/verification.json)已实际重新创建 `.venv` 并按锁文件安装，69 项测试通过，全部流水线产物与[正式运行](../docs/experiments/20261206T121040690143+0800-day2.md)一致。

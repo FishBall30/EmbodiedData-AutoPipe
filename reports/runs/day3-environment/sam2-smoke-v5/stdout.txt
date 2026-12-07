@@ -1,0 +1,171 @@
+{
+  "status": "completed",
+  "purpose": "real model execution smoke, not segmentation accuracy",
+  "development_episode": 0,
+  "frame_count": 3,
+  "mask_count": 6,
+  "source_video_sha256": "5a57aade7d8510ef1cc8778f90cfa86749c95fa0c5a5e80cb166b2edd0f7189a",
+  "source_frames": [
+    {
+      "source_frame_index": 0,
+      "pts": 0,
+      "time_base": "1/12800",
+      "timestamp_s": 0.0,
+      "rgb_sha256": "a46c9aa6f6be5ac8c1b739b247e1b81035eea1cd3ec284c80d251b6d56576dd5",
+      "shape": [
+        480,
+        640,
+        3
+      ]
+    },
+    {
+      "source_frame_index": 40,
+      "pts": 10240,
+      "time_base": "1/12800",
+      "timestamp_s": 0.8,
+      "rgb_sha256": "c942fe8a3cd49bca0f26816b362e760d99f2e7c19fa4fceb1b58216abfbda244",
+      "shape": [
+        480,
+        640,
+        3
+      ]
+    },
+    {
+      "source_frame_index": 80,
+      "pts": 20480,
+      "time_base": "1/12800",
+      "timestamp_s": 1.6,
+      "rgb_sha256": "bfaa55baa296e32694ecdd6157f300fca21932747fb787233554521fd314f0bf",
+      "shape": [
+        480,
+        640,
+        3
+      ]
+    }
+  ],
+  "prompt_provenance": "AI-assisted source-frame point selection, not human ground truth",
+  "prompts": [
+    {
+      "object_id": 1,
+      "points": [
+        [
+          381,
+          263
+        ]
+      ],
+      "labels": [
+        1
+      ]
+    },
+    {
+      "object_id": 2,
+      "points": [
+        [
+          261,
+          286
+        ]
+      ],
+      "labels": [
+        1
+      ]
+    }
+  ],
+  "model": {
+    "model_id": "facebook/sam2.1-hiera-tiny",
+    "revision": "de431c4043854a71d8101e17995dfe596bf101a5",
+    "files": [
+      {
+        "path": "config.json",
+        "size_bytes": 5695,
+        "sha256": "860aff9751b139d83a4ad7df1e5535416fded533e0ead02625edbefcb9953cce",
+        "git_blob_sha1": "e8fa1e6d6d31299bba32d2f5759c2d156c8a6bd1"
+      },
+      {
+        "path": "preprocessor_config.json",
+        "size_bytes": 683,
+        "sha256": "6ebf229ee259368ce4a8d4f2fe893a72b053023710853e257253939e601f583d",
+        "git_blob_sha1": "8499e53cb79bf1786a890021550e6994b9808f39"
+      },
+      {
+        "path": "processor_config.json",
+        "size_bytes": 95,
+        "sha256": "f8a68e865cfad115c1c2763f3d93eca7b1c622da06da2a9273eb437fb2389b6d",
+        "git_blob_sha1": "7556f607c3581a19f545de09d8b3fc98502b9f36"
+      },
+      {
+        "path": "video_preprocessor_config.json",
+        "size_bytes": 705,
+        "sha256": "9fccfe5f464ec38c2f236d0e6a68e95511c80c22132fc2fa4b9f7b65f24fad95",
+        "git_blob_sha1": "aceb9b5b612e726cea11ae4db21c0964629aac3a"
+      },
+      {
+        "path": "model.safetensors",
+        "size_bytes": 155908064,
+        "sha256": "48c14467e5cf9e51870511feb72c89688e82dd74523142c0538b663e193ac2a7",
+        "git_blob_sha1": "09816a33e15303d7936f39a452e297af96c491fe"
+      }
+    ],
+    "implementation": "official Hugging Face Transformers Sam2VideoModel port; not the native facebookresearch/sam2 runtime",
+    "torch": "2.14.1+cpu",
+    "torchvision": "0.29.1+cpu",
+    "transformers": "4.57.6",
+    "numpy": "2.5.5",
+    "device": "cpu",
+    "dtype": "float32",
+    "seed": 20261207,
+    "threads": 1,
+    "interop_threads": 1,
+    "deterministic_algorithms": true,
+    "attention": [
+      "eager"
+    ],
+    "flash_sdp_enabled": false,
+    "pretrained_loading_info": {
+      "missing_keys": 0,
+      "unexpected_keys": 0,
+      "mismatched_keys": 0,
+      "error_msgs": 0
+    },
+    "session_scope": "new independent video session for each track call",
+    "mask_rule": "postprocessed logit > 0"
+  },
+  "masks": [
+    {
+      "sample_index": 0,
+      "object_id": 1,
+      "mask_sha256": "8dc80a46706c723ba9ce11a3690763cd4bafa58ce13e798de7cb2eb19b36c5d8",
+      "foreground_pixels": 484
+    },
+    {
+      "sample_index": 0,
+      "object_id": 2,
+      "mask_sha256": "164793e661c48b2c634044899d096b0ab20adeb2b23187a3e9b8fda5b9836945",
+      "foreground_pixels": 1028
+    },
+    {
+      "sample_index": 1,
+      "object_id": 1,
+      "mask_sha256": "65cea405204cb4629d2abb05499524855075d3cbdce30a4ce18d7840717df9c9",
+      "foreground_pixels": 465
+    },
+    {
+      "sample_index": 1,
+      "object_id": 2,
+      "mask_sha256": "01194525f32c791bb9ac7f7e0a62a94ba749b444556e15b9a75b86f9f9ea3f7e",
+      "foreground_pixels": 1010
+    },
+    {
+      "sample_index": 2,
+      "object_id": 1,
+      "mask_sha256": "794015b284e8ddef94328951fbfd3fae056255fdb648fcd2e81729e4e8fc14bc",
+      "foreground_pixels": 452
+    },
+    {
+      "sample_index": 2,
+      "object_id": 2,
+      "mask_sha256": "92faaa65a4d60a061305e2f0df5e49e55f075da462a7fcc35f1fb264cfdacd41",
+      "foreground_pixels": 865
+    }
+  ],
+  "inference_elapsed_seconds": 26.22526510001626
+}

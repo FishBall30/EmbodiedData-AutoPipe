@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\reports\runs\day3-environment\sam2-smoke-v1\smoke.py", line 85, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\reports\runs\day3-environment\sam2-smoke-v1\smoke.py", line 62, in main
+    worker()
+    ~~~~~~^^
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\reports\runs\day3-environment\sam2-smoke-v1\smoke.py", line 41, in worker
+    outputs = tracker.track(frames, prompts)
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\src\embodied_data\sam2_backend.py", line 137, in track
+    for output in self.model.propagate_in_video_iterator(session, show_progress_bar=False):
+                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\.venv\Lib\site-packages\torch\utils\_contextlib.py", line 31, in generator_context
+    gen = func(*args, **kwargs)
+TypeError: Sam2VideoModel.propagate_in_video_iterator() got an unexpected keyword argument 'show_progress_bar'

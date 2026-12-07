@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "status": "failed",
+  "started_at": "2026-12-07T03:02:24.752168+00:00",
+  "command": [
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+    "-B",
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\day3-environment\\sam2-smoke-v2\\smoke.py",
+    "--worker"
+  ],
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "script_sha256": "ba412364c14c185177d214d6c8fa2026c4e9198cab74efd5c93a5c2ffdeccd02",
+  "backend_sha256": "c6d7bba36472a8fcaba5b1e929b302ce14a44e11a6f75587f4b904b4d51d7074",
+  "manifest_sha256": "2d1ddf9ea565ad2701ed31dca915d36301a9db656b5df833d18c4f07c9044bc7",
+  "stdout": "stdout.txt",
+  "stderr": "stderr.txt",
+  "exit_code": 1,
+  "finished_at": "2026-12-07T03:02:34.146686+00:00",
+  "backend_unchanged": true
+}

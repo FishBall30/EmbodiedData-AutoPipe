@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "model_id": "facebook/sam2.1-hiera-tiny",
+  "revision": "de431c4043854a71d8101e17995dfe596bf101a5",
+  "license": "Apache-2.0",
+  "license_source": "https://huggingface.co/facebook/sam2.1-hiera-tiny/blob/de431c4043854a71d8101e17995dfe596bf101a5/README.md",
+  "metadata_source": "https://huggingface.co/api/models/facebook/sam2.1-hiera-tiny?blobs=true",
+  "transformers_version": "4.57.6",
+  "transformers_source_commit": "753d61104116eefc8ffc977327b441ee0c8d599f",
+  "weight_format": "safetensors",
+  "files": [
+    {
+      "path": "config.json",
+      "size_bytes": 5695,
+      "git_blob_sha1": "e8fa1e6d6d31299bba32d2f5759c2d156c8a6bd1",
+      "sha256": "860aff9751b139d83a4ad7df1e5535416fded533e0ead02625edbefcb9953cce"
+    },
+    {
+      "path": "preprocessor_config.json",
+      "size_bytes": 683,
+      "git_blob_sha1": "8499e53cb79bf1786a890021550e6994b9808f39",
+      "sha256": "6ebf229ee259368ce4a8d4f2fe893a72b053023710853e257253939e601f583d"
+    },
+    {
+      "path": "processor_config.json",
+      "size_bytes": 95,
+      "git_blob_sha1": "7556f607c3581a19f545de09d8b3fc98502b9f36",
+      "sha256": "f8a68e865cfad115c1c2763f3d93eca7b1c622da06da2a9273eb437fb2389b6d"
+    },
+    {
+      "path": "video_preprocessor_config.json",
+      "size_bytes": 705,
+      "git_blob_sha1": "aceb9b5b612e726cea11ae4db21c0964629aac3a",
+      "sha256": "9fccfe5f464ec38c2f236d0e6a68e95511c80c22132fc2fa4b9f7b65f24fad95"
+    },
+    {
+      "path": "model.safetensors",
+      "size_bytes": 155908064,
+      "sha256": "48c14467e5cf9e51870511feb72c89688e82dd74523142c0538b663e193ac2a7"
+    }
+  ],
+  "scope": "Official pretrained video segmentation model; no fine tuning, VLM, depth or 6D inference. Model files are local ignored artifacts.",
+  "small_file_sha256_provenance": "SHA256 computed from bytes verified against official pinned Git blob SHA1; original download evidence retained."
+}

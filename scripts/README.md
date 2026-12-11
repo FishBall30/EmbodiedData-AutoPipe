@@ -1,4 +1,26 @@
-# Day 2 运行入口
+# 运行入口与历史记录
+
+## 补全阶段的新入口
+
+完整命令、资源与面试原理见 [completion_walkthrough.md](../docs/completion_walkthrough.md)。以下脚本均已落盘；实验是否完成、模型输出是否有效，以实际run的状态和指标分别判断。
+
+| 脚本 | 实际作用 |
+| --- | --- |
+| `fetch_completion_parallel.py` | 固定官方资产、TLS验证、有界Range下载/复用、最终官方hash；不接受任意远程模型 |
+| `setup_vlm.py` | 建立独立CUDA环境，完整wheel hash锁、保留安装失败；不修改CPU `.venv` |
+| `prepare_coffee.py` | 实际完整解码55,000帧，保存250张稀疏RGB与PTS/hash |
+| `run_coffee_vision.py` | `perception`真实Grounding/DINO/Depth；`tracking`真实双向分段SAM候选 |
+| `run_geometry_completion.py` | 固定BOP校准/留出深度、GT框SAM评价、传感器/oracle-mask PCA/ICP |
+| `run_coffee_vlm.py` | 本地Qwen-VL实际生成；保留非法JSON/截断，无自动修写 |
+| `analyze_coffee.py` | 不再推理模型，核验输入并生成密度、时间导数、受控编辑评测、五维矩阵和复核拼图 |
+| `run_signal_segmentation.py` | 全55,000行原生状态，以仅development拟合阈值生成夹爪变化和速度极值边界候选；没有语义GT |
+| `record_completion.py` / `verify_completion_clone.py` | `cpu`、`cpu_resume`、`vlm_raw`、`analysis`、`signal`独立阶段；恢复仅做几何并保存旧失败及继承哈希；新代码克隆、显式复用环境/缓存，记录原始流/时间/退出码 |
+
+输出目录必须尚不存在，来源逐帧结果限制在ignored `data/processed`。`vlm_raw`可在CPU的prepare完成后先执行，receipt只证明prepare，不伪称整个CPU运行完成。最终analysis必须等完整CPU/VLM完成且RGB哈希一致。
+
+程序退出0代表该实验步骤执行完成，**不代表每条模型回答正确**；VLM格式失败计数仍可能大于0。程序错误/超时保留非零退出码及原始stderr。新正式编排用Windows Job Object约束自己启动的进程树，先挂起入Job再恢复；超时清理子孙进程。正常父进程退出却遗留子进程时记125，不能伪装完成。
+
+## Day 2 历史入口
 
 当前已实现固定来源下载、字段/时间质检、原创合成异常基准、HTML 汇总及运行留证。完整操作与原理见 [Day 2 教学](../docs/day2_walkthrough.md)。这些入口不运行 SAM、VLM、深度估计、6D 位姿或模型训练。
 

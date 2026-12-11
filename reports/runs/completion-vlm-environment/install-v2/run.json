@@ -1,0 +1,144 @@
+{
+  "status": "completed",
+  "started_at": "2026-12-11T15:18:17.903318+00:00",
+  "command": [
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+    "scripts/setup_vlm.py",
+    "--torch-wheel",
+    "D:/learning/interview_prep/projects/AgentPostTrain/artifacts/wheels/torch-2.11.0+cu128-cp314-cp314-win_amd64.whl",
+    "--resume-from",
+    "reports/runs/completion-vlm-environment/install-v1/run.json",
+    "--output",
+    "reports/runs/completion-vlm-environment/install-v2"
+  ],
+  "target_environment": ".venv-vlm",
+  "lock_sha256": "2997684689ef00e063618894b981f66e02d8285951c91f5fdf6e8c70cc4289d7",
+  "script_sha256": "160098fd6a11bbcef41c807f69d74b28b608406ee5824c270f60e648acf7be1a",
+  "ca_bundle_sha256": "03569af373a93058d019096a921020a41c720baa68b61eff21e453915c167b09",
+  "tls_verification": true,
+  "steps": [
+    {
+      "name": "existing_versions",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv-vlm\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "list",
+        "--format=json"
+      ],
+      "started_at": "2026-12-11T15:18:17.906772+00:00",
+      "exit_code": 0,
+      "finished_at": "2026-12-11T15:18:18.233578+00:00",
+      "elapsed_seconds": 0.32681420000153594,
+      "stdout_sha256": "fb6386c523156a3764e2fe1525d155e8bed333704af6de34e42a6a2513fdf793",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "torch_cached",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv-vlm\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "install",
+        "--only-binary=:all:",
+        "--index-url",
+        "https://pypi.org/simple",
+        "--cert",
+        "C:\\Program Files\\Git\\ucrt64\\etc\\ssl\\certs\\ca-bundle.crt",
+        "--require-hashes",
+        "--no-deps",
+        "-r",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\completion-vlm-environment\\install-v2\\torch-local.requirements.txt"
+      ],
+      "started_at": "2026-12-11T15:18:20.502995+00:00",
+      "exit_code": 0,
+      "finished_at": "2026-12-11T15:18:25.490173+00:00",
+      "elapsed_seconds": 4.987184700003127,
+      "stdout_sha256": "b5979f236e11dd6ed6900b346e540142cd8bcee8644e1d963ee985d2d09cbdd6",
+      "stderr_sha256": "2e6ffcd0b4195044d9f6061f09133d44f27805a821d9c377bf3706a02d012df6"
+    },
+    {
+      "name": "dependencies",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv-vlm\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "install",
+        "--only-binary=:all:",
+        "--index-url",
+        "https://pypi.org/simple",
+        "--cert",
+        "C:\\Program Files\\Git\\ucrt64\\etc\\ssl\\certs\\ca-bundle.crt",
+        "--require-hashes",
+        "--no-deps",
+        "-r",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\completion-vlm-environment\\install-v2\\remaining.requirements.txt"
+      ],
+      "started_at": "2026-12-11T15:18:25.492049+00:00",
+      "exit_code": 0,
+      "finished_at": "2026-12-11T15:18:54.922394+00:00",
+      "elapsed_seconds": 29.430413499998394,
+      "stdout_sha256": "1ff5cb9ac3b279cecfaccb64e43336f10a55d8b4a52ce12e23dfaeef40407582",
+      "stderr_sha256": "2e6ffcd0b4195044d9f6061f09133d44f27805a821d9c377bf3706a02d012df6"
+    },
+    {
+      "name": "pip_check",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv-vlm\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "started_at": "2026-12-11T15:18:54.924008+00:00",
+      "exit_code": 0,
+      "finished_at": "2026-12-11T15:18:55.374394+00:00",
+      "elapsed_seconds": 0.4503938000125345,
+      "stdout_sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "imports",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv-vlm\\Scripts\\python.exe",
+        "-c",
+        "import json,torch,torchvision,transformers,numpy,PIL;from transformers import Qwen2_5_VLForConditionalGeneration,AutoProcessor;assert torch.__version__=='2.11.0+cu128';assert torchvision.__version__.split('+')[0]=='0.26.0';assert transformers.__version__=='4.57.6';print(json.dumps({'torch':torch.__version__,'torchvision':torchvision.__version__,'transformers':transformers.__version__,'numpy':numpy.__version__,'pillow':PIL.__version__,'cuda_available':torch.cuda.is_available(),'qwen_class_import':True,'model_loaded':False,'GPU_forward_executed':False}))"
+      ],
+      "started_at": "2026-12-11T15:18:55.375421+00:00",
+      "exit_code": 0,
+      "finished_at": "2026-12-11T15:19:12.952836+00:00",
+      "elapsed_seconds": 17.577435999992304,
+      "stdout_sha256": "346660acd75cded75d4c3f1fd0a279bb7efd2e01ab51bdd6870d012d305e1f0d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "versions",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv-vlm\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "list",
+        "--format=json"
+      ],
+      "started_at": "2026-12-11T15:19:12.954053+00:00",
+      "exit_code": 0,
+      "finished_at": "2026-12-11T15:19:13.199852+00:00",
+      "elapsed_seconds": 0.24580730000161566,
+      "stdout_sha256": "3d6574cd105fe466e7935b8054684abbdbf5656e9e6fb3ed855f9b792a870f1b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "resumed_failed_setup": {
+    "record": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\completion-vlm-environment\\install-v1\\run.json",
+    "sha256": "eade24a8b187eaa4260ea3ee05e5f70954343c40834838702fe6c757a8f6f040",
+    "old_lock_sha256": "86643329a222a636f00fba066d81b151075727cdc98f2211d13b728d2120571b",
+    "original_failure_preserved": true
+  },
+  "cuda_wheel": {
+    "path": "D:\\learning\\interview_prep\\projects\\AgentPostTrain\\artifacts\\wheels\\torch-2.11.0+cu128-cp314-cp314-win_amd64.whl",
+    "sha256": "d6c21797ff75271b4fbdd905e2d703be4ecea5ea5bbdde4d1c201e9c71bc411d",
+    "size_bytes": 2770971557,
+    "origin": "fixed official PyTorch URL in lock; reused local verified bytes"
+  },
+  "exit_code": 0,
+  "finished_at": "2026-12-11T15:19:13.202327+00:00"
+}

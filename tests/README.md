@@ -1,4 +1,14 @@
-# Day 2 测试与验证边界
+# 测试与验证边界
+
+## 补全阶段
+
+新增资产传输/篡改、真实数据字段接口、受控编辑、线程无关编排、数值几何/ICP退化、DINO密度组隔离、严格语义JSON、来源采样receipt和Windows进程树所有权测试。`test_interview_algorithms.py`用手算/穷举oracle覆盖原规划基础算法，不只断言程序返回成功。新克隆CPU阶段A1实际执行302项；后续版本以各自原始unittest日志计数，不把不同版本数量合并。
+
+`test_bounded_process.py`会创建自己的短时子进程，验证正常stdout、超时父子孙终止、自己额外创建的无关进程仍存活、嵌套Job以及Assign失败时挂起子进程未执行。它不发送信号给已有用户进程。其余测试中的模型fixture只验证接口/规则，不能被表述为真实Grounding/SAM/Depth/Qwen精度；真实模型调用另外保存在正式阶段证据中。
+
+新增`test_geometry_completion_contract.py`用明确模型桩检验无效→有效的相邻帧双端排除、不桥接，以及深度/mask独立继续；它不是实际模型精度。A5干净恢复实际315项测试通过。独立审计脚本位于 `reports/runs/completion-evidence-audit/audit.py`，读取真实产物、原始源和Git blobs重新计算分母/公式，不调用项目模型、检测器或metric实现，也不重跑昂贵推理；[实际完整审计](../reports/runs/completion-evidence-audit/formal-v1/result.json)15/15通过，包含失败父运行和继承产物核验。
+
+## Day 2 历史测试
 
 已实现字段/时间质检、原创异常基准、来源适配和 CLI 测试。完整原理与复现步骤见 [Day 2 教学](../docs/day2_walkthrough.md)，运行入口见 [scripts/README.md](../scripts/README.md)。
 

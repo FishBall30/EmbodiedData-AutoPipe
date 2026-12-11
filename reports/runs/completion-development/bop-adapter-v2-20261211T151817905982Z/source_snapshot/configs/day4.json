@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "episode_indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "frame_indices": [0, 120, 240, 360, 480],
+  "mask_quality": {
+    "min_area_pixels": 4,
+    "max_area_ratio": 4.0,
+    "min_adjacent_iou": 0.05,
+    "max_centroid_speed_diagonals_s": 0.5,
+    "max_overlap_iou": 0.2
+  }
+}

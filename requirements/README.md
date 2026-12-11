@@ -1,5 +1,23 @@
 # 已验证环境与依赖
 
+## 补全阶段：CPU视觉与独立CUDA VLM
+
+CPU保持 [day3.lock.txt](day3.lock.txt) 的完整环境。新completion wrapper显式使用float32/eager、4个intra-op线程和1个interop线程；旧Day3/5后端及历史单线程证据不变。
+
+独立 `.venv-vlm` 使用 [vlm.lock.txt](vlm.lock.txt)，实际安装torch2.11.0+cu128、torchvision0.26.0+cpu、Transformers4.57.6、tokenizers0.22.2及锁内全部依赖。torchvision的CPU构建用于图像预处理，不能据此宣称其CUDA算子已验证。VLM模型使用CUDA BF16；模型实际运行成功与否另看推理日志。
+
+当前机器可信CA路径为 `C:/Program Files/Git/ucrt64/etc/ssl/certs/ca-bundle.crt`；下面历史命令中的mingw64路径是当时记录，若本机不存在，应明确传入当前可信CA，不能关闭TLS。
+
+```powershell
+python -m venv .venv
+.venv/Scripts/python.exe scripts/setup_day3.py --ca-bundle 'C:/Program Files/Git/ucrt64/etc/ssl/certs/ca-bundle.crt'
+.venv/Scripts/python.exe scripts/setup_vlm.py --output reports/runs/my-vlm-environment
+```
+
+已有环境不要重复创建。GPU setup支持显式复用经大小/官方SHA核验的CUDA wheel；默认可按锁从官方源安装。失败环境恢复要提供真实失败receipt的`--resume-from`并写新日志目录；保留原失败。CUDA torch要求`setuptools<82`，此锁固定81.0.0，不能盲目沿用CPU环境的84.2.1。
+
+本次正式completion新克隆复用已验证环境和逐文件核验的资产缓存，声明为fresh code/reused environment/cache；不得写成重新装环境或新下载。源码和wheel锁提供后续重建依据，但不能替代已经发生的实际运行记录。
+
 ## Day 3 模型环境
 
 Day 3 在本仓独立 `.venv` 内安装 Windows x64 / Python 3.14 CPU 环境：PyTorch 2.14.1+cpu、torchvision 0.29.1+cpu、Transformers 4.57.6、NumPy 2.5.5、Pillow 13.0.0，并保留 PyArrow 26.0.1、PyAV 19.0.2。完整传递依赖和 wheel SHA-256 见 [day3.lock.txt](day3.lock.txt)。这是配套的 CPU torch/torchvision 版本，不沿用另一项目的 torch 版本推定二进制兼容。

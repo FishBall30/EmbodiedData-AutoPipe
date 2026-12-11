@@ -1,0 +1,14 @@
+{
+  "record_kind": "transcription of actual exec tool failure; not original stdout/stderr files",
+  "execution_timestamp": null,
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-B",
+    "reports/runs/completion-publish-preflight/classify_fixture.py"
+  ],
+  "exit_code": 1,
+  "error": "AssertionError at the substring check: test_url was not in the actual test method name",
+  "source_sha256": "ba93cda6c018ff43bbb0d031e6aba8466008649b1c9fca52e00331237bb1a65c",
+  "source_snapshot": "classify_fixture.failed-v1.py",
+  "correction": "check the actual rejection-test method name and assertFalse call"
+}

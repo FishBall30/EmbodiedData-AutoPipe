@@ -1,0 +1,1 @@
+{"torch": "2.11.0+cu128", "torchvision": "0.26.0+cpu", "transformers": "4.57.6", "numpy": "2.5.5", "pillow": "13.0.0", "cuda_available": true, "qwen_class_import": true, "model_loaded": false, "GPU_forward_executed": false}

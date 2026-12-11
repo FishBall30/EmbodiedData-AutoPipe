@@ -1,0 +1,12 @@
+test_crop_endpoints_are_censored_not_known_action_changes (test_signal_segmentation.SignalSegmentationTests.test_crop_endpoints_are_censored_not_known_action_changes) ... ok
+test_fit_independent_quantile_order_and_holdout_rejection (test_signal_segmentation.SignalSegmentationTests.test_fit_independent_quantile_order_and_holdout_rejection) ... ok
+test_frozen_fit_not_changed_by_test_signal (test_signal_segmentation.SignalSegmentationTests.test_frozen_fit_not_changed_by_test_signal) ... ok
+test_full_cover_static_and_minimum_gap_merge (test_signal_segmentation.SignalSegmentationTests.test_full_cover_static_and_minimum_gap_merge) ... ok
+test_irregular_dt_hand_boundaries_and_no_action_claim (test_signal_segmentation.SignalSegmentationTests.test_irregular_dt_hand_boundaries_and_no_action_claim) ... ok
+test_local_minimum_and_plateau_tie (test_signal_segmentation.SignalSegmentationTests.test_local_minimum_and_plateau_tie) ... ok
+test_reject_invalid_dimensions_time_bool_and_thresholds (test_signal_segmentation.SignalSegmentationTests.test_reject_invalid_dimensions_time_bool_and_thresholds) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.011s
+
+OK

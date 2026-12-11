@@ -1,0 +1,1 @@
+HEAD is now at b466ee0 fix: freeze explicit JSON-only visual annotation prompt

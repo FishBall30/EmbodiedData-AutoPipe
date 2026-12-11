@@ -1,0 +1,43 @@
+{
+  "observed_at": "2026-12-11T17:36:00.758371+00:00",
+  "purpose": "Operational handoff, not experiment completion evidence",
+  "repo": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe",
+  "CPU": {
+    "original_status": "failed at geometry after all 50 perception/tracking episodes completed",
+    "original_run": "reports/runs/20261211T234419922058+0800-completion-cpu/run.json",
+    "recovery_tool_session": null,
+    "recovery_wrapper": "reports/runs/completion-clean-cpu-recovery-v1/run.json",
+    "recovery_code_commit": "ed0a176a8203aab37ab5eb8e59454c6a3a6be95e",
+    "warning": "Original A1 remains failed; A5 only reran geometry, inheriting three completed stages by original hashes.",
+    "recovery_status": "completed",
+    "recovery_formal_run": "reports/runs/20261212T012628365045+0800-completion-cpu_resume/run.json"
+  },
+  "GPU": {
+    "state": "completed and released; no GPU work remains",
+    "wrapper": "reports/runs/completion-clean-vlm-v1/run.json",
+    "formal_run": "reports/runs/20261212T004117479118+0800-completion-vlm_raw/run.json",
+    "code_commit": "b466ee0f95ca88ed1a727cfff74524f21165938d",
+    "calls": 50,
+    "valid_schema": 3
+  },
+  "remaining": [
+    "At this operational snapshot: public staged review, evidence commit and remote verification remain. Later Git history supplies the actual delivery commit; this file never predicts its own SHA."
+  ],
+  "signal": {
+    "status": "completed",
+    "formal_run": "reports/runs/20261212T004749544494+0800-completion-signal/run.json",
+    "code_commit": "2bfe0d7301b99b493289e2cb4e157acc044920f8",
+    "tests": 311
+  },
+  "analysis": {
+    "status": "completed",
+    "formal_run": "reports/runs/20261212T012850234309+0800-completion-analysis/run.json",
+    "new_model_calls": 0
+  },
+  "audit": {
+    "status": "completed",
+    "result": "reports/runs/completion-evidence-audit/formal-v1/result.json",
+    "passed": 15,
+    "checks": 15
+  }
+}

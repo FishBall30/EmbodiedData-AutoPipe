@@ -1,0 +1,2 @@
+{"scene_count": 3, "selected_frames": 18, "first_scene": "test/000001", "first_image_id": 0, "orthogonality_max_abs": 1.635660620991075e-05, "determinant": 1.0000173768172127}
+{"loaded": true, "shape": [480, 640, 3], "gt_masks": 1}

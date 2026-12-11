@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "purpose": "Non-commercial research and evaluation; no model weights or source images are redistributed.",
+  "resources": {
+    "coffee": {
+      "kind": "dataset",
+      "repo_id": "lerobot/aloha_static_coffee",
+      "revision": "b144896feb1f37398a862927b22cd3abdf005a6b",
+      "license": "mit",
+      "directory": "data/raw/aloha-coffee-v3",
+      "metadata_record": "reports/runs/completion-assets/metadata-20261211T143251224756Z/coffee/pinned.json",
+      "files": [
+        {
+          "path": "README.md",
+          "size_bytes": 6505,
+          "git_blob_sha1": "993227e9d375664f8101becda19410935234064b"
+        },
+        {
+          "path": "data/chunk-000/file-000.parquet",
+          "size_bytes": 3328560,
+          "sha256": "ed62be90cd794f6672b26485be2b01af47409ba4cd31042fe261ddc79090bcc1"
+        },
+        {
+          "path": "meta/episodes/chunk-000/file-000.parquet",
+          "size_bytes": 130265,
+          "sha256": "171893969f80829430ee6e91c4a92a0a07cb2ebf57ae14a93bc103eaf91a2524"
+        },
+        {
+          "path": "meta/info.json",
+          "size_bytes": 4481,
+          "git_blob_sha1": "1341a4e734b1b74fcf3750c8218801d1c795da40"
+        },
+        {
+          "path": "meta/stats.json",
+          "size_bytes": 13071,
+          "git_blob_sha1": "352773d799ed6d67af6723cfc02dc142ec8d182e"
+        },
+        {
+          "path": "meta/tasks.parquet",
+          "size_bytes": 2819,
+          "sha256": "47a2c7bbf780465f2486ce35f44f9b2e6be23d4c58c6798b09d753b7f581a74c"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-000.mp4",
+          "size_bytes": 502453985,
+          "sha256": "ee637bd6e56353ecc762bc7408f76c430674b0536e5a0a2eb51bf4e3640942f0"
+        }
+      ],
+      "total_bytes": 505939686
+    },
+    "tudl": {
+      "kind": "dataset",
+      "repo_id": "bop-benchmark/tudl",
+      "revision": "6527f7d4b25d3e2e8dec84529284d9797b15f7b5",
+      "license": "cc-by-sa-4.0",
+      "directory": "data/raw/tudl-archives",
+      "metadata_record": "reports/runs/completion-assets/metadata-20261211T143251224756Z/tudl/pinned.json",
+      "files": [
+        {
+          "path": "README.md",
+          "size_bytes": 33,
+          "git_blob_sha1": "340a31bb5f9b74dc06138cb27c713a0410017851"
+        },
+        {
+          "path": "tudl_base.zip",
+          "size_bytes": 3394,
+          "sha256": "963dc6044eaf575a0f458b2804152da552b7fbca385d0ab01c115c6285e500ad"
+        },
+        {
+          "path": "tudl_models.zip",
+          "size_bytes": 2484229,
+          "sha256": "e649682d78d8e1ea463633cd09421b49b43600b32d84587eec3bcbe4a63e6a0f"
+        },
+        {
+          "path": "tudl_test_bop19.zip",
+          "size_bytes": 372464733,
+          "sha256": "cc68c55004dc7822a10910033aedffb3d40bf5bb0a39497b13e566dedddbea14"
+        }
+      ],
+      "total_bytes": 374952389
+    },
+    "grounding": {
+      "kind": "model",
+      "repo_id": "IDEA-Research/grounding-dino-tiny",
+      "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+      "license": "apache-2.0",
+      "directory": "checkpoints/grounding-dino-tiny",
+      "metadata_record": "reports/runs/completion-assets/metadata-20261211T143251224756Z/grounding/pinned.json",
+      "files": [
+        {
+          "path": "README.md",
+          "size_bytes": 2580,
+          "git_blob_sha1": "c912073e1f0df1410e573d58a871eb951b376835"
+        },
+        {
+          "path": "added_tokens.json",
+          "size_bytes": 82,
+          "git_blob_sha1": "f84095a3e2962f44bdd2f865e4333c35ae95d73f"
+        },
+        {
+          "path": "config.json",
+          "size_bytes": 1644,
+          "git_blob_sha1": "521abd71ae4ca275a31ea98bc68bd3e41450188c"
+        },
+        {
+          "path": "model.safetensors",
+          "size_bytes": 689359096,
+          "sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size_bytes": 457,
+          "git_blob_sha1": "5cb45d963917ed130ce46a93204b349cbec21131"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size_bytes": 125,
+          "git_blob_sha1": "a8b3208c2884c4efb86e49300fdd3dc877220cdf"
+        },
+        {
+          "path": "tokenizer.json",
+          "size_bytes": 711396,
+          "git_blob_sha1": "688882a79f44442ddc1f60d70334a7ff5df0fb47"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size_bytes": 1237,
+          "git_blob_sha1": "ed97a84add5f9b2091e756765ad3ba087a345e17"
+        },
+        {
+          "path": "vocab.txt",
+          "size_bytes": 231508,
+          "git_blob_sha1": "fb140275c155a9c7c5a3b3e0e77a9e839594a938"
+        }
+      ],
+      "total_bytes": 690308125
+    },
+    "dinov2": {
+      "kind": "model",
+      "repo_id": "facebook/dinov2-small",
+      "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+      "license": "apache-2.0",
+      "directory": "checkpoints/dinov2-small",
+      "metadata_record": "reports/runs/completion-assets/metadata-20261211T143251224756Z/dinov2/pinned.json",
+      "files": [
+        {
+          "path": "README.md",
+          "size_bytes": 3033,
+          "git_blob_sha1": "6b3380957df44ed203ec1d5102e1245accbbbba9"
+        },
+        {
+          "path": "config.json",
+          "size_bytes": 547,
+          "git_blob_sha1": "5664b325e6258d3960fad8c4c1cff958f3cc2272"
+        },
+        {
+          "path": "model.safetensors",
+          "size_bytes": 88249960,
+          "sha256": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size_bytes": 436,
+          "git_blob_sha1": "ff5b47c2edcd1d3556d63c01a65d93b58b9efce1"
+        }
+      ],
+      "total_bytes": 88253976
+    },
+    "qwen_vl": {
+      "kind": "model",
+      "repo_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "license": "qwen-research-non-commercial",
+      "directory": "checkpoints/qwen2.5-vl-3b",
+      "metadata_record": "reports/runs/completion-assets/metadata-20261211T143251224756Z/qwen_vl/pinned.json",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size_bytes": 7387,
+          "git_blob_sha1": "87f48cf86671d627b4dd4b8e5189b8e32ae11dd8"
+        },
+        {
+          "path": "README.md",
+          "size_bytes": 18276,
+          "git_blob_sha1": "d09bc2825f7d1dc394ee6766e2e95bcc59f47196"
+        },
+        {
+          "path": "chat_template.json",
+          "size_bytes": 1050,
+          "git_blob_sha1": "732bd68bc5427d1fb6c06a59b3bf2456b2155d24"
+        },
+        {
+          "path": "config.json",
+          "size_bytes": 1373,
+          "git_blob_sha1": "0ae1866f05ab0153ad293bdc92bb1b842c4d95b1"
+        },
+        {
+          "path": "generation_config.json",
+          "size_bytes": 216,
+          "git_blob_sha1": "1dfafa23e24b68b694722c6211e7da36730e9917"
+        },
+        {
+          "path": "merges.txt",
+          "size_bytes": 1671839,
+          "git_blob_sha1": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0"
+        },
+        {
+          "path": "model-00001-of-00002.safetensors",
+          "size_bytes": 3982649232,
+          "sha256": "41a8895c164b4d32bae6b302f4603fcbc1797f32dafa45c7e9bcda23c6755df8"
+        },
+        {
+          "path": "model-00002-of-00002.safetensors",
+          "size_bytes": 3526688744,
+          "sha256": "365531ff8752420e89dee707b79d021fb2d6e25abafe486f080555a4fe6972e4"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size_bytes": 65448,
+          "git_blob_sha1": "7a3ec4f48662e38593f8cab48fe12a4f28003aba"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size_bytes": 350,
+          "git_blob_sha1": "7f3b746825e5eef53ed8ed57a91df9e86ee62c0a"
+        },
+        {
+          "path": "tokenizer.json",
+          "size_bytes": 7031645,
+          "git_blob_sha1": "443909a61d429dff23010e5bddd28ff530edda00"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size_bytes": 5702,
+          "git_blob_sha1": "91684ea3dc135a7d815e2c932054ce88c1aab41f"
+        },
+        {
+          "path": "vocab.json",
+          "size_bytes": 2776833,
+          "git_blob_sha1": "4783fe10ac3adce15ac8f358ef5462739852c569"
+        }
+      ],
+      "total_bytes": 7520918095
+    }
+  }
+}

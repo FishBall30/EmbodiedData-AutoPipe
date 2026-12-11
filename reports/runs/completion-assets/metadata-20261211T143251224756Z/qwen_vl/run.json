@@ -1,0 +1,53 @@
+{
+  "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "kind": "models",
+  "started_at": "2026-12-11T14:32:59.782414+00:00",
+  "status": "completed",
+  "requests": [
+    {
+      "request_url": "https://huggingface.co/api/models/Qwen/Qwen2.5-VL-3B-Instruct?blobs=true",
+      "file": "current.json",
+      "started_at": "2026-12-11T14:32:59.782428+00:00",
+      "finished_at": "2026-12-11T14:33:01.204059+00:00",
+      "http_status": 200,
+      "final_host": "huggingface.co",
+      "bytes": 8102,
+      "sha256": "a61bca55ea9a1a2e9b23550791c3c2770401c46246859361f8742dddcbf401f0"
+    },
+    {
+      "request_url": "https://huggingface.co/api/models/Qwen/Qwen2.5-VL-3B-Instruct/revision/66285546d2b821cf421d4f5eb2576359d3770cd3?blobs=true",
+      "file": "pinned.json",
+      "started_at": "2026-12-11T14:33:01.204218+00:00",
+      "finished_at": "2026-12-11T14:33:02.516057+00:00",
+      "http_status": 200,
+      "final_host": "huggingface.co",
+      "bytes": 8102,
+      "sha256": "a61bca55ea9a1a2e9b23550791c3c2770401c46246859361f8742dddcbf401f0"
+    },
+    {
+      "request_url": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/resolve/66285546d2b821cf421d4f5eb2576359d3770cd3/README.md",
+      "file": "README.md",
+      "started_at": "2026-12-11T14:33:02.516229+00:00",
+      "finished_at": "2026-12-11T14:33:05.762750+00:00",
+      "http_status": 200,
+      "final_host": "huggingface.co",
+      "bytes": 18276,
+      "sha256": "0b6da5a154b923da4dc66e416140c9b7f235f9b08fbbcc27fd9df7b586e3150d"
+    },
+    {
+      "request_url": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/resolve/66285546d2b821cf421d4f5eb2576359d3770cd3/LICENSE",
+      "file": "LICENSE",
+      "started_at": "2026-12-11T14:33:05.762817+00:00",
+      "finished_at": "2026-12-11T14:33:08.063107+00:00",
+      "http_status": 200,
+      "final_host": "huggingface.co",
+      "bytes": 7387,
+      "sha256": "b5c0e5cf74cf51af1ecbc4af597cfcd13fd9925611838884a681070838a14a50"
+    }
+  ],
+  "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "license": null,
+  "files": 14,
+  "total_repository_bytes": 7520919614,
+  "finished_at": "2026-12-11T14:33:08.063165+00:00"
+}

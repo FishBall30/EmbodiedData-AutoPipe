@@ -1,0 +1,206 @@
+{
+  "status": "completed",
+  "source": {
+    "repo_id": "bop-benchmark/tudl",
+    "revision": "6527f7d4b25d3e2e8dec84529284d9797b15f7b5",
+    "license": "cc-by-sa-4.0",
+    "files": [
+      {
+        "path": "README.md",
+        "size_bytes": 33,
+        "sha256": "f35ac7b30195da3b9b01d156fe7f0626e0ae4ac7f6d5757eb0b6ee3b8f31dcab"
+      },
+      {
+        "path": "tudl_base.zip",
+        "size_bytes": 3394,
+        "sha256": "963dc6044eaf575a0f458b2804152da552b7fbca385d0ab01c115c6285e500ad"
+      },
+      {
+        "path": "tudl_models.zip",
+        "size_bytes": 2484229,
+        "sha256": "e649682d78d8e1ea463633cd09421b49b43600b32d84587eec3bcbe4a63e6a0f"
+      },
+      {
+        "path": "tudl_test_bop19.zip",
+        "size_bytes": 372464733,
+        "sha256": "cc68c55004dc7822a10910033aedffb3d40bf5bb0a39497b13e566dedddbea14"
+      }
+    ]
+  },
+  "frame_count": 18,
+  "calibration_frames": 6,
+  "heldout_frames": 12,
+  "depth": {
+    "counts_and_sums": {
+      "count": 2683618,
+      "target_count": 2683618,
+      "absolute": 845887.3835656196,
+      "squared": 433958.4666300407,
+      "relative": 331797.51374503365
+    },
+    "mae_m": 0.3152040952049135,
+    "rmse_m": 0.40212746388443155,
+    "absrel": 0.12363813096537347,
+    "valid_gt_coverage": 1.0,
+    "protocol": "scene-specific two-frame affine inverse-depth calibration; no heldout refit"
+  },
+  "sam_conditional_segmentation": {
+    "tp": 23218,
+    "fp": 3695,
+    "fn": 2335,
+    "tn": 3657152,
+    "instances": 12,
+    "micro_iou": 0.793832056892779,
+    "condition": "GT visible-box prompts; dataset visible masks are independent target"
+  },
+  "relative_pose": {
+    "pairs": 12,
+    "evaluated_pairs": 5,
+    "excluded_pairs": 7,
+    "converged": 0,
+    "mean_translation_error_m": 0.034737921816791036,
+    "mean_rotation_error_deg": 1.3974483890158618,
+    "symmetry_adjusted": false,
+    "selection": "fixed adjacent pairs retained; failed original pose gate excludes scoring, no bridging"
+  },
+  "pose_annotation_availability": {
+    "objects": 18,
+    "available": 11,
+    "not_evaluable": 7,
+    "unchanged_original_rotation_gate": 0.001
+  },
+  "models": {
+    "depth": {
+      "model_id": "depth-anything/Depth-Anything-V2-Small-hf",
+      "revision": "5426e4f0f36572d16453bbda7a8389317b1bef99",
+      "files": [
+        {
+          "path": "README.md",
+          "size_bytes": 4400,
+          "sha256": "319566441daaac0c5ed83e75a8fd19bae0863f3275e23f147c06fe0906edf6fb",
+          "git_blob_sha1": "2beda67327d9ea6b655b1cbae711342038eab576"
+        },
+        {
+          "path": "config.json",
+          "size_bytes": 950,
+          "sha256": "c56698d3643dde1f83ea2212759e6b31a22b8f827246a36dd007ee8a22b3ff75",
+          "git_blob_sha1": "9207d3a304e86517dab21638c559d8b3195d41b6"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size_bytes": 775,
+          "sha256": "d41175c0d889477ca8fc67191e540faef14baf6275157b3fdecf78469e6bbf84",
+          "git_blob_sha1": "a7822a90a0e91a14d50d1996953bac8f389a4377"
+        },
+        {
+          "path": "model.safetensors",
+          "size_bytes": 99173660,
+          "sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70"
+        }
+      ],
+      "implementation": "DepthAnythingForDepthEstimation",
+      "processor": "DPTImageProcessor",
+      "torch": "2.14.1+cpu",
+      "transformers": "4.57.6",
+      "numpy": "2.5.5",
+      "device": "cpu",
+      "dtype": "float32",
+      "threads": 4,
+      "interop_threads": 1,
+      "seed": 20261211,
+      "attention": [
+        "eager"
+      ],
+      "model_frozen": true,
+      "parameter_count": 24785089,
+      "pretrained_loading_info": {
+        "missing_keys": 0,
+        "unexpected_keys": 0,
+        "mismatched_keys": 0,
+        "error_msgs": 0
+      },
+      "output_kind": "relative_depth",
+      "output_unit": "arbitrary_model_units_not_meters",
+      "metric_scale_available": false,
+      "pixel_coordinate_frame": "original_RGB_image",
+      "postprocess": "bicubic_interpolate_to_original_H_W_align_corners_false",
+      "normalization_of_output": "none; preserve raw relative values",
+      "calibration_or_metric_accuracy_established": false,
+      "limits": {
+        "max_image_side": 2048,
+        "max_pixels": 4194304,
+        "max_aspect_ratio": 4,
+        "max_processed_pixels": 1100000
+      },
+      "completion_execution_override": "four CPU threads; legacy Day5 implementation and evidence unchanged"
+    },
+    "sam": {
+      "model_id": "facebook/sam2.1-hiera-tiny",
+      "revision": "de431c4043854a71d8101e17995dfe596bf101a5",
+      "files": [
+        {
+          "path": "config.json",
+          "size_bytes": 5695,
+          "sha256": "860aff9751b139d83a4ad7df1e5535416fded533e0ead02625edbefcb9953cce",
+          "git_blob_sha1": "e8fa1e6d6d31299bba32d2f5759c2d156c8a6bd1"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size_bytes": 683,
+          "sha256": "6ebf229ee259368ce4a8d4f2fe893a72b053023710853e257253939e601f583d",
+          "git_blob_sha1": "8499e53cb79bf1786a890021550e6994b9808f39"
+        },
+        {
+          "path": "processor_config.json",
+          "size_bytes": 95,
+          "sha256": "f8a68e865cfad115c1c2763f3d93eca7b1c622da06da2a9273eb437fb2389b6d",
+          "git_blob_sha1": "7556f607c3581a19f545de09d8b3fc98502b9f36"
+        },
+        {
+          "path": "video_preprocessor_config.json",
+          "size_bytes": 705,
+          "sha256": "9fccfe5f464ec38c2f236d0e6a68e95511c80c22132fc2fa4b9f7b65f24fad95",
+          "git_blob_sha1": "aceb9b5b612e726cea11ae4db21c0964629aac3a"
+        },
+        {
+          "path": "model.safetensors",
+          "size_bytes": 155908064,
+          "sha256": "48c14467e5cf9e51870511feb72c89688e82dd74523142c0538b663e193ac2a7",
+          "git_blob_sha1": "09816a33e15303d7936f39a452e297af96c491fe"
+        }
+      ],
+      "implementation": "official Hugging Face Transformers Sam2VideoModel port; not the native facebookresearch/sam2 runtime",
+      "torch": "2.14.1+cpu",
+      "torchvision": "0.29.1+cpu",
+      "transformers": "4.57.6",
+      "numpy": "2.5.5",
+      "device": "cpu",
+      "dtype": "float32",
+      "seed": 20261211,
+      "threads": 4,
+      "interop_threads": 1,
+      "deterministic_algorithms": true,
+      "attention": [
+        "eager"
+      ],
+      "flash_sdp_enabled": false,
+      "pretrained_loading_info": {
+        "missing_keys": 0,
+        "unexpected_keys": 0,
+        "mismatched_keys": 0,
+        "error_msgs": 0
+      },
+      "session_scope": "new independent video session for each track call",
+      "mask_rule": "postprocessed logit > 0",
+      "completion_execution_override": "four CPU threads; legacy Day3 implementation and evidence unchanged"
+    }
+  },
+  "coffee_metric_claim": null,
+  "human_review": "pending",
+  "limitations": [
+    "small fixed subset, not official BOP benchmark",
+    "sensor/oracle-mask geometry is conditional",
+    "PCA axis ambiguity and ICP local minima remain",
+    "no scene timestamps or robot contact truth"
+  ]
+}

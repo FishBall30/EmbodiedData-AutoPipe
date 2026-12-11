@@ -1,0 +1,42 @@
+{
+  "started_at": "2026-12-11T14:32:51.225129+00:00",
+  "status": "completed",
+  "max_concurrent_requests": 2,
+  "tls_verification": true,
+  "ca_bundle": "C:\\Program Files\\Git\\ucrt64\\etc\\ssl\\certs\\ca-bundle.crt",
+  "script_sha256": "72f198868479a8ec271e8c155454ad7a911ec1f9cc7ffb65d26c669f994fe224",
+  "finished_at": "2026-12-11T14:33:08.064522+00:00",
+  "elapsed_seconds": 16.839409800013527,
+  "resources": [
+    {
+      "id": "lerobot/aloha_static_coffee",
+      "status": "completed",
+      "revision": "b144896feb1f37398a862927b22cd3abdf005a6b",
+      "license": "mit"
+    },
+    {
+      "id": "bop-benchmark/tudl",
+      "status": "completed",
+      "revision": "6527f7d4b25d3e2e8dec84529284d9797b15f7b5",
+      "license": "cc-by-sa-4.0"
+    },
+    {
+      "id": "IDEA-Research/grounding-dino-tiny",
+      "status": "completed",
+      "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+      "license": "apache-2.0"
+    },
+    {
+      "id": "facebook/dinov2-small",
+      "status": "completed",
+      "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+      "license": "apache-2.0"
+    },
+    {
+      "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "status": "completed",
+      "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "license": null
+    }
+  ]
+}

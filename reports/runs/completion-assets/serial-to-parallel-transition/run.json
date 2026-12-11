@@ -1,0 +1,13 @@
+{
+  "status": "serial_worker_terminated",
+  "started_at": "2026-12-11T15:07:57.1963177Z",
+  "reason": "Controlled interruption to resume verified existing chunks with four bounded range workers; no data or logs deleted",
+  "worker_pid": 29916,
+  "command": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe -B scripts/fetch_completion_assets.py --resources coffee tudl grounding dinov2 --output D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\completion-assets\\download-20261211T144025597449Z\\fetch",
+  "original_wrapper": "reports/runs/completion-assets/download-20261211T144025597449Z/wrapper.json",
+  "original_inner": "reports/runs/completion-assets/download-20261211T144025597449Z/fetch/run.json",
+  "original_inner_state": "last checkpoint may remain running after external termination; wrapper records actual child exit",
+  "completed_chunk_policy": "recheck range, actual length and SHA before reuse",
+  "partial_policy": "preserve, do not reuse incomplete attempt",
+  "finished_at": "2026-12-11T15:07:57.2406254Z"
+}

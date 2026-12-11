@@ -1,0 +1,1 @@
+HEAD is now at ed0a176 Keep invalid BOP poses explicit and resume only failed geometry

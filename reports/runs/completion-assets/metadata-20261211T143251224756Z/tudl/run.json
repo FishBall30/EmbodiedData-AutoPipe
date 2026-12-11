@@ -1,0 +1,43 @@
+{
+  "id": "bop-benchmark/tudl",
+  "kind": "datasets",
+  "started_at": "2026-12-11T14:32:51.233923+00:00",
+  "status": "completed",
+  "requests": [
+    {
+      "request_url": "https://huggingface.co/api/datasets/bop-benchmark/tudl?blobs=true",
+      "file": "current.json",
+      "started_at": "2026-12-11T14:32:51.233930+00:00",
+      "finished_at": "2026-12-11T14:32:52.262189+00:00",
+      "http_status": 200,
+      "final_host": "huggingface.co",
+      "bytes": 2165,
+      "sha256": "e09665b4b1541ae33793512587c52ec7830bf8d58e60d3b9d7e962c23c0682a2"
+    },
+    {
+      "request_url": "https://huggingface.co/api/datasets/bop-benchmark/tudl/revision/6527f7d4b25d3e2e8dec84529284d9797b15f7b5?blobs=true",
+      "file": "pinned.json",
+      "started_at": "2026-12-11T14:32:52.262292+00:00",
+      "finished_at": "2026-12-11T14:32:53.474912+00:00",
+      "http_status": 200,
+      "final_host": "huggingface.co",
+      "bytes": 2165,
+      "sha256": "e09665b4b1541ae33793512587c52ec7830bf8d58e60d3b9d7e962c23c0682a2"
+    },
+    {
+      "request_url": "https://huggingface.co/datasets/bop-benchmark/tudl/resolve/6527f7d4b25d3e2e8dec84529284d9797b15f7b5/README.md",
+      "file": "README.md",
+      "started_at": "2026-12-11T14:32:53.475016+00:00",
+      "finished_at": "2026-12-11T14:32:55.726337+00:00",
+      "http_status": 200,
+      "final_host": "huggingface.co",
+      "bytes": 33,
+      "sha256": "f35ac7b30195da3b9b01d156fe7f0626e0ae4ac7f6d5757eb0b6ee3b8f31dcab"
+    }
+  ],
+  "revision": "6527f7d4b25d3e2e8dec84529284d9797b15f7b5",
+  "license": "cc-by-sa-4.0",
+  "files": 9,
+  "total_repository_bytes": 61868314563,
+  "finished_at": "2026-12-11T14:32:55.726760+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "record_kind": "transcription_of_actual_tool_result",
+  "actual_execution_timestamp": null,
+  "timestamp_note": "Exact original start/end time was not captured; no reconstructed execution timestamp is claimed.",
+  "failed_python_command": ".venv/Scripts/python.exe -B -c \"import ast,pathlib; p=pathlib.Path('reports/build_completion_delivery.py'); ast.parse(p.read_text()); print('delivery builder syntax valid; no result generated')\"",
+  "observed_exception": "UnicodeDecodeError: 'gbk' codec can't decode byte 0xa4 in position 14855: illegal multibyte sequence",
+  "raw_separate_stdout_stderr_available": false,
+  "outer_shell_exit_code": 0,
+  "exit_note": "The shell also executed subsequent read-only progress commands. Its final zero code did not mean this Python AST check passed.",
+  "correction": "Explicit read_text(encoding='utf-8') in the diagnostic command; the subsequent actual AST check passed. No experiment source/result was altered by this correction."
+}

@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-12-11T15:50:01.222654+00:00",
+  "script_sha256": "c66b8874f72402242ceaf60e7d90a59b354777d544295220e031f8b89d8fcddd",
+  "files": [
+    {
+      "path": "docs/completion_walkthrough.md",
+      "size_bytes": 13747,
+      "sha256": "db32fd55b9cc7108897487b5d8b0c6150b67399580d1ad7bf40c12c68f59d478",
+      "index_matches_disk": true
+    },
+    {
+      "path": "scripts/record_completion.py",
+      "size_bytes": 12653,
+      "sha256": "68c728839fe5ba77de30f44aeee31dd0df47bab4dc3759ccb2eb183732b76bac",
+      "index_matches_disk": true
+    },
+    {
+      "path": "scripts/verify_completion_clone.py",
+      "size_bytes": 15005,
+      "sha256": "8ca13513c8fcaf15000639a5ce72b574d553ed2f59bb7b4ccd1413b6d0161ad9",
+      "index_matches_disk": true
+    },
+    {
+      "path": "tests/test_completion_recording.py",
+      "size_bytes": 3677,
+      "sha256": "b51c2f7dddb638fde5500721085fcf3e2505be877026e99b81c3ddfa2c2150ef",
+      "index_matches_disk": true
+    }
+  ],
+  "staged_files": 4,
+  "staged_bytes": 45082,
+  "large_over_10MB": [],
+  "credential_pattern_matches": [],
+  "unexpected_tracked_asset_paths": [],
+  "all_index_bytes_match": true,
+  "passed": true
+}

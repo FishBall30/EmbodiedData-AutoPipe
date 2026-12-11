@@ -2,9 +2,20 @@
 
 ## 原规划 Day8–9 补全阶段：真实数据与多模型流水线
 
-当前正在实施完整扩展，范围和阈值已在[冻结协议](docs/completion_scope.md)预先写明。新增真实 ALOHA coffee 的50集、55,000帧来源适配，视觉只取每集5帧，共250个关键帧；自动 GroundingDINO 检测→SAM2 分段双向传播、DINOv2 密度、相对深度、Qwen-VL 严格语义候选、异常编辑基准和五维覆盖矩阵均已有可执行代码。独立 BOP TUD-L 分支使用6张校准/12张留出图片，提供有GT框的SAM分割评价、冻结逆深度校准与条件ICP位姿误差。**完整正式实验尚待本阶段 run.json 完成，不能把已通过的开发smoke称成50集结果。**
+2026-12-12已完成这轮可执行模型、信号与分析实验：真实 ALOHA coffee 50集、55,000帧完整解码，固定每集5帧、共250帧实际运行 GroundingDINO→SAM2、相对深度及DINOv2；50集各一次本机Qwen-VL；完整状态序列自动分割；另以独立BOP数据做条件几何评价。范围和阈值见[冻结协议](docs/completion_scope.md)，真实结果及失败见[实验记录](docs/experiments/2026-12-12-completion.md)。**这不代表全部模型效果良好，也不代表人工标注与coffee物理标定已补齐。**
 
-学习入口：[逐步运行、原理与面试追问](docs/completion_walkthrough.md) · [五道基础题与IoU/NMS/ICP/滤波/BFS/NumPy卷积](docs/day8_day9_algorithms.md)。源图、mask、深度、点云、语义原文和模型权重留在ignored本地；GitHub公开代码、固定来源、真实原始执行日志和聚合证据。新clone复用显式记录的环境及逐文件核验的缓存，不称新环境/重新下载。
+| 实际验收 | 结果 | 解释边界 |
+| --- | --- | --- |
+| 新代码克隆与审计 | 最新315项测试；独立审计15/15 | 环境/缓存显式核验复用，不能称全新环境 |
+| 自动分割/跟踪 | 1,390个mask，纯传播215个可比/26个低一致 | 一致性不是独立mask准确率，人审pending |
+| 本机VLM | 严格契约3/50通过、47/50失败 | 没有修写输出或测试提示调优；不是语义成功率 |
+| 独立BOP深度/SAM | 12张留出MAE0.3152 m；GT框条件microIoU0.7938 | 6张用于校准，不是coffee米制度量或自动检测准确率 |
+| 独立BOP姿态 | 12固定对中5可评、7排除；ICP收敛0/5 | 未收敛的最终估计保留，不能称成功定位 |
+| 原生信号/编辑基准 | 55,000行→1,925候选段；12个编辑/控制case | 无语义边界GT；状态跳变Precision0.5，mask漂移0.2857 |
+
+原A1视觉阶段完成后因无效BOP姿态注释失败；[A5恢复](reports/runs/20261212T012628365045+0800-completion-cpu_resume/run.json)保留失败并只重做几何，前三阶段按A1产物哈希继承。[独立审计](reports/runs/completion-evidence-audit/formal-v1/result.json)核对各A提交、原始流、资产、像素/配对和实际统计，未重复模型推理。[11项验收表](reports/completion_requirement_evidence.json)保留`human_pending`、`blocked_input`与独立数据替代范围，不能统一写成全部目标已验证。
+
+学习入口：[逐步运行、原理与面试追问](docs/completion_walkthrough.md) · [模型笔记](docs/completion_model_notes.md) · [K/SE(3)、6D旋转与数据生态](docs/geometry_and_data_ecosystem.md) · [原生信号切分](docs/signal_segmentation_walkthrough.md) · [五道基础题与IoU/NMS/ICP/滤波/BFS/NumPy卷积](docs/day8_day9_algorithms.md)。视频、mask数组、深度、点云、语义全文和权重留在ignored本地；公开代码、来源、原始执行日志和聚合证据，另公开一张预指定development示例的[MIT来源归属面板](reports/figures/completion-coffee-development-episode1-sample0.attribution.json)。新clone复用显式记录的环境及逐文件核验缓存，不称新环境/重新下载。
 
 coffee缺少K、米制深度和独立人审，物理接触/空抓与真实任务成功率仍不可评；BOP的条件几何成绩不会移植成coffee的6D成绩。Qwen-VL权重为研究/评价许可，其他资源许可证分别见[第三方声明](THIRD_PARTY_NOTICES.md)。以下Day2–5段落保留其当时的历史状态。
 

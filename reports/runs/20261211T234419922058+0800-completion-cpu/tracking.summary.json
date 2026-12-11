@@ -1,0 +1,671 @@
+{
+  "status": "completed",
+  "stage": "tracking",
+  "source": {
+    "repo_id": "lerobot/aloha_static_coffee",
+    "revision": "b144896feb1f37398a862927b22cd3abdf005a6b",
+    "license": "mit",
+    "files": [
+      {
+        "path": "README.md",
+        "size_bytes": 6505,
+        "sha256": "da783ef780c38b7a85c85db2a03dad304adfcd1de48b69b0618cf1eeab4024c8"
+      },
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size_bytes": 3328560,
+        "sha256": "ed62be90cd794f6672b26485be2b01af47409ba4cd31042fe261ddc79090bcc1"
+      },
+      {
+        "path": "meta/episodes/chunk-000/file-000.parquet",
+        "size_bytes": 130265,
+        "sha256": "171893969f80829430ee6e91c4a92a0a07cb2ebf57ae14a93bc103eaf91a2524"
+      },
+      {
+        "path": "meta/info.json",
+        "size_bytes": 4481,
+        "sha256": "b01266672ae75793cfc0ad4d769ae8601a194ec009b0cac4b443df70b517757e"
+      },
+      {
+        "path": "meta/stats.json",
+        "size_bytes": 13071,
+        "sha256": "af2a2878202a471d947001071891eb4659e2a53ebccc6c28ca78a94793dbcded"
+      },
+      {
+        "path": "meta/tasks.parquet",
+        "size_bytes": 2819,
+        "sha256": "47a2c7bbf780465f2486ce35f44f9b2e6be23d4c58c6798b09d753b7f581a74c"
+      },
+      {
+        "path": "videos/observation.images.cam_high/chunk-000/file-000.mp4",
+        "size_bytes": 502453985,
+        "sha256": "ee637bd6e56353ecc762bc7408f76c430674b0536e5a0a2eb51bf4e3640942f0"
+      }
+    ]
+  },
+  "source_type": "real_robot",
+  "episodes": 50,
+  "sampled_frames": 250,
+  "episode_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "config_sha256": "144801dace9d6057361f85c71629a11318ced0abf321fe11da57355a59d62126",
+  "samples_manifest_sha256": "37abf1a9791c82ebc5f25243493868e97b0d12d641755a04f679313d589e6f28",
+  "models": {
+    "sam": {
+      "model_id": "facebook/sam2.1-hiera-tiny",
+      "revision": "de431c4043854a71d8101e17995dfe596bf101a5",
+      "files": [
+        {
+          "path": "config.json",
+          "size_bytes": 5695,
+          "sha256": "860aff9751b139d83a4ad7df1e5535416fded533e0ead02625edbefcb9953cce",
+          "git_blob_sha1": "e8fa1e6d6d31299bba32d2f5759c2d156c8a6bd1"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size_bytes": 683,
+          "sha256": "6ebf229ee259368ce4a8d4f2fe893a72b053023710853e257253939e601f583d",
+          "git_blob_sha1": "8499e53cb79bf1786a890021550e6994b9808f39"
+        },
+        {
+          "path": "processor_config.json",
+          "size_bytes": 95,
+          "sha256": "f8a68e865cfad115c1c2763f3d93eca7b1c622da06da2a9273eb437fb2389b6d",
+          "git_blob_sha1": "7556f607c3581a19f545de09d8b3fc98502b9f36"
+        },
+        {
+          "path": "video_preprocessor_config.json",
+          "size_bytes": 705,
+          "sha256": "9fccfe5f464ec38c2f236d0e6a68e95511c80c22132fc2fa4b9f7b65f24fad95",
+          "git_blob_sha1": "aceb9b5b612e726cea11ae4db21c0964629aac3a"
+        },
+        {
+          "path": "model.safetensors",
+          "size_bytes": 155908064,
+          "sha256": "48c14467e5cf9e51870511feb72c89688e82dd74523142c0538b663e193ac2a7",
+          "git_blob_sha1": "09816a33e15303d7936f39a452e297af96c491fe"
+        }
+      ],
+      "implementation": "official Hugging Face Transformers Sam2VideoModel port; not the native facebookresearch/sam2 runtime",
+      "torch": "2.14.1+cpu",
+      "torchvision": "0.29.1+cpu",
+      "transformers": "4.57.6",
+      "numpy": "2.5.5",
+      "device": "cpu",
+      "dtype": "float32",
+      "seed": 20261211,
+      "threads": 4,
+      "interop_threads": 1,
+      "deterministic_algorithms": true,
+      "attention": [
+        "eager"
+      ],
+      "flash_sdp_enabled": false,
+      "pretrained_loading_info": {
+        "missing_keys": 0,
+        "unexpected_keys": 0,
+        "mismatched_keys": 0,
+        "error_msgs": 0
+      },
+      "session_scope": "new independent video session for each track call",
+      "mask_rule": "postprocessed logit > 0",
+      "completion_execution_override": "four CPU threads; legacy Day3 implementation and evidence unchanged"
+    }
+  },
+  "counts": [
+    {
+      "episode_id": 0,
+      "frames": 5,
+      "masks": 26,
+      "comparable": 11,
+      "low_consistency": 1,
+      "propagation_only_comparable": 4,
+      "propagation_only_low": 1,
+      "redetection_low_iou": 2
+    },
+    {
+      "episode_id": 1,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 13,
+      "low_consistency": 0,
+      "propagation_only_comparable": 5,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 2,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 11,
+      "low_consistency": 3,
+      "propagation_only_comparable": 3,
+      "propagation_only_low": 3,
+      "redetection_low_iou": 5
+    },
+    {
+      "episode_id": 3,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 11,
+      "low_consistency": 1,
+      "propagation_only_comparable": 3,
+      "propagation_only_low": 1,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 4,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 13,
+      "low_consistency": 1,
+      "propagation_only_comparable": 5,
+      "propagation_only_low": 1,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 5,
+      "frames": 5,
+      "masks": 26,
+      "comparable": 11,
+      "low_consistency": 0,
+      "propagation_only_comparable": 4,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 6,
+      "frames": 5,
+      "masks": 30,
+      "comparable": 13,
+      "low_consistency": 0,
+      "propagation_only_comparable": 4,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 7,
+      "frames": 5,
+      "masks": 26,
+      "comparable": 9,
+      "low_consistency": 0,
+      "propagation_only_comparable": 2,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 8,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 13,
+      "low_consistency": 0,
+      "propagation_only_comparable": 5,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 1
+    },
+    {
+      "episode_id": 9,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 13,
+      "low_consistency": 0,
+      "propagation_only_comparable": 5,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 1
+    },
+    {
+      "episode_id": 10,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 13,
+      "low_consistency": 1,
+      "propagation_only_comparable": 5,
+      "propagation_only_low": 1,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 11,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 11,
+      "low_consistency": 1,
+      "propagation_only_comparable": 3,
+      "propagation_only_low": 1,
+      "redetection_low_iou": 1
+    },
+    {
+      "episode_id": 12,
+      "frames": 5,
+      "masks": 30,
+      "comparable": 15,
+      "low_consistency": 0,
+      "propagation_only_comparable": 6,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 2
+    },
+    {
+      "episode_id": 13,
+      "frames": 5,
+      "masks": 26,
+      "comparable": 9,
+      "low_consistency": 0,
+      "propagation_only_comparable": 2,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 14,
+      "frames": 5,
+      "masks": 30,
+      "comparable": 15,
+      "low_consistency": 0,
+      "propagation_only_comparable": 6,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 15,
+      "frames": 5,
+      "masks": 30,
+      "comparable": 15,
+      "low_consistency": 2,
+      "propagation_only_comparable": 6,
+      "propagation_only_low": 2,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 16,
+      "frames": 5,
+      "masks": 30,
+      "comparable": 13,
+      "low_consistency": 1,
+      "propagation_only_comparable": 4,
+      "propagation_only_low": 1,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 17,
+      "frames": 5,
+      "masks": 30,
+      "comparable": 15,
+      "low_consistency": 0,
+      "propagation_only_comparable": 6,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 2
+    },
+    {
+      "episode_id": 18,
+      "frames": 5,
+      "masks": 26,
+      "comparable": 11,
+      "low_consistency": 1,
+      "propagation_only_comparable": 4,
+      "propagation_only_low": 1,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 19,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 11,
+      "low_consistency": 0,
+      "propagation_only_comparable": 3,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 1
+    },
+    {
+      "episode_id": 20,
+      "frames": 5,
+      "masks": 30,
+      "comparable": 14,
+      "low_consistency": 1,
+      "propagation_only_comparable": 5,
+      "propagation_only_low": 1,
+      "redetection_low_iou": 2
+    },
+    {
+      "episode_id": 21,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 13,
+      "low_consistency": 0,
+      "propagation_only_comparable": 5,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 22,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 11,
+      "low_consistency": 0,
+      "propagation_only_comparable": 3,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 1
+    },
+    {
+      "episode_id": 23,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 13,
+      "low_consistency": 0,
+      "propagation_only_comparable": 5,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 24,
+      "frames": 5,
+      "masks": 26,
+      "comparable": 11,
+      "low_consistency": 2,
+      "propagation_only_comparable": 4,
+      "propagation_only_low": 2,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 25,
+      "frames": 5,
+      "masks": 30,
+      "comparable": 15,
+      "low_consistency": 1,
+      "propagation_only_comparable": 6,
+      "propagation_only_low": 1,
+      "redetection_low_iou": 2
+    },
+    {
+      "episode_id": 26,
+      "frames": 5,
+      "masks": 26,
+      "comparable": 9,
+      "low_consistency": 1,
+      "propagation_only_comparable": 2,
+      "propagation_only_low": 1,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 27,
+      "frames": 5,
+      "masks": 26,
+      "comparable": 9,
+      "low_consistency": 1,
+      "propagation_only_comparable": 2,
+      "propagation_only_low": 1,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 28,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 11,
+      "low_consistency": 0,
+      "propagation_only_comparable": 3,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 29,
+      "frames": 5,
+      "masks": 26,
+      "comparable": 11,
+      "low_consistency": 1,
+      "propagation_only_comparable": 4,
+      "propagation_only_low": 1,
+      "redetection_low_iou": 2
+    },
+    {
+      "episode_id": 30,
+      "frames": 5,
+      "masks": 30,
+      "comparable": 15,
+      "low_consistency": 0,
+      "propagation_only_comparable": 6,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 31,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 13,
+      "low_consistency": 0,
+      "propagation_only_comparable": 5,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 1
+    },
+    {
+      "episode_id": 32,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 13,
+      "low_consistency": 1,
+      "propagation_only_comparable": 5,
+      "propagation_only_low": 1,
+      "redetection_low_iou": 1
+    },
+    {
+      "episode_id": 33,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 13,
+      "low_consistency": 0,
+      "propagation_only_comparable": 5,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 1
+    },
+    {
+      "episode_id": 34,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 13,
+      "low_consistency": 0,
+      "propagation_only_comparable": 5,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 1
+    },
+    {
+      "episode_id": 35,
+      "frames": 5,
+      "masks": 30,
+      "comparable": 15,
+      "low_consistency": 1,
+      "propagation_only_comparable": 6,
+      "propagation_only_low": 1,
+      "redetection_low_iou": 3
+    },
+    {
+      "episode_id": 36,
+      "frames": 5,
+      "masks": 26,
+      "comparable": 10,
+      "low_consistency": 1,
+      "propagation_only_comparable": 3,
+      "propagation_only_low": 1,
+      "redetection_low_iou": 2
+    },
+    {
+      "episode_id": 37,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 13,
+      "low_consistency": 0,
+      "propagation_only_comparable": 5,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 38,
+      "frames": 5,
+      "masks": 26,
+      "comparable": 11,
+      "low_consistency": 0,
+      "propagation_only_comparable": 4,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 39,
+      "frames": 5,
+      "masks": 26,
+      "comparable": 11,
+      "low_consistency": 0,
+      "propagation_only_comparable": 4,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 40,
+      "frames": 5,
+      "masks": 26,
+      "comparable": 9,
+      "low_consistency": 0,
+      "propagation_only_comparable": 2,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 41,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 13,
+      "low_consistency": 2,
+      "propagation_only_comparable": 5,
+      "propagation_only_low": 2,
+      "redetection_low_iou": 1
+    },
+    {
+      "episode_id": 42,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 11,
+      "low_consistency": 0,
+      "propagation_only_comparable": 3,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 43,
+      "frames": 5,
+      "masks": 26,
+      "comparable": 11,
+      "low_consistency": 0,
+      "propagation_only_comparable": 4,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 44,
+      "frames": 5,
+      "masks": 30,
+      "comparable": 15,
+      "low_consistency": 1,
+      "propagation_only_comparable": 6,
+      "propagation_only_low": 1,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 45,
+      "frames": 5,
+      "masks": 26,
+      "comparable": 11,
+      "low_consistency": 1,
+      "propagation_only_comparable": 4,
+      "propagation_only_low": 1,
+      "redetection_low_iou": 2
+    },
+    {
+      "episode_id": 46,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 13,
+      "low_consistency": 0,
+      "propagation_only_comparable": 5,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 47,
+      "frames": 5,
+      "masks": 26,
+      "comparable": 11,
+      "low_consistency": 0,
+      "propagation_only_comparable": 4,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 48,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 13,
+      "low_consistency": 0,
+      "propagation_only_comparable": 5,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 0
+    },
+    {
+      "episode_id": 49,
+      "frames": 5,
+      "masks": 28,
+      "comparable": 13,
+      "low_consistency": 0,
+      "propagation_only_comparable": 5,
+      "propagation_only_low": 0,
+      "redetection_low_iou": 1
+    }
+  ],
+  "source_mask_accuracy": null,
+  "human_review": "pending",
+  "metric_depth": null,
+  "scope": "five sparse keyframes per episode, not original 50 FPS full video"
+}

@@ -1,0 +1,19 @@
+{"scene": "000001", "image_id": 0, "phase": "calibration", "processed": 1}
+{"scene": "000001", "image_id": 65, "phase": "calibration", "processed": 2}
+{"scene": "000001", "image_id": 102, "phase": "heldout", "processed": 3}
+{"scene": "000001", "image_id": 112, "phase": "heldout", "processed": 4}
+{"scene": "000001", "image_id": 169, "phase": "heldout", "processed": 5}
+{"scene": "000001", "image_id": 193, "phase": "heldout", "processed": 6}
+{"scene": "000002", "image_id": 3, "phase": "calibration", "processed": 7}
+{"scene": "000002", "image_id": 44, "phase": "calibration", "processed": 8}
+{"scene": "000002", "image_id": 151, "phase": "heldout", "processed": 9}
+{"scene": "000002", "image_id": 207, "phase": "heldout", "processed": 10}
+{"scene": "000002", "image_id": 309, "phase": "heldout", "processed": 11}
+{"scene": "000002", "image_id": 329, "phase": "heldout", "processed": 12}
+{"scene": "000003", "image_id": 4, "phase": "calibration", "processed": 13}
+{"scene": "000003", "image_id": 21, "phase": "calibration", "processed": 14}
+{"scene": "000003", "image_id": 43, "phase": "heldout", "processed": 15}
+{"scene": "000003", "image_id": 85, "phase": "heldout", "processed": 16}
+{"scene": "000003", "image_id": 118, "phase": "heldout", "processed": 17}
+{"scene": "000003", "image_id": 184, "phase": "heldout", "processed": 18}
+{"status": "completed", "frames": 18, "pose_pairs": 12}

@@ -1,0 +1,18 @@
+propagate in video:   0%|          | 0/1 [00:00<?, ?it/s]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 1/1 [00:00<00:00, 940.64it/s]
+propagate in video:   0%|          | 0/1 [00:00<?, ?it/s]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 1/1 [00:00<00:00, 550.36it/s]
+propagate in video:   0%|          | 0/1 [00:00<?, ?it/s]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 1/1 [00:00<00:00, 843.25it/s]
+propagate in video:   0%|          | 0/1 [00:00<?, ?it/s]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 1/1 [00:00<00:00, 694.31it/s]
+propagate in video:   0%|          | 0/1 [00:00<?, ?it/s]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 1/1 [00:00<00:00, 1022.50it/s]
+propagate in video:   0%|          | 0/1 [00:00<?, ?it/s]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 1/1 [00:00<00:00, 534.85it/s]
+propagate in video:   0%|          | 0/1 [00:00<?, ?it/s]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 1/1 [00:00<00:00, 593.25it/s]
+propagate in video:   0%|          | 0/1 [00:00<?, ?it/s]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 1/1 [00:00<00:00, 598.25it/s]
+propagate in video:   0%|          | 0/1 [00:00<?, ?it/s]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 1/1 [00:00<00:00, 368.63it/s]
+propagate in video:   0%|          | 0/1 [00:00<?, ?it/s]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 1/1 [00:00<00:00, 1050.68it/s]
+propagate in video:   0%|          | 0/1 [00:00<?, ?it/s]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 1/1 [00:00<00:00, 526.33it/s]
+propagate in video:   0%|          | 0/1 [00:00<?, ?it/s]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 1/1 [00:00<00:00, 929.38it/s]
+propagate in video:   0%|          | 0/1 [00:00<?, ?it/s]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 1/1 [00:00<00:00, 520.00it/s]
+propagate in video:   0%|          | 0/1 [00:00<?, ?it/s]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 1/1 [00:00<00:00, 704.93it/s]
+propagate in video:   0%|          | 0/1 [00:00<?, ?it/s]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 1/1 [00:00<00:00, 1005.83it/s]
+propagate in video:   0%|          | 0/1 [00:00<?, ?it/s]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 1/1 [00:00<00:00, 1223.54it/s]
+propagate in video:   0%|          | 0/1 [00:00<?, ?it/s]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 1/1 [00:00<00:00, 727.55it/s]
+propagate in video:   0%|          | 0/1 [00:00<?, ?it/s]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 1/1 [00:00<00:00, 906.09it/s]

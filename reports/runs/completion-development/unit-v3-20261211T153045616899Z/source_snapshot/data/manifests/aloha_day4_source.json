@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "dataset_id": "lerobot/aloha_sim_insertion_human",
+  "revision": "a7de9cf6a59d1ad641d4c8e17e4f586abfe70580",
+  "source_type": "simulation",
+  "episode_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "selection": "first ten contiguous episodes, fixed before Day 4 model results; same source/task, not ten independent scenes",
+  "license_declared_by_dataset_card": "MIT",
+  "license_source": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/blob/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/README.md",
+  "metadata_source": "https://huggingface.co/api/datasets/lerobot/aloha_sim_insertion_human/tree/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580?recursive=true&expand=false&limit=1000",
+  "official_tree_sha256": "0bc6231a893daa8d2f8aba39e4624a9b0fa6a937e0b29adbb75fe28fdcf4cecf",
+  "hash_status": "Expected Git blob or LFS content SHA256 from pinned official metadata; fetch verifies actual bytes.",
+  "total_expected_bytes": 18225409,
+  "files": [
+    {
+      "path": "README.md",
+      "expected_size_bytes": 4138,
+      "git_blob_sha1": "df7a0da4b692210206d8a3639eeb346a1e526a21"
+    },
+    {
+      "path": "data/chunk-000/episode_000000.parquet",
+      "expected_size_bytes": 64723,
+      "expected_sha256": "2dd2ee999dbc8727df7183199050cd9deafc8f190cdcc571eab282b85faa14ce"
+    },
+    {
+      "path": "data/chunk-000/episode_000001.parquet",
+      "expected_size_bytes": 64162,
+      "expected_sha256": "ca307ae42803f7eabda91a0381df48093897eb40d3d050d3b8f0f43665b36ef5"
+    },
+    {
+      "path": "data/chunk-000/episode_000002.parquet",
+      "expected_size_bytes": 64599,
+      "expected_sha256": "fb79b9e15716137ae5c0f7ff9f2da8ad791f571409c98b539205c54d724bd65f"
+    },
+    {
+      "path": "data/chunk-000/episode_000003.parquet",
+      "expected_size_bytes": 64701,
+      "expected_sha256": "27f1140d915838fc7db85f9350785639f2ba887bee9d4ef2da86c4a0464312f7"
+    },
+    {
+      "path": "data/chunk-000/episode_000004.parquet",
+      "expected_size_bytes": 65817,
+      "expected_sha256": "1fa3cfba5f0d1c32ab1236290e286d8389d0a4bb1f3af31e18aba1efc06c0b98"
+    },
+    {
+      "path": "data/chunk-000/episode_000005.parquet",
+      "expected_size_bytes": 64736,
+      "expected_sha256": "6d458b9f481fde21958b5844f974272fdb0a045593d58bb33c17452543ada02e"
+    },
+    {
+      "path": "data/chunk-000/episode_000006.parquet",
+      "expected_size_bytes": 64710,
+      "expected_sha256": "63414657d78cb59c77f61590dc43eda82df6496500dd8cd000706c3b7c81db48"
+    },
+    {
+      "path": "data/chunk-000/episode_000007.parquet",
+      "expected_size_bytes": 65799,
+      "expected_sha256": "d4d10e52ec5e5f07874e6ad2af5e25e4864bdf384273a4de282ff8d3fc5adaed"
+    },
+    {
+      "path": "data/chunk-000/episode_000008.parquet",
+      "expected_size_bytes": 65768,
+      "expected_sha256": "52d6d131bb7a39da6682d7f5f03ea75b1ea18f3c8e29efa5947791213852c99e"
+    },
+    {
+      "path": "data/chunk-000/episode_000009.parquet",
+      "expected_size_bytes": 65969,
+      "expected_sha256": "2fcff36af12166a2b573922da2af9612e68e69030555b1db0501384b379967b8"
+    },
+    {
+      "path": "meta/episodes.jsonl",
+      "expected_size_bytes": 4140,
+      "git_blob_sha1": "be225654eb753e43b5677ad68acc74ba6070f2b2"
+    },
+    {
+      "path": "meta/info.json",
+      "expected_size_bytes": 3369,
+      "git_blob_sha1": "9937499a3e6dde897ca96cbfbca2b6b8f587ec56"
+    },
+    {
+      "path": "meta/tasks.jsonl",
+      "expected_size_bytes": 61,
+      "git_blob_sha1": "87784f765c5d19345c2d7473dbfe2ef3a3fbccb0"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000000.mp4",
+      "expected_size_bytes": 1788513,
+      "expected_sha256": "5a57aade7d8510ef1cc8778f90cfa86749c95fa0c5a5e80cb166b2edd0f7189a"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000001.mp4",
+      "expected_size_bytes": 1797879,
+      "expected_sha256": "26fb79228e3192bec4604f42e530ce58b452134244edb43907e4ab6941574b79"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000002.mp4",
+      "expected_size_bytes": 1737258,
+      "expected_sha256": "158d47fc66e5c937b21709f46f673d746ae4bd73f203352ae560a60ef59fb853"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000003.mp4",
+      "expected_size_bytes": 1765726,
+      "expected_sha256": "93301fe9f4edb23db670be238a936f4a6ebf1af16eed9bd353d7267fec881f34"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000004.mp4",
+      "expected_size_bytes": 1820457,
+      "expected_sha256": "592cb66930533acd77dc94fa98203b8011aee6567937be61a99f9062072aa118"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000005.mp4",
+      "expected_size_bytes": 1719073,
+      "expected_sha256": "932b9f3c9505ca2d6a3348dd1537de45656a67d46bc45fbe7d851d18b6a6dce1"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000006.mp4",
+      "expected_size_bytes": 1762401,
+      "expected_sha256": "f1593573c86392cd73c1c2c984b01ce9399dc64196c86c960f3cf6177bc54785"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000007.mp4",
+      "expected_size_bytes": 1717125,
+      "expected_sha256": "2b12e74974b3b69c3a4b37ede19abb270dea68825e880967d5f64ada1b94a7a5"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000008.mp4",
+      "expected_size_bytes": 1720137,
+      "expected_sha256": "39887a00441d6cadcb7ef30d455cfaff3485e786cce5a8fddd2f73833e2aa095"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000009.mp4",
+      "expected_size_bytes": 1734148,
+      "expected_sha256": "693388697c8580fb8f583e53c33327d176c2395bef6be2a8f35744fc18313c96"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "facebook/dinov2-small",
+  "kind": "models",
+  "started_at": "2026-12-11T14:32:57.394037+00:00",
+  "status": "completed",
+  "requests": [
+    {
+      "request_url": "https://huggingface.co/api/models/facebook/dinov2-small?blobs=true",
+      "file": "current.json",
+      "started_at": "2026-12-11T14:32:57.394053+00:00",
+      "finished_at": "2026-12-11T14:32:58.414461+00:00",
+      "http_status": 200,
+      "final_host": "huggingface.co",
+      "bytes": 4653,
+      "sha256": "7be47f2f08d344256189be7e04c7ee2b2a07d430d435b1b767439cea1f4b6814"
+    },
+    {
+      "request_url": "https://huggingface.co/api/models/facebook/dinov2-small/revision/ed25f3a31f01632728cabb09d1542f84ab7b0056?blobs=true",
+      "file": "pinned.json",
+      "started_at": "2026-12-11T14:32:58.414607+00:00",
+      "finished_at": "2026-12-11T14:32:59.490182+00:00",
+      "http_status": 200,
+      "final_host": "huggingface.co",
+      "bytes": 4653,
+      "sha256": "bbced5bf3c170e1ac92f0849b2e75fcc9380a4fd4039d8a6669aa5d3214c7aa8"
+    },
+    {
+      "request_url": "https://huggingface.co/facebook/dinov2-small/resolve/ed25f3a31f01632728cabb09d1542f84ab7b0056/README.md",
+      "file": "README.md",
+      "started_at": "2026-12-11T14:32:59.490313+00:00",
+      "finished_at": "2026-12-11T14:33:01.386784+00:00",
+      "http_status": 200,
+      "final_host": "huggingface.co",
+      "bytes": 3033,
+      "sha256": "4c20dca454a8e5c670e8de5c7e6040f512aeca5438516f7623eedc4e3b00599c"
+    }
+  ],
+  "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+  "license": "apache-2.0",
+  "files": 6,
+  "total_repository_bytes": 176552592,
+  "finished_at": "2026-12-11T14:33:01.386909+00:00"
+}

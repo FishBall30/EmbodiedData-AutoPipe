@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "source_revision": "a7de9cf6a59d1ad641d4c8e17e4f586abfe70580",
+  "coordinate_system": "original 640x480 RGB pixel x,y; origin top-left",
+  "prompt_source": "Root AI visual inspection of actual decoded original frame 0; episodes 0-2 retain Day 3 points, episodes 3-9 selected from the full contact sheet with original-frame inspection of episodes 3/5/9. Not human ground truth or automatic object discovery.",
+  "human_review_status": "pending",
+  "objects": [
+    {
+      "object_id": 1,
+      "description": "red visible object; appearance label, not verified physical identity"
+    },
+    {
+      "object_id": 2,
+      "description": "blue visible object; appearance label, not verified physical identity"
+    }
+  ],
+  "episodes": [
+    {
+      "episode_index": 0,
+      "frame_index": 0,
+      "prompts": [
+        {
+          "object_id": 1,
+          "points": [
+            [
+              381,
+              263
+            ]
+          ],
+          "labels": [
+            1
+          ]
+        },
+        {
+          "object_id": 2,
+          "points": [
+            [
+              261,
+              286
+            ]
+          ],
+          "labels": [
+            1
+          ]
+        }
+      ],
+      "rgb_sha256": "a46c9aa6f6be5ac8c1b739b247e1b81035eea1cd3ec284c80d251b6d56576dd5"
+    },
+    {
+      "episode_index": 1,
+      "frame_index": 0,
+      "prompts": [
+        {
+          "object_id": 1,
+          "points": [
+            [
+              377,
+              263
+            ]
+          ],
+          "labels": [
+            1
+          ]
+        },
+        {
+          "object_id": 2,
+          "points": [
+            [
+              252,
+              309
+            ]
+          ],
+          "labels": [
+            1
+          ]
+        }
+      ],
+      "rgb_sha256": "f7dd1d12144c5cafcfb0800012e2f8e48e4ca72bf3455298ceac0f454fea5485"
+    },
+    {
+      "episode_index": 2,
+      "frame_index": 0,
+      "prompts": [
+        {
+          "object_id": 1,
+          "points": [
+            [
+              390,
+              318
+            ]
+          ],
+          "labels": [
+            1
+          ]
+        },
+        {
+          "object_id": 2,
+          "points": [
+            [
+              270,
+              280
+            ]
+          ],
+          "labels": [
+            1
+          ]
+        }
+      ],
+      "rgb_sha256": "ce11317e9ad1b8c1d4e4ed18411f06c3666a335a15d8c18b1bd5547456f05e76"
+    },
+    {
+      "episode_index": 3,
+      "frame_index": 0,
+      "rgb_sha256": "a817c2ebbb6ce1cfe39a70f4a130e76d884f4410631f43d8a8766122421abcbd",
+      "prompts": [
+        {
+          "object_id": 1,
+          "points": [
+            [
+              367,
+              318
+            ]
+          ],
+          "labels": [
+            1
+          ]
+        },
+        {
+          "object_id": 2,
+          "points": [
+            [
+              269,
+              287
+            ]
+          ],
+          "labels": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "episode_index": 4,
+      "frame_index": 0,
+      "rgb_sha256": "60274a14cfb0a5b0d310863a5d11404d0e773801a01874f58ff75e4821023a8c",
+      "prompts": [
+        {
+          "object_id": 1,
+          "points": [
+            [
+              365,
+              261
+            ]
+          ],
+          "labels": [
+            1
+          ]
+        },
+        {
+          "object_id": 2,
+          "points": [
+            [
+              261,
+              319
+            ]
+          ],
+          "labels": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "episode_index": 5,
+      "frame_index": 0,
+      "rgb_sha256": "54ef9e9a98a2f280c54ff420ebf4e4c8582c1103c8f405d716344aedb283563a",
+      "prompts": [
+        {
+          "object_id": 1,
+          "points": [
+            [
+              390,
+              301
+            ]
+          ],
+          "labels": [
+            1
+          ]
+        },
+        {
+          "object_id": 2,
+          "points": [
+            [
+              278,
+              242
+            ]
+          ],
+          "labels": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "episode_index": 6,
+      "frame_index": 0,
+      "rgb_sha256": "86fcd09b29492d6a3629a0224e8bb2467e35c50b7a59121d8ce03b6cca710403",
+      "prompts": [
+        {
+          "object_id": 1,
+          "points": [
+            [
+              380,
+              258
+            ]
+          ],
+          "labels": [
+            1
+          ]
+        },
+        {
+          "object_id": 2,
+          "points": [
+            [
+              241,
+              295
+            ]
+          ],
+          "labels": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "episode_index": 7,
+      "frame_index": 0,
+      "rgb_sha256": "16132e27944da8606b08248bfd317fbfd7bbb3cf4b80602d4c956482d7ac6f94",
+      "prompts": [
+        {
+          "object_id": 1,
+          "points": [
+            [
+              393,
+              305
+            ]
+          ],
+          "labels": [
+            1
+          ]
+        },
+        {
+          "object_id": 2,
+          "points": [
+            [
+              254,
+              298
+            ]
+          ],
+          "labels": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "episode_index": 8,
+      "frame_index": 0,
+      "rgb_sha256": "0fdd9a2f91755895ab59dcc6fa740b556b757004ab1f3110cce466ab9cd65e6f",
+      "prompts": [
+        {
+          "object_id": 1,
+          "points": [
+            [
+              369,
+              278
+            ]
+          ],
+          "labels": [
+            1
+          ]
+        },
+        {
+          "object_id": 2,
+          "points": [
+            [
+              242,
+              291
+            ]
+          ],
+          "labels": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "episode_index": 9,
+      "frame_index": 0,
+      "rgb_sha256": "66d7861081128eda6a9ed5d3fd5d2a78e9bfd78b39a7e9d515e095405921d3fd",
+      "prompts": [
+        {
+          "object_id": 1,
+          "points": [
+            [
+              371,
+              277
+            ]
+          ],
+          "labels": [
+            1
+          ]
+        },
+        {
+          "object_id": 2,
+          "points": [
+            [
+              242,
+              258
+            ]
+          ],
+          "labels": [
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

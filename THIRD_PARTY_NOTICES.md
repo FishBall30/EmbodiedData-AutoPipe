@@ -2,7 +2,7 @@
 
 ## 原规划 Day8–9 补全资源
 
-原创代码许可不覆盖下列模型/数据。官方当前与固定revision元数据、原始数据卡/许可文本和实际下载失败/成功receipt保存在 `reports/runs/completion-assets`；固定白名单和官方身份见 [completion_assets.json](data/manifests/completion_assets.json)。不提交权重、源视频、RGB、mask、逐帧特征/点云或模型语义原文，公开必要元数据、hash和聚合结果。
+原创代码许可不覆盖下列模型/数据。官方当前与固定revision元数据、原始数据卡/许可文本和实际下载失败/成功receipt保存在 `reports/runs/completion-assets`；固定白名单和官方身份见 [completion_assets.json](data/manifests/completion_assets.json)。权重、源视频、mask数组、逐帧特征/点云和模型语义全文不提交。公开必要元数据、hash、聚合结果，并按MIT来源许可公开一张预先指定的coffee development episode1/frame0衍生复核面板；[归属说明](reports/figures/completion-coffee-development-episode1-sample0.attribution.json)绑定原RGB哈希、固定来源、模型许可范围和human pending。它不是独立人审或准确标签。BOP源像素及衍生图仍仅本地保留。
 
 | 资源 | 固定官方来源 | 许可与本次范围 |
 | --- | --- | --- |

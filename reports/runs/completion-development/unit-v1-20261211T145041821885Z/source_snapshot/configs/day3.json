@@ -1,0 +1,10 @@
+{
+  "frame_indices": [0, 40, 80, 120, 160, 200, 240, 280, 320, 360, 400, 440, 480],
+  "mask_quality": {
+    "min_area_pixels": 4,
+    "max_area_ratio": 4.0,
+    "min_adjacent_iou": 0.05,
+    "max_centroid_speed_diagonals_s": 0.5,
+    "max_overlap_iou": 0.2
+  }
+}

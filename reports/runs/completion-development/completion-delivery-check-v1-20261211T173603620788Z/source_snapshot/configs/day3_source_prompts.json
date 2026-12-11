@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "source_revision": "a7de9cf6a59d1ad641d4c8e17e4f586abfe70580",
+  "coordinate_system": "original 640x480 RGB pixel x,y; origin top-left",
+  "prompt_source": "AI-assisted visual observation of original frame 0; not independent human annotation",
+  "human_review_status": "pending",
+  "objects": [
+    {"object_id": 1, "description": "red visible object; appearance label, not verified physical identity"},
+    {"object_id": 2, "description": "blue visible object; appearance label, not verified physical identity"}
+  ],
+  "episodes": [
+    {"episode_index": 0, "frame_index": 0, "prompts": [
+      {"object_id": 1, "points": [[381, 263]], "labels": [1]},
+      {"object_id": 2, "points": [[261, 286]], "labels": [1]}
+    ]},
+    {"episode_index": 1, "frame_index": 0, "prompts": [
+      {"object_id": 1, "points": [[377, 263]], "labels": [1]},
+      {"object_id": 2, "points": [[252, 309]], "labels": [1]}
+    ]},
+    {"episode_index": 2, "frame_index": 0, "prompts": [
+      {"object_id": 1, "points": [[390, 318]], "labels": [1]},
+      {"object_id": 2, "points": [[270, 280]], "labels": [1]}
+    ]}
+  ]
+}

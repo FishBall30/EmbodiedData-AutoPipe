@@ -1,0 +1,184 @@
+{
+  "status": "completed",
+  "episodes": 50,
+  "source_frames": 55000,
+  "config_sha256": "7c51f747896f655fc2f7ba220de143ece40b4803eed00d7a73624fdd1e9e5a17",
+  "source": {
+    "repo_id": "lerobot/aloha_static_coffee",
+    "revision": "b144896feb1f37398a862927b22cd3abdf005a6b",
+    "license": "mit",
+    "files": [
+      {
+        "path": "README.md",
+        "size_bytes": 6505,
+        "sha256": "da783ef780c38b7a85c85db2a03dad304adfcd1de48b69b0618cf1eeab4024c8"
+      },
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size_bytes": 3328560,
+        "sha256": "ed62be90cd794f6672b26485be2b01af47409ba4cd31042fe261ddc79090bcc1"
+      },
+      {
+        "path": "meta/episodes/chunk-000/file-000.parquet",
+        "size_bytes": 130265,
+        "sha256": "171893969f80829430ee6e91c4a92a0a07cb2ebf57ae14a93bc103eaf91a2524"
+      },
+      {
+        "path": "meta/info.json",
+        "size_bytes": 4481,
+        "sha256": "b01266672ae75793cfc0ad4d769ae8601a194ec009b0cac4b443df70b517757e"
+      },
+      {
+        "path": "meta/stats.json",
+        "size_bytes": 13071,
+        "sha256": "af2a2878202a471d947001071891eb4659e2a53ebccc6c28ca78a94793dbcded"
+      },
+      {
+        "path": "meta/tasks.parquet",
+        "size_bytes": 2819,
+        "sha256": "47a2c7bbf780465f2486ce35f44f9b2e6be23d4c58c6798b09d753b7f581a74c"
+      },
+      {
+        "path": "videos/observation.images.cam_high/chunk-000/file-000.mp4",
+        "size_bytes": 502453985,
+        "sha256": "ee637bd6e56353ecc762bc7408f76c430674b0536e5a0a2eb51bf4e3640942f0"
+      }
+    ]
+  },
+  "fit": {
+    "fit_split": "development",
+    "fit_groups": 30,
+    "fit_intervals": 32970,
+    "fit_input_sha256": "c30eceb94d85b1c4e4ec60908b3cf45af7feed2bdbacef80a545dc2faad73065",
+    "quantile": 0.9,
+    "low_ratio": 0.25,
+    "channels": [
+      {
+        "channel": 0,
+        "high_native_per_s": 0.23009185994737774,
+        "low_native_per_s": 0.057522964986844435,
+        "positive_velocity_intervals": 9698
+      },
+      {
+        "channel": 1,
+        "high_native_per_s": 0.5368938097071472,
+        "low_native_per_s": 0.1342234524267868,
+        "positive_velocity_intervals": 17427
+      },
+      {
+        "channel": 2,
+        "high_native_per_s": 0.4602069524581565,
+        "low_native_per_s": 0.11505173811453913,
+        "positive_velocity_intervals": 16162
+      },
+      {
+        "channel": 3,
+        "high_native_per_s": 0.613578335101564,
+        "low_native_per_s": 0.153394583775391,
+        "positive_velocity_intervals": 9807
+      },
+      {
+        "channel": 4,
+        "high_native_per_s": 0.6903085659958991,
+        "low_native_per_s": 0.17257714149897477,
+        "positive_velocity_intervals": 14328
+      },
+      {
+        "channel": 5,
+        "high_native_per_s": 0.6135800114438299,
+        "low_native_per_s": 0.15339500286095747,
+        "positive_velocity_intervals": 12001
+      },
+      {
+        "channel": 6,
+        "high_native_per_s": 0.9501610880896127,
+        "low_native_per_s": 0.2375402720224032,
+        "positive_velocity_intervals": 11205
+      },
+      {
+        "channel": 7,
+        "high_native_per_s": 0.4601835185008583,
+        "low_native_per_s": 0.11504587962521458,
+        "positive_velocity_intervals": 16050
+      },
+      {
+        "channel": 8,
+        "high_native_per_s": 0.61359315022769,
+        "low_native_per_s": 0.1533982875569225,
+        "positive_velocity_intervals": 23491
+      },
+      {
+        "channel": 9,
+        "high_native_per_s": 0.4601850085828724,
+        "low_native_per_s": 0.1150462521457181,
+        "positive_velocity_intervals": 22538
+      },
+      {
+        "channel": 10,
+        "high_native_per_s": 0.46018202841884415,
+        "low_native_per_s": 0.11504550710471104,
+        "positive_velocity_intervals": 10915
+      },
+      {
+        "channel": 11,
+        "high_native_per_s": 0.6136362958989032,
+        "low_native_per_s": 0.1534090739747258,
+        "positive_velocity_intervals": 16837
+      },
+      {
+        "channel": 12,
+        "high_native_per_s": 0.46019330492184357,
+        "low_native_per_s": 0.11504832623046089,
+        "positive_velocity_intervals": 13169
+      },
+      {
+        "channel": 13,
+        "high_native_per_s": 0.9301732294845508,
+        "low_native_per_s": 0.2325433073711377,
+        "positive_velocity_intervals": 11280
+      }
+    ],
+    "units": "native state units unknown, divided by actual seconds",
+    "meaning": "statistical boundary candidate thresholds; not open/closed or physical limits"
+  },
+  "by_split": {
+    "development": {
+      "episodes": 30,
+      "source_frames": 33000,
+      "candidates": 8107,
+      "boundaries": 1193,
+      "segments": 1163
+    },
+    "validation": {
+      "episodes": 10,
+      "source_frames": 11000,
+      "candidates": 2833,
+      "boundaries": 398,
+      "segments": 388
+    },
+    "test": {
+      "episodes": 10,
+      "source_frames": 11000,
+      "candidates": 2641,
+      "boundaries": 384,
+      "segments": 374
+    }
+  },
+  "candidate_kinds": {
+    "gripper_change_onset": 418,
+    "gripper_change_offset": 414,
+    "joint_speed_local_maximum": 12731,
+    "gripper_change_right_censored": 4,
+    "joint_speed_local_minimum": 14
+  },
+  "units": "unknown native units divided by actual seconds; not XYZ m/s",
+  "atomic_action_boundary_accuracy": null,
+  "physical_open_closed_calibration": null,
+  "human_review": "pending",
+  "original_data_deleted": 0,
+  "limitations": [
+    "candidate segmentation may over/under-segment",
+    "statistical thresholds are not physical or semantic truth",
+    "same full source time series, not VLM sample timestamps"
+  ]
+}

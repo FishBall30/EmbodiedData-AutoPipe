@@ -1,0 +1,232 @@
+{
+  "status": "completed",
+  "started_at": "2026-12-12T00:47:37.706530+08:00",
+  "phase": "signal",
+  "code_commit": "2bfe0d7301b99b493289e2cb4e157acc044920f8",
+  "clone_path": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-signal-clone-20261212T004737706505",
+  "orchestrator_sha256": "452b882090f99b499f839d7c1774098e5bbc8a72e90b4adce28c651c499b176f",
+  "steps": [
+    {
+      "name": "clone",
+      "command": [
+        "git",
+        "clone",
+        "--no-checkout",
+        "https://github.com/FishBall30/EmbodiedData-AutoPipe.git",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-signal-clone-20261212T004737706505"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe",
+      "started_at": "2026-12-12T00:47:37.750689+08:00",
+      "timeout_seconds": 600,
+      "exit_code": 0,
+      "process_ownership": {
+        "ownership": "Windows Job Object, suspended-before-assignment, kill-on-close",
+        "timed_out": false,
+        "cleanup_success": true,
+        "pids_before_cleanup": [],
+        "primary_pid": 41708,
+        "primary_creation_filetime_100ns": 134414812577560354,
+        "exit_code": 0,
+        "pids_after_cleanup": []
+      },
+      "finished_at": "2026-12-12T00:47:44.423152+08:00",
+      "elapsed_seconds": 6.672472199978074,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "5dbb04b103fa6afeaeed5a9fdfb6e6b3de5093ce4f076428c569991ca24ba558"
+    },
+    {
+      "name": "checkout",
+      "command": [
+        "git",
+        "checkout",
+        "--detach",
+        "2bfe0d7301b99b493289e2cb4e157acc044920f8"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-signal-clone-20261212T004737706505",
+      "started_at": "2026-12-12T00:47:44.424936+08:00",
+      "timeout_seconds": 600,
+      "exit_code": 0,
+      "process_ownership": {
+        "ownership": "Windows Job Object, suspended-before-assignment, kill-on-close",
+        "timed_out": false,
+        "cleanup_success": true,
+        "pids_before_cleanup": [],
+        "primary_pid": 43272,
+        "primary_creation_filetime_100ns": 134414812644281335,
+        "exit_code": 0,
+        "pids_after_cleanup": []
+      },
+      "finished_at": "2026-12-12T00:47:44.971617+08:00",
+      "elapsed_seconds": 0.5466885000059847,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "650b3eabe71b144248a0aaebdfe141f35565745dc2e6c309bb3c31ed1f12af6a"
+    },
+    {
+      "name": "cpu_environment",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "list",
+        "--format=json"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-signal-clone-20261212T004737706505",
+      "started_at": "2026-12-12T00:47:45.036119+08:00",
+      "timeout_seconds": 600,
+      "exit_code": 0,
+      "process_ownership": {
+        "ownership": "Windows Job Object, suspended-before-assignment, kill-on-close",
+        "timed_out": false,
+        "cleanup_success": true,
+        "pids_before_cleanup": [],
+        "primary_pid": 40884,
+        "primary_creation_filetime_100ns": 134414812650371356,
+        "exit_code": 0,
+        "pids_after_cleanup": []
+      },
+      "finished_at": "2026-12-12T00:47:45.647543+08:00",
+      "elapsed_seconds": 0.6114335999882314,
+      "stdout_sha256": "1a22a3915e9fc681a04a964592a4f69d7f5e9532f711245354c370526dcb3bc0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "cpu_dependency_check",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-signal-clone-20261212T004737706505",
+      "started_at": "2026-12-12T00:47:45.648909+08:00",
+      "timeout_seconds": 600,
+      "exit_code": 0,
+      "process_ownership": {
+        "ownership": "Windows Job Object, suspended-before-assignment, kill-on-close",
+        "timed_out": false,
+        "cleanup_success": true,
+        "pids_before_cleanup": [],
+        "primary_pid": 43728,
+        "primary_creation_filetime_100ns": 134414812656497820,
+        "exit_code": 0,
+        "pids_after_cleanup": []
+      },
+      "finished_at": "2026-12-12T00:47:46.389576+08:00",
+      "elapsed_seconds": 0.7406888999976218,
+      "stdout_sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "official_asset_verification",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-c",
+        "import sys,json;sys.path.insert(0,'src');from embodied_data.completion_assets import verify_resource;print(json.dumps({name:verify_resource(name) for name in ('coffee',)}))"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-signal-clone-20261212T004737706505",
+      "started_at": "2026-12-12T00:47:48.214953+08:00",
+      "timeout_seconds": 600,
+      "exit_code": 0,
+      "process_ownership": {
+        "ownership": "Windows Job Object, suspended-before-assignment, kill-on-close",
+        "timed_out": false,
+        "cleanup_success": true,
+        "pids_before_cleanup": [],
+        "primary_pid": 9996,
+        "primary_creation_filetime_100ns": 134414812682210950,
+        "exit_code": 0,
+        "pids_after_cleanup": []
+      },
+      "finished_at": "2026-12-12T00:47:49.101731+08:00",
+      "elapsed_seconds": 0.886777500010794,
+      "stdout_sha256": "520c250dec4551450f18b4cf3b981f175c48ed4d7b82be39fc0ece46f255d67b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "formal",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+        "-B",
+        "scripts/record_completion.py",
+        "--phase",
+        "signal"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-signal-clone-20261212T004737706505",
+      "started_at": "2026-12-12T00:47:49.251843+08:00",
+      "timeout_seconds": 86400,
+      "exit_code": 0,
+      "process_ownership": {
+        "ownership": "Windows Job Object, suspended-before-assignment, kill-on-close",
+        "timed_out": false,
+        "cleanup_success": true,
+        "pids_before_cleanup": [],
+        "primary_pid": 33100,
+        "primary_creation_filetime_100ns": 134414812692537971,
+        "exit_code": 0,
+        "pids_after_cleanup": []
+      },
+      "finished_at": "2026-12-12T00:48:10.972073+08:00",
+      "elapsed_seconds": 21.720226199977333,
+      "stdout_sha256": "9e77802dccac9ae1a98d2792c80acb5b2a580defcd1cc089272b5995b2486bc3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "asset_copies": {
+    "data/raw/aloha-coffee-v3/README.md": {
+      "size_bytes": 6505,
+      "sha256": "da783ef780c38b7a85c85db2a03dad304adfcd1de48b69b0618cf1eeab4024c8",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/aloha-coffee-v3/data/chunk-000/file-000.parquet": {
+      "size_bytes": 3328560,
+      "sha256": "ed62be90cd794f6672b26485be2b01af47409ba4cd31042fe261ddc79090bcc1",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/aloha-coffee-v3/meta/episodes/chunk-000/file-000.parquet": {
+      "size_bytes": 130265,
+      "sha256": "171893969f80829430ee6e91c4a92a0a07cb2ebf57ae14a93bc103eaf91a2524",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/aloha-coffee-v3/meta/info.json": {
+      "size_bytes": 4481,
+      "sha256": "b01266672ae75793cfc0ad4d769ae8601a194ec009b0cac4b443df70b517757e",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/aloha-coffee-v3/meta/stats.json": {
+      "size_bytes": 13071,
+      "sha256": "af2a2878202a471d947001071891eb4659e2a53ebccc6c28ca78a94793dbcded",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/aloha-coffee-v3/meta/tasks.parquet": {
+      "size_bytes": 2819,
+      "sha256": "47a2c7bbf780465f2486ce35f44f9b2e6be23d4c58c6798b09d753b7f581a74c",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/aloha-coffee-v3/videos/observation.images.cam_high/chunk-000/file-000.mp4": {
+      "size_bytes": 502453985,
+      "sha256": "ee637bd6e56353ecc762bc7408f76c430674b0536e5a0a2eb51bf4e3640942f0",
+      "origin": "existing locally downloaded cache; copied and verified"
+    }
+  },
+  "fresh_code_checkout": true,
+  "fresh_environment": false,
+  "fresh_data_download": false,
+  "fresh_model_download": false,
+  "environment_policy": "reuse explicit existing hash-locked interpreter environments; record versions and verify pinned backends",
+  "cache_policy": "copy fixed manifest files only, verify source/destination SHA and official source identities before inference",
+  "clean_before_formal_run": true,
+  "formal_run": "20261212T004749544494+0800-completion-signal",
+  "formal_report_copy_identical": true,
+  "output_copies": {
+    "signal": {
+      "files": 53,
+      "all_bytes_identical": true
+    }
+  },
+  "source_unchanged_after_run": true,
+  "after_run_note": "New reports are untracked evidence; the entire tree is not claimed clean after recording.",
+  "exit_code": 0,
+  "finished_at": "2026-12-12T00:48:11.143010+08:00",
+  "elapsed_seconds": 33.4350196000014
+}

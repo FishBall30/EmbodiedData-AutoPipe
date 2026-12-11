@@ -1,0 +1,10 @@
+test_bounds_unknown_names_and_boolean_time (test_semantic_quality.SemanticTests.test_bounds_unknown_names_and_boolean_time) ... ok
+test_matrix_unknown_and_rare_counts (test_semantic_quality.SemanticTests.test_matrix_unknown_and_rare_counts) ... ok
+test_priority_recovery_retained (test_semantic_quality.SemanticTests.test_priority_recovery_retained) ... ok
+test_signal_is_candidate_only (test_semantic_quality.SemanticTests.test_signal_is_candidate_only) ... ok
+test_valid_schema_and_no_json_repair (test_semantic_quality.SemanticTests.test_valid_schema_and_no_json_repair) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK

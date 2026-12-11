@@ -1,0 +1,1 @@
+{"status": "completed", "requirements": 11, "public_panels": 1, "result_paths": ["reports/completion_requirement_evidence.json", "reports/completion_pdf_panel.json"]}

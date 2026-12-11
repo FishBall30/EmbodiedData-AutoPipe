@@ -1,0 +1,10 @@
+test_analysis_rejects_incomplete_vlm_run (test_completion_recording.CompletionRecordingTests.test_analysis_rejects_incomplete_vlm_run) ... ok
+test_cache_copy_retains_exact_bytes_and_refuses_overwrite (test_completion_recording.CompletionRecordingTests.test_cache_copy_retains_exact_bytes_and_refuses_overwrite) ... ok
+test_cpu_input_manifest_does_not_allow_arbitrary_path (test_completion_recording.CompletionRecordingTests.test_cpu_input_manifest_does_not_allow_arbitrary_path) ... ok
+test_prepare_only_receipt_can_reference_running_parent_without_claiming_complete (test_completion_recording.CompletionRecordingTests.test_prepare_only_receipt_can_reference_running_parent_without_claiming_complete) ... ok
+test_vlm_input_rejects_incomplete_scope_before_consuming_outputs (test_completion_recording.CompletionRecordingTests.test_vlm_input_rejects_incomplete_scope_before_consuming_outputs) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.015s
+
+OK

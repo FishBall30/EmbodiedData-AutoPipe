@@ -1,5 +1,22 @@
 # 数据契约与切分约定
 
+## 补全阶段：真实coffee与独立BOP来源
+
+固定身份、许可和文件白名单见 [completion_assets.json](manifests/completion_assets.json)，执行前协议见 [completion_scope.md](../docs/completion_scope.md)。以下是新来源契约，不改写后面Day2–5仿真历史。
+
+| 来源 | 范围与时间 | 单位、GT和限制 |
+| --- | --- | --- |
+| `lerobot/aloha_static_coffee`，MIT，固定`b144896feb1f37398a862927b22cd3abdf005a6b` | 全50集，每集1100帧，50FPS；实际解码高位相机55,000帧，仅模型处理原帧0/274/549/824/1099，共250帧 | state/action各14维。元数据第6/13通道分别left_gripper/right_gripper，但物理单位未明确；action是命令，不当成已执行状态。无K/米制深度/独立mask或任务成功GT |
+| BOP TUD-L，CC-BY-SA-4.0，固定`6527f7d4b25d3e2e8dec84529284d9797b15f7b5` | 3个scene各固定前6张可用BOP19图片；6张calibration、12张heldout；无本实验可用时间戳 | 按BOP针孔K反投影；原depth像素×depth_scale为毫米，再除1000成米；m2c平移也由毫米转米。可见mask和R/t是独立数据集注释，但不是coffee的GT |
+
+coffee按原episode的seed哈希分30/10/10，开发密度拟合只用30个development组。完整状态时间使用表格秒，图像时间使用实际PTS，按原episode视频offset对齐；两者不简单假定数组长度相同就同步。5帧的稀疏序列不能声称原50FPS全帧追踪。
+
+BOP同帧同object ID多实例被显式拒绝，不能猜身份关联。小数舍入的R仅在固定1e-3边界内投影到最近SO(3)，保留原始缺陷、修正量和源hash；严格旋转函数继续拒绝大偏差/反射。A5批处理将被拒绝的7个姿态显式记not_evaluable，独立深度/mask继续；12个相邻对保留，任一端无效则排除，不桥接。ICP使用传感器深度+数据集可见mask、单位旋转/质心差初始化，是条件几何；GT R/t只用于事后误差。深度标定只用每scene前两张，heldout不重新拟合。两个来源不合并为同源完整6D链。
+
+原视频、完整RGB/mask/depth/cloud/embedding/模型语义原文均在ignored本地目录。最终总览可在逐张记录MIT许可、归属、revision和源RGB哈希后公开一张coffee派生面板；这是明确限定的展示例外，不是公开整套来源数据。BOP派生图默认留本地，未来发布还需保留其CC-BY-SA条件。
+
+VLM候选和机器复核不能自动变成人工真值；review模板默认pending。受控注入只改副本，并保存操作、前后哈希和继承的test组。文本扰动检测是与已知任务元数据的严格比对，不冒充VLM语义事实核验；未知物理接触、空抓和源故障真值仍为null。
+
 ## Day 3 追加契约：二维视觉候选
 
 复用同一固定三集仿真数据及分组，不扩展或伪称已增加场景多样性。采样原始frame 0..480、步长40，实际PTS相邻约0.8秒。每集单独初始化SAM2会话；两个对象在初始帧各给正点提示，后续传播不添加新提示、不利用测试结果改阈值。任务是prompt-conditioned候选生成，不是独立准确率基准。

@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\artifacts\completion-cpu-clone-20261211T234404460389\scripts\run_geometry_completion.py", line 140, in <module>
+    if __name__=='__main__':raise SystemExit(main())
+                                             ~~~~^^
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\artifacts\completion-cpu-clone-20261211T234404460389\scripts\run_geometry_completion.py", line 72, in main
+    frames=[reader.load(entry)for entry in entries]
+            ~~~~~~~~~~~^^^^^^^
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\artifacts\completion-cpu-clone-20261211T234404460389\src\embodied_data\bop_source.py", line 86, in load
+    R,rotation_normalization=annotation_rotation(np.asarray(pose['cam_R_m2c']).reshape(3,3))
+                             ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\artifacts\completion-cpu-clone-20261211T234404460389\src\embodied_data\bop_source.py", line 25, in annotation_rotation
+    if defect>1e-3 or determinant<=0 or abs(determinant-1)>1e-3:raise ValueError('BOP annotation rotation exceeds fixed rounding tolerance')
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: BOP annotation rotation exceeds fixed rounding tolerance

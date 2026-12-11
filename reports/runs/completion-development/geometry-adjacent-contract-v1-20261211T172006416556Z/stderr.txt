@@ -1,0 +1,6 @@
+test_invalid_then_valid_current_does_not_bridge_previous_pose (test_geometry_completion_contract.GeometryCompletionContractTests.test_invalid_then_valid_current_does_not_bridge_previous_pose) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.096s
+
+OK

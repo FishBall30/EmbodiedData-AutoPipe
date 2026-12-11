@@ -1,0 +1,1 @@
+{"record": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-cpu_resume-clone-20261212T012609652771\\reports\\runs\\20261212T012628365045+0800-completion-cpu_resume\\run.json", "status": "completed", "phase": "cpu_resume", "exit_code": 0}

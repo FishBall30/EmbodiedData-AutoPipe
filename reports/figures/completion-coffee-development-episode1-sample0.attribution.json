@@ -1,0 +1,16 @@
+{
+  "public_panel": "reports/figures/completion-coffee-development-episode1-sample0.png",
+  "sha256": "794a078949ec3cd18ca0e5b6a944dd163788e2f7d0e75ca0d21791a9b150a63e",
+  "selection": "Predeclared development episode 1, original frame 0; not selected for model quality.",
+  "source_dataset": "lerobot/aloha_static_coffee",
+  "source_revision": "b144896feb1f37398a862927b22cd3abdf005a6b",
+  "source_url": "https://huggingface.co/datasets/lerobot/aloha_static_coffee/tree/b144896feb1f37398a862927b22cd3abdf005a6b",
+  "source_license": "MIT; see fixed original dataset card in the source manifest and local verified cache.",
+  "source_rgb_sha256": "2f29faf340a223de914b909f5c8c14f2ba0e11f70b33de6b87a2347302ad317e",
+  "derivative": "One attributed research review panel containing real RGB and actual model candidates. No independent human annotation.",
+  "models": "GroundingDINO tiny, SAM2.1 tiny, Depth Anything V2 Small, DINOv2 Small, Qwen2.5-VL-3B; exact identities in the formal runs.",
+  "Qwen_license_scope": "Qwen Research License, noncommercial research/evaluation; not Apache.",
+  "human_review": "pending",
+  "metric_depth_or_6D_on_coffee": null,
+  "formal_analysis_run": "reports/runs/20261212T012850234309+0800-completion-analysis/run.json"
+}

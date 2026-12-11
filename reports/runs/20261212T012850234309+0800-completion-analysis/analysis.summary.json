@@ -1,0 +1,209 @@
+{
+  "status": "completed",
+  "episodes": 50,
+  "source_frames": 55000,
+  "sampled_frames": 250,
+  "source_type": "real_robot",
+  "split_counts": {
+    "development": 30,
+    "validation": 10,
+    "test": 10
+  },
+  "totals": {
+    "masks": 1390,
+    "bidirectional_comparable": 610,
+    "bidirectional_low": 26,
+    "propagation_only_comparable": 215,
+    "propagation_only_low": 26,
+    "redetection_low_iou": 35,
+    "redetection_missing": 55,
+    "low_density_frames": 12,
+    "semantic_valid_episodes": 3,
+    "semantic_conflicts": 0
+  },
+  "density_fit": {
+    "fit_split": "development",
+    "fit_frames": 150,
+    "fit_groups": 30,
+    "neighbors": 5,
+    "quantile": 0.95,
+    "threshold": 0.11477626013733352,
+    "fit_exclusion": "entire same episode group",
+    "automatic_deletion": false
+  },
+  "diversity": {
+    "records": 250,
+    "dimensions": [
+      "phase",
+      "object_material",
+      "position",
+      "occlusion",
+      "lighting"
+    ],
+    "observed_cells": 5,
+    "cells": [
+      {
+        "values": {
+          "phase": "grasp",
+          "object_material": "cup:unknown",
+          "position": "center",
+          "occlusion": "unknown",
+          "lighting": "mid_pixel_proxy"
+        },
+        "count": 1
+      },
+      {
+        "values": {
+          "phase": "grasp",
+          "object_material": "cup:unknown",
+          "position": "right",
+          "occlusion": "unknown",
+          "lighting": "mid_pixel_proxy"
+        },
+        "count": 4
+      },
+      {
+        "values": {
+          "phase": "unknown",
+          "object_material": "cup:unknown",
+          "position": "center",
+          "occlusion": "unknown",
+          "lighting": "mid_pixel_proxy"
+        },
+        "count": 40
+      },
+      {
+        "values": {
+          "phase": "unknown",
+          "object_material": "cup:unknown",
+          "position": "right",
+          "occlusion": "unknown",
+          "lighting": "mid_pixel_proxy"
+        },
+        "count": 188
+      },
+      {
+        "values": {
+          "phase": "unknown",
+          "object_material": "cup:unknown",
+          "position": "unknown",
+          "occlusion": "unknown",
+          "lighting": "mid_pixel_proxy"
+        },
+        "count": 17
+      }
+    ],
+    "marginals": {
+      "phase": {
+        "grasp": 5,
+        "unknown": 245
+      },
+      "object_material": {
+        "cup:unknown": 250
+      },
+      "position": {
+        "center": 41,
+        "right": 192,
+        "unknown": 17
+      },
+      "occlusion": {
+        "unknown": 250
+      },
+      "lighting": {
+        "mid_pixel_proxy": 250
+      }
+    },
+    "unknown_counts": {
+      "phase": 245,
+      "object_material": 250,
+      "position": 17,
+      "occlusion": 250,
+      "lighting": 0
+    },
+    "rare_cell_review_candidates": [
+      {
+        "phase": "grasp",
+        "object_material": "cup:unknown",
+        "position": "center",
+        "occlusion": "unknown",
+        "lighting": "mid_pixel_proxy"
+      }
+    ],
+    "independent_human_labels": 0,
+    "interpretation": "model/proxy candidate coverage; material and occlusion are unverified",
+    "collection_suggestions": [
+      "prioritize independently annotating unknown dimensions",
+      "collect different tasks and scenes; 50 same-task episodes are not broad coverage",
+      "review rare and recovery cases before any data removal"
+    ]
+  },
+  "edit_benchmark": {
+    "by_type": {
+      "frame_drop": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10,
+        "excluded": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "position_jump": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "tn": 8,
+        "excluded": 0,
+        "precision": 0.5,
+        "recall": 1.0
+      },
+      "mask_drift": {
+        "tp": 2,
+        "fp": 5,
+        "fn": 0,
+        "tn": 5,
+        "excluded": 0,
+        "precision": 0.2857142857142857,
+        "recall": 1.0
+      },
+      "long_idle": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10,
+        "excluded": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "text_mismatch": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10,
+        "excluded": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "case_count": 12,
+    "truth_scope": "controlled edit presence, including unedited paired controls; not real physical-fault accuracy",
+    "baseline_warning": "a source cue on an unedited control counts as edit-detection FP; source fault truth remains unknown"
+  },
+  "selected_injection_episode_ids": [
+    10,
+    25
+  ],
+  "excluded_injections": [],
+  "vlm_stage": "completed",
+  "human_reviews_completed": 0,
+  "human_review": "pending",
+  "source_physical_fault_accuracy": null,
+  "source_mask_accuracy": null,
+  "coffee_metric_depth_or_pose_accuracy": null,
+  "contact_and_floating_grasp": {
+    "status": "not_evaluable",
+    "reason": "coffee lacks metric calibration and independent contact truth"
+  },
+  "units": "native state units unknown; derivatives descriptive, not XYZ m/s",
+  "original_data_deleted": 0
+}

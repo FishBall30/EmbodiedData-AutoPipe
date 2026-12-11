@@ -1,0 +1,43 @@
+{
+  "id": "IDEA-Research/grounding-dino-tiny",
+  "kind": "models",
+  "started_at": "2026-12-11T14:32:55.741137+00:00",
+  "status": "completed",
+  "requests": [
+    {
+      "request_url": "https://huggingface.co/api/models/IDEA-Research/grounding-dino-tiny?blobs=true",
+      "file": "current.json",
+      "started_at": "2026-12-11T14:32:55.741151+00:00",
+      "finished_at": "2026-12-11T14:32:56.809095+00:00",
+      "http_status": 200,
+      "final_host": "huggingface.co",
+      "bytes": 5472,
+      "sha256": "3157b1d0bf8adfcec0ec3e29785d032c83f9359ce7c196c556e58f8d9cb20250"
+    },
+    {
+      "request_url": "https://huggingface.co/api/models/IDEA-Research/grounding-dino-tiny/revision/a2bb814dd30d776dcf7e30523b00659f4f141c71?blobs=true",
+      "file": "pinned.json",
+      "started_at": "2026-12-11T14:32:56.809246+00:00",
+      "finished_at": "2026-12-11T14:32:57.797049+00:00",
+      "http_status": 200,
+      "final_host": "huggingface.co",
+      "bytes": 5472,
+      "sha256": "3157b1d0bf8adfcec0ec3e29785d032c83f9359ce7c196c556e58f8d9cb20250"
+    },
+    {
+      "request_url": "https://huggingface.co/IDEA-Research/grounding-dino-tiny/resolve/a2bb814dd30d776dcf7e30523b00659f4f141c71/README.md",
+      "file": "README.md",
+      "started_at": "2026-12-11T14:32:57.797192+00:00",
+      "finished_at": "2026-12-11T14:32:59.770777+00:00",
+      "http_status": 200,
+      "final_host": "huggingface.co",
+      "bytes": 2580,
+      "sha256": "cf46f74c7b6850f1d5cbe406028324d8798148726016d46a69a365b4a2d3e89f"
+    }
+  ],
+  "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+  "license": "apache-2.0",
+  "files": 11,
+  "total_repository_bytes": 1382224246,
+  "finished_at": "2026-12-11T14:32:59.770834+00:00"
+}

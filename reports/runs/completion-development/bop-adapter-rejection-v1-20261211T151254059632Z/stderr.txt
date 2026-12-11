@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\reports\runs\completion-development\probe_bop.py", line 14, in <module>
+    frame=reader.load(first)
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\src\embodied_data\bop_source.py", line 67, in load
+    R=rotation(np.asarray(pose['cam_R_m2c']).reshape(3,3))
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\src\embodied_data\pose.py", line 32, in rotation
+    raise ValueError("rotation must be proper orthonormal SO(3)")
+ValueError: rotation must be proper orthonormal SO(3)

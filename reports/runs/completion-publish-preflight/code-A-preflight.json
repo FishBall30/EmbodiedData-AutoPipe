@@ -1,0 +1,276 @@
+{
+  "checked_at": "2026-12-11T15:43:16.217957+00:00",
+  "script_sha256": "a79d70dd55b5dd6e48dcba50d123fc6141178f72f41bb364cec43e7a2e3264f2",
+  "files": [
+    {
+      "path": ".gitignore",
+      "size_bytes": 551,
+      "sha256": "edc7b31e3b814bd6ef0750f03bb64e740b359b32753d721d6a49710c4b96acb8",
+      "index_matches_disk": true
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 20584,
+      "sha256": "b270a134bdc1e54f0e36f07ffc824f4cfc76bc9dcd4af464ff079b3f84b243f3",
+      "index_matches_disk": true
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "size_bytes": 6211,
+      "sha256": "89ffa27c923dd970edc78db99ce945453862f48f0bd109b416db88b263bccfc1",
+      "index_matches_disk": true
+    },
+    {
+      "path": "configs/completion.json",
+      "size_bytes": 1858,
+      "sha256": "144801dace9d6057361f85c71629a11318ced0abf321fe11da57355a59d62126",
+      "index_matches_disk": true
+    },
+    {
+      "path": "data/manifests/completion_assets.json",
+      "size_bytes": 8381,
+      "sha256": "f0e890dca2d57d94e1dbe0b09b0cdf2b4261c97de96b72e55cbd07773ef60a5d",
+      "index_matches_disk": true
+    },
+    {
+      "path": "docs/completion_scope.md",
+      "size_bytes": 8225,
+      "sha256": "74c810eb2997cc6e97ee47dddfcd9be485d9ff66f124bdcecafe84ebf1169b0c",
+      "index_matches_disk": true
+    },
+    {
+      "path": "docs/completion_walkthrough.md",
+      "size_bytes": 13116,
+      "sha256": "6ef232c43bb87b9f2269e0680aeed58a673431f48961aad0bcba630706d4b242",
+      "index_matches_disk": true
+    },
+    {
+      "path": "docs/day8_day9_algorithms.md",
+      "size_bytes": 6100,
+      "sha256": "5b2c417e10a7c973c2a7dbe2eba1b14ad70bc0320b3657d6aa05eb6eccd515b6",
+      "index_matches_disk": true
+    },
+    {
+      "path": "requirements/vlm.lock.txt",
+      "size_bytes": 3065,
+      "sha256": "2997684689ef00e063618894b981f66e02d8285951c91f5fdf6e8c70cc4289d7",
+      "index_matches_disk": true
+    },
+    {
+      "path": "scripts/analyze_coffee.py",
+      "size_bytes": 13404,
+      "sha256": "c6814e23e5f9b6e7abf8b2affd1b6718960b0c8256ba164ccd02ac3d33993988",
+      "index_matches_disk": true
+    },
+    {
+      "path": "scripts/bounded_process.py",
+      "size_bytes": 7899,
+      "sha256": "4a3b761f42c577fdc6e3af9c9118311947e335d0cdf699d3e5371f0542a0fc3a",
+      "index_matches_disk": true
+    },
+    {
+      "path": "scripts/fetch_completion_assets.py",
+      "size_bytes": 13125,
+      "sha256": "48fbee6ffcc6e54dc3eb19b1d6f6846d004b02e1ccabd585038c06181aa64193",
+      "index_matches_disk": true
+    },
+    {
+      "path": "scripts/fetch_completion_parallel.py",
+      "size_bytes": 9200,
+      "sha256": "4e1af260657ea57d145465776334194f2e3d0392d663a037ff45573e8f94b275",
+      "index_matches_disk": true
+    },
+    {
+      "path": "scripts/prepare_coffee.py",
+      "size_bytes": 749,
+      "sha256": "2dc7c123e2aee91493b4e1da8594bd26a1eed0c413f2402fa03428a94ecbdcda",
+      "index_matches_disk": true
+    },
+    {
+      "path": "scripts/record_completion.py",
+      "size_bytes": 8848,
+      "sha256": "1d860e6836077f356f77e4d454aac0644c3fa84ec0cb51baeb2efd9d88f1ebee",
+      "index_matches_disk": true
+    },
+    {
+      "path": "scripts/run_coffee_vision.py",
+      "size_bytes": 9833,
+      "sha256": "1602b58bd692fdad45947840d2a983b36ddaf696b1217f2b681c16bc3e48190c",
+      "index_matches_disk": true
+    },
+    {
+      "path": "scripts/run_coffee_vlm.py",
+      "size_bytes": 2739,
+      "sha256": "2364b709e94bfe02fc975a1b71467ecdbabeeedff06a996003b5bd41074cb98f",
+      "index_matches_disk": true
+    },
+    {
+      "path": "scripts/run_geometry_completion.py",
+      "size_bytes": 11953,
+      "sha256": "62ba5baaaf7570988d8013e6ca6653b571288971d0b1dc7d7579710507964a8e",
+      "index_matches_disk": true
+    },
+    {
+      "path": "scripts/setup_vlm.py",
+      "size_bytes": 6127,
+      "sha256": "160098fd6a11bbcef41c807f69d74b28b608406ee5824c270f60e648acf7be1a",
+      "index_matches_disk": true
+    },
+    {
+      "path": "scripts/verify_completion_clone.py",
+      "size_bytes": 10395,
+      "sha256": "6b910b2ce7e05286620e119d26b516be0569e3c49e9d5d8573507000b913b201",
+      "index_matches_disk": true
+    },
+    {
+      "path": "src/embodied_data/bop_source.py",
+      "size_bytes": 8750,
+      "sha256": "5ad38acbe7252954382ab805edf9a957b8c8a26623450e2025794da039049565",
+      "index_matches_disk": true
+    },
+    {
+      "path": "src/embodied_data/coffee_source.py",
+      "size_bytes": 6181,
+      "sha256": "0fe48e43306d87e4f568ccaaec07cb866d49050110967c0ead9b92951d674b3c",
+      "index_matches_disk": true
+    },
+    {
+      "path": "src/embodied_data/completion_assets.py",
+      "size_bytes": 1796,
+      "sha256": "2dbe79b3e27fb29cc3fd9aab7bb59529801fa5ccf9d786109288359c5b56261c",
+      "index_matches_disk": true
+    },
+    {
+      "path": "src/embodied_data/completion_benchmark.py",
+      "size_bytes": 5308,
+      "sha256": "3e209be5bffff180ddf635f3c141128554ca32be5849983009eada55dc34f146",
+      "index_matches_disk": true
+    },
+    {
+      "path": "src/embodied_data/completion_io.py",
+      "size_bytes": 2447,
+      "sha256": "de3fb1b1a8d6cf22be6a5540604dbe810c693b12434743154df0f437e2a5c3f8",
+      "index_matches_disk": true
+    },
+    {
+      "path": "src/embodied_data/interview_algorithms.py",
+      "size_bytes": 7069,
+      "sha256": "fc2afab28feddf71ac9749483c7219496c0aefce3497b036900957181b124703",
+      "index_matches_disk": true
+    },
+    {
+      "path": "src/embodied_data/pose.py",
+      "size_bytes": 9073,
+      "sha256": "2a2596f2db6674521eb9a333dd8bf4404235ff51365ac795bd8b6442721dcc61",
+      "index_matches_disk": true
+    },
+    {
+      "path": "src/embodied_data/semantic_quality.py",
+      "size_bytes": 7661,
+      "sha256": "4337210854d8ad37dd820a54a837ae18cd9f49056bf320b7c9d3d065915ef519",
+      "index_matches_disk": true
+    },
+    {
+      "path": "src/embodied_data/trajectory_quality.py",
+      "size_bytes": 7270,
+      "sha256": "90f234628863e780cc63f316a45d042eff019addcf2c3f91db7bb00f78b9eb62",
+      "index_matches_disk": true
+    },
+    {
+      "path": "src/embodied_data/vision_backends.py",
+      "size_bytes": 8825,
+      "sha256": "74541ca4051f3422ac0acc377d9bd58bbfdb5538ce52c3bb9f649c33885f32e3",
+      "index_matches_disk": true
+    },
+    {
+      "path": "src/embodied_data/vlm_backend.py",
+      "size_bytes": 7737,
+      "sha256": "a719e2efef80bba7f68ba7bc8aedd82dc6c15787631b7526563e7695c8074a87",
+      "index_matches_disk": true
+    },
+    {
+      "path": "tests/test_bop_source.py",
+      "size_bytes": 2040,
+      "sha256": "4910179eb46383924561b5c16e27ac15c971aacf2ee67f96730e18c4484f43f8",
+      "index_matches_disk": true
+    },
+    {
+      "path": "tests/test_bounded_process.py",
+      "size_bytes": 4499,
+      "sha256": "f7ee0217587dd58b376d527a96a7c41b7b1592310dc558f5be9ff6fb6a3c2deb",
+      "index_matches_disk": true
+    },
+    {
+      "path": "tests/test_coffee_source.py",
+      "size_bytes": 951,
+      "sha256": "765e290a7e5374c20ccef7698202dbe3474c36cda73ea8547a566bbbb61887dd",
+      "index_matches_disk": true
+    },
+    {
+      "path": "tests/test_coffee_tracking.py",
+      "size_bytes": 2492,
+      "sha256": "95a18f2ffc126243e7d3ad288f4cb727db10cc01ca64b9222549aaa97d9581a2",
+      "index_matches_disk": true
+    },
+    {
+      "path": "tests/test_completion_assets.py",
+      "size_bytes": 4728,
+      "sha256": "ac257421da98139109c81835d4fdfd6df298368c65de88bb9aaffb88c72c50cf",
+      "index_matches_disk": true
+    },
+    {
+      "path": "tests/test_completion_benchmark.py",
+      "size_bytes": 2371,
+      "sha256": "78e8b8967f4637c60872a2f3d19c0b6595a64fc05cc021f614a4165b0f8fdbf5",
+      "index_matches_disk": true
+    },
+    {
+      "path": "tests/test_completion_recording.py",
+      "size_bytes": 2220,
+      "sha256": "e4c18a68d95fca3f8d0bb450289a91d95271766f475e38087aae1bb284613a8f",
+      "index_matches_disk": true
+    },
+    {
+      "path": "tests/test_interview_algorithms.py",
+      "size_bytes": 3376,
+      "sha256": "cb59e0b61b5a2abbe2ed5cdd30a0ab6e34fc57d6d0ffec949faaa8ec70e7b2eb",
+      "index_matches_disk": true
+    },
+    {
+      "path": "tests/test_parallel_completion_assets.py",
+      "size_bytes": 1530,
+      "sha256": "3e3422a3a3e0266bc84c79a34b5a7a9a366b61cad49117bab2ebb16d6d1e24d2",
+      "index_matches_disk": true
+    },
+    {
+      "path": "tests/test_pose.py",
+      "size_bytes": 3239,
+      "sha256": "e97cacc5061b8c3f18112589742aeb6bbb634f3740e335e869cfcfc207b82a87",
+      "index_matches_disk": true
+    },
+    {
+      "path": "tests/test_semantic_quality.py",
+      "size_bytes": 2274,
+      "sha256": "b947c8bdfff62ae6787c66a840f958d71cabbf2671b88aa9e2ab08722c24bde1",
+      "index_matches_disk": true
+    },
+    {
+      "path": "tests/test_trajectory_quality.py",
+      "size_bytes": 2586,
+      "sha256": "09aae0a482278f4d4d0ca210b1470ae2e69038f45a8fe5ae9da68c33e665d748",
+      "index_matches_disk": true
+    }
+  ],
+  "staged_files": 43,
+  "staged_bytes": 266786,
+  "large_over_10MB": [],
+  "credential_pattern_matches": [
+    {
+      "path": "tests/test_completion_assets.py",
+      "pattern": "credential_url"
+    }
+  ],
+  "unexpected_tracked_asset_paths": [],
+  "all_index_bytes_match": true,
+  "passed": false
+}

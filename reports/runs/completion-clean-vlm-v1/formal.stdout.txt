@@ -1,0 +1,1 @@
+{"record": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-vlm_raw-clone-20261212T004010350070\\reports\\runs\\20261212T004117479118+0800-completion-vlm_raw\\run.json", "status": "completed", "phase": "vlm_raw", "exit_code": 0}

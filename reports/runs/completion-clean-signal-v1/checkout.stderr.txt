@@ -1,0 +1,1 @@
+HEAD is now at 2bfe0d7 feat: segment native gripper changes and joint speed extrema

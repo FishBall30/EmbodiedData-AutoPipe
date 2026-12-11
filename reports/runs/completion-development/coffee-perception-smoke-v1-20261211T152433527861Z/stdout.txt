@@ -1,0 +1,2 @@
+{"stage": "perception", "completed_episodes": 1, "episode_id": 1}
+{"status": "completed", "stage": "perception", "episodes": 1, "frames": 5}

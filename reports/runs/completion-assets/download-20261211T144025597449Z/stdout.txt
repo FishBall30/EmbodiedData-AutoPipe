@@ -1,0 +1,10 @@
+{"resource": "coffee", "path": "README.md", "status": "downloaded_verified"}
+{"resource": "coffee", "path": "data/chunk-000/file-000.parquet", "status": "downloaded_verified"}
+{"resource": "coffee", "path": "meta/episodes/chunk-000/file-000.parquet", "status": "downloaded_verified"}
+{"resource": "coffee", "path": "meta/info.json", "status": "downloaded_verified"}
+{"resource": "coffee", "path": "meta/stats.json", "status": "downloaded_verified"}
+{"resource": "coffee", "path": "meta/tasks.parquet", "status": "downloaded_verified"}
+{"resource": "coffee", "path": "videos/observation.images.cam_high/chunk-000/file-000.mp4", "status": "downloaded_verified"}
+{"resource": "tudl", "path": "README.md", "status": "downloaded_verified"}
+{"resource": "tudl", "path": "tudl_base.zip", "status": "downloaded_verified"}
+{"resource": "tudl", "path": "tudl_models.zip", "status": "downloaded_verified"}

@@ -5,3 +5,8 @@
 *.mp4 binary
 # Preserve captured evidence bytes, including native stdout/stderr line endings.
 reports/runs/** -text whitespace=cr-at-eol
+# Exact upstream model cards/licenses retain their original trailing spaces.
+# This exception is limited to captured official metadata, never project code.
+reports/runs/completion-assets/metadata-*/** -text -whitespace
+# The original check output quotes those exact upstream trailing spaces.
+reports/runs/completion-development/completion-official-whitespace-v1-*/stdout.txt -text -whitespace

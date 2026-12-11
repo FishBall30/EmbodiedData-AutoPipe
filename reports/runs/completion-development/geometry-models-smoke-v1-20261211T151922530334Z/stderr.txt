@@ -1,0 +1,1 @@
+propagate in video:   0%|          | 0/1 [00:00<?, ?it/s]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 1/1 [00:00<00:00, 294.98it/s]

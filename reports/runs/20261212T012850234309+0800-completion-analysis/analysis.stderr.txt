@@ -1,0 +1,2 @@
+D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\artifacts\completion-analysis-clone-20261212T012839814663\src\embodied_data\trajectory_quality.py:11: RuntimeWarning: overflow encountered in cast
+  if a.dtype.kind not in "iuf" or a.ndim!=ndim or not np.isfinite(a).all() or has_bool(value) or (a.size and np.max(np.abs(a))>1e100):raise ValueError(name+": invalid bounded finite numeric input")

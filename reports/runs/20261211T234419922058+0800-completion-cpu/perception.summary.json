@@ -1,0 +1,536 @@
+{
+  "status": "completed",
+  "stage": "perception",
+  "source": {
+    "repo_id": "lerobot/aloha_static_coffee",
+    "revision": "b144896feb1f37398a862927b22cd3abdf005a6b",
+    "license": "mit",
+    "files": [
+      {
+        "path": "README.md",
+        "size_bytes": 6505,
+        "sha256": "da783ef780c38b7a85c85db2a03dad304adfcd1de48b69b0618cf1eeab4024c8"
+      },
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size_bytes": 3328560,
+        "sha256": "ed62be90cd794f6672b26485be2b01af47409ba4cd31042fe261ddc79090bcc1"
+      },
+      {
+        "path": "meta/episodes/chunk-000/file-000.parquet",
+        "size_bytes": 130265,
+        "sha256": "171893969f80829430ee6e91c4a92a0a07cb2ebf57ae14a93bc103eaf91a2524"
+      },
+      {
+        "path": "meta/info.json",
+        "size_bytes": 4481,
+        "sha256": "b01266672ae75793cfc0ad4d769ae8601a194ec009b0cac4b443df70b517757e"
+      },
+      {
+        "path": "meta/stats.json",
+        "size_bytes": 13071,
+        "sha256": "af2a2878202a471d947001071891eb4659e2a53ebccc6c28ca78a94793dbcded"
+      },
+      {
+        "path": "meta/tasks.parquet",
+        "size_bytes": 2819,
+        "sha256": "47a2c7bbf780465f2486ce35f44f9b2e6be23d4c58c6798b09d753b7f581a74c"
+      },
+      {
+        "path": "videos/observation.images.cam_high/chunk-000/file-000.mp4",
+        "size_bytes": 502453985,
+        "sha256": "ee637bd6e56353ecc762bc7408f76c430674b0536e5a0a2eb51bf4e3640942f0"
+      }
+    ]
+  },
+  "source_type": "real_robot",
+  "episodes": 50,
+  "sampled_frames": 250,
+  "episode_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "config_sha256": "144801dace9d6057361f85c71629a11318ced0abf321fe11da57355a59d62126",
+  "samples_manifest_sha256": "37abf1a9791c82ebc5f25243493868e97b0d12d641755a04f679313d589e6f28",
+  "models": {
+    "grounding": {
+      "assets": {
+        "repo_id": "IDEA-Research/grounding-dino-tiny",
+        "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+        "license": "apache-2.0",
+        "files": [
+          {
+            "path": "README.md",
+            "size_bytes": 2580,
+            "sha256": "cf46f74c7b6850f1d5cbe406028324d8798148726016d46a69a365b4a2d3e89f"
+          },
+          {
+            "path": "added_tokens.json",
+            "size_bytes": 82,
+            "sha256": "909e96cb32d92ce728a01bc99850cbba26196d74115c17ebeb019275412588f2"
+          },
+          {
+            "path": "config.json",
+            "size_bytes": 1644,
+            "sha256": "eec82c5ab66e16df12a9a212e68ac011779927c2536cf9078658e35d85f0c67a"
+          },
+          {
+            "path": "model.safetensors",
+            "size_bytes": 689359096,
+            "sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3"
+          },
+          {
+            "path": "preprocessor_config.json",
+            "size_bytes": 457,
+            "sha256": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60"
+          },
+          {
+            "path": "special_tokens_map.json",
+            "size_bytes": 125,
+            "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3"
+          },
+          {
+            "path": "tokenizer.json",
+            "size_bytes": 711396,
+            "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+          },
+          {
+            "path": "tokenizer_config.json",
+            "size_bytes": 1237,
+            "sha256": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56"
+          },
+          {
+            "path": "vocab.txt",
+            "size_bytes": 231508,
+            "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+          }
+        ]
+      },
+      "implementation": "Hugging Face Transformers",
+      "transformers": "4.57.6",
+      "torch": "2.14.1+cpu",
+      "device": "cpu",
+      "dtype": "float32",
+      "threads": 4,
+      "seed": 20261211,
+      "attention": "eager",
+      "load_info_counts": {
+        "missing_keys": 0,
+        "unexpected_keys": 0,
+        "mismatched_keys": 0,
+        "error_msgs": 0
+      }
+    },
+    "dinov2": {
+      "assets": {
+        "repo_id": "facebook/dinov2-small",
+        "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+        "license": "apache-2.0",
+        "files": [
+          {
+            "path": "README.md",
+            "size_bytes": 3033,
+            "sha256": "4c20dca454a8e5c670e8de5c7e6040f512aeca5438516f7623eedc4e3b00599c"
+          },
+          {
+            "path": "config.json",
+            "size_bytes": 547,
+            "sha256": "1809f83e3bdb1609a501a610ad4a742f4fd8ae44d72ca4aa0df52d1f2ac8628d"
+          },
+          {
+            "path": "model.safetensors",
+            "size_bytes": 88249960,
+            "sha256": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1"
+          },
+          {
+            "path": "preprocessor_config.json",
+            "size_bytes": 436,
+            "sha256": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+          }
+        ]
+      },
+      "implementation": "Hugging Face Transformers",
+      "transformers": "4.57.6",
+      "torch": "2.14.1+cpu",
+      "device": "cpu",
+      "dtype": "float32",
+      "threads": 4,
+      "seed": 20261211,
+      "attention": "eager",
+      "load_info_counts": {
+        "missing_keys": 0,
+        "unexpected_keys": 0,
+        "mismatched_keys": 0,
+        "error_msgs": 0
+      }
+    },
+    "depth": {
+      "model_id": "depth-anything/Depth-Anything-V2-Small-hf",
+      "revision": "5426e4f0f36572d16453bbda7a8389317b1bef99",
+      "files": [
+        {
+          "path": "README.md",
+          "size_bytes": 4400,
+          "sha256": "319566441daaac0c5ed83e75a8fd19bae0863f3275e23f147c06fe0906edf6fb",
+          "git_blob_sha1": "2beda67327d9ea6b655b1cbae711342038eab576"
+        },
+        {
+          "path": "config.json",
+          "size_bytes": 950,
+          "sha256": "c56698d3643dde1f83ea2212759e6b31a22b8f827246a36dd007ee8a22b3ff75",
+          "git_blob_sha1": "9207d3a304e86517dab21638c559d8b3195d41b6"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size_bytes": 775,
+          "sha256": "d41175c0d889477ca8fc67191e540faef14baf6275157b3fdecf78469e6bbf84",
+          "git_blob_sha1": "a7822a90a0e91a14d50d1996953bac8f389a4377"
+        },
+        {
+          "path": "model.safetensors",
+          "size_bytes": 99173660,
+          "sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70"
+        }
+      ],
+      "implementation": "DepthAnythingForDepthEstimation",
+      "processor": "DPTImageProcessor",
+      "torch": "2.14.1+cpu",
+      "transformers": "4.57.6",
+      "numpy": "2.5.5",
+      "device": "cpu",
+      "dtype": "float32",
+      "threads": 4,
+      "interop_threads": 1,
+      "seed": 20261211,
+      "attention": [
+        "eager"
+      ],
+      "model_frozen": true,
+      "parameter_count": 24785089,
+      "pretrained_loading_info": {
+        "missing_keys": 0,
+        "unexpected_keys": 0,
+        "mismatched_keys": 0,
+        "error_msgs": 0
+      },
+      "output_kind": "relative_depth",
+      "output_unit": "arbitrary_model_units_not_meters",
+      "metric_scale_available": false,
+      "pixel_coordinate_frame": "original_RGB_image",
+      "postprocess": "bicubic_interpolate_to_original_H_W_align_corners_false",
+      "normalization_of_output": "none; preserve raw relative values",
+      "calibration_or_metric_accuracy_established": false,
+      "limits": {
+        "max_image_side": 2048,
+        "max_pixels": 4194304,
+        "max_aspect_ratio": 4,
+        "max_processed_pixels": 1100000
+      },
+      "completion_execution_override": "four CPU threads; legacy Day5 implementation and evidence unchanged"
+    }
+  },
+  "counts": [
+    {
+      "episode_id": 0,
+      "frames": 5,
+      "detections": 12
+    },
+    {
+      "episode_id": 1,
+      "frames": 5,
+      "detections": 11
+    },
+    {
+      "episode_id": 2,
+      "frames": 5,
+      "detections": 12
+    },
+    {
+      "episode_id": 3,
+      "frames": 5,
+      "detections": 11
+    },
+    {
+      "episode_id": 4,
+      "frames": 5,
+      "detections": 12
+    },
+    {
+      "episode_id": 5,
+      "frames": 5,
+      "detections": 12
+    },
+    {
+      "episode_id": 6,
+      "frames": 5,
+      "detections": 11
+    },
+    {
+      "episode_id": 7,
+      "frames": 5,
+      "detections": 12
+    },
+    {
+      "episode_id": 8,
+      "frames": 5,
+      "detections": 12
+    },
+    {
+      "episode_id": 9,
+      "frames": 5,
+      "detections": 11
+    },
+    {
+      "episode_id": 10,
+      "frames": 5,
+      "detections": 12
+    },
+    {
+      "episode_id": 11,
+      "frames": 5,
+      "detections": 10
+    },
+    {
+      "episode_id": 12,
+      "frames": 5,
+      "detections": 11
+    },
+    {
+      "episode_id": 13,
+      "frames": 5,
+      "detections": 11
+    },
+    {
+      "episode_id": 14,
+      "frames": 5,
+      "detections": 12
+    },
+    {
+      "episode_id": 15,
+      "frames": 5,
+      "detections": 13
+    },
+    {
+      "episode_id": 16,
+      "frames": 5,
+      "detections": 12
+    },
+    {
+      "episode_id": 17,
+      "frames": 5,
+      "detections": 13
+    },
+    {
+      "episode_id": 18,
+      "frames": 5,
+      "detections": 11
+    },
+    {
+      "episode_id": 19,
+      "frames": 5,
+      "detections": 11
+    },
+    {
+      "episode_id": 20,
+      "frames": 5,
+      "detections": 13
+    },
+    {
+      "episode_id": 21,
+      "frames": 5,
+      "detections": 11
+    },
+    {
+      "episode_id": 22,
+      "frames": 5,
+      "detections": 13
+    },
+    {
+      "episode_id": 23,
+      "frames": 5,
+      "detections": 12
+    },
+    {
+      "episode_id": 24,
+      "frames": 5,
+      "detections": 10
+    },
+    {
+      "episode_id": 25,
+      "frames": 5,
+      "detections": 14
+    },
+    {
+      "episode_id": 26,
+      "frames": 5,
+      "detections": 11
+    },
+    {
+      "episode_id": 27,
+      "frames": 5,
+      "detections": 10
+    },
+    {
+      "episode_id": 28,
+      "frames": 5,
+      "detections": 11
+    },
+    {
+      "episode_id": 29,
+      "frames": 5,
+      "detections": 12
+    },
+    {
+      "episode_id": 30,
+      "frames": 5,
+      "detections": 12
+    },
+    {
+      "episode_id": 31,
+      "frames": 5,
+      "detections": 11
+    },
+    {
+      "episode_id": 32,
+      "frames": 5,
+      "detections": 10
+    },
+    {
+      "episode_id": 33,
+      "frames": 5,
+      "detections": 13
+    },
+    {
+      "episode_id": 34,
+      "frames": 5,
+      "detections": 9
+    },
+    {
+      "episode_id": 35,
+      "frames": 5,
+      "detections": 13
+    },
+    {
+      "episode_id": 36,
+      "frames": 5,
+      "detections": 11
+    },
+    {
+      "episode_id": 37,
+      "frames": 5,
+      "detections": 13
+    },
+    {
+      "episode_id": 38,
+      "frames": 5,
+      "detections": 10
+    },
+    {
+      "episode_id": 39,
+      "frames": 5,
+      "detections": 11
+    },
+    {
+      "episode_id": 40,
+      "frames": 5,
+      "detections": 11
+    },
+    {
+      "episode_id": 41,
+      "frames": 5,
+      "detections": 10
+    },
+    {
+      "episode_id": 42,
+      "frames": 5,
+      "detections": 9
+    },
+    {
+      "episode_id": 43,
+      "frames": 5,
+      "detections": 10
+    },
+    {
+      "episode_id": 44,
+      "frames": 5,
+      "detections": 10
+    },
+    {
+      "episode_id": 45,
+      "frames": 5,
+      "detections": 13
+    },
+    {
+      "episode_id": 46,
+      "frames": 5,
+      "detections": 13
+    },
+    {
+      "episode_id": 47,
+      "frames": 5,
+      "detections": 11
+    },
+    {
+      "episode_id": 48,
+      "frames": 5,
+      "detections": 12
+    },
+    {
+      "episode_id": 49,
+      "frames": 5,
+      "detections": 11
+    }
+  ],
+  "source_mask_accuracy": null,
+  "human_review": "pending",
+  "metric_depth": null,
+  "scope": "five sparse keyframes per episode, not original 50 FPS full video"
+}

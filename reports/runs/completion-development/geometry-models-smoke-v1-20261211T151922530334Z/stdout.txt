@@ -1,0 +1,1 @@
+{"status": "completed", "relative_shape": [480, 640], "mask_foreground_pixels": 7845, "heldout_evaluation": false}

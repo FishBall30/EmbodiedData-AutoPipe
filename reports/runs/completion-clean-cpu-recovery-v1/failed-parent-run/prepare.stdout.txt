@@ -1,0 +1,1 @@
+{"source_type": "real_robot", "decoded_frames": 55000, "sampled_frames": 250, "frame_ids": [0, 274, 549, 824, 1099], "sampling_scope": "sparse keyframes, not full-frame annotation", "physical_state_units": "unknown", "intrinsics": null, "metric_depth": null}

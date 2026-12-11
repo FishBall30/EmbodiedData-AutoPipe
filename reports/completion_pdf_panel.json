@@ -1,0 +1,102 @@
+{
+  "title": "EmbodiedData-AutoPipe：真实多模态候选与独立证据",
+  "pipeline": [
+    "50 集合法真机来源",
+    "GroundingDINO→SAM2",
+    "相对深度／独立 BOP 几何",
+    "本机 QwenVL 候选",
+    "异常编辑＋密度覆盖",
+    "固定提交与独立审计"
+  ],
+  "metrics": [
+    {
+      "name": "真机来源",
+      "value": "50 集 / 55,000 帧",
+      "scope": "完整解码；视觉仅 250 个固定关键帧"
+    },
+    {
+      "name": "严格 JSON",
+      "value": "3/50",
+      "scope": "QwenVL 格式通过率，不是语义准确率"
+    },
+    {
+      "name": "BOP 姿态配对",
+      "value": "可评 5/12；收敛 0/5",
+      "scope": "固定相邻双端；7对GT不可用；sensor/oracle-mask条件ICP，非成功定位率"
+    },
+    {
+      "name": "BOP 深度 MAE",
+      "value": "0.3152 m",
+      "scope": "独立 12 帧留出；6 帧用于校准；不是 coffee 米制度量"
+    },
+    {
+      "name": "BOP 条件 mask IoU",
+      "value": "0.7938",
+      "scope": "真实 GT 框提示，12 帧；不是自动检测准确率"
+    },
+    {
+      "name": "独立审计",
+      "value": "15/15",
+      "scope": "Git、来源、真实产物与指标重算；不重复模型"
+    }
+  ],
+  "charts": [
+    {
+      "kind": "image",
+      "title": "固定 development episode 1：真实候选复核面板",
+      "image_path": "reports/figures/completion-coffee-development-episode1-sample0.png",
+      "sha256": "794a078949ec3cd18ca0e5b6a944dd163788e2f7d0e75ca0d21791a9b150a63e",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_static_coffee/tree/b144896feb1f37398a862927b22cd3abdf005a6b"
+    },
+    {
+      "kind": "bar",
+      "title": "受控编辑 Precision（12 cases；真实故障GT未知）",
+      "labels": [
+        "frame_drop",
+        "position_jump",
+        "mask_drift",
+        "long_idle",
+        "text_mismatch"
+      ],
+      "values": [
+        1.0,
+        0.5,
+        0.2857142857142857,
+        1.0,
+        1.0
+      ],
+      "x_label": "实际编辑类型",
+      "y_label": "Precision",
+      "source": "https://github.com/FishBall30/EmbodiedData-AutoPipe/blob/main/reports/runs/20261212T012850234309+0800-completion-analysis/run.json"
+    }
+  ],
+  "plot_note": "图为预先指定的 development episode 1/frame 0，MIT 来源衍生面板；没有选择最佳测试图。Coffee 无 K/米制尺度，3D 层明确不可用。Qwen 输出、mask 和材质均为候选，人工审核 pending。BOP 的独立几何统计来自另一来源，不能拼成 coffee 全链路 6D 成绩。",
+  "limitations": [
+    "每集五帧约 5.5 秒间隔，非 50 FPS 全帧追踪。",
+    "Coffee 独立 mask/接触/任务成功真值与人工审核仍缺失。",
+    "BOP 使用 GT 框/可见 mask 的条件实验；12固定姿态对仅5可评，且5对均未达到ICP收敛条件；不是成功定位率。",
+    "Fresh GitHub code checkout; explicit existing hash-locked environments and verified caches reused. No fresh-environment or fresh-download claim."
+  ],
+  "evidence": [
+    {
+      "title": "CPU 正式运行",
+      "url": "https://github.com/FishBall30/EmbodiedData-AutoPipe/blob/main/reports/runs/20261212T012628365045+0800-completion-cpu_resume/run.json"
+    },
+    {
+      "title": "VLM 正式运行",
+      "url": "https://github.com/FishBall30/EmbodiedData-AutoPipe/blob/main/reports/runs/20261212T004117479118+0800-completion-vlm_raw/run.json"
+    },
+    {
+      "title": "独立审计",
+      "url": "https://github.com/FishBall30/EmbodiedData-AutoPipe/blob/main/reports/runs/completion-evidence-audit/formal-v1/result.json"
+    },
+    {
+      "title": "逐项验收",
+      "url": "https://github.com/FishBall30/EmbodiedData-AutoPipe/blob/main/reports/completion_requirement_evidence.json"
+    },
+    {
+      "title": "预指定 development 复核图（human pending）",
+      "url": "https://github.com/FishBall30/EmbodiedData-AutoPipe/blob/main/reports/figures/completion-coffee-development-episode1-sample0.png"
+    }
+  ]
+}

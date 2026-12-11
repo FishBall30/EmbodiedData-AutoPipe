@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-12-11T15:44:50.970014+00:00",
+  "code_commit": "210fc4b25a7c78c4c34f829538b0f3c2190b4c6e",
+  "original_scan_preserved": true,
+  "original_scan_sha256": "de814af291c0f5feae91471b593d594612160e2df73dbed0e3c7256264f234c0",
+  "file_sha256": "ac257421da98139109c81835d4fdfd6df298368c65de88bb9aaffb88c72c50cf",
+  "matched_fixture": "https://user:secret@huggingface.co/a",
+  "classification": "explicit dummy credential URL in rejection test; not an actual account or secret",
+  "review_note": "Initial pattern scan returned failure and commit/push proceeded before this explicit classification; ordering mistake retained, no actual credential detected.",
+  "actual_credential_detected": false,
+  "large_files_or_tracked_assets_detected": false,
+  "publication_review_passed": true,
+  "script_sha256": "e2fa9bbb7326dffd461294ed56ec820c076aba47d789d243acef0802d94b2fb9"
+}

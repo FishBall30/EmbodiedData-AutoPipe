@@ -1,0 +1,55 @@
+{
+  "checked_at": "2026-12-11T16:47:18.236927+00:00",
+  "script_sha256": "f28172eef238f47992c097c2ef4c62460e08d32cda1786a2f1dc2d1d70fdb922",
+  "files": [
+    {
+      "path": "configs/signal_segmentation.json",
+      "size_bytes": 336,
+      "sha256": "7c51f747896f655fc2f7ba220de143ece40b4803eed00d7a73624fdd1e9e5a17",
+      "index_matches_disk": true
+    },
+    {
+      "path": "docs/signal_segmentation_walkthrough.md",
+      "size_bytes": 3891,
+      "sha256": "119f20728552c9ce475b3aa4b8fdadd9bf2d3f1c00015554e32f407fe023cbca",
+      "index_matches_disk": true
+    },
+    {
+      "path": "scripts/record_completion.py",
+      "size_bytes": 13261,
+      "sha256": "273bf02ff5e9eb5eba2c226a6fa982e3677fd5731cde69f442007e58d100b774",
+      "index_matches_disk": true
+    },
+    {
+      "path": "scripts/run_signal_segmentation.py",
+      "size_bytes": 3437,
+      "sha256": "673f2e370a141702badca309662c74c178888ee673ec8991b938d6832e0c2881",
+      "index_matches_disk": true
+    },
+    {
+      "path": "scripts/verify_completion_clone.py",
+      "size_bytes": 15026,
+      "sha256": "452b882090f99b499f839d7c1774098e5bbc8a72e90b4adce28c651c499b176f",
+      "index_matches_disk": true
+    },
+    {
+      "path": "src/embodied_data/signal_segmentation.py",
+      "size_bytes": 7634,
+      "sha256": "9095e9552abbc9ef0e156a6c1208f8a3788309f945c2e65ded3a16a692785a92",
+      "index_matches_disk": true
+    },
+    {
+      "path": "tests/test_signal_segmentation.py",
+      "size_bytes": 4196,
+      "sha256": "68f4d1b48a087aabb473f0f91105390ab02ba7518c59e9b0a14c645927ad6be2",
+      "index_matches_disk": true
+    }
+  ],
+  "staged_files": 7,
+  "staged_bytes": 47781,
+  "large_over_10MB": [],
+  "credential_pattern_matches": [],
+  "unexpected_tracked_asset_paths": [],
+  "all_index_bytes_match": true,
+  "passed": true
+}

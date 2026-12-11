@@ -1,0 +1,649 @@
+{
+  "status": "completed",
+  "source": {
+    "repo_id": "lerobot/aloha_static_coffee",
+    "revision": "b144896feb1f37398a862927b22cd3abdf005a6b",
+    "license": "mit",
+    "files": [
+      {
+        "path": "README.md",
+        "size_bytes": 6505,
+        "sha256": "da783ef780c38b7a85c85db2a03dad304adfcd1de48b69b0618cf1eeab4024c8"
+      },
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size_bytes": 3328560,
+        "sha256": "ed62be90cd794f6672b26485be2b01af47409ba4cd31042fe261ddc79090bcc1"
+      },
+      {
+        "path": "meta/episodes/chunk-000/file-000.parquet",
+        "size_bytes": 130265,
+        "sha256": "171893969f80829430ee6e91c4a92a0a07cb2ebf57ae14a93bc103eaf91a2524"
+      },
+      {
+        "path": "meta/info.json",
+        "size_bytes": 4481,
+        "sha256": "b01266672ae75793cfc0ad4d769ae8601a194ec009b0cac4b443df70b517757e"
+      },
+      {
+        "path": "meta/stats.json",
+        "size_bytes": 13071,
+        "sha256": "af2a2878202a471d947001071891eb4659e2a53ebccc6c28ca78a94793dbcded"
+      },
+      {
+        "path": "meta/tasks.parquet",
+        "size_bytes": 2819,
+        "sha256": "47a2c7bbf780465f2486ce35f44f9b2e6be23d4c58c6798b09d753b7f581a74c"
+      },
+      {
+        "path": "videos/observation.images.cam_high/chunk-000/file-000.mp4",
+        "size_bytes": 502453985,
+        "sha256": "ee637bd6e56353ecc762bc7408f76c430674b0536e5a0a2eb51bf4e3640942f0"
+      }
+    ]
+  },
+  "models": {
+    "assets": {
+      "repo_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "license": "qwen-research-non-commercial",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size_bytes": 7387,
+          "sha256": "b5c0e5cf74cf51af1ecbc4af597cfcd13fd9925611838884a681070838a14a50"
+        },
+        {
+          "path": "README.md",
+          "size_bytes": 18276,
+          "sha256": "0b6da5a154b923da4dc66e416140c9b7f235f9b08fbbcc27fd9df7b586e3150d"
+        },
+        {
+          "path": "chat_template.json",
+          "size_bytes": 1050,
+          "sha256": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96"
+        },
+        {
+          "path": "config.json",
+          "size_bytes": 1373,
+          "sha256": "7ed3eed5be6924cc800e8a5e53fc405c1aab1aaf36bad65c33403b36c56827f5"
+        },
+        {
+          "path": "generation_config.json",
+          "size_bytes": 216,
+          "sha256": "533f191cc257b7de37a4fccd0a7a1706d75e1aa660f93efaa54e5a2a9f9aace9"
+        },
+        {
+          "path": "merges.txt",
+          "size_bytes": 1671839,
+          "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+        },
+        {
+          "path": "model-00001-of-00002.safetensors",
+          "size_bytes": 3982649232,
+          "sha256": "41a8895c164b4d32bae6b302f4603fcbc1797f32dafa45c7e9bcda23c6755df8"
+        },
+        {
+          "path": "model-00002-of-00002.safetensors",
+          "size_bytes": 3526688744,
+          "sha256": "365531ff8752420e89dee707b79d021fb2d6e25abafe486f080555a4fe6972e4"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size_bytes": 65448,
+          "sha256": "c7dd78a4c6bea60b51332f1baf37b8f8124ecab2c35395a29a29825bf2619768"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size_bytes": 350,
+          "sha256": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0"
+        },
+        {
+          "path": "tokenizer.json",
+          "size_bytes": 7031645,
+          "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size_bytes": 5702,
+          "sha256": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56"
+        },
+        {
+          "path": "vocab.json",
+          "size_bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        }
+      ]
+    },
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "device": "cuda",
+    "dtype": "torch.bfloat16",
+    "attention": [
+      "eager"
+    ],
+    "threads": 1,
+    "seed": 20261211,
+    "deterministic_algorithms": true,
+    "max_new_tokens": 640,
+    "max_pixels_per_frame": 200704,
+    "do_sample": false,
+    "gpu_name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "load_info_counts": {
+      "missing_keys": 0,
+      "unexpected_keys": 0,
+      "mismatched_keys": 0,
+      "error_msgs": 0
+    },
+    "input_protocol": "five independent image tokens with actual timestamp text; not pretending original-FPS video",
+    "license_scope": "noncommercial research and evaluation"
+  },
+  "episodes": 50,
+  "calls": [
+    {
+      "episode_id": 0,
+      "split": "validation",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 334,
+      "elapsed_seconds": 17.886564199987333
+    },
+    {
+      "episode_id": 1,
+      "split": "development",
+      "parsed": true,
+      "parse_error": null,
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 433,
+      "elapsed_seconds": 20.694725999986986
+    },
+    {
+      "episode_id": 2,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 330,
+      "elapsed_seconds": 16.620977299986407
+    },
+    {
+      "episode_id": 3,
+      "split": "validation",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 341,
+      "elapsed_seconds": 18.436555299995234
+    },
+    {
+      "episode_id": 4,
+      "split": "test",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 352,
+      "elapsed_seconds": 17.50692899999558
+    },
+    {
+      "episode_id": 5,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 426,
+      "elapsed_seconds": 19.20952559998841
+    },
+    {
+      "episode_id": 6,
+      "split": "test",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 341,
+      "elapsed_seconds": 17.359503899991978
+    },
+    {
+      "episode_id": 7,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 509,
+      "elapsed_seconds": 27.54415900001186
+    },
+    {
+      "episode_id": 8,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 330,
+      "elapsed_seconds": 21.588761199993314
+    },
+    {
+      "episode_id": 9,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 451,
+      "elapsed_seconds": 25.03353989997413
+    },
+    {
+      "episode_id": 10,
+      "split": "test",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 329,
+      "elapsed_seconds": 18.002018099999987
+    },
+    {
+      "episode_id": 11,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 330,
+      "elapsed_seconds": 22.301755699998466
+    },
+    {
+      "episode_id": 12,
+      "split": "validation",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 444,
+      "elapsed_seconds": 29.745198899996467
+    },
+    {
+      "episode_id": 13,
+      "split": "test",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 339,
+      "elapsed_seconds": 23.449349500006065
+    },
+    {
+      "episode_id": 14,
+      "split": "validation",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 336,
+      "elapsed_seconds": 22.945807399984915
+    },
+    {
+      "episode_id": 15,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 354,
+      "elapsed_seconds": 23.432153200003086
+    },
+    {
+      "episode_id": 16,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 330,
+      "elapsed_seconds": 23.093172500026412
+    },
+    {
+      "episode_id": 17,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 443,
+      "elapsed_seconds": 31.879358199978014
+    },
+    {
+      "episode_id": 18,
+      "split": "test",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 486,
+      "elapsed_seconds": 30.418601699988358
+    },
+    {
+      "episode_id": 19,
+      "split": "test",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 336,
+      "elapsed_seconds": 21.546351400000276
+    },
+    {
+      "episode_id": 20,
+      "split": "validation",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 338,
+      "elapsed_seconds": 22.642185700009577
+    },
+    {
+      "episode_id": 21,
+      "split": "test",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 342,
+      "elapsed_seconds": 27.108983199985232
+    },
+    {
+      "episode_id": 22,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 330,
+      "elapsed_seconds": 25.958935399976326
+    },
+    {
+      "episode_id": 23,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 341,
+      "elapsed_seconds": 26.277009299985366
+    },
+    {
+      "episode_id": 24,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 339,
+      "elapsed_seconds": 26.229569300019648
+    },
+    {
+      "episode_id": 25,
+      "split": "test",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 385,
+      "elapsed_seconds": 29.8883746000065
+    },
+    {
+      "episode_id": 26,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 352,
+      "elapsed_seconds": 27.382024899998214
+    },
+    {
+      "episode_id": 27,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 339,
+      "elapsed_seconds": 26.62015010000323
+    },
+    {
+      "episode_id": 28,
+      "split": "validation",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 451,
+      "elapsed_seconds": 34.71802450000541
+    },
+    {
+      "episode_id": 29,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 353,
+      "elapsed_seconds": 27.776362700009486
+    },
+    {
+      "episode_id": 30,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 336,
+      "elapsed_seconds": 25.97742169999401
+    },
+    {
+      "episode_id": 31,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 333,
+      "elapsed_seconds": 26.449666000000434
+    },
+    {
+      "episode_id": 32,
+      "split": "test",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 351,
+      "elapsed_seconds": 26.7956506999908
+    },
+    {
+      "episode_id": 33,
+      "split": "validation",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 444,
+      "elapsed_seconds": 34.07334360000095
+    },
+    {
+      "episode_id": 34,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 339,
+      "elapsed_seconds": 26.865645299985772
+    },
+    {
+      "episode_id": 35,
+      "split": "development",
+      "parsed": true,
+      "parse_error": null,
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 389,
+      "elapsed_seconds": 30.740570699999807
+    },
+    {
+      "episode_id": 36,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 300,
+      "elapsed_seconds": 23.5705556999892
+    },
+    {
+      "episode_id": 37,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 451,
+      "elapsed_seconds": 33.98074999998789
+    },
+    {
+      "episode_id": 38,
+      "split": "validation",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 514,
+      "elapsed_seconds": 38.81298399998923
+    },
+    {
+      "episode_id": 39,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 329,
+      "elapsed_seconds": 25.267449799983297
+    },
+    {
+      "episode_id": 40,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 330,
+      "elapsed_seconds": 29.50302509998437
+    },
+    {
+      "episode_id": 41,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 388,
+      "elapsed_seconds": 33.45077540000784
+    },
+    {
+      "episode_id": 42,
+      "split": "development",
+      "parsed": true,
+      "parse_error": null,
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 383,
+      "elapsed_seconds": 30.798432899988256
+    },
+    {
+      "episode_id": 43,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 340,
+      "elapsed_seconds": 27.311862800008385
+    },
+    {
+      "episode_id": 44,
+      "split": "test",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 465,
+      "elapsed_seconds": 35.876842400000896
+    },
+    {
+      "episode_id": 45,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 333,
+      "elapsed_seconds": 22.169089300004998
+    },
+    {
+      "episode_id": 46,
+      "split": "validation",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 508,
+      "elapsed_seconds": 33.3671949999989
+    },
+    {
+      "episode_id": 47,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 333,
+      "elapsed_seconds": 23.859001500008162
+    },
+    {
+      "episode_id": 48,
+      "split": "validation",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 450,
+      "elapsed_seconds": 34.22206990001723
+    },
+    {
+      "episode_id": 49,
+      "split": "development",
+      "parsed": false,
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1640,
+      "output_tokens": 355,
+      "elapsed_seconds": 26.731537600018783
+    }
+  ],
+  "valid_json": 3,
+  "invalid_json_or_length": 47,
+  "source_task_success_accuracy": null,
+  "semantic_truth_accuracy": null,
+  "human_review": "pending"
+}

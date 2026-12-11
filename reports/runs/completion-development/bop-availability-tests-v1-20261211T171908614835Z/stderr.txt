@@ -1,0 +1,12 @@
+test_annotation_rounding_does_not_accept_arbitrary_transform (test_bop_source.BopCalibrationTests.test_annotation_rounding_does_not_accept_arbitrary_transform) ... ok
+test_bounded_rounded_annotation_has_explicit_normalization (test_bop_source.BopCalibrationTests.test_bounded_rounded_annotation_has_explicit_normalization) ... ok
+test_negative_inverse_kept_as_invalid_with_coverage (test_bop_source.BopCalibrationTests.test_negative_inverse_kept_as_invalid_with_coverage) ... ok
+test_optional_invalid_pose_never_relaxes_original_gate (test_bop_source.BopCalibrationTests.test_optional_invalid_pose_never_relaxes_original_gate) ... ok
+test_optional_valid_annotation_still_reports_projection (test_bop_source.BopCalibrationTests.test_optional_valid_annotation_still_reports_projection) ... ok
+test_reject_heldout_fit_and_constant_single_anchor (test_bop_source.BopCalibrationTests.test_reject_heldout_fit_and_constant_single_anchor) ... ok
+test_two_parameter_calibration_then_heldout_formula (test_bop_source.BopCalibrationTests.test_two_parameter_calibration_then_heldout_formula) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.163s
+
+OK

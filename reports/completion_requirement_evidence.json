@@ -1,0 +1,537 @@
+{
+  "created_at": "2026-12-11T17:32:08.626633+00:00",
+  "builder_sha256": "60bfbe4391df83452c782fdc001acca6ab3c2d61694c423f2cbd591026fd89bc",
+  "scope": "Actual source-specific implementation/experiments with explicit remaining input and human gaps.",
+  "run_ids": {
+    "cpu": "20261212T012628365045+0800-completion-cpu_resume",
+    "vlm": "20261212T004117479118+0800-completion-vlm_raw",
+    "analysis": "20261212T012850234309+0800-completion-analysis",
+    "signal": "20261212T004749544494+0800-completion-signal"
+  },
+  "code_commits": {
+    "cpu": "ed0a176a8203aab37ab5eb8e59454c6a3a6be95e",
+    "vlm": "b466ee0f95ca88ed1a727cfff74524f21165938d",
+    "analysis": "ed0a176a8203aab37ab5eb8e59454c6a3a6be95e",
+    "signal": "2bfe0d7301b99b493289e2cb4e157acc044920f8"
+  },
+  "environment_identity": "Fresh GitHub code checkout; explicit existing hash-locked environments and verified caches reused. No fresh-environment or fresh-download claim.",
+  "independent_audit": {
+    "path": "reports/runs/completion-evidence-audit/formal-v1/result.json",
+    "description": "Independent Git/blob/asset/pixel/metric/label arithmetic; no repeated model inference."
+  },
+  "requirements": [
+    {
+      "id": "EMB-01",
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "src/embodied_data/coffee_source.py",
+          "description": "Actual v3 source adapter with episode/table/PTS alignment."
+        },
+        {
+          "path": "reports/runs/20261212T012628365045+0800-completion-cpu_resume/run.json",
+          "description": "A5 clean-source geometry recovery inherits hash-verified A1 prepare/perception/tracking outputs; original failed A1 receipt and all stage streams remain unchanged."
+        },
+        {
+          "path": "reports/runs/completion-evidence-audit/formal-v1/result.json",
+          "description": "Independent Git/blob/asset/pixel/metric/label arithmetic; no repeated model inference."
+        }
+      ],
+      "limitations": [
+        "Publicly collected real ALOHA data, not personally recorded robot trials.",
+        "50 episodes are one task/source; only 250/55,000 frames receive visual model analysis."
+      ],
+      "denominators": {
+        "episodes": 50,
+        "decoded_frames": 55000,
+        "visual_keyframes": 250,
+        "frames_per_episode": 5,
+        "groups": {
+          "development": 30,
+          "validation": 10,
+          "test": 10
+        }
+      }
+    },
+    {
+      "id": "EMB-02",
+      "status": "human_pending",
+      "evidence": [
+        {
+          "path": "scripts/run_coffee_vision.py",
+          "description": "Actual automatic GroundingDINO prompts and SAM forward/reverse segmented tracking."
+        },
+        {
+          "path": "reports/runs/20261212T012628365045+0800-completion-cpu_resume/run.json",
+          "description": "A5 clean-source geometry recovery inherits hash-verified A1 prepare/perception/tracking outputs; original failed A1 receipt and all stage streams remain unchanged."
+        },
+        {
+          "path": "reports/runs/completion-evidence-audit/formal-v1/result.json",
+          "description": "Independent Git/blob/asset/pixel/metric/label arithmetic; no repeated model inference."
+        }
+      ],
+      "limitations": [
+        "At most one candidate per class; one gripper candidate does not cover both arms or prove persistent instance identity.",
+        "Anchor and propagation-only comparisons are separate; consistency is not independent mask accuracy.",
+        "Coffee pixel GT and human acceptance remain pending.",
+        "Final masks support independent bidirectional IoU; pre-reprompt masks were not separately archived, so redetection audit verifies saved-IoU threshold flags only."
+      ],
+      "denominators": {
+        "masks": 1390,
+        "bidirectional_comparable": 610,
+        "bidirectional_low": 26,
+        "propagation_only_comparable": 215,
+        "propagation_only_low": 26,
+        "redetection_low_iou": 35,
+        "redetection_missing": 55
+      },
+      "subtasks": [
+        {
+          "name": "actual automatic model inference",
+          "status": "verified"
+        },
+        {
+          "name": "independent coffee mask/human acceptance",
+          "status": "human_pending"
+        }
+      ]
+    },
+    {
+      "id": "EMB-03",
+      "status": "local_alternative_verified",
+      "evidence": [
+        {
+          "path": "scripts/run_geometry_completion.py",
+          "description": "Separate BOP RGBD calibration and independent heldout metric targets."
+        },
+        {
+          "path": "reports/runs/20261212T012628365045+0800-completion-cpu_resume/run.json",
+          "description": "A5 clean-source geometry recovery inherits hash-verified A1 prepare/perception/tracking outputs; original failed A1 receipt and all stage streams remain unchanged."
+        },
+        {
+          "path": "reports/runs/completion-evidence-audit/formal-v1/result.json",
+          "description": "Independent Git/blob/asset/pixel/metric/label arithmetic; no repeated model inference."
+        }
+      ],
+      "limitations": [
+        "Coffee remains relative-depth only; no K or metric anchor.",
+        "BOP calibration is scene-specific affine inverse depth fitted only on two calibration frames per scene; it is not universal metric recovery.",
+        "Separate BOP geometry cannot be reported as coffee metric accuracy."
+      ],
+      "denominators": {
+        "coffee_relative_maps": 250,
+        "BOP_calibration_frames": 6,
+        "BOP_heldout_frames": 12,
+        "BOP_depth": {
+          "counts_and_sums": {
+            "count": 2683618,
+            "target_count": 2683618,
+            "absolute": 845887.3835656196,
+            "squared": 433958.4666300407,
+            "relative": 331797.51374503365
+          },
+          "mae_m": 0.3152040952049135,
+          "rmse_m": 0.40212746388443155,
+          "absrel": 0.12363813096537347,
+          "valid_gt_coverage": 1.0,
+          "protocol": "scene-specific two-frame affine inverse-depth calibration; no heldout refit"
+        }
+      },
+      "subtasks": [
+        {
+          "name": "coffee relative depth",
+          "status": "verified"
+        },
+        {
+          "name": "independent BOP metric evaluation",
+          "status": "verified"
+        },
+        {
+          "name": "coffee calibrated metric depth/cloud",
+          "status": "blocked_input"
+        }
+      ]
+    },
+    {
+      "id": "EMB-04",
+      "status": "local_alternative_verified",
+      "evidence": [
+        {
+          "path": "src/embodied_data/pose.py",
+          "description": "Strict PCA/OBB, Kabsch, local ICP and rotation/translation metrics."
+        },
+        {
+          "path": "tests/test_pose.py",
+          "description": "Independent transforms and degeneracy cases."
+        },
+        {
+          "path": "reports/runs/20261212T012628365045+0800-completion-cpu_resume/run.json",
+          "description": "A5 clean-source geometry recovery inherits hash-verified A1 prepare/perception/tracking outputs; original failed A1 receipt and all stage streams remain unchanged."
+        },
+        {
+          "path": "reports/runs/completion-evidence-audit/formal-v1/result.json",
+          "description": "Independent Git/blob/asset/pixel/metric/label arithmetic; no repeated model inference."
+        }
+      ],
+      "limitations": [
+        "BOP uses sensor depth and oracle visible masks; this is conditional geometry.",
+        "PCA axes have sign/symmetry ambiguity; ICP is local, identity-rotation/centroid initialized, not FoundationPose.",
+        "The first heldout pair per scene uses the preceding calibration frame; coffee 6D remains unavailable.",
+        "The original 1e-3 pose-annotation gate remains unchanged. Every adjacent pair is retained; either invalid endpoint excludes scoring without bridging to another frame."
+      ],
+      "denominators": {
+        "pairs": 12,
+        "evaluated_pairs": 5,
+        "excluded_pairs": 7,
+        "converged": 0,
+        "mean_translation_error_m": 0.034737921816791036,
+        "mean_rotation_error_deg": 1.3974483890158618,
+        "symmetry_adjusted": false,
+        "selection": "fixed adjacent pairs retained; failed original pose gate excludes scoring, no bridging"
+      },
+      "subtasks": [
+        {
+          "name": "conditional BOP relative SE(3)",
+          "status": "verified"
+        },
+        {
+          "name": "coffee metric 6D pose",
+          "status": "blocked_input"
+        }
+      ]
+    },
+    {
+      "id": "EMB-05",
+      "status": "local_alternative_verified",
+      "evidence": [
+        {
+          "path": "src/embodied_data/vlm_backend.py",
+          "description": "Real locally loaded Qwen2.5-VL, raw token/text evidence and strict schema."
+        },
+        {
+          "path": "reports/runs/20261212T004117479118+0800-completion-vlm_raw/run.json",
+          "description": "A3 clean-source local CUDA BF16 VLM; one attempt per episode, failed output retained."
+        },
+        {
+          "path": "reports/runs/20261212T012850234309+0800-completion-analysis/run.json",
+          "description": "Clean-source analysis binds identical CPU/VLM RGB bytes and preserved artifacts."
+        },
+        {
+          "path": "reports/runs/20261212T004749544494+0800-completion-signal/run.json",
+          "description": "Independent full-state gripper-change/joint-speed boundary candidate run."
+        },
+        {
+          "path": "docs/signal_segmentation_walkthrough.md",
+          "description": "Native units, development-only fitting and boundary hand calculation."
+        },
+        {
+          "path": "reports/runs/completion-evidence-audit/formal-v1/result.json",
+          "description": "Independent Git/blob/asset/pixel/metric/label arithmetic; no repeated model inference."
+        }
+      ],
+      "limitations": [
+        "Local inference replaces the original external API; no API service claim.",
+        "Valid JSON is format compliance, not semantic accuracy.",
+        "Five sparse samples cannot establish unobserved transition times; task/relations/materials remain model candidates.",
+        "No code-fence stripping, model-output repair or test-prompt tuning."
+      ],
+      "denominators": {
+        "attempts": 50,
+        "valid_schema": 3,
+        "invalid_or_length": 47,
+        "semantic_ground_truth_accuracy": null,
+        "native_signal_segmentation": {
+          "development": {
+            "episodes": 30,
+            "source_frames": 33000,
+            "candidates": 8107,
+            "boundaries": 1193,
+            "segments": 1163
+          },
+          "validation": {
+            "episodes": 10,
+            "source_frames": 11000,
+            "candidates": 2833,
+            "boundaries": 398,
+            "segments": 388
+          },
+          "test": {
+            "episodes": 10,
+            "source_frames": 11000,
+            "candidates": 2641,
+            "boundaries": 384,
+            "segments": 374
+          }
+        }
+      },
+      "subtasks": [
+        {
+          "name": "local QwenVL hierarchical candidate generation",
+          "status": "local_alternative_verified"
+        },
+        {
+          "name": "gripper change and velocity-extrema automatic boundary candidates",
+          "status": "verified"
+        },
+        {
+          "name": "independent semantic atomic-action boundary accuracy",
+          "status": "blocked_input"
+        }
+      ]
+    },
+    {
+      "id": "EMB-06",
+      "status": "local_alternative_verified",
+      "evidence": [
+        {
+          "path": "scripts/analyze_coffee.py",
+          "description": "Actual 250 local RGB/mask/relative-depth/semantic panels and gallery."
+        },
+        {
+          "path": "scripts/run_geometry_completion.py",
+          "description": "Separate BOP calibrated-depth and oracle-mask PCA axes/box panels."
+        },
+        {
+          "path": "reports/figures/completion-coffee-development-episode1-sample0.png",
+          "description": "Predesignated attributed real development result panel."
+        },
+        {
+          "path": "reports/runs/20261212T012850234309+0800-completion-analysis/run.json",
+          "description": "Clean-source analysis binds identical CPU/VLM RGB bytes and preserved artifacts."
+        }
+      ],
+      "limitations": [
+        "Coffee 3D layer explicitly unavailable; BOP geometry is displayed separately.",
+        "Panels visualize candidates; viewing by AI is not independent human annotation."
+      ],
+      "denominators": {
+        "coffee_panels": 250,
+        "BOP_panels": 18,
+        "public_attributed_coffee_panel": 1
+      }
+    },
+    {
+      "id": "EMB-07",
+      "status": "blocked_input",
+      "evidence": [
+        {
+          "path": "src/embodied_data/trajectory_quality.py",
+          "description": "Actual-dt native-state derivatives, retained idle/recovery cues and conditional plane logic."
+        },
+        {
+          "path": "src/embodied_data/semantic_quality.py",
+          "description": "Signal contradiction and review priority definitions."
+        },
+        {
+          "path": "reports/runs/20261212T012850234309+0800-completion-analysis/run.json",
+          "description": "Clean-source analysis binds identical CPU/VLM RGB bytes and preserved artifacts."
+        },
+        {
+          "path": "reports/runs/completion-evidence-audit/formal-v1/result.json",
+          "description": "Independent Git/blob/asset/pixel/metric/label arithmetic; no repeated model inference."
+        }
+      ],
+      "limitations": [
+        "Source state units and FK are unknown: these derivatives are not XYZ m/s or physical acceleration.",
+        "Coffee lacks metric calibration and independent contact/floating-grasp truth; those real physical judgments are not completed.",
+        "Warnings do not delete data, long duration is not a failure label, and unknown is not normal."
+      ],
+      "denominators": {
+        "episodes_with_native_state_analysis": 50,
+        "human_review_completed": 0,
+        "source_physical_fault_accuracy": null,
+        "original_data_deleted": 0
+      },
+      "subtasks": [
+        {
+          "name": "native-unit derivatives/idle/cross-modal/value implementation and run",
+          "status": "verified"
+        },
+        {
+          "name": "calibrated real contact/floating-grasp evaluation",
+          "status": "blocked_input"
+        }
+      ]
+    },
+    {
+      "id": "EMB-08",
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "src/embodied_data/trajectory_quality.py",
+          "description": "DINO kNN density, strict development reference and trajectory direction entropy."
+        },
+        {
+          "path": "reports/runs/20261212T012850234309+0800-completion-analysis/run.json",
+          "description": "Clean-source analysis binds identical CPU/VLM RGB bytes and preserved artifacts."
+        },
+        {
+          "path": "reports/runs/completion-evidence-audit/formal-v1/result.json",
+          "description": "Independent Git/blob/asset/pixel/metric/label arithmetic; no repeated model inference."
+        }
+      ],
+      "limitations": [
+        "Density and entropy are review signals, not quality or task-success labels.",
+        "Development queries exclude their entire original group; heldout queries use only development reference features.",
+        "Direction entropy uses the first two native state channels, not Cartesian trajectory.",
+        "When strict VLM output is unavailable, the recovery contribution is zero and recovery_candidate_available is false; this is missing evidence, not proof of no recovery, and the heuristic is not calibrated across availability patterns."
+      ],
+      "denominators": {
+        "actual_DINO_vectors": 250,
+        "feature_dimension": 384,
+        "reference_groups": 30,
+        "reference_frames": 150,
+        "low_density_frames": 12
+      }
+    },
+    {
+      "id": "EMB-09",
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "src/embodied_data/completion_benchmark.py",
+          "description": "Independent actual edit operations and frozen detection rules."
+        },
+        {
+          "path": "reports/runs/20261212T012850234309+0800-completion-analysis/run.json",
+          "description": "Clean-source analysis binds identical CPU/VLM RGB bytes and preserved artifacts."
+        },
+        {
+          "path": "reports/runs/completion-evidence-audit/formal-v1/result.json",
+          "description": "Independent Git/blob/asset/pixel/metric/label arithmetic; no repeated model inference."
+        }
+      ],
+      "limitations": [
+        "Truth means controlled edit presence, not physical fault truth.",
+        "A rule alert on an unedited control is edit-detection FP, not proof that the source has no natural fault.",
+        "Native-state jumps have unknown physical units; missing masks exclude that edit instead of inventing baseline masks."
+      ],
+      "denominators": {
+        "edited_test_groups": 2,
+        "test_groups": 10,
+        "fraction": 0.2,
+        "benchmark": {
+          "by_type": {
+            "frame_drop": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "tn": 10,
+              "excluded": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "position_jump": {
+              "tp": 2,
+              "fp": 2,
+              "fn": 0,
+              "tn": 8,
+              "excluded": 0,
+              "precision": 0.5,
+              "recall": 1.0
+            },
+            "mask_drift": {
+              "tp": 2,
+              "fp": 5,
+              "fn": 0,
+              "tn": 5,
+              "excluded": 0,
+              "precision": 0.2857142857142857,
+              "recall": 1.0
+            },
+            "long_idle": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "tn": 10,
+              "excluded": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "text_mismatch": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "tn": 10,
+              "excluded": 0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "case_count": 12,
+          "truth_scope": "controlled edit presence, including unedited paired controls; not real physical-fault accuracy",
+          "baseline_warning": "a source cue on an unedited control counts as edit-detection FP; source fault truth remains unknown"
+        },
+        "excluded_injections": []
+      }
+    },
+    {
+      "id": "EMB-10",
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "src/embodied_data/semantic_quality.py",
+          "description": "Five-axis coverage, explicit unknowns, rare cells and collection suggestions."
+        },
+        {
+          "path": "reports/runs/20261212T012850234309+0800-completion-analysis/run.json",
+          "description": "Clean-source analysis binds identical CPU/VLM RGB bytes and preserved artifacts."
+        },
+        {
+          "path": "reports/runs/completion-evidence-audit/formal-v1/result.json",
+          "description": "Independent Git/blob/asset/pixel/metric/label arithmetic; no repeated model inference."
+        }
+      ],
+      "limitations": [
+        "Phase/material/occlusion are model candidates or unknown; pixel intensity is a brightness proxy.",
+        "One source/task cannot support claims of broad environmental diversity or verified material truth."
+      ],
+      "denominators": {
+        "rows": 250,
+        "axes": 5,
+        "observed_cells": 5,
+        "unknown_counts": {
+          "phase": 245,
+          "object_material": 250,
+          "position": 17,
+          "occlusion": 250,
+          "lighting": 0
+        }
+      }
+    },
+    {
+      "id": "EMB-11",
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "src/embodied_data/interview_algorithms.py",
+          "description": "Five base problems, IoU/NMS, median filter, BFS and NumPy Conv2D."
+        },
+        {
+          "path": "tests/test_interview_algorithms.py",
+          "description": "Independent hand/paired/exhaustive oracles."
+        },
+        {
+          "path": "tests/test_pose.py",
+          "description": "Known rigid transform and degeneracy oracles."
+        },
+        {
+          "path": "docs/day8_day9_algorithms.md",
+          "description": "Principles, complexity, failure cases and practice protocol."
+        },
+        {
+          "path": "reports/runs/20261212T012628365045+0800-completion-cpu_resume/run.json",
+          "description": "A5 clean-source geometry recovery inherits hash-verified A1 prepare/perception/tracking outputs; original failed A1 receipt and all stage streams remain unchanged."
+        }
+      ],
+      "limitations": [
+        "Implemented/reference-tested code does not certify personal interview proficiency.",
+        "Matrix rotation returns a copy; median filter is centered/noncausal; BFS assumes unweighted edges."
+      ],
+      "denominators": {
+        "base_problems": 5,
+        "personal_live_coding_verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "seed": 20261211,
+  "robot_source": "coffee",
+  "robot_episode_ids": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49],
+  "split": {"method": "sort SHA256(seed:episode_id), first 30 development, next 10 validation, final 10 test", "development": 30, "validation": 10, "test": 10},
+  "sample_frame_ids": [0,274,549,824,1099],
+  "grounding_sample_indices": [0,2,4],
+  "grounding_text": "cup. robot gripper. coffee capsule.",
+  "grounding_box_threshold": 0.30,
+  "grounding_text_threshold": 0.25,
+  "grounding_nms_iou": 0.5,
+  "maximum_track_objects": 3,
+  "tracking_bidirectional_iou_warning": 0.30,
+  "redetection_iou_warning": 0.10,
+  "dinov2_density": {"fit_split": "development", "nearest_neighbors": 5, "low_density_development_quantile": 0.95},
+  "injected_test_episode_fraction": 0.2,
+  "injections": ["frame_drop", "position_jump", "mask_drift", "long_idle", "text_mismatch"],
+  "source_physical_unit": "unknown",
+  "independent_human_review": "pending",
+  "vlm": {"maximum_new_tokens": 640, "do_sample": false, "max_pixels_per_frame": 200704},
+  "geometry": {"source": "tudl", "object_mask": "dataset_visible_mask_oracle", "frame_selection": "first 6 sorted available BOP19 image ids per scene", "calibration_frames_per_scene": 2, "calibration_pixel_stride": 20, "depth_mapping": "inverse_depth_per_m = a * relative + b; fit calibration only, freeze for heldout", "sam_evaluation": "GT visible bbox prompt versus independent dataset visible mask; not automatic detection", "maximum_cloud_points": 1000, "icp_max_iterations": 30, "icp_max_correspondence_m": 0.08, "icp_trim_fraction": 0.8, "pose_initialization": "identity rotation plus observed centroid translation; no GT initialization", "metric_unit": "m"}
+}

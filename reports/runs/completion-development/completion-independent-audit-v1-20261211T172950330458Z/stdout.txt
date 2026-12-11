@@ -1,0 +1,16 @@
+{"check": "cpu_run_identity", "passed": true}
+{"check": "failed_parent_and_inherited_stage_provenance", "passed": true}
+{"check": "official_cpu_asset_hashes", "passed": true}
+{"check": "legacy_model_asset_hashes", "passed": true}
+{"check": "actual_source_decode_and_groups", "passed": true}
+{"check": "tracking_and_real_arrays", "passed": true}
+{"check": "conditional_BOP_depth_mask_pose", "passed": true}
+{"check": "vlm_run_identity", "passed": true}
+{"check": "official_VLM_asset_hashes", "passed": true}
+{"check": "raw_VLM_tokens_and_format", "passed": true}
+{"check": "analysis_run_identity", "passed": true}
+{"check": "edit_truth_density_and_pending_review", "passed": true}
+{"check": "signal_run_identity", "passed": true}
+{"check": "actual_native_signal_boundaries", "passed": true}
+{"check": "fresh_code_clone_wrapper_streams_and_copies", "passed": true}
+{"status": "completed", "checks": 15, "passed": 15}

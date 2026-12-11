@@ -1,0 +1,7 @@
+test_normal_exit_preserves_original_stdout (test_bounded_process.BoundedProcessTests.test_normal_exit_preserves_original_stdout) ... ok
+test_timeout_owns_descendants_but_not_unrelated_test_process (test_bounded_process.BoundedProcessTests.test_timeout_owns_descendants_but_not_unrelated_test_process) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 2.133s
+
+OK

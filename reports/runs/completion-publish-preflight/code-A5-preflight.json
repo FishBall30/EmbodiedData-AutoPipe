@@ -1,0 +1,61 @@
+{
+  "checked_at": "2026-12-11T17:25:50.958056+00:00",
+  "script_sha256": "f14d9b67f01de4e5f7991717534f87f49627e4e2179c2e9f2bb196c139ce1fa4",
+  "files": [
+    {
+      "path": "docs/completion_geometry_recovery.md",
+      "size_bytes": 2274,
+      "sha256": "ef181cff5de167ff3483a7c3cd8eb79da09253a210608cd257dcff0b7da9e20b",
+      "index_matches_disk": true
+    },
+    {
+      "path": "scripts/record_completion.py",
+      "size_bytes": 15970,
+      "sha256": "f2ae2a8d228c8faeaa73330a3c00934d569a4aa046ba23f3d8f0345f0e71cfbd",
+      "index_matches_disk": true
+    },
+    {
+      "path": "scripts/run_geometry_completion.py",
+      "size_bytes": 13362,
+      "sha256": "df18fd5eca6870eede2794b9da4380ffcea52455b9113b3817a7343b9e84dddb",
+      "index_matches_disk": true
+    },
+    {
+      "path": "scripts/verify_completion_clone.py",
+      "size_bytes": 19490,
+      "sha256": "2aa1ec7d477394332e8d2f57882960b693fea5cda9e8dc9cbc82b7cd4a9e1263",
+      "index_matches_disk": true
+    },
+    {
+      "path": "src/embodied_data/bop_source.py",
+      "size_bytes": 9959,
+      "sha256": "4140224f5a089381462cdc9362c5ffe11885a22e8cd21f83e43faa2fc6eb07c6",
+      "index_matches_disk": true
+    },
+    {
+      "path": "tests/test_bop_source.py",
+      "size_bytes": 2974,
+      "sha256": "c0020f6f6b6244d216824e4b1491497922dc73cefa5ac7e0a04ce39f13084426",
+      "index_matches_disk": true
+    },
+    {
+      "path": "tests/test_completion_recording.py",
+      "size_bytes": 5360,
+      "sha256": "b19e55ad149c83644bf14b45956bc764e9aaf927bb23ba2a6860af03f1c001e7",
+      "index_matches_disk": true
+    },
+    {
+      "path": "tests/test_geometry_completion_contract.py",
+      "size_bytes": 3991,
+      "sha256": "2a140702e6d9db6a6e140efdbcbafb6594b0a8bf527b57d0b0c5e354a6a6ebcf",
+      "index_matches_disk": true
+    }
+  ],
+  "staged_files": 8,
+  "staged_bytes": 73380,
+  "large_over_10MB": [],
+  "credential_pattern_matches": [],
+  "unexpected_tracked_asset_paths": [],
+  "all_index_bytes_match": true,
+  "passed": true
+}

@@ -1,0 +1,358 @@
+{
+  "status": "failed",
+  "started_at": "2026-12-11T23:44:04.460415+08:00",
+  "phase": "cpu",
+  "code_commit": "210fc4b25a7c78c4c34f829538b0f3c2190b4c6e",
+  "clone_path": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-cpu-clone-20261211T234404460389",
+  "orchestrator_sha256": "6b910b2ce7e05286620e119d26b516be0569e3c49e9d5d8573507000b913b201",
+  "steps": [
+    {
+      "name": "clone",
+      "command": [
+        "git",
+        "clone",
+        "--no-checkout",
+        "https://github.com/FishBall30/EmbodiedData-AutoPipe.git",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-cpu-clone-20261211T234404460389"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe",
+      "started_at": "2026-12-11T23:44:04.499903+08:00",
+      "timeout_seconds": 600,
+      "exit_code": 0,
+      "process_ownership": {
+        "ownership": "Windows Job Object, suspended-before-assignment, kill-on-close",
+        "timed_out": false,
+        "cleanup_success": true,
+        "pids_before_cleanup": [],
+        "primary_pid": 41532,
+        "primary_creation_filetime_100ns": 134414774445014557,
+        "exit_code": 0,
+        "pids_after_cleanup": []
+      },
+      "finished_at": "2026-12-11T23:44:11.209198+08:00",
+      "elapsed_seconds": 6.709298800007673,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "367c893487b77c21214959153b916d4e5e235e1e926fd4643344da4e040f8751"
+    },
+    {
+      "name": "checkout",
+      "command": [
+        "git",
+        "checkout",
+        "--detach",
+        "210fc4b25a7c78c4c34f829538b0f3c2190b4c6e"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-cpu-clone-20261211T234404460389",
+      "started_at": "2026-12-11T23:44:11.210607+08:00",
+      "timeout_seconds": 600,
+      "exit_code": 0,
+      "process_ownership": {
+        "ownership": "Windows Job Object, suspended-before-assignment, kill-on-close",
+        "timed_out": false,
+        "cleanup_success": true,
+        "pids_before_cleanup": [],
+        "primary_pid": 12480,
+        "primary_creation_filetime_100ns": 134414774512127934,
+        "exit_code": 0,
+        "pids_after_cleanup": []
+      },
+      "finished_at": "2026-12-11T23:44:11.468890+08:00",
+      "elapsed_seconds": 0.2582900999987032,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "f2cc54762eb038a0972a9aa8de059d8e54c53f62dd4e161a01fa819418c823e9"
+    },
+    {
+      "name": "cpu_environment",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "list",
+        "--format=json"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-cpu-clone-20261211T234404460389",
+      "started_at": "2026-12-11T23:44:11.500424+08:00",
+      "timeout_seconds": 600,
+      "exit_code": 0,
+      "process_ownership": {
+        "ownership": "Windows Job Object, suspended-before-assignment, kill-on-close",
+        "timed_out": false,
+        "cleanup_success": true,
+        "pids_before_cleanup": [],
+        "primary_pid": 41336,
+        "primary_creation_filetime_100ns": 134414774515013586,
+        "exit_code": 0,
+        "pids_after_cleanup": []
+      },
+      "finished_at": "2026-12-11T23:44:11.876926+08:00",
+      "elapsed_seconds": 0.376502300001448,
+      "stdout_sha256": "1a22a3915e9fc681a04a964592a4f69d7f5e9532f711245354c370526dcb3bc0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "cpu_dependency_check",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-cpu-clone-20261211T234404460389",
+      "started_at": "2026-12-11T23:44:11.878079+08:00",
+      "timeout_seconds": 600,
+      "exit_code": 0,
+      "process_ownership": {
+        "ownership": "Windows Job Object, suspended-before-assignment, kill-on-close",
+        "timed_out": false,
+        "cleanup_success": true,
+        "pids_before_cleanup": [],
+        "primary_pid": 37956,
+        "primary_creation_filetime_100ns": 134414774518791413,
+        "exit_code": 0,
+        "pids_after_cleanup": []
+      },
+      "finished_at": "2026-12-11T23:44:12.414098+08:00",
+      "elapsed_seconds": 0.5360275999992155,
+      "stdout_sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "official_asset_verification",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-c",
+        "import sys,json;sys.path.insert(0,'src');from embodied_data.completion_assets import verify_resource;print(json.dumps({name:verify_resource(name) for name in ('coffee', 'tudl', 'grounding', 'dinov2')}))"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-cpu-clone-20261211T234404460389",
+      "started_at": "2026-12-11T23:44:17.537553+08:00",
+      "timeout_seconds": 600,
+      "exit_code": 0,
+      "process_ownership": {
+        "ownership": "Windows Job Object, suspended-before-assignment, kill-on-close",
+        "timed_out": false,
+        "cleanup_success": true,
+        "pids_before_cleanup": [],
+        "primary_pid": 41608,
+        "primary_creation_filetime_100ns": 134414774575386913,
+        "exit_code": 0,
+        "pids_after_cleanup": []
+      },
+      "finished_at": "2026-12-11T23:44:19.642875+08:00",
+      "elapsed_seconds": 2.1053297000180464,
+      "stdout_sha256": "ca72f705d705c5c12ec38bd1a4e3ab68777f2fff6b66ece5e07aa30631781a24",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "formal",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+        "-B",
+        "scripts/record_completion.py",
+        "--phase",
+        "cpu"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-cpu-clone-20261211T234404460389",
+      "started_at": "2026-12-11T23:44:19.743856+08:00",
+      "timeout_seconds": 86400,
+      "exit_code": 1,
+      "process_ownership": {
+        "ownership": "Windows Job Object, suspended-before-assignment, kill-on-close",
+        "timed_out": false,
+        "cleanup_success": true,
+        "pids_before_cleanup": [],
+        "primary_pid": 42264,
+        "primary_creation_filetime_100ns": 134414774597447666,
+        "exit_code": 1,
+        "pids_after_cleanup": []
+      },
+      "finished_at": "2026-12-12T01:14:59.319436+08:00",
+      "elapsed_seconds": 5439.575957699999,
+      "stdout_sha256": "c6ce61ef1466f52eb54da289a7b5f011f12b245b6969b227a2cbed4326df3dba",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "asset_copies": {
+    "data/raw/aloha-coffee-v3/README.md": {
+      "size_bytes": 6505,
+      "sha256": "da783ef780c38b7a85c85db2a03dad304adfcd1de48b69b0618cf1eeab4024c8",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/aloha-coffee-v3/data/chunk-000/file-000.parquet": {
+      "size_bytes": 3328560,
+      "sha256": "ed62be90cd794f6672b26485be2b01af47409ba4cd31042fe261ddc79090bcc1",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/aloha-coffee-v3/meta/episodes/chunk-000/file-000.parquet": {
+      "size_bytes": 130265,
+      "sha256": "171893969f80829430ee6e91c4a92a0a07cb2ebf57ae14a93bc103eaf91a2524",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/aloha-coffee-v3/meta/info.json": {
+      "size_bytes": 4481,
+      "sha256": "b01266672ae75793cfc0ad4d769ae8601a194ec009b0cac4b443df70b517757e",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/aloha-coffee-v3/meta/stats.json": {
+      "size_bytes": 13071,
+      "sha256": "af2a2878202a471d947001071891eb4659e2a53ebccc6c28ca78a94793dbcded",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/aloha-coffee-v3/meta/tasks.parquet": {
+      "size_bytes": 2819,
+      "sha256": "47a2c7bbf780465f2486ce35f44f9b2e6be23d4c58c6798b09d753b7f581a74c",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/aloha-coffee-v3/videos/observation.images.cam_high/chunk-000/file-000.mp4": {
+      "size_bytes": 502453985,
+      "sha256": "ee637bd6e56353ecc762bc7408f76c430674b0536e5a0a2eb51bf4e3640942f0",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/tudl-archives/README.md": {
+      "size_bytes": 33,
+      "sha256": "f35ac7b30195da3b9b01d156fe7f0626e0ae4ac7f6d5757eb0b6ee3b8f31dcab",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/tudl-archives/tudl_base.zip": {
+      "size_bytes": 3394,
+      "sha256": "963dc6044eaf575a0f458b2804152da552b7fbca385d0ab01c115c6285e500ad",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/tudl-archives/tudl_models.zip": {
+      "size_bytes": 2484229,
+      "sha256": "e649682d78d8e1ea463633cd09421b49b43600b32d84587eec3bcbe4a63e6a0f",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/tudl-archives/tudl_test_bop19.zip": {
+      "size_bytes": 372464733,
+      "sha256": "cc68c55004dc7822a10910033aedffb3d40bf5bb0a39497b13e566dedddbea14",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/grounding-dino-tiny/README.md": {
+      "size_bytes": 2580,
+      "sha256": "cf46f74c7b6850f1d5cbe406028324d8798148726016d46a69a365b4a2d3e89f",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/grounding-dino-tiny/added_tokens.json": {
+      "size_bytes": 82,
+      "sha256": "909e96cb32d92ce728a01bc99850cbba26196d74115c17ebeb019275412588f2",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/grounding-dino-tiny/config.json": {
+      "size_bytes": 1644,
+      "sha256": "eec82c5ab66e16df12a9a212e68ac011779927c2536cf9078658e35d85f0c67a",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/grounding-dino-tiny/model.safetensors": {
+      "size_bytes": 689359096,
+      "sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/grounding-dino-tiny/preprocessor_config.json": {
+      "size_bytes": 457,
+      "sha256": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/grounding-dino-tiny/special_tokens_map.json": {
+      "size_bytes": 125,
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/grounding-dino-tiny/tokenizer.json": {
+      "size_bytes": 711396,
+      "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/grounding-dino-tiny/tokenizer_config.json": {
+      "size_bytes": 1237,
+      "sha256": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/grounding-dino-tiny/vocab.txt": {
+      "size_bytes": 231508,
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/dinov2-small/README.md": {
+      "size_bytes": 3033,
+      "sha256": "4c20dca454a8e5c670e8de5c7e6040f512aeca5438516f7623eedc4e3b00599c",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/dinov2-small/config.json": {
+      "size_bytes": 547,
+      "sha256": "1809f83e3bdb1609a501a610ad4a742f4fd8ae44d72ca4aa0df52d1f2ac8628d",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/dinov2-small/model.safetensors": {
+      "size_bytes": 88249960,
+      "sha256": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/dinov2-small/preprocessor_config.json": {
+      "size_bytes": 436,
+      "sha256": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/sam2-tiny/config.json": {
+      "size_bytes": 5695,
+      "sha256": "860aff9751b139d83a4ad7df1e5535416fded533e0ead02625edbefcb9953cce",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/sam2-tiny/preprocessor_config.json": {
+      "size_bytes": 683,
+      "sha256": "6ebf229ee259368ce4a8d4f2fe893a72b053023710853e257253939e601f583d",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/sam2-tiny/processor_config.json": {
+      "size_bytes": 95,
+      "sha256": "f8a68e865cfad115c1c2763f3d93eca7b1c622da06da2a9273eb437fb2389b6d",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/sam2-tiny/video_preprocessor_config.json": {
+      "size_bytes": 705,
+      "sha256": "9fccfe5f464ec38c2f236d0e6a68e95511c80c22132fc2fa4b9f7b65f24fad95",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/sam2-tiny/model.safetensors": {
+      "size_bytes": 155908064,
+      "sha256": "48c14467e5cf9e51870511feb72c89688e82dd74523142c0538b663e193ac2a7",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/depth-anything-v2-small/README.md": {
+      "size_bytes": 4400,
+      "sha256": "319566441daaac0c5ed83e75a8fd19bae0863f3275e23f147c06fe0906edf6fb",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/depth-anything-v2-small/config.json": {
+      "size_bytes": 950,
+      "sha256": "c56698d3643dde1f83ea2212759e6b31a22b8f827246a36dd007ee8a22b3ff75",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/depth-anything-v2-small/preprocessor_config.json": {
+      "size_bytes": 775,
+      "sha256": "d41175c0d889477ca8fc67191e540faef14baf6275157b3fdecf78469e6bbf84",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "checkpoints/depth-anything-v2-small/model.safetensors": {
+      "size_bytes": 99173660,
+      "sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+      "origin": "existing locally downloaded cache; copied and verified"
+    }
+  },
+  "fresh_code_checkout": true,
+  "fresh_environment": false,
+  "fresh_data_download": false,
+  "fresh_model_download": false,
+  "environment_policy": "reuse explicit existing hash-locked interpreter environments; record versions and verify pinned backends",
+  "cache_policy": "copy fixed manifest files only, verify source/destination SHA and official source identities before inference",
+  "clean_before_formal_run": true,
+  "formal_run": "20261211T234419922058+0800-completion-cpu",
+  "formal_report_copy_identical": true,
+  "exit_code": 1,
+  "error": {
+    "type": "RuntimeError",
+    "message": "formal failed; original streams preserved"
+  },
+  "finished_at": "2026-12-12T01:14:59.343059+08:00",
+  "elapsed_seconds": 5454.881528700003
+}

@@ -1,0 +1,1 @@
+propagate in video:   0%|          | 0/3 [00:00<?, ?it/s]propagate in video:  67%|¨€¨€¨€¨€¨€¨€¨ƒ   | 2/3 [00:07<00:03,  3.69s/it]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 3/3 [00:16<00:00,  6.12s/it]propagate in video: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 3/3 [00:16<00:00,  5.64s/it]

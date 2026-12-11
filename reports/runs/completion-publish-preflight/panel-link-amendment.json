@@ -1,0 +1,12 @@
+{
+  "changed_at": "2026-12-11T17:35:35.807897+00:00",
+  "script_sha256": "3ac68091affce0849a7b37ea681d179427fe24bc082c4cfdf7a02039e099a080",
+  "before_sha256": "3e82cb45ce4b2cd342501f233288f89f2358755e98d006bfeb7565b475554825",
+  "after_sha256": "a4117b7f4d624b4860ea6eafce5688d6fd8f97bd50d97856dacb20a9833620fc",
+  "action": "Append parent-requested clickable image evidence link for compact PDF; no chart/image/model/metric changed.",
+  "image_sha256": "794a078949ec3cd18ca0e5b6a944dd163788e2f7d0e75ca0d21791a9b150a63e",
+  "link": {
+    "title": "预指定 development 复核图（human pending）",
+    "url": "https://github.com/FishBall30/EmbodiedData-AutoPipe/blob/main/reports/figures/completion-coffee-development-episode1-sample0.png"
+  }
+}

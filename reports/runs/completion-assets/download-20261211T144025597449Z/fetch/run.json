@@ -1,0 +1,113 @@
+{
+  "status": "running",
+  "started_at": "2026-12-11T14:40:25.708707+00:00",
+  "command": [
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+    "scripts/fetch_completion_assets.py",
+    "--resources",
+    "coffee",
+    "tudl",
+    "grounding",
+    "dinov2",
+    "--output",
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\completion-assets\\download-20261211T144025597449Z\\fetch"
+  ],
+  "manifest_sha256": "f0e890dca2d57d94e1dbe0b09b0cdf2b4261c97de96b72e55cbd07773ef60a5d",
+  "script_sha256": "48fbee6ffcc6e54dc3eb19b1d6f6846d004b02e1ccabd585038c06181aa64193",
+  "tls_verification": true,
+  "ca_bundle": "C:\\Program Files\\Git\\ucrt64\\etc\\ssl\\certs\\ca-bundle.crt",
+  "deadline_seconds": 10800,
+  "max_concurrent_requests": 1,
+  "files": [
+    {
+      "resource": "coffee",
+      "path": "README.md",
+      "status": "downloaded_verified",
+      "sha256": "da783ef780c38b7a85c85db2a03dad304adfcd1de48b69b0618cf1eeab4024c8",
+      "size_bytes": 6505,
+      "chunks": 1,
+      "reused_chunks": 0
+    },
+    {
+      "resource": "coffee",
+      "path": "data/chunk-000/file-000.parquet",
+      "status": "downloaded_verified",
+      "sha256": "ed62be90cd794f6672b26485be2b01af47409ba4cd31042fe261ddc79090bcc1",
+      "size_bytes": 3328560,
+      "chunks": 1,
+      "reused_chunks": 0
+    },
+    {
+      "resource": "coffee",
+      "path": "meta/episodes/chunk-000/file-000.parquet",
+      "status": "downloaded_verified",
+      "sha256": "171893969f80829430ee6e91c4a92a0a07cb2ebf57ae14a93bc103eaf91a2524",
+      "size_bytes": 130265,
+      "chunks": 1,
+      "reused_chunks": 0
+    },
+    {
+      "resource": "coffee",
+      "path": "meta/info.json",
+      "status": "downloaded_verified",
+      "sha256": "b01266672ae75793cfc0ad4d769ae8601a194ec009b0cac4b443df70b517757e",
+      "size_bytes": 4481,
+      "chunks": 1,
+      "reused_chunks": 0
+    },
+    {
+      "resource": "coffee",
+      "path": "meta/stats.json",
+      "status": "downloaded_verified",
+      "sha256": "af2a2878202a471d947001071891eb4659e2a53ebccc6c28ca78a94793dbcded",
+      "size_bytes": 13071,
+      "chunks": 1,
+      "reused_chunks": 0
+    },
+    {
+      "resource": "coffee",
+      "path": "meta/tasks.parquet",
+      "status": "downloaded_verified",
+      "sha256": "47a2c7bbf780465f2486ce35f44f9b2e6be23d4c58c6798b09d753b7f581a74c",
+      "size_bytes": 2819,
+      "chunks": 1,
+      "reused_chunks": 0
+    },
+    {
+      "resource": "coffee",
+      "path": "videos/observation.images.cam_high/chunk-000/file-000.mp4",
+      "status": "downloaded_verified",
+      "sha256": "ee637bd6e56353ecc762bc7408f76c430674b0536e5a0a2eb51bf4e3640942f0",
+      "size_bytes": 502453985,
+      "chunks": 60,
+      "reused_chunks": 0
+    },
+    {
+      "resource": "tudl",
+      "path": "README.md",
+      "status": "downloaded_verified",
+      "sha256": "f35ac7b30195da3b9b01d156fe7f0626e0ae4ac7f6d5757eb0b6ee3b8f31dcab",
+      "size_bytes": 33,
+      "chunks": 1,
+      "reused_chunks": 0
+    },
+    {
+      "resource": "tudl",
+      "path": "tudl_base.zip",
+      "status": "downloaded_verified",
+      "sha256": "963dc6044eaf575a0f458b2804152da552b7fbca385d0ab01c115c6285e500ad",
+      "size_bytes": 3394,
+      "chunks": 1,
+      "reused_chunks": 0
+    },
+    {
+      "resource": "tudl",
+      "path": "tudl_models.zip",
+      "status": "downloaded_verified",
+      "sha256": "e649682d78d8e1ea463633cd09421b49b43600b32d84587eec3bcbe4a63e6a0f",
+      "size_bytes": 2484229,
+      "chunks": 1,
+      "reused_chunks": 0
+    }
+  ]
+}

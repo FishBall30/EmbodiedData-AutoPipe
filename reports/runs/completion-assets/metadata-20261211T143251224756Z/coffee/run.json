@@ -1,0 +1,53 @@
+{
+  "id": "lerobot/aloha_static_coffee",
+  "kind": "datasets",
+  "started_at": "2026-12-11T14:32:51.235136+00:00",
+  "status": "completed",
+  "requests": [
+    {
+      "request_url": "https://huggingface.co/api/datasets/lerobot/aloha_static_coffee?blobs=true",
+      "file": "current.json",
+      "started_at": "2026-12-11T14:32:51.235142+00:00",
+      "finished_at": "2026-12-11T14:32:52.208096+00:00",
+      "http_status": 200,
+      "final_host": "huggingface.co",
+      "bytes": 3543,
+      "sha256": "4fd4068e6f262b6e65a8ef1de4bc2ce637b0463876f07928c28562db648fe36b"
+    },
+    {
+      "request_url": "https://huggingface.co/api/datasets/lerobot/aloha_static_coffee/revision/b144896feb1f37398a862927b22cd3abdf005a6b?blobs=true",
+      "file": "pinned.json",
+      "started_at": "2026-12-11T14:32:52.208260+00:00",
+      "finished_at": "2026-12-11T14:32:53.286688+00:00",
+      "http_status": 200,
+      "final_host": "huggingface.co",
+      "bytes": 3543,
+      "sha256": "4fd4068e6f262b6e65a8ef1de4bc2ce637b0463876f07928c28562db648fe36b"
+    },
+    {
+      "request_url": "https://huggingface.co/datasets/lerobot/aloha_static_coffee/resolve/b144896feb1f37398a862927b22cd3abdf005a6b/README.md",
+      "file": "README.md",
+      "started_at": "2026-12-11T14:32:53.286853+00:00",
+      "finished_at": "2026-12-11T14:32:55.091032+00:00",
+      "http_status": 200,
+      "final_host": "huggingface.co",
+      "bytes": 6505,
+      "sha256": "da783ef780c38b7a85c85db2a03dad304adfcd1de48b69b0618cf1eeab4024c8"
+    },
+    {
+      "request_url": "https://huggingface.co/datasets/lerobot/aloha_static_coffee/resolve/b144896feb1f37398a862927b22cd3abdf005a6b/meta/info.json",
+      "file": "meta__info.json",
+      "started_at": "2026-12-11T14:32:55.091091+00:00",
+      "finished_at": "2026-12-11T14:32:57.375134+00:00",
+      "http_status": 200,
+      "final_host": "huggingface.co",
+      "bytes": 4481,
+      "sha256": "b01266672ae75793cfc0ad4d769ae8601a194ec009b0cac4b443df70b517757e"
+    }
+  ],
+  "revision": "b144896feb1f37398a862927b22cd3abdf005a6b",
+  "license": "mit",
+  "files": 11,
+  "total_repository_bytes": 1566268108,
+  "finished_at": "2026-12-11T14:32:57.375223+00:00"
+}

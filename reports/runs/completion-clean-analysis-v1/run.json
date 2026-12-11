@@ -1,0 +1,241 @@
+{
+  "status": "completed",
+  "started_at": "2026-12-12T01:28:39.814691+08:00",
+  "phase": "analysis",
+  "code_commit": "ed0a176a8203aab37ab5eb8e59454c6a3a6be95e",
+  "clone_path": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-analysis-clone-20261212T012839814663",
+  "orchestrator_sha256": "2aa1ec7d477394332e8d2f57882960b693fea5cda9e8dc9cbc82b7cd4a9e1263",
+  "steps": [
+    {
+      "name": "clone",
+      "command": [
+        "git",
+        "clone",
+        "--no-checkout",
+        "https://github.com/FishBall30/EmbodiedData-AutoPipe.git",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-analysis-clone-20261212T012839814663"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe",
+      "started_at": "2026-12-12T01:28:39.866331+08:00",
+      "timeout_seconds": 600,
+      "exit_code": 0,
+      "process_ownership": {
+        "ownership": "Windows Job Object, suspended-before-assignment, kill-on-close",
+        "timed_out": false,
+        "cleanup_success": true,
+        "pids_before_cleanup": [],
+        "primary_pid": 23024,
+        "primary_creation_filetime_100ns": 134414837198679778,
+        "exit_code": 0,
+        "pids_after_cleanup": []
+      },
+      "finished_at": "2026-12-12T01:28:43.675553+08:00",
+      "elapsed_seconds": 3.8092071000137366,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "d4555cf7a11ea59686987e0db719b1c775bf9066acf8f74313619c2469353b69"
+    },
+    {
+      "name": "checkout",
+      "command": [
+        "git",
+        "checkout",
+        "--detach",
+        "ed0a176a8203aab37ab5eb8e59454c6a3a6be95e"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-analysis-clone-20261212T012839814663",
+      "started_at": "2026-12-12T01:28:43.676519+08:00",
+      "timeout_seconds": 600,
+      "exit_code": 0,
+      "process_ownership": {
+        "ownership": "Windows Job Object, suspended-before-assignment, kill-on-close",
+        "timed_out": false,
+        "cleanup_success": true,
+        "pids_before_cleanup": [],
+        "primary_pid": 45256,
+        "primary_creation_filetime_100ns": 134414837236778182,
+        "exit_code": 0,
+        "pids_after_cleanup": []
+      },
+      "finished_at": "2026-12-12T01:28:43.924866+08:00",
+      "elapsed_seconds": 0.24835959999472834,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "f0891a0f9f18b2ad2aaf3e9f0a6f4e45a7cf2f3575a968cdb9cf3f5415f1f7e6"
+    },
+    {
+      "name": "cpu_environment",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "list",
+        "--format=json"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-analysis-clone-20261212T012839814663",
+      "started_at": "2026-12-12T01:28:43.950455+08:00",
+      "timeout_seconds": 600,
+      "exit_code": 0,
+      "process_ownership": {
+        "ownership": "Windows Job Object, suspended-before-assignment, kill-on-close",
+        "timed_out": false,
+        "cleanup_success": true,
+        "pids_before_cleanup": [],
+        "primary_pid": 44240,
+        "primary_creation_filetime_100ns": 134414837239515531,
+        "exit_code": 0,
+        "pids_after_cleanup": []
+      },
+      "finished_at": "2026-12-12T01:28:44.260812+08:00",
+      "elapsed_seconds": 0.31035699998028576,
+      "stdout_sha256": "1a22a3915e9fc681a04a964592a4f69d7f5e9532f711245354c370526dcb3bc0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "cpu_dependency_check",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-analysis-clone-20261212T012839814663",
+      "started_at": "2026-12-12T01:28:44.261807+08:00",
+      "timeout_seconds": 600,
+      "exit_code": 0,
+      "process_ownership": {
+        "ownership": "Windows Job Object, suspended-before-assignment, kill-on-close",
+        "timed_out": false,
+        "cleanup_success": true,
+        "pids_before_cleanup": [],
+        "primary_pid": 16776,
+        "primary_creation_filetime_100ns": 134414837242625810,
+        "exit_code": 0,
+        "pids_after_cleanup": []
+      },
+      "finished_at": "2026-12-12T01:28:44.759734+08:00",
+      "elapsed_seconds": 0.49794080000719987,
+      "stdout_sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "official_asset_verification",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-c",
+        "import sys,json;sys.path.insert(0,'src');from embodied_data.completion_assets import verify_resource;print(json.dumps({name:verify_resource(name) for name in ('coffee',)}))"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-analysis-clone-20261212T012839814663",
+      "started_at": "2026-12-12T01:28:46.106881+08:00",
+      "timeout_seconds": 600,
+      "exit_code": 0,
+      "process_ownership": {
+        "ownership": "Windows Job Object, suspended-before-assignment, kill-on-close",
+        "timed_out": false,
+        "cleanup_success": true,
+        "pids_before_cleanup": [],
+        "primary_pid": 43500,
+        "primary_creation_filetime_100ns": 134414837261079791,
+        "exit_code": 0,
+        "pids_after_cleanup": []
+      },
+      "finished_at": "2026-12-12T01:28:46.769356+08:00",
+      "elapsed_seconds": 0.662483499996597,
+      "stdout_sha256": "520c250dec4551450f18b4cf3b981f175c48ed4d7b82be39fc0ece46f255d67b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "formal",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+        "-B",
+        "scripts/record_completion.py",
+        "--phase",
+        "analysis",
+        "--input-run",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-analysis-clone-20261212T012839814663\\data\\processed\\completion-input-receipts\\20261212T012628365045+0800-completion-cpu_resume\\run.json",
+        "--vlm-run",
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-analysis-clone-20261212T012839814663\\data\\processed\\completion-input-receipts\\20261212T004117479118+0800-completion-vlm_raw\\run.json"
+      ],
+      "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\completion-analysis-clone-20261212T012839814663",
+      "started_at": "2026-12-12T01:28:49.439457+08:00",
+      "timeout_seconds": 86400,
+      "exit_code": 0,
+      "process_ownership": {
+        "ownership": "Windows Job Object, suspended-before-assignment, kill-on-close",
+        "timed_out": false,
+        "cleanup_success": true,
+        "pids_before_cleanup": [],
+        "primary_pid": 36004,
+        "primary_creation_filetime_100ns": 134414837294403103,
+        "exit_code": 0,
+        "pids_after_cleanup": []
+      },
+      "finished_at": "2026-12-12T01:29:13.838996+08:00",
+      "elapsed_seconds": 24.39954630000284,
+      "stdout_sha256": "6277ec1c8c8b48912e5ca8d06efdabb8a5e36185caf63722bccac12733129549",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "asset_copies": {
+    "data/raw/aloha-coffee-v3/README.md": {
+      "size_bytes": 6505,
+      "sha256": "da783ef780c38b7a85c85db2a03dad304adfcd1de48b69b0618cf1eeab4024c8",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/aloha-coffee-v3/data/chunk-000/file-000.parquet": {
+      "size_bytes": 3328560,
+      "sha256": "ed62be90cd794f6672b26485be2b01af47409ba4cd31042fe261ddc79090bcc1",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/aloha-coffee-v3/meta/episodes/chunk-000/file-000.parquet": {
+      "size_bytes": 130265,
+      "sha256": "171893969f80829430ee6e91c4a92a0a07cb2ebf57ae14a93bc103eaf91a2524",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/aloha-coffee-v3/meta/info.json": {
+      "size_bytes": 4481,
+      "sha256": "b01266672ae75793cfc0ad4d769ae8601a194ec009b0cac4b443df70b517757e",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/aloha-coffee-v3/meta/stats.json": {
+      "size_bytes": 13071,
+      "sha256": "af2a2878202a471d947001071891eb4659e2a53ebccc6c28ca78a94793dbcded",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/aloha-coffee-v3/meta/tasks.parquet": {
+      "size_bytes": 2819,
+      "sha256": "47a2c7bbf780465f2486ce35f44f9b2e6be23d4c58c6798b09d753b7f581a74c",
+      "origin": "existing locally downloaded cache; copied and verified"
+    },
+    "data/raw/aloha-coffee-v3/videos/observation.images.cam_high/chunk-000/file-000.mp4": {
+      "size_bytes": 502453985,
+      "sha256": "ee637bd6e56353ecc762bc7408f76c430674b0536e5a0a2eb51bf4e3640942f0",
+      "origin": "existing locally downloaded cache; copied and verified"
+    }
+  },
+  "fresh_code_checkout": true,
+  "fresh_environment": false,
+  "fresh_data_download": false,
+  "fresh_model_download": false,
+  "environment_policy": "reuse explicit existing hash-locked interpreter environments; record versions and verify pinned backends",
+  "cache_policy": "copy fixed manifest files only, verify source/destination SHA and official source identities before inference",
+  "cpu_input": {
+    "run_id": "20261212T012628365045+0800-completion-cpu_resume",
+    "run_sha256": "a12a100633e1314282e88dd5d21cc0527533530f28def42c54319c9ffb4aa214",
+    "code_commit": "ed0a176a8203aab37ab5eb8e59454c6a3a6be95e"
+  },
+  "clean_before_formal_run": true,
+  "formal_run": "20261212T012850234309+0800-completion-analysis",
+  "formal_report_copy_identical": true,
+  "output_copies": {
+    "analysis": {
+      "files": 308,
+      "all_bytes_identical": true
+    }
+  },
+  "source_unchanged_after_run": true,
+  "after_run_note": "New reports are untracked evidence; the entire tree is not claimed clean after recording.",
+  "exit_code": 0,
+  "finished_at": "2026-12-12T01:29:14.178261+08:00",
+  "elapsed_seconds": 34.362521700008074
+}

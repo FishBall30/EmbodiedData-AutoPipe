@@ -33,20 +33,62 @@ def copy_checked_file(source,destination):
     return {'size_bytes':source.stat().st_size,'sha256':before,'origin':'existing locally downloaded cache; copied and verified'}
 
 
+def prepare_cpu_resume(parent_path,parent_clone,clone,out):
+    """Import passed stages only; retain the immutable failed parent and streams."""
+    parent_path=Path(parent_path).resolve();parent_clone=Path(parent_clone).resolve()
+    if not parent_clone.is_relative_to(ROOT/'artifacts'):raise ValueError('parent clone must remain in owned artifacts')
+    raw=parent_path.read_bytes();parent=json.loads(raw)
+    if parent.get('status')!='failed'or parent.get('phase')!='cpu'or parent.get('working_tree_clean')is not True or parent.get('source_unchanged_during_run')is not True or set(parent.get('outputs',{}))!={'samples','perception','tracking'}:
+        raise ValueError('only unchanged clean CPU parent with completed visual stages can resume geometry')
+    expected=('tests','scaffold','prepare','perception','tracking','geometry')
+    if [s['name']for s in parent['steps']]!=list(expected):raise ValueError('parent stage sequence differs')
+    if any(s['exit_code']!=0 or not s['passed']for s in parent['steps'][:-1])or parent['steps'][-1]['exit_code']==0 or parent['steps'][-1]['passed']:raise ValueError('parent must fail only its geometry stage')
+    if (parent_clone/'reports/runs'/parent['run_id']/'run.json').read_bytes()!=raw:raise ValueError('failed parent receipt differs from original clone')
+    if subprocess.check_output(['git','rev-parse','HEAD'],cwd=parent_clone,text=True).strip()!=parent['code_commit']:raise ValueError('parent clone HEAD changed')
+    source_manifest=json.loads((parent_path.parent/'source_manifest.json').read_text())
+    for name,digest in source_manifest.items():
+        blob=subprocess.check_output(['git','show',parent['code_commit']+':'+name],cwd=parent_clone)
+        if hashlib.sha256(blob).hexdigest()!=digest or sha(parent_clone/name)!=digest:raise ValueError('completed parent source identity differs')
+    for step in parent['steps']:
+        for stream in ('stdout','stderr'):
+            if sha(parent_path.parent/step[stream+'_path'])!=step[stream+'_sha256']:raise ValueError('failed parent original stream changed')
+    shutil.copytree(parent_path.parent,out/'failed-parent-run')
+    if artifacts(parent_path.parent)!=artifacts(out/'failed-parent-run'):raise ValueError('failed parent report copy differs')
+    for info in parent['outputs'].values():
+        relative=Path(info['path'])
+        if relative.is_absolute()or '..'in relative.parts:raise ValueError('inherited output needs a safe repository-relative path')
+        source=(parent_clone/relative).resolve()
+        if not source.is_relative_to(parent_clone/'data/processed')or artifacts(source)!=info['artifacts_sha256']:raise ValueError('completed inherited output changed')
+        shutil.copytree(source,clone/relative)
+        if artifacts(clone/relative)!=info['artifacts_sha256']:raise ValueError('inherited output copy differs')
+    receipt={'scope':'completed_cpu_stages_from_failed_parent','parent_run_id':parent['run_id'],'parent_code_commit':parent['code_commit'],
+        'parent_status':'failed','failed_stage':'geometry','parent_working_tree_clean':True,'parent_source_unchanged':True,
+        'parent_run_sha256':hashlib.sha256(raw).hexdigest(),'parent_source_manifest_sha256':sha(parent_path.parent/'source_manifest.json'),
+        'inherited_steps':{s['name']:s for s in parent['steps']if s['name']in('prepare','perception','tracking')},
+        'outputs':parent['outputs'],'protocol':parent['protocol'],
+        'note':'The old run remains failed. These three successful stage outputs keep their original A1 provenance; only geometry is newly executed.'}
+    write_json(out/'cpu-resume-input.json',receipt)
+    destination=clone/'data/processed/completion-input-receipts/cpu-resume-input.json';destination.parent.mkdir(parents=True,exist_ok=True);write_json(destination,receipt)
+    return destination,receipt
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--phase',choices=('cpu','vlm','vlm_raw','analysis','signal'),required=True)
+    parser.add_argument('--phase',choices=('cpu','cpu_resume','vlm','vlm_raw','analysis','signal'),required=True)
     parser.add_argument('--code-commit',required=True)
     parser.add_argument('--output',type=Path,required=True)
     parser.add_argument('--input-run',type=Path)
     parser.add_argument('--sample-run',type=Path,help='CPU run may still be running; only its completed prepare output is consumed')
     parser.add_argument('--vlm-run',type=Path)
     parser.add_argument('--vlm-python',type=Path)
+    parser.add_argument('--resume-run',type=Path)
+    parser.add_argument('--resume-clone',type=Path)
     args=parser.parse_args()
     if not re.fullmatch('[a-f0-9]{40}',args.code_commit):parser.error('full code commit required')
     if args.phase=='vlm'and(not args.input_run or not args.vlm_python):parser.error('VLM requires completed CPU run and GPU interpreter')
     if args.phase=='vlm_raw'and(not args.sample_run or not args.vlm_python):parser.error('VLM-only requires CPU prepare run and GPU interpreter')
     if args.phase=='analysis'and(not args.input_run or not args.vlm_run):parser.error('analysis requires completed CPU and VLM runs')
+    if args.phase=='cpu_resume'and(not args.resume_run or not args.resume_clone):parser.error('geometry-only resume requires failed parent receipt and retained original clone')
     out=args.output.resolve();out.mkdir(parents=True,exist_ok=False)
     clone=ROOT/'artifacts'/datetime.now(ZONE).strftime('completion-'+args.phase+'-clone-%Y%m%dT%H%M%S%f')
     record={'status':'running','started_at':now(),'phase':args.phase,'code_commit':args.code_commit,
@@ -79,14 +121,14 @@ def main():
         step('cpu_environment',[sys.executable,'-m','pip','list','--format=json'],clone)
         step('cpu_dependency_check',[sys.executable,'-m','pip','check'],clone)
         manifest=json.loads((clone/'data/manifests/completion_assets.json').read_text())
-        resources=('coffee','tudl','grounding','dinov2')if args.phase=='cpu'else('coffee',)if args.phase in('analysis','signal')else('coffee','qwen_vl')
+        resources=('coffee','tudl','grounding','dinov2')if args.phase=='cpu'else('coffee','tudl')if args.phase=='cpu_resume'else('coffee',)if args.phase in('analysis','signal')else('coffee','qwen_vl')
         for name in resources:
             info=manifest['resources'][name]
             for entry in info['files']:
                 relative=Path(info['directory'])/entry['path']
                 record['asset_copies'][relative.as_posix()]=copy_checked_file(ROOT/relative,clone/relative)
                 write_json(out/'run.json',record)
-        if args.phase=='cpu':
+        if args.phase in('cpu','cpu_resume'):
             for manifest_name,folder in (('sam2_model.json','sam2-tiny'),('depth_model.json','depth-anything-v2-small')):
                 fixed=json.loads((clone/'data/manifests'/manifest_name).read_text())
                 for entry in fixed['files']:
@@ -97,9 +139,13 @@ def main():
         verify_code="import sys,json;sys.path.insert(0,'src');from embodied_data.completion_assets import verify_resource;print(json.dumps({name:verify_resource(name) for name in "+repr(resources)+"}))"
         step('official_asset_verification',[sys.executable,'-B','-c',verify_code],clone)
         command=[sys.executable,'-B','scripts/record_completion.py','--phase',args.phase]
+        if args.phase=='cpu_resume':
+            receipt_path,receipt=prepare_cpu_resume(args.resume_run,args.resume_clone,clone,out)
+            record['cpu_resume_input']=receipt
+            command+=['--cpu-resume-receipt',receipt_path]
         if args.phase in('vlm','analysis'):
             cpu=json.loads(args.input_run.read_text(encoding='utf-8'))
-            if cpu.get('status')!='completed'or cpu.get('phase')!='cpu'or cpu.get('exit_code')!=0:raise ValueError('completed CPU run required')
+            if cpu.get('status')!='completed'or cpu.get('phase')not in('cpu','cpu_resume')or cpu.get('exit_code')!=0:raise ValueError('completed CPU run required')
             reference_relative=Path('data/processed/completion-input-receipts')/cpu['run_id']
             copy_checked_file(args.input_run,clone/reference_relative/'run.json')
             copy_checked_file(args.input_run.parent/'source_manifest.json',clone/reference_relative/'source_manifest.json')

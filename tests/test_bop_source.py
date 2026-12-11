@@ -3,7 +3,7 @@ import sys
 import unittest
 import numpy as np
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
-from embodied_data.bop_source import fit_inverse_depth,apply_inverse_depth,annotation_rotation
+from embodied_data.bop_source import fit_inverse_depth,apply_inverse_depth,annotation_rotation,optional_annotation_rotation
 
 class BopCalibrationTests(unittest.TestCase):
     def test_bounded_rounded_annotation_has_explicit_normalization(self):
@@ -16,6 +16,18 @@ class BopCalibrationTests(unittest.TestCase):
     def test_annotation_rounding_does_not_accept_arbitrary_transform(self):
         for invalid in (np.diag([-1,1,1]),np.diag([1.01,1,1]),np.ones((3,3),dtype=bool),np.full((3,3),np.nan)):
             with self.assertRaises(ValueError):annotation_rotation(invalid)
+    def test_optional_invalid_pose_never_relaxes_original_gate(self):
+        raw=np.diag([1.002,1.,1.]);before=raw.copy()
+        result,record=optional_annotation_rotation(raw)
+        self.assertIsNone(result);self.assertEqual(record['status'],'not_evaluable')
+        self.assertFalse(record['normalization_applied']);self.assertIsNone(record['projection_frobenius_norm'])
+        self.assertEqual(record['maximum_allowed_orthogonality_and_determinant_defect'],1e-3)
+        np.testing.assert_array_equal(raw,before)
+        with self.assertRaises(ValueError):annotation_rotation(raw)
+    def test_optional_valid_annotation_still_reports_projection(self):
+        result,record=optional_annotation_rotation(np.diag([1.00001,1.,1.]))
+        np.testing.assert_allclose(result,np.eye(3),atol=1e-12)
+        self.assertEqual(record['status'],'available');self.assertTrue(record['normalization_applied'])
     def test_two_parameter_calibration_then_heldout_formula(self):
         x=np.array([[1.,2.],[3.,4.]])
         fit=fit_inverse_depth([x],[1/(2*x+.5)],split='calibration',pixel_stride=1)

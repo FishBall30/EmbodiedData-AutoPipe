@@ -30,6 +30,24 @@ def annotation_rotation(value):
         'maximum_allowed_orthogonality_and_determinant_defect':1e-3}
 
 
+def optional_annotation_rotation(value):
+    """Keep the unchanged gate; invalid pose must not block independent RGBD.
+
+    This does not relax or silently project an out-of-contract annotation.
+    Original members remain hash-bound; absence is explicitly not_evaluable.
+    """
+    try:
+        result,record=annotation_rotation(value)
+        return result,{**record,'status':'available','normalization_applied':True}
+    except ValueError as error:
+        raw=np.asarray(value)
+        numeric=raw.dtype.kind in 'iuf'and raw.shape==(3,3)and np.isfinite(raw).all()
+        return None,{'status':'not_evaluable','reason':str(error),'normalization_applied':False,
+            'orthogonality_max_abs_raw':float(np.max(np.abs(raw.T@raw-np.eye(3))))if numeric else None,
+            'determinant_raw':float(np.linalg.det(raw))if numeric else None,
+            'projection_frobenius_norm':None,'maximum_allowed_orthogonality_and_determinant_defect':1e-3}
+
+
 class BopReader:
     def __init__(self,directory=None):
         self.directory=Path(directory) if directory else ROOT/resource_info("tudl")["directory"]
@@ -67,7 +85,8 @@ class BopReader:
             if len(selected)!=count:raise ValueError("insufficient available frames for frozen scene protocol")
             result.extend(selected)
         return result
-    def load(self,item):
+    def load(self,item,*,allow_invalid_pose=False):
+        if type(allow_invalid_pose)is not bool:raise ValueError('explicit boolean pose availability policy required')
         from PIL import Image
         scene,image=item['scene'],item['image_id']
         camera=self.json(scene+'/scene_camera.json')[str(image)]
@@ -83,7 +102,8 @@ class BopReader:
             'K':np.asarray(camera['cam_K']).reshape(3,3).tolist(),'distortion_model':'none','pixel_convention':'integer_center','coordinate_frame':COORDINATE_FRAME})
         objects=[]
         for index,(pose,details)in enumerate(zip(gt,info,strict=True)):
-            R,rotation_normalization=annotation_rotation(np.asarray(pose['cam_R_m2c']).reshape(3,3))
+            raw_rotation=np.asarray(pose['cam_R_m2c']).reshape(3,3)
+            R,rotation_normalization=(optional_annotation_rotation(raw_rotation)if allow_invalid_pose else annotation_rotation(raw_rotation))
             t=np.asarray(pose['cam_t_m2c'],dtype=float)/1000.
             if t.shape!=(3,)or not np.isfinite(t).all():raise ValueError("BOP translation invalid")
             name=f'{scene}/mask_visib/{image:06d}_{index:06d}.png'

@@ -25,7 +25,7 @@ def source_hashes():
 
 def checked_input_run(path):
     record=json.loads(Path(path).read_text(encoding='utf-8'))
-    if record.get('status')!='completed' or record.get('exit_code')!=0 or record.get('phase')!='cpu' or record.get('source_unchanged_during_run')is not True or record.get('working_tree_clean')is not True:
+    if record.get('status')!='completed' or record.get('exit_code')!=0 or record.get('phase')not in('cpu','cpu_resume') or record.get('source_unchanged_during_run')is not True or record.get('working_tree_clean')is not True:
         raise ValueError('VLM requires a completed unchanged-source CPU run')
     if set(record.get('outputs',{}))!={'samples','perception','tracking','geometry'}:raise ValueError('CPU output set differs')
     for info in record['outputs'].values():
@@ -59,11 +59,27 @@ def checked_sample_receipt(path):
     return value
 
 
+def checked_cpu_resume_receipt(path):
+    value=json.loads(Path(path).read_text(encoding='utf-8'))
+    if value.get('scope')!='completed_cpu_stages_from_failed_parent'or value.get('parent_status')!='failed'or value.get('failed_stage')!='geometry'or value.get('parent_working_tree_clean')is not True or value.get('parent_source_unchanged')is not True:
+        raise ValueError('explicit failed-parent completed-stage receipt required')
+    if set(value.get('outputs',{}))!={'samples','perception','tracking'}or set(value.get('inherited_steps',{}))!={'prepare','perception','tracking'}:
+        raise ValueError('exact three completed stages required for geometry-only resume')
+    if value['protocol']!=json.loads((ROOT/'configs/completion.json').read_text()):raise ValueError('CPU resume frozen protocol differs')
+    for step in value['inherited_steps'].values():
+        if step.get('exit_code')!=0 or step.get('passed')is not True:raise ValueError('cannot inherit a failed visual stage')
+    for info in value['outputs'].values():
+        location=(ROOT/info['path']).resolve()
+        if not location.is_relative_to((ROOT/'data/processed').resolve())or artifacts(location)!=info['artifacts_sha256']:raise ValueError('inherited CPU output missing or changed')
+    return value
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--phase',choices=('cpu','vlm','vlm_raw','analysis','signal'),required=True)
+    parser.add_argument('--phase',choices=('cpu','cpu_resume','vlm','vlm_raw','analysis','signal'),required=True)
     parser.add_argument('--input-run',type=Path)
     parser.add_argument('--sample-receipt',type=Path)
+    parser.add_argument('--cpu-resume-receipt',type=Path)
     parser.add_argument('--vlm-run',type=Path)
     parser.add_argument('--vlm-python',type=Path)
     parser.add_argument('--timeout-seconds',type=int,default=14400)
@@ -73,11 +89,13 @@ def main():
     if args.phase=='vlm'and(not args.input_run or not args.vlm_python):parser.error('VLM needs exact CPU input run and explicit GPU interpreter')
     if args.phase=='vlm_raw'and(not args.sample_receipt or not args.vlm_python):parser.error('VLM-only phase needs a completed sample receipt and GPU interpreter')
     if args.phase=='analysis'and(not args.input_run or not args.vlm_run):parser.error('analysis needs completed CPU and VLM runs')
+    if args.phase=='cpu_resume'and not args.cpu_resume_receipt:parser.error('CPU geometry-only resume requires explicit failed-parent stage receipt')
     clean=not bool(git('status','--porcelain=v1','--untracked-files=all'))
     if not clean and not args.allow_dirty:parser.error('commit source or use a clean checkout before formal recording')
     input_record=checked_input_run(args.input_run)if args.phase in('vlm','analysis')else None
     sample_receipt=checked_sample_receipt(args.sample_receipt)if args.phase=='vlm_raw'else None
     vlm_record=checked_vlm_run(args.vlm_run)if args.phase=='analysis'else None
+    resume=checked_cpu_resume_receipt(args.cpu_resume_receipt)if args.phase=='cpu_resume'else None
     run_id=datetime.now(ZONE).strftime('%Y%m%dT%H%M%S%f+0800-completion-')+args.phase
     directory=ROOT/'reports/runs'/run_id;directory.mkdir(parents=True,exist_ok=False)
     before=source_hashes();write_json(directory/'source_manifest.json',before)
@@ -95,6 +113,9 @@ def main():
     if args.phase=='signal':
         record['signal_protocol']=json.loads((ROOT/'configs/signal_segmentation.json').read_text(encoding='utf-8'))
         record['scope']='50 complete native state time series: automatic gripper-change/joint-speed boundary candidates; not semantic action truth'
+    if resume:
+        record['cpu_resume_input']={**resume,'receipt_sha256':hashlib.sha256(args.cpu_resume_receipt.read_bytes()).hexdigest()}
+        record['scope']='Geometry-only recovery; prepare/perception/tracking artifacts inherited from explicitly failed parent with original code/log hashes; original model stages are not rerun'
     if input_record:
         record['cpu_input']={'run_id':input_record['run_id'],'code_commit':input_record['code_commit'],
             'run_sha256':hashlib.sha256(args.input_run.read_bytes()).hexdigest(),
@@ -134,7 +155,15 @@ def main():
             record['outputs'][name]['public_summary_path']=name+'.summary.json'
         write_json(directory/'run.json',record)
     try:
-        if args.phase=='cpu':
+        if args.phase=='cpu_resume':
+            step('tests',[sys.executable,'-B','-m','unittest','discover','-s','tests','-p','test_*.py','-v'])
+            for name,info in resume['outputs'].items():
+                output(name,ROOT/info['path'],name!='samples')
+                record['outputs'][name]['inherited_from']={'run_id':resume['parent_run_id'],'code_commit':resume['parent_code_commit'],'not_regenerated_by_this_run':True}
+            geometry=base/'geometry'
+            step('geometry',[sys.executable,'-B','scripts/run_geometry_completion.py','--output',geometry]);output('geometry',geometry)
+            if checked_cpu_resume_receipt(args.cpu_resume_receipt)!=resume:raise ValueError('CPU resume receipt changed during geometry')
+        elif args.phase=='cpu':
             step('tests',[sys.executable,'-B','-m','unittest','discover','-s','tests','-p','test_*.py','-v'])
             step('scaffold',[sys.executable,'-B','scripts/check_scaffold.py'])
             sample=base/'samples'

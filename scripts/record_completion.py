@@ -61,7 +61,7 @@ def checked_sample_receipt(path):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--phase',choices=('cpu','vlm','vlm_raw','analysis'),required=True)
+    parser.add_argument('--phase',choices=('cpu','vlm','vlm_raw','analysis','signal'),required=True)
     parser.add_argument('--input-run',type=Path)
     parser.add_argument('--sample-receipt',type=Path)
     parser.add_argument('--vlm-run',type=Path)
@@ -92,6 +92,9 @@ def main():
         'protocol':json.loads((ROOT/'configs/completion.json').read_text()),'steps':[],'outputs':{},
         'scope':'50 real coffee episodes, sparse 5-frame model candidates; separate conditional BOP geometry',
         'human_review':'pending','source_fault_ground_truth':None,'original_data_deleted':0}
+    if args.phase=='signal':
+        record['signal_protocol']=json.loads((ROOT/'configs/signal_segmentation.json').read_text(encoding='utf-8'))
+        record['scope']='50 complete native state time series: automatic gripper-change/joint-speed boundary candidates; not semantic action truth'
     if input_record:
         record['cpu_input']={'run_id':input_record['run_id'],'code_commit':input_record['code_commit'],
             'run_sha256':hashlib.sha256(args.input_run.read_bytes()).hexdigest(),
@@ -140,6 +143,10 @@ def main():
             step('perception',[sys.executable,'-B','scripts/run_coffee_vision.py','--stage','perception','--samples-dir',sample,'--output',perception]);output('perception',perception)
             step('tracking',[sys.executable,'-B','scripts/run_coffee_vision.py','--stage','tracking','--samples-dir',sample,'--perception-dir',perception,'--output',tracking]);output('tracking',tracking)
             step('geometry',[sys.executable,'-B','scripts/run_geometry_completion.py','--output',geometry]);output('geometry',geometry)
+        elif args.phase=='signal':
+            step('tests',[sys.executable,'-B','-m','unittest','discover','-s','tests','-p','test_*.py','-v'])
+            signal=base/'signal'
+            step('signal',[sys.executable,'-B','scripts/run_signal_segmentation.py','--output',signal]);output('signal',signal)
         elif args.phase=='vlm_raw':
             sample=ROOT/sample_receipt['samples_path'];vlm=base/'vlm'
             step('tests',[sys.executable,'-B','-m','unittest','discover','-s','tests','-p','test_*.py','-v'])

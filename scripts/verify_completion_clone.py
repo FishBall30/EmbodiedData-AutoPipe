@@ -35,7 +35,7 @@ def copy_checked_file(source,destination):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--phase',choices=('cpu','vlm','vlm_raw','analysis'),required=True)
+    parser.add_argument('--phase',choices=('cpu','vlm','vlm_raw','analysis','signal'),required=True)
     parser.add_argument('--code-commit',required=True)
     parser.add_argument('--output',type=Path,required=True)
     parser.add_argument('--input-run',type=Path)
@@ -79,7 +79,7 @@ def main():
         step('cpu_environment',[sys.executable,'-m','pip','list','--format=json'],clone)
         step('cpu_dependency_check',[sys.executable,'-m','pip','check'],clone)
         manifest=json.loads((clone/'data/manifests/completion_assets.json').read_text())
-        resources=('coffee','tudl','grounding','dinov2')if args.phase=='cpu'else('coffee',)if args.phase=='analysis'else('coffee','qwen_vl')
+        resources=('coffee','tudl','grounding','dinov2')if args.phase=='cpu'else('coffee',)if args.phase in('analysis','signal')else('coffee','qwen_vl')
         for name in resources:
             info=manifest['resources'][name]
             for entry in info['files']:

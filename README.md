@@ -1,5 +1,13 @@
 # EmbodiedData-AutoPipe
 
+## 原规划 Day8–9 补全阶段：真实数据与多模型流水线
+
+当前正在实施完整扩展，范围和阈值已在[冻结协议](docs/completion_scope.md)预先写明。新增真实 ALOHA coffee 的50集、55,000帧来源适配，视觉只取每集5帧，共250个关键帧；自动 GroundingDINO 检测→SAM2 分段双向传播、DINOv2 密度、相对深度、Qwen-VL 严格语义候选、异常编辑基准和五维覆盖矩阵均已有可执行代码。独立 BOP TUD-L 分支使用6张校准/12张留出图片，提供有GT框的SAM分割评价、冻结逆深度校准与条件ICP位姿误差。**完整正式实验尚待本阶段 run.json 完成，不能把已通过的开发smoke称成50集结果。**
+
+学习入口：[逐步运行、原理与面试追问](docs/completion_walkthrough.md) · [五道基础题与IoU/NMS/ICP/滤波/BFS/NumPy卷积](docs/day8_day9_algorithms.md)。源图、mask、深度、点云、语义原文和模型权重留在ignored本地；GitHub公开代码、固定来源、真实原始执行日志和聚合证据。新clone复用显式记录的环境及逐文件核验的缓存，不称新环境/重新下载。
+
+coffee缺少K、米制深度和独立人审，物理接触/空抓与真实任务成功率仍不可评；BOP的条件几何成绩不会移植成coffee的6D成绩。Qwen-VL权重为研究/评价许可，其他资源许可证分别见[第三方声明](THIRD_PARTY_NOTICES.md)。以下Day2–5段落保留其当时的历史状态。
+
 ## Day 5：相对深度与有条件的几何计算
 
 本阶段接续原规划的深度模块，**实际实现与新克隆复现已于 2026-12-11 完成**：固定 Depth Anything V2 Small 权重，沿用 Day4 的十集、50 帧与 100 个 SAM2 候选。重新解码 RGB/PTS，核对全部 Day4 候选产物哈希，再实际推理未经归一化的相对深度；本地保存 float32 数组、候选区域统计和 RGB/Mask/深度/边缘四面板。RGB 与深度边缘的一致性是图像复核线索，不是准确率。[正式实验](docs/experiments/2026-12-11-day5.md)保存分母、耗时与限制。

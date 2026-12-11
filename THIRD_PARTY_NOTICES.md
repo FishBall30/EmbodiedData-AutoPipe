@@ -1,5 +1,19 @@
 # 第三方来源与许可
 
+## 原规划 Day8–9 补全资源
+
+原创代码许可不覆盖下列模型/数据。官方当前与固定revision元数据、原始数据卡/许可文本和实际下载失败/成功receipt保存在 `reports/runs/completion-assets`；固定白名单和官方身份见 [completion_assets.json](data/manifests/completion_assets.json)。不提交权重、源视频、RGB、mask、逐帧特征/点云或模型语义原文，公开必要元数据、hash和聚合结果。
+
+| 资源 | 固定官方来源 | 许可与本次范围 |
+| --- | --- | --- |
+| ALOHA coffee 公开数据副本 | [lerobot/aloha_static_coffee](https://huggingface.co/datasets/lerobot/aloha_static_coffee/tree/b144896feb1f37398a862927b22cd3abdf005a6b) | 数据卡MIT；50集高位相机与状态/动作，引用原[ALOHA项目](https://tonyzhaozh.github.io/aloha/)；不是用户自己采集或50个独立场景 |
+| TUD-L BOP RGBD/pose | [bop-benchmark/tudl](https://huggingface.co/datasets/bop-benchmark/tudl/tree/6527f7d4b25d3e2e8dec84529284d9797b15f7b5)及[BOP官方数据页](https://bop.felk.cvut.cz/datasets/) | CC-BY-SA-4.0；真实RGBD/独立mask与位姿注释，用固定小切片做条件实验；如以后公开派生图需保留归属并遵守相同方式共享条件 |
+| GroundingDINO tiny | [IDEA-Research 固定模型](https://huggingface.co/IDEA-Research/grounding-dino-tiny/tree/a2bb814dd30d776dcf7e30523b00659f4f141c71) | 模型卡Apache-2.0；文本条件框候选，真实本地safetensors推理 |
+| DINOv2 small | [facebook 固定模型](https://huggingface.co/facebook/dinov2-small/tree/ed25f3a31f01632728cabb09d1542f84ab7b0056) | 模型卡Apache-2.0；真实归一化CLS表示，不是自训特征 |
+| Qwen2.5-VL-3B-Instruct | [固定官方LICENSE](https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/blob/66285546d2b821cf421d4f5eb2576359d3770cd3/LICENSE) | **Qwen Research License，研究/评价非商用范围；不是Apache-2.0**。本项目用途为个人学习和面试实验；不分发权重，不宣称商用授权 |
+
+SAM2和Depth Anything沿用下方已固定的来源/许可。图像语言模型的输出是候选内容，未被独立人工确认；模型卡论文中的结果不作为本仓实测。
+
 ## Day 5 深度模型
 
 使用 [Depth Anything V2 Small 的固定模型卡](https://huggingface.co/depth-anything/Depth-Anything-V2-Small-hf/blob/5426e4f0f36572d16453bbda7a8389317b1bef99/README.md)，revision `5426e4f0f36572d16453bbda7a8389317b1bef99`，模型卡声明 Apache-2.0。固定四个文件的大小、官方 Git blob/LFS 身份与实际 SHA256 见 [depth_model.json](data/manifests/depth_model.json)。模型权重和来源逐帧派生数组留在本地；公开来源、配置、哈希和聚合日志。沿用已锁定的 Transformers/PyTorch 环境，不把模型卡中的基准指标当作本项目实测。
@@ -20,7 +34,7 @@
 
 ## 后续资源
 
-Day 2 尚未下载模型权重。Day 3 实际引入的 SAM2 见下文；Grounding DINO、Depth Anything、VLM、FoundationPose 等仍为后续候选。后续引入时分别记录官方来源、固定版本、代码/权重/数据的具体条款、用途和允许公开的范围；本项目 MIT 许可不替代这些条件。
+截至Day 2 尚未下载模型权重。Day 3实际引入SAM2，Day5引入Depth Anything，后续GroundingDINO、DINOv2和VLM见上方补全资源。FoundationPose未采用，几何使用本仓原创PCA/ICP实现。各资源按其实际版本和许可解释，本项目MIT许可不替代这些条件。
 
 ## Day 3 模型与实现来源
 

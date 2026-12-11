@@ -1,0 +1,25 @@
+{
+  "status": "completed",
+  "started_at": "2026-12-11T13:48:11.772178+00:00",
+  "command": [
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+    "-B",
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\day5-evidence-audit\\preflight.py",
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\20261211T210118081773+0800-day5\\run.json"
+  ],
+  "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe",
+  "input_run_sha256": "928b57e9577ac84e6b446f66ffa76da4f8c30cdea54152b6158456df92e94a03",
+  "input_working_tree_clean": false,
+  "scope": "arithmetic-only dirty development preflight; not formal evidence acceptance",
+  "executed_script_snapshots": {
+    "audit.py": "993695b109facb249f38e61c204cc6de57247e3466bb21824ab18c7c0b4fd386",
+    "preflight.py": "bd36235a2de40f578230ab67c927585b4026964f8187270d5bc739f818dd8cc0",
+    "run_preflight.py": "8e931047ffccf200a6c2ba865f0612783c57d3b91cda3688d1fec1d8a5f8c2cf"
+  },
+  "exit_code": 0,
+  "finished_at": "2026-12-11T13:48:14.104140+00:00",
+  "elapsed_seconds": 2.333087799983332,
+  "input_run_unchanged": true,
+  "stdout_sha256": "525b583cae81abb1bbc9b83112c9b0494e07cacd9c9e55e92f146b34a26efd2a",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

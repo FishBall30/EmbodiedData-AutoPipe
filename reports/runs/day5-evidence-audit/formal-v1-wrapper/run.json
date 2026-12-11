@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "started_at": "2026-12-11T14:18:14.210123+00:00",
+  "command": [
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+    "-B",
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\day5-evidence-audit\\audit.py",
+    "--run",
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\20261211T214541170568+0800-day5\\run.json",
+    "--output",
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\day5-evidence-audit\\formal-v1"
+  ],
+  "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe",
+  "run_path": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\20261211T214541170568+0800-day5\\run.json",
+  "input_run_sha256": "67df5e477932d002c587b209b285a0babe86908643d4e4413e1b0252bcbc0bfa",
+  "input_code_commit": "5638c1c841f55a4828d1acf011de7784b6c1f27d",
+  "input_working_tree_clean": true,
+  "scope": "Independent audit of formal evidence; no project code or model is executed.",
+  "executed_script_snapshots": {
+    "audit.py": "993695b109facb249f38e61c204cc6de57247e3466bb21824ab18c7c0b4fd386",
+    "run_formal.py": "88781cf958afc30e1006f65fe7a6b513ec6617095ae47f9ab1afa7680bda4545"
+  },
+  "timeout_seconds": 900,
+  "stdout_path": "stdout.txt",
+  "stderr_path": "stderr.txt",
+  "exit_code": 0,
+  "finished_at": "2026-12-11T14:18:26.853154+00:00",
+  "elapsed_seconds": 12.643946800002595,
+  "input_run_unchanged": true,
+  "executed_scripts_unchanged": true,
+  "stdout_sha256": "57abebd36c86dadee7cf531decb07a1fd70343b01481cd1fb0d46f21b70a437f",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "audit_result_path": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\day5-evidence-audit\\formal-v1\\audit_result.json",
+  "audit_result_sha256": "abd20d92f5ca049fcec5d1e911e4ccdb551772442e6e5266f1c9287f3ce1922c"
+}

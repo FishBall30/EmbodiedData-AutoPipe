@@ -99,7 +99,7 @@ $$
 
 ```powershell
 cd D:\learning\interview_prep\projects\EmbodiedData-AutoPipe
-.venv/Scripts/python.exe scripts/fetch_depth_model.py
+.venv/Scripts/python.exe scripts/fetch_depth_model.py --ca-bundle "C:/Program Files/Git/ucrt64/etc/ssl/certs/ca-bundle.crt"
 .venv/Scripts/python.exe scripts/run_depth.py --mode synthetic --output data/processed/day5-synthetic-manual
 .venv/Scripts/python.exe scripts/record_day5.py --mode both --allow-dirty
 ```
@@ -108,7 +108,7 @@ cd D:\learning\interview_prep\projects\EmbodiedData-AutoPipe
 
 开发归档保存 dirty snapshot，只说明该快照下的行为。代码 A 冻结并推送后，正式命令为 `.venv/Scripts/python.exe scripts/record_day5.py --mode both`，没有 `--allow-dirty`。新克隆入口为 `scripts/verify_day5_clone.py`，必填参数是 `--code-commit`、`--reference-run`、`--output`、`--ca-bundle`；提交 SHA、成功开发 run 和输出路径必须取实际记录。它在新环境重新获取官方数据与模型、运行正式归档并比较逐产物 hash，不能预填通过。
 
-查看结果时先读 `run.json` 的状态、每步原始退出码、源码前后不变和历史回归，再读两种模式的 summary。新报告本身可能是未跟踪文件，因此“源码保持干净”不能夸大为“生成报告后整个工作树无任何新增文件”。同机、同版本的字节复现也不是跨硬件一致性保证。完整正式路径、测试数、耗时、深度统计及复现状态由真实运行记录填写到 [实验索引](experiments/README.md)，本教程不预填实测精度。
+查看结果时先读 `run.json` 的状态、每步原始退出码、源码前后不变和历史回归，再读两种模式的 summary。新报告本身可能是未跟踪文件，因此“源码保持干净”不能夸大为“生成报告后整个工作树无任何新增文件”。同机、同版本的字节复现也不是跨硬件一致性保证。已完成的正式路径、245 项测试、耗时和深度统计见 [2026-12-11 实验](experiments/2026-12-11-day5.md)，来源精度仍因缺少独立真值不可评估。
 
 ## 8. 面试时至少能回答这些追问
 

@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "dataset_id": "lerobot/aloha_sim_insertion_human",
+  "revision": "a7de9cf6a59d1ad641d4c8e17e4f586abfe70580",
+  "source_type": "simulation",
+  "started_at": "2026-12-11T13:30:18.080664+00:00",
+  "finished_at": "2026-12-11T13:31:17.458227+00:00",
+  "status": "verified",
+  "tls_certificate_verification": true,
+  "tls_hostname_verification": true,
+  "manifest_sha256": "478728fca6e58044c4e530a374dd8d4d220e1b08802036c958fab4cb0fe5ea88",
+  "license_declared_by_dataset_card": "MIT",
+  "files": [
+    {
+      "path": "README.md",
+      "size_bytes": 4138,
+      "sha256": "f004390502a361d7c0b0f1159d4450b4f609733954598085ec793eab558eefc0",
+      "git_blob_sha1": "df7a0da4b692210206d8a3639eeb346a1e526a21",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/README.md",
+      "started_at": "2026-12-11T13:30:18.081233+00:00",
+      "finished_at": "2026-12-11T13:30:19.696581+00:00"
+    },
+    {
+      "path": "meta/info.json",
+      "size_bytes": 3369,
+      "sha256": "6dafe95948e161c394533acb8bc535eea76fc1a722b7071de4e9afed967fb7f4",
+      "git_blob_sha1": "9937499a3e6dde897ca96cbfbca2b6b8f587ec56",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/meta/info.json",
+      "started_at": "2026-12-11T13:30:19.697145+00:00",
+      "finished_at": "2026-12-11T13:30:21.194402+00:00"
+    },
+    {
+      "path": "meta/episodes.jsonl",
+      "size_bytes": 4140,
+      "sha256": "57ac720e519214ffbe2a9a67ace87dff61799960344ab8a9fe3f2d64e3cbe856",
+      "git_blob_sha1": "be225654eb753e43b5677ad68acc74ba6070f2b2",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/meta/episodes.jsonl",
+      "started_at": "2026-12-11T13:30:21.194925+00:00",
+      "finished_at": "2026-12-11T13:30:23.010008+00:00"
+    },
+    {
+      "path": "meta/tasks.jsonl",
+      "size_bytes": 61,
+      "sha256": "09e46c419df295f8b6e7d2d6f9252e7e7395999c619fda7540d2fe2b70fef023",
+      "git_blob_sha1": "87784f765c5d19345c2d7473dbfe2ef3a3fbccb0",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/meta/tasks.jsonl",
+      "started_at": "2026-12-11T13:30:23.010512+00:00",
+      "finished_at": "2026-12-11T13:30:24.601292+00:00"
+    },
+    {
+      "path": "data/chunk-000/episode_000000.parquet",
+      "size_bytes": 64723,
+      "sha256": "2dd2ee999dbc8727df7183199050cd9deafc8f190cdcc571eab282b85faa14ce",
+      "git_blob_sha1": "10e42f8bceb051776b82bef0ac90dab2707105b0",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/data/chunk-000/episode_000000.parquet",
+      "started_at": "2026-12-11T13:30:24.602037+00:00",
+      "finished_at": "2026-12-11T13:30:29.481522+00:00"
+    },
+    {
+      "path": "data/chunk-000/episode_000001.parquet",
+      "size_bytes": 64162,
+      "sha256": "ca307ae42803f7eabda91a0381df48093897eb40d3d050d3b8f0f43665b36ef5",
+      "git_blob_sha1": "8ad623a0c620e29b8887c2e43efe97dc893ddd67",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/data/chunk-000/episode_000001.parquet",
+      "started_at": "2026-12-11T13:30:29.482022+00:00",
+      "finished_at": "2026-12-11T13:30:32.110909+00:00"
+    },
+    {
+      "path": "data/chunk-000/episode_000002.parquet",
+      "size_bytes": 64599,
+      "sha256": "fb79b9e15716137ae5c0f7ff9f2da8ad791f571409c98b539205c54d724bd65f",
+      "git_blob_sha1": "f600d2a31b58f66f68dc3c6d6d608a429a20a2b7",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/data/chunk-000/episode_000002.parquet",
+      "started_at": "2026-12-11T13:30:32.111404+00:00",
+      "finished_at": "2026-12-11T13:30:34.758148+00:00"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000000.mp4",
+      "size_bytes": 1788513,
+      "sha256": "5a57aade7d8510ef1cc8778f90cfa86749c95fa0c5a5e80cb166b2edd0f7189a",
+      "git_blob_sha1": "4e18db4270b1d9229af26fb03c7475aa529a5f01",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000000.mp4",
+      "started_at": "2026-12-11T13:30:34.758975+00:00",
+      "finished_at": "2026-12-11T13:30:38.150165+00:00"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000001.mp4",
+      "size_bytes": 1797879,
+      "sha256": "26fb79228e3192bec4604f42e530ce58b452134244edb43907e4ab6941574b79",
+      "git_blob_sha1": "b91bc1929ec0c61ea14c023983e96e5262150189",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000001.mp4",
+      "started_at": "2026-12-11T13:30:38.150743+00:00",
+      "finished_at": "2026-12-11T13:31:13.910029+00:00"
+    },
+    {
+      "path": "videos/chunk-000/observation.images.top/episode_000002.mp4",
+      "size_bytes": 1737258,
+      "sha256": "158d47fc66e5c937b21709f46f673d746ae4bd73f203352ae560a60ef59fb853",
+      "git_blob_sha1": "2d54041ff19e4646746683680bbaf726fe03f8b5",
+      "verified": true,
+      "action": "downloaded",
+      "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/a7de9cf6a59d1ad641d4c8e17e4f586abfe70580/videos/chunk-000/observation.images.top/episode_000002.mp4",
+      "started_at": "2026-12-11T13:31:13.910555+00:00",
+      "finished_at": "2026-12-11T13:31:17.458205+00:00"
+    }
+  ],
+  "total_verified_bytes": 5528842,
+  "record_action": "created_download_record"
+}

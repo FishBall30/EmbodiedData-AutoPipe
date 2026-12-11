@@ -1,0 +1,12 @@
+{"stage": "synthetic_oracles", "passed": true, "geometry_checks": 9, "edge_cases": 5, "plane_pixels": 9, "plane_points": 9, "hand_metric_valid_pixels": 3, "oracle_scope": "serialized analytic expectations; no target functions rerun"}
+{"stage": "development_numeric_episode", "episode_index": 0, "passed": true}
+{"stage": "development_numeric_episode", "episode_index": 1, "passed": true}
+{"stage": "development_numeric_episode", "episode_index": 2, "passed": true}
+{"stage": "development_numeric_episode", "episode_index": 3, "passed": true}
+{"stage": "development_numeric_episode", "episode_index": 4, "passed": true}
+{"stage": "development_numeric_episode", "episode_index": 5, "passed": true}
+{"stage": "development_numeric_episode", "episode_index": 6, "passed": true}
+{"stage": "development_numeric_episode", "episode_index": 7, "passed": true}
+{"stage": "development_numeric_episode", "episode_index": 8, "passed": true}
+{"stage": "development_numeric_episode", "episode_index": 9, "passed": true}
+{"status": "passed", "scope": "dirty development arithmetic preflight only, not formal audit", "input_working_tree_clean": false, "source_frames_checked": 50, "object_statistics_checked": 100, "pixel_counts": {"predicted_pixels": 15360000, "negative_relative_pixels": 0, "zero_relative_pixels": 0, "empty_candidate_masks": 0}, "edge_counts": {"rgb_edge_pixels": 424189, "depth_edge_pixels": 131272, "depth_edges_near_rgb": 123885, "rgb_edges_near_depth": 131970}}

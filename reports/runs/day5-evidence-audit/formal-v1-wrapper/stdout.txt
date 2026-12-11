@@ -1,0 +1,22 @@
+{"check": "git_source_and_references", "status": "passed"}
+{"check": "raw_exit_and_tests", "status": "passed"}
+{"check": "artifact_hashes_and_public_copies", "status": "passed"}
+{"check": "pinned_aloha_source", "status": "passed"}
+{"check": "pinned_aloha_day4_source", "status": "passed"}
+{"check": "pinned_sam2_model", "status": "passed"}
+{"check": "pinned_depth_model", "status": "passed"}
+{"check": "frozen_sam_candidate_binding", "status": "passed"}
+{"progress": "independent_episode_audited", "episode_index": 0, "sampled_frames": 5}
+{"progress": "independent_episode_audited", "episode_index": 1, "sampled_frames": 5}
+{"progress": "independent_episode_audited", "episode_index": 2, "sampled_frames": 5}
+{"progress": "independent_episode_audited", "episode_index": 3, "sampled_frames": 5}
+{"progress": "independent_episode_audited", "episode_index": 4, "sampled_frames": 5}
+{"progress": "independent_episode_audited", "episode_index": 5, "sampled_frames": 5}
+{"progress": "independent_episode_audited", "episode_index": 6, "sampled_frames": 5}
+{"progress": "independent_episode_audited", "episode_index": 7, "sampled_frames": 5}
+{"progress": "independent_episode_audited", "episode_index": 8, "sampled_frames": 5}
+{"progress": "independent_episode_audited", "episode_index": 9, "sampled_frames": 5}
+{"check": "independent_arrays_rgb_statistics_and_edges", "status": "passed"}
+{"check": "source_gt_and_geometry_boundary", "status": "passed"}
+{"check": "independent_synthetic_oracles", "status": "passed"}
+{"audit_record": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\day5-evidence-audit\\formal-v1\\audit_result.json", "status": "completed", "checks_passed": 11, "exit_code": 0}

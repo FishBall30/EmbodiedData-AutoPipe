@@ -21,7 +21,7 @@
 | 展示 | 本地四面板展示 RGB、SAM 候选、相对深度和边缘线索；明确写相对单位、仿真来源、人审 pending。合成点云 PLY 和几何图单独标为原创算例，不混入来源点云。 |
 | 证据 | 完整归档实际测试、退出码、原始 stdout／stderr、配置与源码 hash，回归历史 Day2／Day3／Day4 相关产物。开发运行可保存 dirty snapshot；正式运行基于代码 A 的干净新克隆，结果提交 B 单独保留。未运行的步骤不预填通过。 |
 
-配置冻结后的运行入口为 [run_depth.py](../scripts/run_depth.py)、[record_day5.py](../scripts/record_day5.py) 和 [verify_day5_clone.py](../scripts/verify_day5_clone.py)。具体操作与数学解释见 [Day5 教程](day5_walkthrough.md)。正式结果见后续 [实验索引](experiments/README.md)，不将上述计划数量当成已经成功处理的数量。
+配置冻结后的运行入口为 [run_depth.py](../scripts/run_depth.py)、[record_day5.py](../scripts/record_day5.py) 和 [verify_day5_clone.py](../scripts/verify_day5_clone.py)。具体操作与数学解释见 [Day5 教程](day5_walkthrough.md)。实际完成数量、耗时与限制见 [2026-12-11 正式实验](experiments/2026-12-11-day5.md)，其依据为代码 A 的新克隆运行记录。
 
 ## 3. 哪些输入必须由人或新数据提供
 

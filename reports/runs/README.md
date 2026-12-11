@@ -47,3 +47,14 @@ formal run 从 clone 原样拷回的 22 个报告文件已核验字节，ignored
 [正式干净运行](20261207T172216669256+0800-day4/run.json)：180tests，158+6个Day4产物与开发一致，30份正式报告copy一致；初始模型请求网络失败后在同一全新clone有记录地恢复，原失败不改写。
 
 独立审计：保留[v1失败](day4-evidence-audit/audit_result.json)、[v2失败](day4-evidence-audit-v2/audit_result.json)，最终[v3实测10/10通过](day4-evidence-audit-v3/audit_result.json)；修复的是审计日志格式假设，实验输出未改写。
+
+## Day 5
+
+- [深度模型获取](day5-depth-model-download/attempt-v1/run.json)、[首次冒烟失败](day5-depth-assets/inference-smoke-v1/run.json)与[修复后冒烟](day5-depth-assets/inference-smoke-v2/run.json)：固定官方 revision/文件哈希，保留嵌套 DINOv2 attention 配置故障及恢复记录。
+- [开发完整运行](20261211T210118081773+0800-day5/run.json)：dirty snapshot，245 tests；后续 HTTPError 资源释放修复由[34 项定向验证](day5-resource-fix/run.json)覆盖。开发产物仅作正式重建的比较参照，不冒充最终代码运行。
+- [新克隆编排](day5-clean-clone/run.json)：从 GitHub 获取代码 A `5638c1c841f55a4828d1acf011de7784b6c1f27d`，创建新环境，重新下载来源与两套模型。
+- [正式运行](20261211T214541170568+0800-day5/run.json)：245 tests、9 步骤通过；103 个来源深度产物和 6 个原创合成产物与开发对照逐字节一致，250 个历史产物回归一致；30 份正式报告复制一致。
+- [正式独立审计](day5-evidence-audit/formal-v1/audit_result.json) 11/11 通过，[原始执行记录](day5-evidence-audit/formal-v1-wrapper/run.json)保存命令、时间、stdout/stderr 和脚本快照。独立核对源码/输入/产物/视频 RGB 与 PTS/统计/原创手算；不调用项目模型、几何或质检实现。
+- [交付检查](day5-delivery-check/final-v1/run.json)：60 个执行输入与 A 一致；正式身份、审计、链接/忽略规则及该次 97 个暂存文件的公开范围和字节检查通过。检查输出本身在扫描后生成并追加归档。
+
+完整统计、独立审计、已知限制与面试解释见 [Day5 实验](../../docs/experiments/2026-12-11-day5.md)及[教程](../../docs/day5_walkthrough.md)。源视频、逐帧 RGB/mask/深度数组及复核图保存在 ignored 本地目录，公开聚合报告与哈希；真实人审与独立深度真值仍缺失。

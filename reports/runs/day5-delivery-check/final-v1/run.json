@@ -1,0 +1,68 @@
+{
+  "started_at": "2026-12-11T14:21:20.102675+00:00",
+  "checks": [
+    {
+      "name": "formal_identity",
+      "passed": true,
+      "code_commit": "5638c1c841f55a4828d1acf011de7784b6c1f27d"
+    },
+    {
+      "name": "independent_audit_matches_formal_run",
+      "passed": true,
+      "audit_sha256": "abd20d92f5ca049fcec5d1e911e4ccdb551772442e6e5266f1c9287f3ce1922c",
+      "checks": 11
+    },
+    {
+      "name": "execution_inputs_unchanged_since_A",
+      "passed": true,
+      "files_checked": 60,
+      "differences": []
+    },
+    {
+      "name": "scaffold",
+      "passed": true,
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+        "scripts/check_scaffold.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "staged_whitespace",
+      "passed": true,
+      "command": [
+        "git",
+        "diff",
+        "--cached",
+        "--check"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "publication_scope_and_bytes",
+      "passed": true,
+      "files_checked": 97,
+      "staged_bytes": 655784,
+      "blocked_paths": [],
+      "credential_matches": [],
+      "index_differences": []
+    },
+    {
+      "name": "public_source_contains_aggregate_data",
+      "passed": true
+    }
+  ],
+  "status": "completed",
+  "command": [
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+    "reports/runs/day5-delivery-check/check.py",
+    "--run",
+    "reports/runs/20261211T214541170568+0800-day5/run.json",
+    "--output",
+    "reports/runs/day5-delivery-check/final-v1"
+  ],
+  "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe",
+  "script_sha256": "38dbaf3e2a80d831030f26cfc70bd14a16c2af75fb5529c9203f828eca65cf98",
+  "exit_code": 0,
+  "finished_at": "2026-12-11T14:21:26.593054+00:00"
+}

@@ -1,0 +1,493 @@
+<!doctype html><meta charset="utf-8"><title>Day5 depth evidence</title><h1>Day5 depth evidence</h1><p>Source metric geometry remains unavailable. Synthetic checks are analytic tests.</p><pre>{
+  &quot;schema_version&quot;: 1,
+  &quot;mode&quot;: &quot;synthetic&quot;,
+  &quot;config_sha256&quot;: &quot;5379827d3aa7add10585e888af0ee9c8c2ab9f25b6c7f5f80570e337d05d364d&quot;,
+  &quot;model_training_performed&quot;: false,
+  &quot;source_metric_depth_accuracy&quot;: null,
+  &quot;source_point_cloud_status&quot;: &quot;unavailable_without_metric_depth_and_calibration&quot;,
+  &quot;source_6d_pose_accuracy&quot;: null,
+  &quot;human_review_status&quot;: &quot;pending&quot;,
+  &quot;limitations&quot;: [
+    &quot;Source is simulation, not real robot data.&quot;,
+    &quot;Relative model values and display normalization are not meters or scale calibration.&quot;,
+    &quot;Edge agreement and SAM masks are candidates, not independent ground truth.&quot;,
+    &quot;No VLM, automatic semantic detection, 6D pose, collision, or task-success evaluation.&quot;
+  ],
+  &quot;source_type&quot;: &quot;original_analytic_synthetic&quot;,
+  &quot;model_inference_performed&quot;: false,
+  &quot;geometry_benchmark&quot;: {
+    &quot;schema_version&quot;: 1,
+    &quot;scope&quot;: &quot;original analytic metric-depth geometry; not real-source accuracy&quot;,
+    &quot;calibration&quot;: {
+      &quot;camera_model&quot;: &quot;pinhole&quot;,
+      &quot;width&quot;: 3,
+      &quot;height&quot;: 3,
+      &quot;K&quot;: [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      &quot;distortion_model&quot;: &quot;none&quot;,
+      &quot;pixel_convention&quot;: &quot;integer_center&quot;,
+      &quot;coordinate_frame&quot;: &quot;optical_x_right_y_down_z_forward&quot;
+    },
+    &quot;depth_input&quot;: {
+      &quot;kind&quot;: &quot;metric_depth&quot;,
+      &quot;unit&quot;: &quot;m&quot;,
+      &quot;values&quot;: [
+        [
+          2.0,
+          2.0,
+          2.0
+        ],
+        [
+          2.0,
+          2.0,
+          2.0
+        ],
+        [
+          2.0,
+          2.0,
+          2.0
+        ]
+      ]
+    },
+    &quot;point_cloud&quot;: {
+      &quot;unit&quot;: &quot;m&quot;,
+      &quot;coordinate_frame&quot;: &quot;optical_x_right_y_down_z_forward&quot;,
+      &quot;points_xyz_m&quot;: [
+        [
+          -1.0,
+          -1.0,
+          2.0
+        ],
+        [
+          0.0,
+          -1.0,
+          2.0
+        ],
+        [
+          1.0,
+          -1.0,
+          2.0
+        ],
+        [
+          -1.0,
+          0.0,
+          2.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.0
+        ],
+        [
+          1.0,
+          0.0,
+          2.0
+        ],
+        [
+          -1.0,
+          1.0,
+          2.0
+        ],
+        [
+          0.0,
+          1.0,
+          2.0
+        ],
+        [
+          1.0,
+          1.0,
+          2.0
+        ]
+      ],
+      &quot;stats&quot;: {
+        &quot;total_pixels&quot;: 9,
+        &quot;selected_pixels&quot;: 9,
+        &quot;masked_out_pixels&quot;: 0,
+        &quot;valid_depth_pixels&quot;: 9,
+        &quot;point_count&quot;: 9,
+        &quot;excluded_selected_invalid_pixels&quot;: 0,
+        &quot;invalid_counts&quot;: {
+          &quot;zero&quot;: 0,
+          &quot;nan&quot;: 0,
+          &quot;positive_infinity&quot;: 0,
+          &quot;negative_infinity&quot;: 0
+        },
+        &quot;selected_invalid_counts&quot;: {
+          &quot;zero&quot;: 0,
+          &quot;nan&quot;: 0,
+          &quot;positive_infinity&quot;: 0,
+          &quot;negative_infinity&quot;: 0
+        },
+        &quot;depth_min_m&quot;: 2.0,
+        &quot;depth_max_m&quot;: 2.0,
+        &quot;depth_mean_m&quot;: 2.0,
+        &quot;centroid_xyz_m&quot;: [
+          0.0,
+          0.0,
+          2.0000000000000004
+        ],
+        &quot;bounds_min_xyz_m&quot;: [
+          -1.0,
+          -1.0,
+          2.0
+        ],
+        &quot;bounds_max_xyz_m&quot;: [
+          1.0,
+          1.0,
+          2.0
+        ]
+      }
+    },
+    &quot;known_error_prediction&quot;: {
+      &quot;kind&quot;: &quot;metric_depth&quot;,
+      &quot;unit&quot;: &quot;m&quot;,
+      &quot;values&quot;: [
+        [
+          1.0,
+          4.0
+        ],
+        [
+          5.0,
+          0.0
+        ]
+      ]
+    },
+    &quot;independent_ground_truth&quot;: {
+      &quot;kind&quot;: &quot;metric_depth&quot;,
+      &quot;unit&quot;: &quot;m&quot;,
+      &quot;values&quot;: [
+        [
+          2.0,
+          2.0
+        ],
+        [
+          4.0,
+          8.0
+        ]
+      ],
+      &quot;provenance&quot;: {
+        &quot;independent&quot;: true,
+        &quot;method&quot;: &quot;synthetic_geometry&quot;,
+        &quot;identifier&quot;: &quot;hand-depth-grid-v1&quot;
+      }
+    },
+    &quot;depth_metrics&quot;: {
+      &quot;status&quot;: &quot;evaluated&quot;,
+      &quot;reason&quot;: null,
+      &quot;total_pixels&quot;: 4,
+      &quot;selected_pixels&quot;: 4,
+      &quot;prediction_valid_pixels&quot;: 3,
+      &quot;ground_truth_valid_pixels&quot;: 4,
+      &quot;count&quot;: 3,
+      &quot;coverage_of_valid_ground_truth&quot;: 0.75,
+      &quot;prediction_invalid_counts&quot;: {
+        &quot;zero&quot;: 1,
+        &quot;nan&quot;: 0,
+        &quot;positive_infinity&quot;: 0,
+        &quot;negative_infinity&quot;: 0
+      },
+      &quot;ground_truth_invalid_counts&quot;: {
+        &quot;zero&quot;: 0,
+        &quot;nan&quot;: 0,
+        &quot;positive_infinity&quot;: 0,
+        &quot;negative_infinity&quot;: 0
+      },
+      &quot;ground_truth_provenance&quot;: {
+        &quot;independent&quot;: true,
+        &quot;method&quot;: &quot;synthetic_geometry&quot;,
+        &quot;identifier&quot;: &quot;hand-depth-grid-v1&quot;
+      },
+      &quot;mae_m&quot;: 1.3333333333333333,
+      &quot;rmse_m&quot;: 1.4142135623730951,
+      &quot;absrel&quot;: 0.5833333333333334
+    },
+    &quot;checks&quot;: [
+      {
+        &quot;name&quot;: &quot;known_z2_plane&quot;,
+        &quot;expected&quot;: [
+          [
+            -1.0,
+            -1.0,
+            2.0
+          ],
+          [
+            0.0,
+            -1.0,
+            2.0
+          ],
+          [
+            1.0,
+            -1.0,
+            2.0
+          ],
+          [
+            -1.0,
+            0.0,
+            2.0
+          ],
+          [
+            0.0,
+            0.0,
+            2.0
+          ],
+          [
+            1.0,
+            0.0,
+            2.0
+          ],
+          [
+            -1.0,
+            1.0,
+            2.0
+          ],
+          [
+            0.0,
+            1.0,
+            2.0
+          ],
+          [
+            1.0,
+            1.0,
+            2.0
+          ]
+        ],
+        &quot;observed&quot;: [
+          [
+            -1.0,
+            -1.0,
+            2.0
+          ],
+          [
+            0.0,
+            -1.0,
+            2.0
+          ],
+          [
+            1.0,
+            -1.0,
+            2.0
+          ],
+          [
+            -1.0,
+            0.0,
+            2.0
+          ],
+          [
+            0.0,
+            0.0,
+            2.0
+          ],
+          [
+            1.0,
+            0.0,
+            2.0
+          ],
+          [
+            -1.0,
+            1.0,
+            2.0
+          ],
+          [
+            0.0,
+            1.0,
+            2.0
+          ],
+          [
+            1.0,
+            1.0,
+            2.0
+          ]
+        ],
+        &quot;passed&quot;: true
+      },
+      {
+        &quot;name&quot;: &quot;projection_roundtrip&quot;,
+        &quot;expected&quot;: [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            2.0,
+            1.0
+          ],
+          [
+            0.0,
+            2.0
+          ],
+          [
+            1.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0
+          ]
+        ],
+        &quot;observed&quot;: [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            2.0,
+            1.0
+          ],
+          [
+            0.0,
+            2.0
+          ],
+          [
+            1.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0
+          ]
+        ],
+        &quot;passed&quot;: true
+      },
+      {
+        &quot;name&quot;: &quot;invalid_depth_excluded&quot;,
+        &quot;expected&quot;: {
+          &quot;point_count&quot;: 2,
+          &quot;invalid_counts&quot;: {
+            &quot;zero&quot;: 4,
+            &quot;nan&quot;: 1,
+            &quot;positive_infinity&quot;: 1,
+            &quot;negative_infinity&quot;: 1
+          }
+        },
+        &quot;observed&quot;: {
+          &quot;point_count&quot;: 2,
+          &quot;invalid_counts&quot;: {
+            &quot;zero&quot;: 4,
+            &quot;nan&quot;: 1,
+            &quot;positive_infinity&quot;: 1,
+            &quot;negative_infinity&quot;: 1
+          }
+        },
+        &quot;passed&quot;: true
+      },
+      {
+        &quot;name&quot;: &quot;empty_cloud&quot;,
+        &quot;expected&quot;: {
+          &quot;point_count&quot;: 0,
+          &quot;centroid_xyz_m&quot;: null,
+          &quot;depth_mean_m&quot;: null
+        },
+        &quot;observed&quot;: {
+          &quot;point_count&quot;: 0,
+          &quot;centroid_xyz_m&quot;: null,
+          &quot;depth_mean_m&quot;: null
+        },
+        &quot;passed&quot;: true
+      },
+      {
+        &quot;name&quot;: &quot;no_ground_truth&quot;,
+        &quot;expected&quot;: [
+          null,
+          null,
+          null
+        ],
+        &quot;observed&quot;: [
+          null,
+          null,
+          null
+        ],
+        &quot;passed&quot;: true
+      },
+      {
+        &quot;name&quot;: &quot;independent_hand_error_oracle&quot;,
+        &quot;expected&quot;: {
+          &quot;count&quot;: 3,
+          &quot;mae_m&quot;: 1.3333333333333333,
+          &quot;rmse_m&quot;: 1.4142135623730951,
+          &quot;absrel&quot;: 0.5833333333333334,
+          &quot;coverage_of_valid_ground_truth&quot;: 0.75
+        },
+        &quot;observed&quot;: {
+          &quot;count&quot;: 3,
+          &quot;mae_m&quot;: 1.3333333333333333,
+          &quot;rmse_m&quot;: 1.4142135623730951,
+          &quot;absrel&quot;: 0.5833333333333334,
+          &quot;coverage_of_valid_ground_truth&quot;: 0.75
+        },
+        &quot;passed&quot;: true
+      },
+      {
+        &quot;name&quot;: &quot;relative_depth_rejected&quot;,
+        &quot;expected&quot;: true,
+        &quot;observed&quot;: true,
+        &quot;passed&quot;: true
+      },
+      {
+        &quot;name&quot;: &quot;millimetres_not_silently_converted&quot;,
+        &quot;expected&quot;: true,
+        &quot;observed&quot;: true,
+        &quot;passed&quot;: true
+      },
+      {
+        &quot;name&quot;: &quot;missing_calibration_rejected&quot;,
+        &quot;expected&quot;: true,
+        &quot;observed&quot;: true,
+        &quot;passed&quot;: true
+      }
+    ],
+    &quot;all_passed&quot;: true,
+    &quot;limitations&quot;: [
+      &quot;No real-scene metric calibration or depth GT is established.&quot;,
+      &quot;No extrinsics, 6D pose, collision, or robot task-success evaluation.&quot;
+    ]
+  },
+  &quot;edge_cases&quot;: 5,
+  &quot;all_synthetic_checks_passed&quot;: true
+}</pre>

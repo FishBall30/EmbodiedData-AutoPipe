@@ -42,3 +42,7 @@
 ## Day 4 复核协议
 
 [day4.json](day4.json) 和 [day4_source_prompts.json](day4_source_prompts.json) 固定连续十集、每集原帧 0/120/240/360/480；首帧提示额外绑定 decoded RGB24 字节哈希。规则仍用于复核提示；采样不同，不将告警数与 Day3 直接比较效果。原 Day2/3 配置保持历史含义。
+
+## Day 5
+
+[day5.json](day5.json) 冻结十集五帧、两个方向边缘阈值 0.08 和 1 像素 Chebyshev 邻域。阈值用于图像复核，不代表真实异常判据；不对测试输出调参。源几何缺条件保持 unavailable。

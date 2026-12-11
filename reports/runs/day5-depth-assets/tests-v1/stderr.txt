@@ -1,0 +1,26 @@
+test_bad_hash_preserves_failed_attempt_and_partial_not_final (test_depth_backend.DownloadContractTests.test_bad_hash_preserves_failed_attempt_and_partial_not_final) ... ok
+test_download_promotes_only_verified_bytes (test_depth_backend.DownloadContractTests.test_download_promotes_only_verified_bytes) ... ok
+test_existing_verified_is_reused_and_corrupt_file_is_not_overwritten (test_depth_backend.DownloadContractTests.test_existing_verified_is_reused_and_corrupt_file_is_not_overwritten) ... ok
+test_only_official_tls_hosts_and_no_embedded_credentials (test_depth_backend.DownloadContractTests.test_only_official_tls_hosts_and_no_embedded_credentials) ... ok
+test_aspect_ratio_boundary_is_admitted (test_depth_backend.InferenceContractTests.test_aspect_ratio_boundary_is_admitted) ... ok
+test_bicubic_signed_values_are_preserved_not_clamped (test_depth_backend.InferenceContractTests.test_bicubic_signed_values_are_preserved_not_clamped) ... ok
+test_invalid_model_output_rejected (test_depth_backend.InferenceContractTests.test_invalid_model_output_rejected) ... ok
+test_invalid_processor_tensor_rejected (test_depth_backend.InferenceContractTests.test_invalid_processor_tensor_rejected) ... ok
+test_metadata_is_deep_copy_and_file_change_is_not_silently_accepted (test_depth_backend.InferenceContractTests.test_metadata_is_deep_copy_and_file_change_is_not_silently_accepted) ... ok
+test_mutable_train_mode_and_gradient_reenable_are_rejected (test_depth_backend.InferenceContractTests.test_mutable_train_mode_and_gradient_reenable_are_rejected) ... ok
+test_original_size_float32_raw_scale_and_independent_storage (test_depth_backend.InferenceContractTests.test_original_size_float32_raw_scale_and_independent_storage) ... ok
+test_processor_cannot_mutate_caller_or_noncontiguous_rgb (test_depth_backend.InferenceContractTests.test_processor_cannot_mutate_caller_or_noncontiguous_rgb) ... ok
+test_rejects_bad_rgb_before_model_call (test_depth_backend.InferenceContractTests.test_rejects_bad_rgb_before_model_call) ... ok
+test_loader_requires_local_safe_complete_frozen_cpu_weights (test_depth_backend.LoaderContractTests.test_loader_requires_local_safe_complete_frozen_cpu_weights) ... ok
+test_metric_model_or_non_eager_backend_is_rejected (test_depth_backend.LoaderContractTests.test_metric_model_or_non_eager_backend_is_rejected) ... ok
+test_partial_or_unreported_weight_loading_fails (test_depth_backend.LoaderContractTests.test_partial_or_unreported_weight_loading_fails) ... ok
+test_hashes_verify_exact_bytes_and_detect_same_size_tampering (test_depth_backend.ManifestTests.test_hashes_verify_exact_bytes_and_detect_same_size_tampering) ... ok
+test_manifest_entry_types_and_paths_are_strict (test_depth_backend.ManifestTests.test_manifest_entry_types_and_paths_are_strict) ... ok
+test_pinned_manifest_has_four_files_and_no_metric_claim (test_depth_backend.ManifestTests.test_pinned_manifest_has_four_files_and_no_metric_claim) ... ok
+test_strict_manifest_rejects_bad_identity_schema_duplicates_nan (test_depth_backend.ManifestTests.test_strict_manifest_rejects_bad_identity_schema_duplicates_nan) ... ok
+test_verify_all_uses_manifest_order (test_depth_backend.ManifestTests.test_verify_all_uses_manifest_order) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 1.702s
+
+OK

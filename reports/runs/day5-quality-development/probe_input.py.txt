@@ -1,0 +1,9 @@
+import sys,json,warnings
+sys.path.insert(0,'src')
+import numpy as np
+from embodied_data.depth_quality import normalized_relative, depth_statistics, relative_values
+with warnings.catch_warnings(record=True) as observed:
+    warnings.simplefilter('always')
+    normalized=normalized_relative(np.array([[-1e308,1e308]]))
+    stats=depth_statistics(np.array([[1e308,1e308]]))
+print(json.dumps({'normalization_is_finite':bool(np.isfinite(normalized).all()),'normalization_nan_count':int(np.isnan(normalized).sum()),'median_is_finite':bool(np.isfinite(stats['median'])),'warning_types':[type(item.message).__name__ for item in observed],'mixed_boolean_accepted':relative_values([[True,2]]).tolist()},allow_nan=False))

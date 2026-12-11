@@ -1,0 +1,308 @@
+{
+  "loading_info": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "top_config": {
+    "return_dict": true,
+    "output_hidden_states": false,
+    "torchscript": false,
+    "dtype": "torch.float32",
+    "_output_attentions": false,
+    "pruned_heads": {},
+    "tie_word_embeddings": true,
+    "chunk_size_feed_forward": 0,
+    "is_encoder_decoder": false,
+    "is_decoder": false,
+    "cross_attention_hidden_size": null,
+    "add_cross_attention": false,
+    "tie_encoder_decoder": false,
+    "architectures": [
+      "DepthAnythingForDepthEstimation"
+    ],
+    "finetuning_task": null,
+    "id2label": {
+      "0": "LABEL_0",
+      "1": "LABEL_1"
+    },
+    "label2id": {
+      "LABEL_0": 0,
+      "LABEL_1": 1
+    },
+    "task_specific_params": null,
+    "problem_type": null,
+    "tokenizer_class": null,
+    "prefix": null,
+    "bos_token_id": null,
+    "pad_token_id": null,
+    "eos_token_id": null,
+    "sep_token_id": null,
+    "decoder_start_token_id": null,
+    "max_length": 20,
+    "min_length": 0,
+    "do_sample": false,
+    "early_stopping": false,
+    "num_beams": 1,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "typical_p": 1.0,
+    "repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "encoder_no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "num_return_sequences": 1,
+    "output_scores": false,
+    "return_dict_in_generate": false,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "num_beam_groups": 1,
+    "diversity_penalty": 0.0,
+    "_name_or_path": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\checkpoints\\depth-anything-v2-small",
+    "_commit_hash": null,
+    "_attn_implementation_internal": "eager",
+    "transformers_version": null,
+    "model_type": "depth_anything",
+    "tf_legacy_loss": false,
+    "use_bfloat16": false,
+    "backbone_config": {
+      "return_dict": true,
+      "output_hidden_states": false,
+      "torchscript": false,
+      "dtype": "float32",
+      "pruned_heads": {},
+      "tie_word_embeddings": true,
+      "chunk_size_feed_forward": 0,
+      "is_encoder_decoder": false,
+      "is_decoder": false,
+      "cross_attention_hidden_size": null,
+      "add_cross_attention": false,
+      "tie_encoder_decoder": false,
+      "architectures": [
+        "Dinov2Model"
+      ],
+      "finetuning_task": null,
+      "id2label": {
+        "0": "LABEL_0",
+        "1": "LABEL_1"
+      },
+      "label2id": {
+        "LABEL_0": 0,
+        "LABEL_1": 1
+      },
+      "task_specific_params": null,
+      "problem_type": null,
+      "tokenizer_class": null,
+      "prefix": null,
+      "bos_token_id": null,
+      "pad_token_id": null,
+      "eos_token_id": null,
+      "sep_token_id": null,
+      "decoder_start_token_id": null,
+      "max_length": 20,
+      "min_length": 0,
+      "do_sample": false,
+      "early_stopping": false,
+      "num_beams": 1,
+      "temperature": 1.0,
+      "top_k": 50,
+      "top_p": 1.0,
+      "typical_p": 1.0,
+      "repetition_penalty": 1.0,
+      "length_penalty": 1.0,
+      "no_repeat_ngram_size": 0,
+      "encoder_no_repeat_ngram_size": 0,
+      "bad_words_ids": null,
+      "num_return_sequences": 1,
+      "output_scores": false,
+      "return_dict_in_generate": false,
+      "forced_bos_token_id": null,
+      "forced_eos_token_id": null,
+      "remove_invalid_values": false,
+      "exponential_decay_length_penalty": null,
+      "suppress_tokens": null,
+      "begin_suppress_tokens": null,
+      "num_beam_groups": 1,
+      "diversity_penalty": 0.0,
+      "_name_or_path": "",
+      "transformers_version": "4.57.6",
+      "model_type": "dinov2",
+      "tf_legacy_loss": false,
+      "use_bfloat16": false,
+      "hidden_size": 384,
+      "num_hidden_layers": 12,
+      "num_attention_heads": 6,
+      "mlp_ratio": 4,
+      "hidden_act": "gelu",
+      "hidden_dropout_prob": 0.0,
+      "attention_probs_dropout_prob": 0.0,
+      "initializer_range": 0.02,
+      "layer_norm_eps": 1e-06,
+      "image_size": 518,
+      "patch_size": 14,
+      "num_channels": 3,
+      "qkv_bias": true,
+      "layerscale_value": 1.0,
+      "drop_path_rate": 0.0,
+      "use_swiglu_ffn": false,
+      "stage_names": [
+        "stem",
+        "stage1",
+        "stage2",
+        "stage3",
+        "stage4",
+        "stage5",
+        "stage6",
+        "stage7",
+        "stage8",
+        "stage9",
+        "stage10",
+        "stage11",
+        "stage12"
+      ],
+      "apply_layernorm": true,
+      "reshape_hidden_states": false,
+      "use_mask_token": true,
+      "output_attentions": false,
+      "out_features": [
+        "stage3",
+        "stage6",
+        "stage9",
+        "stage12"
+      ],
+      "out_indices": [
+        3,
+        6,
+        9,
+        12
+      ]
+    },
+    "backbone": null,
+    "use_pretrained_backbone": false,
+    "use_timm_backbone": false,
+    "backbone_kwargs": null,
+    "reassemble_hidden_size": 384,
+    "patch_size": 14,
+    "initializer_range": 0.02,
+    "reassemble_factors": [
+      4,
+      2,
+      1,
+      0.5
+    ],
+    "neck_hidden_sizes": [
+      48,
+      96,
+      192,
+      384
+    ],
+    "fusion_hidden_size": 64,
+    "head_in_index": -1,
+    "head_hidden_size": 32,
+    "depth_estimation_type": "relative",
+    "max_depth": 1
+  },
+  "modules": [
+    {
+      "name": "",
+      "class": "DepthAnythingForDepthEstimation",
+      "attention": "eager"
+    },
+    {
+      "name": "backbone",
+      "class": "Dinov2Backbone",
+      "attention": "sdpa"
+    },
+    {
+      "name": "backbone.embeddings",
+      "class": "Dinov2Embeddings",
+      "attention": "sdpa"
+    },
+    {
+      "name": "backbone.encoder",
+      "class": "Dinov2Encoder",
+      "attention": "sdpa"
+    },
+    {
+      "name": "backbone.encoder.layer.0.attention.attention",
+      "class": "Dinov2SelfAttention",
+      "attention": "sdpa"
+    },
+    {
+      "name": "backbone.encoder.layer.1.attention.attention",
+      "class": "Dinov2SelfAttention",
+      "attention": "sdpa"
+    },
+    {
+      "name": "backbone.encoder.layer.2.attention.attention",
+      "class": "Dinov2SelfAttention",
+      "attention": "sdpa"
+    },
+    {
+      "name": "backbone.encoder.layer.3.attention.attention",
+      "class": "Dinov2SelfAttention",
+      "attention": "sdpa"
+    },
+    {
+      "name": "backbone.encoder.layer.4.attention.attention",
+      "class": "Dinov2SelfAttention",
+      "attention": "sdpa"
+    },
+    {
+      "name": "backbone.encoder.layer.5.attention.attention",
+      "class": "Dinov2SelfAttention",
+      "attention": "sdpa"
+    },
+    {
+      "name": "backbone.encoder.layer.6.attention.attention",
+      "class": "Dinov2SelfAttention",
+      "attention": "sdpa"
+    },
+    {
+      "name": "backbone.encoder.layer.7.attention.attention",
+      "class": "Dinov2SelfAttention",
+      "attention": "sdpa"
+    },
+    {
+      "name": "backbone.encoder.layer.8.attention.attention",
+      "class": "Dinov2SelfAttention",
+      "attention": "sdpa"
+    },
+    {
+      "name": "backbone.encoder.layer.9.attention.attention",
+      "class": "Dinov2SelfAttention",
+      "attention": "sdpa"
+    },
+    {
+      "name": "backbone.encoder.layer.10.attention.attention",
+      "class": "Dinov2SelfAttention",
+      "attention": "sdpa"
+    },
+    {
+      "name": "backbone.encoder.layer.11.attention.attention",
+      "class": "Dinov2SelfAttention",
+      "attention": "sdpa"
+    },
+    {
+      "name": "neck",
+      "class": "DepthAnythingNeck",
+      "attention": "eager"
+    },
+    {
+      "name": "neck.reassemble_stage",
+      "class": "DepthAnythingReassembleStage",
+      "attention": "eager"
+    }
+  ],
+  "actual_attention_classes": [
+    "Dinov2Attention",
+    "Dinov2SelfAttention"
+  ]
+}

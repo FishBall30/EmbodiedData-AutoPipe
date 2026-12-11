@@ -59,3 +59,7 @@
 ## Day 4 复核与评价
 
 新增 [核心契约和指标测试](test_review.py)、[CLI流水线测试](test_review_pipeline.py) 和 [扩展来源测试](test_day4_source.py)。重点为内容哈希绑定、重复/错图/错候选拒绝、人工独立性声明门禁、缺标与遮挡排除、空空分母、手算 IoU/Dice、输出保护及不再次推理的 evaluate 模式。全测试数量以当天原始日志为准；模型真实推理另外由完整实验运行，单元桩不充当模型效果。
+
+## Day 5
+
+`test_depth_backend.py` 覆盖固定模型身份、离线加载、RGB 和原尺寸输出边界；`test_geometry.py` 用手算 oracle 检查尺度/K契约、反投影、投影、无效值、空云与指标；`test_depth_quality.py` 覆盖边缘方向、容差、边界无绕回与零分母；`test_depth_pipeline.py` 覆盖输出拒绝覆盖、配置、候选篡改和原创基准。真实预训练模型运行由记录器单独保存，不把 mock 测试当成真实模型推理。

@@ -1,0 +1,26 @@
+{
+  "started_at": "2026-12-11T12:58:32.437263+00:00",
+  "command": [
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_depth_backend.py",
+    "-v"
+  ],
+  "scope": "offline contract tests; fake model is not real inference",
+  "source_sha256": {
+    "src/embodied_data/depth_backend.py": "52dd6d1c8fc4fa941e8b293d4575d42f440613a32a0429609c0dd6d405e9427b",
+    "scripts/fetch_depth_model.py": "b1f70dd100c9789cf12eca757af9b030ba274cec4b2d1bb5785b109363a9cb5c",
+    "data/manifests/depth_model.json": "6e0afc1102ad00500249dc048b2346dc6ff9ed4d454e7dd079893dbbcddc47ed",
+    "tests/test_depth_backend.py": "b774ad2775b31a1f519f95d2c520bf819cb8b9066703fa9aa92f13ae41fb06a9"
+  },
+  "finished_at": "2026-12-11T12:58:35.989396+00:00",
+  "exit_code": 0,
+  "status": "completed",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "4ec825cc3b1a54ba894b87c7c1bbde29d1dabc229cdacd4cf1996d87ccbf856f"
+}

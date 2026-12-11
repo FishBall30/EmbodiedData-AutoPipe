@@ -1,0 +1,17 @@
+ply
+format ascii 1.0
+comment original analytic Z=2 meters plane
+element vertex 9
+property double x
+property double y
+property double z
+end_header
+-1.0 -1.0 2.0
+0.0 -1.0 2.0
+1.0 -1.0 2.0
+-1.0 0.0 2.0
+0.0 0.0 2.0
+1.0 0.0 2.0
+-1.0 1.0 2.0
+0.0 1.0 2.0
+1.0 1.0 2.0

@@ -1,0 +1,3 @@
+reports/runs/day5-depth-assets/small-files-v1/README.md:100: trailing whitespace.
++      title={Depth Anything V2}, 
+reports/runs/day5-depth-assets/small-files-v1/README.md:108: new blank line at EOF.

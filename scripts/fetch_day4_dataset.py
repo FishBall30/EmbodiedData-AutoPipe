@@ -35,6 +35,9 @@ def open_with_retry(opener, request, timeout, deadline, progress=None):
             if isinstance(exc, urllib.error.HTTPError):
                 event["http_status"] = exc.code
                 retryable = exc.code in (408, 429, 500, 502, 503, 504)
+                # opener.open raised before its caller could enter a response
+                # context manager. Keep the error identity, release its body.
+                exc.close()
             else:
                 reason = exc.reason if isinstance(exc, urllib.error.URLError) else exc
                 event.update(reason_type=type(reason).__name__, reason_errno=getattr(reason, "errno", None))

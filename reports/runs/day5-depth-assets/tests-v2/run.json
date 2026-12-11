@@ -1,0 +1,27 @@
+{
+  "started_at": "2026-12-11T13:00:43.706272+00:00",
+  "command": [
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_depth_backend.py",
+    "-v"
+  ],
+  "scope": "offline contract tests; includes explicit nested backbone eager regression; no real-model quality measurement",
+  "source_sha256": {
+    "src/embodied_data/depth_backend.py": "281c678376cb9bd9cea90eebe08f7e737e15e308134ce719103ff5b6d8867207",
+    "scripts/fetch_depth_model.py": "b1f70dd100c9789cf12eca757af9b030ba274cec4b2d1bb5785b109363a9cb5c",
+    "data/manifests/depth_model.json": "6e0afc1102ad00500249dc048b2346dc6ff9ed4d454e7dd079893dbbcddc47ed",
+    "tests/test_depth_backend.py": "a30dce05d6081ddb73f1111f83d647794ea7fcc25ff0ade51403171ae03d565f"
+  },
+  "previous_run": "reports/runs/day5-depth-assets/tests-v1/run.json",
+  "finished_at": "2026-12-11T13:00:47.351911+00:00",
+  "exit_code": 0,
+  "status": "completed",
+  "stdout.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr.txt_sha256": "b89db6df5dd89226696631e0b22eeee7f14a782b750a8f22c9a838f53ad3866a"
+}

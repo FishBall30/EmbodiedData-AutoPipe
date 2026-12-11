@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-11T13:26:22.961860+00:00",
+  "status": "completed",
+  "scope": "HTTPError response closure only; targeted offline tests, no new network/model inference",
+  "original_warning_record": "reports/runs/20261211T210118081773+0800-day5/tests.stderr.txt",
+  "source_sha256": {
+    "scripts/fetch_day4_dataset.py": "7ef1c3fd8029dc7f376e01e8a614da7a93ab23a9beae85713da6f0b37b10ad93",
+    "scripts/fetch_depth_model.py": "ed963ef7fcf0fa61c5cee98275d871a7ac035b6cb725c93321dbf434e84d114c",
+    "tests/test_day4_source.py": "db920f8b5cdc17840204c00ad97872e3303d157cfca206b7253e5f96c34de95f",
+    "tests/test_depth_backend.py": "f2db92a6e927486ab39615e4114c41400b8b620bc28ecc82f4dc69d4e2b1e2c3"
+  },
+  "steps": [
+    {
+      "name": "day4_source",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+        "-W",
+        "error::ResourceWarning",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_day4_source.py",
+        "-v"
+      ],
+      "started_at": "2026-12-11T13:26:22.965942+00:00",
+      "finished_at": "2026-12-11T13:26:23.681712+00:00",
+      "elapsed_seconds": 0.7157703000120819,
+      "exit_code": 0,
+      "tests_run": 13,
+      "resource_warning_seen": false,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "eee6ecd2a0a50fac63a288d55dcb0baf4e7a46bdb77cc2cb966c4d979dc40f3f",
+      "passed": true
+    },
+    {
+      "name": "depth_backend",
+      "command": [
+        "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+        "-W",
+        "error::ResourceWarning",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_depth_backend.py",
+        "-v"
+      ],
+      "started_at": "2026-12-11T13:26:23.682144+00:00",
+      "finished_at": "2026-12-11T13:26:27.530524+00:00",
+      "elapsed_seconds": 3.8483947000058834,
+      "exit_code": 0,
+      "tests_run": 21,
+      "resource_warning_seen": false,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "f7cc0ff6031eaf6acdc069f61db7b00255cf98747a44ce83f42edff618c771e4",
+      "passed": true
+    }
+  ],
+  "source_unchanged_during_tests": true,
+  "exit_code": 0,
+  "finished_at": "2026-12-11T13:26:27.532192+00:00",
+  "tests_run": 34
+}

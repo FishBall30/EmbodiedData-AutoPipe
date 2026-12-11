@@ -193,12 +193,16 @@ class Day4IntegrityAndFetchTests(unittest.TestCase):
         cases = [fetcher.urllib.error.URLError(fetcher.ssl.SSLCertVerificationError("synthetic cert")),
                  fetcher.urllib.error.HTTPError("https://huggingface.co/example", 404, "missing", {}, None)]
         for error in cases:
+            if isinstance(error, fetcher.urllib.error.HTTPError):
+                self.addCleanup(error.close)
             with self.subTest(error=type(error).__name__):
                 opener = Mock()
                 opener.open.side_effect = error
                 with self.assertRaises(type(error)):
                     fetcher.open_with_retry(opener, object(), 1, time.monotonic() + 10)
                 self.assertEqual(opener.open.call_count, 1)
+                if isinstance(error, fetcher.urllib.error.HTTPError):
+                    self.assertTrue(error.closed)
         opener = Mock()
         with self.assertRaises(TimeoutError):
             fetcher.open_with_retry(opener, object(), 1, time.monotonic() - 1)

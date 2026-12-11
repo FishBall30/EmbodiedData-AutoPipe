@@ -1,0 +1,17 @@
+{
+  "started_at": "2026-12-11T13:00:17.805303+00:00",
+  "command": [
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\day5-depth-assets\\inference-smoke-v2\\smoke.py"
+  ],
+  "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe",
+  "script_sha256": "af737aa45023c4ba3fd3195210464d7b0708d8a37e342d60c6ff3896043cecd4",
+  "backend_sha256": "281c678376cb9bd9cea90eebe08f7e737e15e308134ce719103ff5b6d8867207",
+  "previous_attempt": "reports/runs/day5-depth-assets/inference-smoke-v1/run.json",
+  "change": "explicit eager on loaded backbone config; retains the all-module eager verification",
+  "finished_at": "2026-12-11T13:00:27.357608+00:00",
+  "exit_code": 0,
+  "status": "completed",
+  "stdout.txt_sha256": "2ac5a1bed471412af88ed8b1c297e2f15ffb3864e56faee182b1acadd6b55e2d",
+  "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

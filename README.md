@@ -1,8 +1,24 @@
 # EmbodiedData-AutoPipe
 
+## Day 5：相对深度与有条件的几何计算
+
+本阶段接续原规划的深度模块：固定 Depth Anything V2 Small 权重，沿用 Day4 的十集、50 帧与 100 个 SAM2 候选。重新解码 RGB/PTS，核对全部 Day4 候选产物哈希，再实际推理未经归一化的相对深度；本地保存 float32 数组、候选区域统计和 RGB/Mask/深度/边缘四面板。RGB 与深度边缘的一致性是图像复核线索，不是准确率。正式运行状态与结果将在本阶段实验日志中记录。
+
+新增严格的米制度量深度、针孔内参与坐标契约，只有条件齐备才反投影。原创平面与独立手算误差基准验证点云、投影、MAE/RMSE/AbsRel 和无效值处理。当前来源缺少度量深度、内参及独立深度 GT，故来源点云数量为 0、来源深度/6D 准确率为 null；合成几何不能填补这些缺口。详见 [Day5 范围](docs/day5_scope.md)、[逐步原理与面试追问](docs/day5_walkthrough.md)。
+
+```powershell
+.\.venv\Scripts\python.exe scripts/fetch_depth_model.py --ca-bundle "C:/Program Files/Git/ucrt64/etc/ssl/certs/ca-bundle.crt"
+.\.venv\Scripts\python.exe scripts/run_depth.py --mode synthetic --output data/processed/my-day5-synthetic
+.\.venv\Scripts\python.exe scripts/record_day5.py --mode both
+```
+
+记录器要求源码先提交；开发阶段显式加 `--allow-dirty` 会保留源码快照。来源输出仅留在 ignored `data/processed`，GitHub 公开聚合报告、模型/输入/输出哈希与原创合成算例。CPU、float32、单线程沿用既有 Day3 锁定环境；不宣称 GPU 吞吐。VLM、自动语义检测、真实 6D、独立人工标签和 50–100 集规模继续列在后续计划。
+
+## Day 4 与此前的历史记录
+
 机器人操作数据的可追溯质检学习项目。**Day 4 实现和正式克隆复现已完成，实际日期 2026-12-07。** 已核验十集共 5,000 原始帧，真实 SAM2 CPU 推理 50 帧/100 个候选；180 项测试通过，158 个 Day4 产物和6个重新评价产物逐字节重建一致。**人工审核/独立像素标签仍为 pending，真实 IoU/Dice 为 null。** Day 是阶段名称，不回填连续日期。
 
-Day 2 的来源、字段、时间与注入基准继续保留。Day 3 新增实际 SAM 视频传播、提示记录、标准库 mask 规则、独立原创 mask 基准及本地复核图。VLM、深度、几何、6D、训练与业务提效仍未实现或评测。
+Day 2 的来源、字段、时间与注入基准继续保留。Day 3 新增实际 SAM 视频传播、提示记录、标准库 mask 规则、独立原创 mask 基准及本地复核图。以下保留截至 Day4 的历史状态，Day5 新增相对深度与合成几何见上方。
 
 ```mermaid
 flowchart LR

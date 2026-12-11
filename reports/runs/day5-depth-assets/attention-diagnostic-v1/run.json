@@ -1,0 +1,9 @@
+{
+  "started_at": "2026-12-11T12:59:34.545514+00:00",
+  "scope": "inspect loaded module attention configuration; no model inference",
+  "status": "completed",
+  "exit_code": 0,
+  "finished_at": "2026-12-11T12:59:37.634830+00:00",
+  "stdout.txt_sha256": "1ccaa2271f3a080a6384497a53865c4b1fe38bac665ca09159485c64ef88841b",
+  "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

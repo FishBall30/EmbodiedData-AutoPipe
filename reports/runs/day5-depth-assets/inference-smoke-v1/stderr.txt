@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\reports\runs\day5-depth-assets\inference-smoke-v1\smoke.py", line 64, in <module>
+    main()
+    ~~~~^^
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\reports\runs\day5-depth-assets\inference-smoke-v1\smoke.py", line 28, in main
+    estimator = DepthEstimator()
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\src\embodied_data\depth_backend.py", line 117, in __init__
+    raise RuntimeError("depth attention implementation was not fully set to eager")
+RuntimeError: depth attention implementation was not fully set to eager

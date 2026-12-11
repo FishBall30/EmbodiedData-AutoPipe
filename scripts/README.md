@@ -86,3 +86,10 @@ source 没有独立异常真值，不报告真实异常召回率。synthetic 的
 [fetch_day4_dataset.py](fetch_day4_dataset.py) 在独立 ignored 目录获取连续前十集，旧三集入口不变。复用 setup_day3.py 与 day3.lock.txt 环境，未新增依赖。[run_review.py](run_review.py) 的 source/synthetic 模式生成候选和待填写模板；evaluate 模式校验填写后的 review/annotation，对已有 bundle 重新评价而不加载模型。具体参数、输入路径和人审步骤见 [Day4 教程](../docs/day4_walkthrough.md)。成功退出 0，处理失败非零；已有输出不覆盖。
 
 [record_day4.py](record_day4.py) 记录全测试、Day2两模式、Day3合成回归、Day4两模式及骨架检查。--allow-dirty仅开发留档。代码A推送后用 verify_day4_clone.py --code-commit <A完整SHA> --reference-run <成功开发run.json> --output <新证据目录> --ca-bundle <可信CA> 建全新clone和环境、下载固定输入并正式执行；新输出逐字节对照开发产物，源码和输入前后校验。
+
+## Day 5
+
+- `fetch_depth_model.py`：官方 HTTPS 下载固定四文件，校验大小和 SHA256，保留失败与 partial 文件；可信 CA 可显式指定。
+- `run_depth.py --mode synthetic|source --output <new-dir>`：原创手算几何或真实相对深度；source 必须提供 `--review-dir`，全部候选须与 Day4 正式哈希匹配。运行成功 0，处理错误 2；拒绝覆盖。
+- `record_day5.py --mode both`：全测试、Day2 两模式、Day3 mask synthetic、Day4 两模式逐文件回归，再执行 Day5 两模式；默认要求干净代码，`--allow-dirty` 会保存源码快照。
+- `verify_day5_clone.py --code-commit <40hex> --reference-run <development-run.json> --output <new-dir> --ca-bundle <trusted-ca>`：全新 GitHub clone、新 venv、新数据和两个新模型下载，再运行正式记录器；比较所有新产物哈希。

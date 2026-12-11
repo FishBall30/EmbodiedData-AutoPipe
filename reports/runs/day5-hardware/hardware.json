@@ -1,0 +1,10 @@
+{
+  "observed_at": "2026-12-11T21:05:58.0536680+08:00",
+  "cpu": {
+    "Name": "Intel(R) Core(TM) Ultra 7 255HX",
+    "NumberOfCores": 20,
+    "NumberOfLogicalProcessors": 20
+  },
+  "physical_memory_bytes": 16607698944,
+  "scope": "Host inventory only; model device/thread settings are separately captured by the inference backend"
+}

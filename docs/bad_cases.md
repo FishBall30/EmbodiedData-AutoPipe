@@ -1,5 +1,13 @@
 # 失败案例
 
+## Day 5：实际发现与修复边界
+
+- **嵌套 attention 配置未继承。** 真实 [首次深度冒烟](../reports/runs/day5-depth-assets/inference-smoke-v1/run.json) 在权重加载后失败：Transformers 4.57.6 的 DPT 顶层 eager 设置未传播给 DINOv2 backbone。显式配置两层后，[第二次冒烟](../reports/runs/day5-depth-assets/inference-smoke-v2/result.json) 完成真实 forward；全模块 eager 检查保留，没有删除失败门禁。
+- **浮点 oracle 使用了精确相等。** 几何质心出现 `2.0000000000000004`，与手算 2 的精确比较失败。只把这个比较改为 `atol=1e-12, rtol=0`；计算公式不改。原始工具返回的 [转录记录](../reports/runs/day5-geometry-development/README.md) 明确区分了转录和未捕获的原始 stdout/stderr。
+- **极端有限数导致派生统计溢出。** `[[-1e308,1e308]]` 的朴素 min/max 与 `[[1e308,1e308]]` 的中位数产生 NaN/Inf；混合布尔输入也被隐式转换。采用先缩放再计算并拒绝布尔混入，加入回归检查。[实际探针转录](../reports/runs/day5-quality-development/README.md) 保留修复前现象；本轮真实 float32 模型数据没有触发该边界。
+- **图像复查不能代替真值。** AI 实际查看开发运行 ep0/frame0 的四面板：小红/蓝目标在相对深度图中的边界不突出，这是待复核现象，未据此认定深度错误或调整阈值。人工审核与独立深度真值仍缺失，不能报告来源准确率。
+- **HTTP 错误响应未释放。** 开发全测通过但保留 ResourceWarning，定位到旧 Day4 下载测试的 HTTPError 延迟回收。两个下载器在异常分支显式 close，保持原重试规则；补充 404/503 关闭与失败记录检查。[修复后定向验证](../reports/runs/day5-resource-fix/run.json) 共 34 项通过，启用 `-W error::ResourceWarning`，无资源警告。正式新克隆仍需验证最终代码。
+
 Day 2 已有规则质检的漏报证据；Day 3 增加真实 SAM 视频推理的接口故障、合成 mask 漏报和待复核候选。程序执行成功、异常全部检出与分割准确是不同结论。
 
 新增案例时记录：case_id、来源 run_id、代码 SHA、输入/数据版本、预期行为、实际输出、复现命令、已确认原因或待验证假设、修复与复验结果。保留原始失败证据，不用重跑成功覆盖第一次失败。

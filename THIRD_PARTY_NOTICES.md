@@ -1,5 +1,9 @@
 # 第三方来源与许可
 
+## Day 5 深度模型
+
+使用 [Depth Anything V2 Small 的固定模型卡](https://huggingface.co/depth-anything/Depth-Anything-V2-Small-hf/blob/5426e4f0f36572d16453bbda7a8389317b1bef99/README.md)，revision `5426e4f0f36572d16453bbda7a8389317b1bef99`，模型卡声明 Apache-2.0。固定四个文件的大小、官方 Git blob/LFS 身份与实际 SHA256 见 [depth_model.json](data/manifests/depth_model.json)。模型权重和来源逐帧派生数组留在本地；公开来源、配置、哈希和聚合日志。沿用已锁定的 Transformers/PyTorch 环境，不把模型卡中的基准指标当作本项目实测。
+
 本仓库的 MIT 许可适用于本仓库有权许可的原创代码与文档，不改变第三方数据、软件、编解码库、模型或输出的许可。
 
 ## Day 2 实际使用的资源

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "record_kind": "transcribed_actual_tool_response_not_original_stream_bytes",
+  "cwd": "D:/learning/interview_prep/projects/EmbodiedData-AutoPipe",
+  "command": [".venv/Scripts/python.exe", "-B", "-"],
+  "stdin_file": "probe_input.py.txt",
+  "stdin_delivery": "PowerShell here-string piped to Python stdin",
+  "tool": "exec_command",
+  "tool_chunk_id": "17f34e",
+  "tool_reported_exit_code": 0,
+  "tool_reported_wall_time_seconds": 0.3124423,
+  "execution_started_at": null,
+  "execution_finished_at": null,
+  "raw_stdout_file": null,
+  "raw_stderr_file": null,
+  "combined_tool_output_transcription": "tool_return_combined.txt",
+  "interpretation": "Probe execution succeeded, but demonstrated failed finite-output properties in the then-current depth_quality implementation.",
+  "limitations": ["The process streams were not separately captured.", "No original execution timestamp or stream byte hash is asserted."]
+}

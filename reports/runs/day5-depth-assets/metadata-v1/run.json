@@ -1,0 +1,19 @@
+{
+  "started_at": "2026-12-11T12:50:37.041112+00:00",
+  "status": "completed",
+  "requests": [
+    {
+      "url": "https://huggingface.co/api/models/depth-anything/Depth-Anything-V2-Small-hf?blobs=true",
+      "sha256": "9a42acbc33eef7ca721c1a428fe41d56e8d61440138f4132495a45ba954aba69",
+      "bytes": 4818
+    },
+    {
+      "url": "https://huggingface.co/api/models/depth-anything/Depth-Anything-V2-Small-hf/revision/5426e4f0f36572d16453bbda7a8389317b1bef99?blobs=true",
+      "sha256": "9a42acbc33eef7ca721c1a428fe41d56e8d61440138f4132495a45ba954aba69",
+      "bytes": 4818
+    }
+  ],
+  "exit_code": 0,
+  "revision": "5426e4f0f36572d16453bbda7a8389317b1bef99",
+  "finished_at": "2026-12-11T12:50:39.338947+00:00"
+}

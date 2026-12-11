@@ -1,0 +1,493 @@
+{
+  "schema_version": 1,
+  "mode": "synthetic",
+  "config_sha256": "5379827d3aa7add10585e888af0ee9c8c2ab9f25b6c7f5f80570e337d05d364d",
+  "model_training_performed": false,
+  "source_metric_depth_accuracy": null,
+  "source_point_cloud_status": "unavailable_without_metric_depth_and_calibration",
+  "source_6d_pose_accuracy": null,
+  "human_review_status": "pending",
+  "limitations": [
+    "Source is simulation, not real robot data.",
+    "Relative model values and display normalization are not meters or scale calibration.",
+    "Edge agreement and SAM masks are candidates, not independent ground truth.",
+    "No VLM, automatic semantic detection, 6D pose, collision, or task-success evaluation."
+  ],
+  "source_type": "original_analytic_synthetic",
+  "model_inference_performed": false,
+  "geometry_benchmark": {
+    "schema_version": 1,
+    "scope": "original analytic metric-depth geometry; not real-source accuracy",
+    "calibration": {
+      "camera_model": "pinhole",
+      "width": 3,
+      "height": 3,
+      "K": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "distortion_model": "none",
+      "pixel_convention": "integer_center",
+      "coordinate_frame": "optical_x_right_y_down_z_forward"
+    },
+    "depth_input": {
+      "kind": "metric_depth",
+      "unit": "m",
+      "values": [
+        [
+          2.0,
+          2.0,
+          2.0
+        ],
+        [
+          2.0,
+          2.0,
+          2.0
+        ],
+        [
+          2.0,
+          2.0,
+          2.0
+        ]
+      ]
+    },
+    "point_cloud": {
+      "unit": "m",
+      "coordinate_frame": "optical_x_right_y_down_z_forward",
+      "points_xyz_m": [
+        [
+          -1.0,
+          -1.0,
+          2.0
+        ],
+        [
+          0.0,
+          -1.0,
+          2.0
+        ],
+        [
+          1.0,
+          -1.0,
+          2.0
+        ],
+        [
+          -1.0,
+          0.0,
+          2.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.0
+        ],
+        [
+          1.0,
+          0.0,
+          2.0
+        ],
+        [
+          -1.0,
+          1.0,
+          2.0
+        ],
+        [
+          0.0,
+          1.0,
+          2.0
+        ],
+        [
+          1.0,
+          1.0,
+          2.0
+        ]
+      ],
+      "stats": {
+        "total_pixels": 9,
+        "selected_pixels": 9,
+        "masked_out_pixels": 0,
+        "valid_depth_pixels": 9,
+        "point_count": 9,
+        "excluded_selected_invalid_pixels": 0,
+        "invalid_counts": {
+          "zero": 0,
+          "nan": 0,
+          "positive_infinity": 0,
+          "negative_infinity": 0
+        },
+        "selected_invalid_counts": {
+          "zero": 0,
+          "nan": 0,
+          "positive_infinity": 0,
+          "negative_infinity": 0
+        },
+        "depth_min_m": 2.0,
+        "depth_max_m": 2.0,
+        "depth_mean_m": 2.0,
+        "centroid_xyz_m": [
+          0.0,
+          0.0,
+          2.0000000000000004
+        ],
+        "bounds_min_xyz_m": [
+          -1.0,
+          -1.0,
+          2.0
+        ],
+        "bounds_max_xyz_m": [
+          1.0,
+          1.0,
+          2.0
+        ]
+      }
+    },
+    "known_error_prediction": {
+      "kind": "metric_depth",
+      "unit": "m",
+      "values": [
+        [
+          1.0,
+          4.0
+        ],
+        [
+          5.0,
+          0.0
+        ]
+      ]
+    },
+    "independent_ground_truth": {
+      "kind": "metric_depth",
+      "unit": "m",
+      "values": [
+        [
+          2.0,
+          2.0
+        ],
+        [
+          4.0,
+          8.0
+        ]
+      ],
+      "provenance": {
+        "independent": true,
+        "method": "synthetic_geometry",
+        "identifier": "hand-depth-grid-v1"
+      }
+    },
+    "depth_metrics": {
+      "status": "evaluated",
+      "reason": null,
+      "total_pixels": 4,
+      "selected_pixels": 4,
+      "prediction_valid_pixels": 3,
+      "ground_truth_valid_pixels": 4,
+      "count": 3,
+      "coverage_of_valid_ground_truth": 0.75,
+      "prediction_invalid_counts": {
+        "zero": 1,
+        "nan": 0,
+        "positive_infinity": 0,
+        "negative_infinity": 0
+      },
+      "ground_truth_invalid_counts": {
+        "zero": 0,
+        "nan": 0,
+        "positive_infinity": 0,
+        "negative_infinity": 0
+      },
+      "ground_truth_provenance": {
+        "independent": true,
+        "method": "synthetic_geometry",
+        "identifier": "hand-depth-grid-v1"
+      },
+      "mae_m": 1.3333333333333333,
+      "rmse_m": 1.4142135623730951,
+      "absrel": 0.5833333333333334
+    },
+    "checks": [
+      {
+        "name": "known_z2_plane",
+        "expected": [
+          [
+            -1.0,
+            -1.0,
+            2.0
+          ],
+          [
+            0.0,
+            -1.0,
+            2.0
+          ],
+          [
+            1.0,
+            -1.0,
+            2.0
+          ],
+          [
+            -1.0,
+            0.0,
+            2.0
+          ],
+          [
+            0.0,
+            0.0,
+            2.0
+          ],
+          [
+            1.0,
+            0.0,
+            2.0
+          ],
+          [
+            -1.0,
+            1.0,
+            2.0
+          ],
+          [
+            0.0,
+            1.0,
+            2.0
+          ],
+          [
+            1.0,
+            1.0,
+            2.0
+          ]
+        ],
+        "observed": [
+          [
+            -1.0,
+            -1.0,
+            2.0
+          ],
+          [
+            0.0,
+            -1.0,
+            2.0
+          ],
+          [
+            1.0,
+            -1.0,
+            2.0
+          ],
+          [
+            -1.0,
+            0.0,
+            2.0
+          ],
+          [
+            0.0,
+            0.0,
+            2.0
+          ],
+          [
+            1.0,
+            0.0,
+            2.0
+          ],
+          [
+            -1.0,
+            1.0,
+            2.0
+          ],
+          [
+            0.0,
+            1.0,
+            2.0
+          ],
+          [
+            1.0,
+            1.0,
+            2.0
+          ]
+        ],
+        "passed": true
+      },
+      {
+        "name": "projection_roundtrip",
+        "expected": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            2.0,
+            1.0
+          ],
+          [
+            0.0,
+            2.0
+          ],
+          [
+            1.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0
+          ]
+        ],
+        "observed": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            2.0,
+            1.0
+          ],
+          [
+            0.0,
+            2.0
+          ],
+          [
+            1.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0
+          ]
+        ],
+        "passed": true
+      },
+      {
+        "name": "invalid_depth_excluded",
+        "expected": {
+          "point_count": 2,
+          "invalid_counts": {
+            "zero": 4,
+            "nan": 1,
+            "positive_infinity": 1,
+            "negative_infinity": 1
+          }
+        },
+        "observed": {
+          "point_count": 2,
+          "invalid_counts": {
+            "zero": 4,
+            "nan": 1,
+            "positive_infinity": 1,
+            "negative_infinity": 1
+          }
+        },
+        "passed": true
+      },
+      {
+        "name": "empty_cloud",
+        "expected": {
+          "point_count": 0,
+          "centroid_xyz_m": null,
+          "depth_mean_m": null
+        },
+        "observed": {
+          "point_count": 0,
+          "centroid_xyz_m": null,
+          "depth_mean_m": null
+        },
+        "passed": true
+      },
+      {
+        "name": "no_ground_truth",
+        "expected": [
+          null,
+          null,
+          null
+        ],
+        "observed": [
+          null,
+          null,
+          null
+        ],
+        "passed": true
+      },
+      {
+        "name": "independent_hand_error_oracle",
+        "expected": {
+          "count": 3,
+          "mae_m": 1.3333333333333333,
+          "rmse_m": 1.4142135623730951,
+          "absrel": 0.5833333333333334,
+          "coverage_of_valid_ground_truth": 0.75
+        },
+        "observed": {
+          "count": 3,
+          "mae_m": 1.3333333333333333,
+          "rmse_m": 1.4142135623730951,
+          "absrel": 0.5833333333333334,
+          "coverage_of_valid_ground_truth": 0.75
+        },
+        "passed": true
+      },
+      {
+        "name": "relative_depth_rejected",
+        "expected": true,
+        "observed": true,
+        "passed": true
+      },
+      {
+        "name": "millimetres_not_silently_converted",
+        "expected": true,
+        "observed": true,
+        "passed": true
+      },
+      {
+        "name": "missing_calibration_rejected",
+        "expected": true,
+        "observed": true,
+        "passed": true
+      }
+    ],
+    "all_passed": true,
+    "limitations": [
+      "No real-scene metric calibration or depth GT is established.",
+      "No extrinsics, 6D pose, collision, or robot task-success evaluation."
+    ]
+  },
+  "edge_cases": 5,
+  "all_synthetic_checks_passed": true
+}

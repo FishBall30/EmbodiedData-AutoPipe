@@ -1,0 +1,49 @@
+test_public_benchmark_has_literal_oracles_and_strict_json (test_geometry.AnalyticBenchmarkTests.test_public_benchmark_has_literal_oracles_and_strict_json) ... ok
+test_arithmetic_overflow_is_an_error_not_nonfinite_output (test_geometry.BackprojectionTests.test_arithmetic_overflow_is_an_error_not_nonfinite_output) ... ok
+test_calibration_dimensions_and_strict_boolean_mask (test_geometry.BackprojectionTests.test_calibration_dimensions_and_strict_boolean_mask) ... ok
+test_depth_boolean_nonmatrix_ragged_object_complex_rejected (test_geometry.BackprojectionTests.test_depth_boolean_nonmatrix_ragged_object_complex_rejected) ... ok
+test_empty_cloud_is_valid_and_statistics_are_null (test_geometry.BackprojectionTests.test_empty_cloud_is_valid_and_statistics_are_null) ... ok
+test_independent_hand_z2_plane (test_geometry.BackprojectionTests.test_independent_hand_z2_plane) ... FAIL
+test_independent_off_axis_z_is_not_ray_distance (test_geometry.BackprojectionTests.test_independent_off_axis_z_is_not_ray_distance) ... ok
+test_invalid_values_excluded_and_disjoint_counts (test_geometry.BackprojectionTests.test_invalid_values_excluded_and_disjoint_counts) ... ok
+test_mask_and_invalid_counts_have_explicit_denominators (test_geometry.BackprojectionTests.test_mask_and_invalid_counts_have_explicit_denominators) ... ok
+test_negative_finite_rejected_even_when_masked_out (test_geometry.BackprojectionTests.test_negative_finite_rejected_even_when_masked_out) ... ok
+test_no_mutation_or_shared_output_memory (test_geometry.BackprojectionTests.test_no_mutation_or_shared_output_memory) ... ok
+test_relative_units_and_missing_contract_never_become_metres (test_geometry.BackprojectionTests.test_relative_units_and_missing_contract_never_become_metres) ... ok
+test_absent_extra_fields_and_boolean_dimensions_rejected (test_geometry.CalibrationTests.test_absent_extra_fields_and_boolean_dimensions_rejected) ... ok
+test_calibration_copy_and_no_mutation (test_geometry.CalibrationTests.test_calibration_copy_and_no_mutation) ... ok
+test_k_requires_finite_positive_zero_skew_pinhole_matrix (test_geometry.CalibrationTests.test_k_requires_finite_positive_zero_skew_pinhole_matrix) ... ok
+test_wrong_coordinate_distortion_and_pixel_conventions_rejected (test_geometry.CalibrationTests.test_wrong_coordinate_distortion_and_pixel_conventions_rejected) ... ok
+test_extreme_finite_rmse_stable_and_nonfinite_ratio_rejected (test_geometry.DepthMetricTests.test_extreme_finite_rmse_stable_and_nonfinite_ratio_rejected) ... ok
+test_gt_requires_independent_metric_provenance (test_geometry.DepthMetricTests.test_gt_requires_independent_metric_provenance) ... ok
+test_independent_hand_error_oracle_and_coverage (test_geometry.DepthMetricTests.test_independent_hand_error_oracle_and_coverage) ... ok
+test_invalid_predictions_not_disguised_as_full_coverage (test_geometry.DepthMetricTests.test_invalid_predictions_not_disguised_as_full_coverage) ... ok
+test_mask_changes_denominator_without_mutation (test_geometry.DepthMetricTests.test_mask_changes_denominator_without_mutation) ... ok
+test_mismatched_gt_dimensions_and_relative_prediction_rejected (test_geometry.DepthMetricTests.test_mismatched_gt_dimensions_and_relative_prediction_rejected) ... ok
+test_no_truth_and_no_common_valid_pixels_are_not_evaluable (test_geometry.DepthMetricTests.test_no_truth_and_no_common_valid_pixels_are_not_evaluable) ... ok
+test_perfect_match_zero_metrics_is_not_null (test_geometry.DepthMetricTests.test_perfect_match_zero_metrics_is_not_null) ... ok
+test_empty_projection_and_overflow (test_geometry.ProjectionTests.test_empty_projection_and_overflow) ... ok
+test_project_units_required_and_bad_points_rejected (test_geometry.ProjectionTests.test_project_units_required_and_bad_points_rejected) ... ok
+test_projection_independent_coordinates_and_outside_not_clipped (test_geometry.ProjectionTests.test_projection_independent_coordinates_and_outside_not_clipped) ... ok
+test_roundtrip_nonuniform_depth_and_intrinsics (test_geometry.ProjectionTests.test_roundtrip_nonuniform_depth_and_intrinsics) ... ok
+
+======================================================================
+FAIL: test_independent_hand_z2_plane (test_geometry.BackprojectionTests.test_independent_hand_z2_plane)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\tests\test_geometry.py", line 87, in test_independent_hand_z2_plane
+    self.assertEqual(result["stats"]["centroid_xyz_m"], [0., 0., 2.])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [0.0, 0.0, 2.0000000000000004] != [0.0, 0.0, 2.0]
+
+First differing element 2:
+2.0000000000000004
+2.0
+
+- [0.0, 0.0, 2.0000000000000004]
++ [0.0, 0.0, 2.0]
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.147s
+
+FAILED (failures=1)

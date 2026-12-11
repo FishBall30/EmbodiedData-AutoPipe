@@ -1,0 +1,1 @@
+{"normalization_is_finite": false, "normalization_nan_count": 1, "median_is_finite": false, "warning_types": ["RuntimeWarning", "RuntimeWarning", "RuntimeWarning", "RuntimeWarning"], "mixed_boolean_accepted": [[1.0, 2.0]]}

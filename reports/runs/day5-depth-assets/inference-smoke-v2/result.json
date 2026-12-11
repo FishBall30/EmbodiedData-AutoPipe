@@ -1,0 +1,105 @@
+{
+  "scope": "real pretrained CPU relative-depth inference on one development simulation frame, not accuracy or metric-scale validation",
+  "finished_at": "2026-12-11T13:00:26.399927+00:00",
+  "model": {
+    "model_id": "depth-anything/Depth-Anything-V2-Small-hf",
+    "revision": "5426e4f0f36572d16453bbda7a8389317b1bef99",
+    "files": [
+      {
+        "path": "README.md",
+        "size_bytes": 4400,
+        "sha256": "319566441daaac0c5ed83e75a8fd19bae0863f3275e23f147c06fe0906edf6fb",
+        "git_blob_sha1": "2beda67327d9ea6b655b1cbae711342038eab576"
+      },
+      {
+        "path": "config.json",
+        "size_bytes": 950,
+        "sha256": "c56698d3643dde1f83ea2212759e6b31a22b8f827246a36dd007ee8a22b3ff75",
+        "git_blob_sha1": "9207d3a304e86517dab21638c559d8b3195d41b6"
+      },
+      {
+        "path": "preprocessor_config.json",
+        "size_bytes": 775,
+        "sha256": "d41175c0d889477ca8fc67191e540faef14baf6275157b3fdecf78469e6bbf84",
+        "git_blob_sha1": "a7822a90a0e91a14d50d1996953bac8f389a4377"
+      },
+      {
+        "path": "model.safetensors",
+        "size_bytes": 99173660,
+        "sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70"
+      }
+    ],
+    "implementation": "DepthAnythingForDepthEstimation",
+    "processor": "DPTImageProcessor",
+    "torch": "2.14.1+cpu",
+    "transformers": "4.57.6",
+    "numpy": "2.5.5",
+    "device": "cpu",
+    "dtype": "float32",
+    "threads": 1,
+    "interop_threads": 1,
+    "seed": 20261211,
+    "attention": [
+      "eager"
+    ],
+    "model_frozen": true,
+    "parameter_count": 24785089,
+    "pretrained_loading_info": {
+      "missing_keys": 0,
+      "unexpected_keys": 0,
+      "mismatched_keys": 0,
+      "error_msgs": 0
+    },
+    "output_kind": "relative_depth",
+    "output_unit": "arbitrary_model_units_not_meters",
+    "metric_scale_available": false,
+    "pixel_coordinate_frame": "original_RGB_image",
+    "postprocess": "bicubic_interpolate_to_original_H_W_align_corners_false",
+    "normalization_of_output": "none; preserve raw relative values",
+    "calibration_or_metric_accuracy_established": false,
+    "limits": {
+      "max_image_side": 2048,
+      "max_pixels": 4194304,
+      "max_aspect_ratio": 4,
+      "max_processed_pixels": 1100000
+    }
+  },
+  "input": {
+    "source_type": "simulation",
+    "split": "development",
+    "video": "data/raw/aloha-v21-day4/videos/chunk-000/observation.images.top/episode_000000.mp4",
+    "video_sha256": "5a57aade7d8510ef1cc8778f90cfa86749c95fa0c5a5e80cb166b2edd0f7189a",
+    "frame_index": 0,
+    "pts": 0,
+    "time_base": "1/12800",
+    "timestamp_s": 0.0,
+    "rgb_shape": [
+      480,
+      640,
+      3
+    ],
+    "rgb_sha256": "a46c9aa6f6be5ac8c1b739b247e1b81035eea1cd3ec284c80d251b6d56576dd5"
+  },
+  "output": {
+    "shape": [
+      480,
+      640
+    ],
+    "dtype": "float32",
+    "finite_pixels": 307200,
+    "negative_pixels": 0,
+    "zero_pixels": 0,
+    "min": 0.41501304507255554,
+    "max": 5.264461994171143,
+    "raw_float32_sha256": "1526216d7d0ccbfecb9b05f5d110db9f667fa90b68c742c81b5c33decff4c22c",
+    "second_raw_float32_sha256": "1526216d7d0ccbfecb9b05f5d110db9f667fa90b68c742c81b5c33decff4c22c"
+  },
+  "load_seconds": 2.843296000006376,
+  "first_inference_seconds": 2.813759000011487,
+  "second_inference_seconds": 2.670314100018004,
+  "repeat_exact": true,
+  "input_unchanged": true,
+  "model_assets_unchanged": true,
+  "metric_depth_accuracy": null,
+  "calibration": null
+}

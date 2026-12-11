@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-12-11T21:27:26.045717+08:00",
+  "staged_files": 190,
+  "staged_bytes": 1428409,
+  "largest_file_bytes": 38781,
+  "blocked_paths": [],
+  "credential_matches": [],
+  "index_working_bytes_differ": [],
+  "passed": true,
+  "guard_scope": "staged path/credential/index-byte checks; authored whitespace separately checked below",
+  "whitespace": {
+    "initial_full_check_exit_code": null,
+    "verbatim_source_exception": "reports/runs/day5-depth-assets/small-files-v1/README.md",
+    "reason": "Official model card bytes retained exactly, including upstream trailing whitespace; official blob/SHA verification preserved.",
+    "authored_files_check_exit_code": 0,
+    "initial_exit_code_note": "Initial combined shell did not retain this command exit code; this separate rerun does.",
+    "rechecked_full_exit_code": 2
+  }
+}

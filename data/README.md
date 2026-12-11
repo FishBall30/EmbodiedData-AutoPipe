@@ -142,3 +142,7 @@ Day 2 注入器已用于原创合成 parent，覆盖时间、帧、状态/动作
 ## Day 4 审核与独立像素标签
 
 [新来源清单](manifests/aloha_day4_source.json) 为同一固定仿真任务连续前十集，完整原始文件在 ignored data/raw/aloha-v21-day4；不改变历史三集清单。原图/候选/审核模板保存在 ignored data/processed；公开只含版本、提示、哈希、汇总与原创算例。独立标签要记录真实标注人、来源、可见性与是否看过候选；AI标签与复制候选不作为独立人工GT。默认pending和null，程序验证声明一致性但无法证明人的身份或实际独立性。详见 [Day4 教程](../docs/day4_walkthrough.md)。
+
+## Day 5 深度与几何
+
+沿用 Day4 固定源、group 和五帧协议；深度模型见 [depth_model.json](manifests/depth_model.json)。原图、SAM masks、未经显示缩放的 float32 relative.npy、逐帧统计和四面板图片保持 ignored。公开汇总只含聚合结果与哈希。相对深度无米制尺度，来源无 K/GT，故来源点云不生成。原创 synthetic 平面才有已知米制 Z、K、点云和独立误差 oracle；它不是来源标注。

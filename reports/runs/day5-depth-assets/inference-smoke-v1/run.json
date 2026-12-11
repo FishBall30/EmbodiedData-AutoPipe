@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-12-11T12:59:08.711679+00:00",
+  "command": [
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\.venv\\Scripts\\python.exe",
+    "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\reports\\runs\\day5-depth-assets\\inference-smoke-v1\\smoke.py"
+  ],
+  "cwd": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe",
+  "script_sha256": "af737aa45023c4ba3fd3195210464d7b0708d8a37e342d60c6ff3896043cecd4",
+  "backend_sha256": "52dd6d1c8fc4fa941e8b293d4575d42f440613a32a0429609c0dd6d405e9427b",
+  "finished_at": "2026-12-11T12:59:13.575186+00:00",
+  "exit_code": 1,
+  "status": "failed",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "9dc6247b2a1d3eefc010c30375816f1a958c4d0c69c0a2894470f7e87a7127e4"
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "case": "aligned",
+    "expected": 1.0,
+    "observed": 1.0,
+    "passed": true,
+    "diagnostics": {
+      "rgb_edge_pixels": 4,
+      "depth_edge_pixels": 4,
+      "depth_edges_near_rgb": 4,
+      "rgb_edges_near_depth": 4,
+      "depth_to_rgb_fraction": 1.0,
+      "rgb_to_depth_fraction": 1.0,
+      "tolerance_pixels": 0,
+      "scope": "image-space heuristic; texture and occlusion can disagree; not ground-truth accuracy"
+    }
+  },
+  {
+    "case": "shifted",
+    "expected": 0.0,
+    "observed": 0.0,
+    "passed": true,
+    "diagnostics": {
+      "rgb_edge_pixels": 4,
+      "depth_edge_pixels": 4,
+      "depth_edges_near_rgb": 0,
+      "rgb_edges_near_depth": 0,
+      "depth_to_rgb_fraction": 0.0,
+      "rgb_to_depth_fraction": 0.0,
+      "tolerance_pixels": 0,
+      "scope": "image-space heuristic; texture and occlusion can disagree; not ground-truth accuracy"
+    }
+  },
+  {
+    "case": "shifted_with_tolerance",
+    "expected": 1.0,
+    "observed": 1.0,
+    "passed": true,
+    "diagnostics": {
+      "rgb_edge_pixels": 4,
+      "depth_edge_pixels": 4,
+      "depth_edges_near_rgb": 4,
+      "rgb_edges_near_depth": 4,
+      "depth_to_rgb_fraction": 1.0,
+      "rgb_to_depth_fraction": 1.0,
+      "tolerance_pixels": 1,
+      "scope": "image-space heuristic; texture and occlusion can disagree; not ground-truth accuracy"
+    }
+  },
+  {
+    "case": "disjoint",
+    "expected": 0.0,
+    "observed": 0.0,
+    "passed": true,
+    "diagnostics": {
+      "rgb_edge_pixels": 4,
+      "depth_edge_pixels": 4,
+      "depth_edges_near_rgb": 0,
+      "rgb_edges_near_depth": 0,
+      "depth_to_rgb_fraction": 0.0,
+      "rgb_to_depth_fraction": 0.0,
+      "tolerance_pixels": 1,
+      "scope": "image-space heuristic; texture and occlusion can disagree; not ground-truth accuracy"
+    }
+  },
+  {
+    "case": "flat_unknown",
+    "expected": null,
+    "observed": null,
+    "passed": true,
+    "diagnostics": {
+      "rgb_edge_pixels": 0,
+      "depth_edge_pixels": 0,
+      "depth_edges_near_rgb": 0,
+      "rgb_edges_near_depth": 0,
+      "depth_to_rgb_fraction": null,
+      "rgb_to_depth_fraction": null,
+      "tolerance_pixels": 1,
+      "scope": "image-space heuristic; texture and occlusion can disagree; not ground-truth accuracy"
+    }
+  }
+]

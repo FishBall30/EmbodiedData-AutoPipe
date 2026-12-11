@@ -38,3 +38,7 @@ Day 3 的模型环境见本页开头；不能从 Day 2 的 CPU 数据读取成�
 ## Day 4 继续使用已验证环境
 
 Day4 未新增第三方依赖，复用 [day3.lock.txt](day3.lock.txt) 和 setup_day3.py 的精确 Windows CPython3.14 CPU 环境。不要复制 RoleRec-LLM 的 torch 版本；本仓 SAM2 后端严格要求自己的配套 torch/torchvision。正式克隆仍新建 `.venv` 安装锁文件并执行真实模型，不用主仓环境充当独立安装。
+
+## Day 5 复用环境
+
+新增 Depth Anything V2 不增加依赖，复用 Day3 的 Windows CPython 3.14 CPU 精确 wheel 锁；同版本与同硬件逐字节重建的结论不得外推到不同平台/GPU。当前本机可信 CA 为 `C:/Program Files/Git/ucrt64/etc/ssl/certs/ca-bundle.crt`，早期日志的 `mingw64` 路径属于当时环境；新机器显式传实际可信路径。

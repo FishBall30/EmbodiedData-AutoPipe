@@ -35,14 +35,18 @@ def copy_checked_file(source,destination):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--phase',choices=('cpu','vlm'),required=True)
+    parser.add_argument('--phase',choices=('cpu','vlm','vlm_raw','analysis'),required=True)
     parser.add_argument('--code-commit',required=True)
     parser.add_argument('--output',type=Path,required=True)
     parser.add_argument('--input-run',type=Path)
+    parser.add_argument('--sample-run',type=Path,help='CPU run may still be running; only its completed prepare output is consumed')
+    parser.add_argument('--vlm-run',type=Path)
     parser.add_argument('--vlm-python',type=Path)
     args=parser.parse_args()
     if not re.fullmatch('[a-f0-9]{40}',args.code_commit):parser.error('full code commit required')
     if args.phase=='vlm'and(not args.input_run or not args.vlm_python):parser.error('VLM requires completed CPU run and GPU interpreter')
+    if args.phase=='vlm_raw'and(not args.sample_run or not args.vlm_python):parser.error('VLM-only requires CPU prepare run and GPU interpreter')
+    if args.phase=='analysis'and(not args.input_run or not args.vlm_run):parser.error('analysis requires completed CPU and VLM runs')
     out=args.output.resolve();out.mkdir(parents=True,exist_ok=False)
     clone=ROOT/'artifacts'/datetime.now(ZONE).strftime('completion-'+args.phase+'-clone-%Y%m%dT%H%M%S%f')
     record={'status':'running','started_at':now(),'phase':args.phase,'code_commit':args.code_commit,
@@ -75,7 +79,7 @@ def main():
         step('cpu_environment',[sys.executable,'-m','pip','list','--format=json'],clone)
         step('cpu_dependency_check',[sys.executable,'-m','pip','check'],clone)
         manifest=json.loads((clone/'data/manifests/completion_assets.json').read_text())
-        resources=('coffee','tudl','grounding','dinov2')if args.phase=='cpu'else('coffee','qwen_vl')
+        resources=('coffee','tudl','grounding','dinov2')if args.phase=='cpu'else('coffee',)if args.phase=='analysis'else('coffee','qwen_vl')
         for name in resources:
             info=manifest['resources'][name]
             for entry in info['files']:
@@ -93,7 +97,7 @@ def main():
         verify_code="import sys,json;sys.path.insert(0,'src');from embodied_data.completion_assets import verify_resource;print(json.dumps({name:verify_resource(name) for name in "+repr(resources)+"}))"
         step('official_asset_verification',[sys.executable,'-B','-c',verify_code],clone)
         command=[sys.executable,'-B','scripts/record_completion.py','--phase',args.phase]
-        if args.phase=='vlm':
+        if args.phase in('vlm','analysis'):
             cpu=json.loads(args.input_run.read_text(encoding='utf-8'))
             if cpu.get('status')!='completed'or cpu.get('phase')!='cpu'or cpu.get('exit_code')!=0:raise ValueError('completed CPU run required')
             reference_relative=Path('data/processed/completion-input-receipts')/cpu['run_id']
@@ -106,7 +110,48 @@ def main():
                 if artifacts(ROOT/relative)!=info['artifacts_sha256']:raise ValueError('CPU artifacts changed')
                 shutil.copytree(ROOT/relative,clone/relative)
                 if artifacts(clone/relative)!=info['artifacts_sha256']:raise ValueError('CPU copied artifacts differ')
-            command+=['--input-run',clone/reference_relative/'run.json','--vlm-python',args.vlm_python.resolve()]
+            command+=['--input-run',clone/reference_relative/'run.json']
+            if args.phase=='vlm':command+=['--vlm-python',args.vlm_python.resolve()]
+        if args.phase=='vlm_raw':
+            cpu_path=args.sample_run.resolve();cpu_snapshot=cpu_path.read_bytes();cpu=json.loads(cpu_snapshot);cpu_root=cpu_path.parents[3]
+            prepare=next((s for s in cpu.get('steps',[])if s.get('name')=='prepare'),None)
+            if cpu.get('phase')!='cpu'or cpu.get('working_tree_clean')is not True or not prepare or prepare.get('exit_code')!=0 or prepare.get('passed')is not True or 'samples'not in cpu.get('outputs',{}):raise ValueError('completed clean-source prepare stage required')
+            source_manifest=json.loads((cpu_path.parent/'source_manifest.json').read_text())
+            if subprocess.check_output(['git','rev-parse','HEAD'],cwd=cpu_root,text=True).strip()!=cpu['code_commit']:raise ValueError('CPU checkout identity changed')
+            for name,digest in source_manifest.items():
+                committed=subprocess.check_output(['git','show',cpu['code_commit']+':'+name],cwd=cpu_root)
+                if hashlib.sha256(committed).hexdigest()!=digest or sha(cpu_root/name)!=digest:raise ValueError('CPU prepare source identity differs')
+            info=cpu['outputs']['samples'];source=(cpu_root/info['path']).resolve()
+            if not source.is_relative_to((cpu_root/'data/processed').resolve())or artifacts(source)!=info['artifacts_sha256']:raise ValueError('prepared sample bytes changed')
+            relative=Path('data/processed')/('sample-input-'+cpu['run_id'])/'samples'
+            shutil.copytree(source,clone/relative)
+            if artifacts(clone/relative)!=info['artifacts_sha256']:raise ValueError('copied sample bytes differ')
+            receipt={'scope':'completed_prepare_only','parent_run_id':cpu['run_id'],'parent_code_commit':cpu['code_commit'],
+                'parent_status_at_snapshot':cpu['status'],'parent_working_tree_clean':cpu['working_tree_clean'],'prepare_exit_code':prepare['exit_code'],
+                'prepare_step':prepare,'parent_run_snapshot_sha256':hashlib.sha256(cpu_snapshot).hexdigest(),'source_manifest_sha256':sha(cpu_path.parent/'source_manifest.json'),
+                'samples_path':relative.as_posix(),'artifacts_sha256':info['artifacts_sha256'],'protocol':cpu['protocol'],
+                'note':'This receipt proves completed preparation only; it does not claim the full CPU run is complete.'}
+            write_json(out/'sample-input.json',receipt)
+            ref=clone/'data/processed/completion-input-receipts/sample-input.json';ref.parent.mkdir(parents=True,exist_ok=True);write_json(ref,receipt)
+            (out/'cpu-parent-run.snapshot.json').write_bytes(cpu_snapshot)
+            # The parent run is mutable while perception/tracking run. The snapshot
+            # is identified by its own bytes, never by a later parent state.
+            receipt['parent_run_snapshot_sha256']=sha(out/'cpu-parent-run.snapshot.json')
+            write_json(out/'sample-input.json',receipt);write_json(ref,receipt)
+            command+=['--sample-receipt',ref,'--vlm-python',args.vlm_python.resolve()]
+            record['sample_input']=receipt
+        if args.phase=='analysis':
+            value=json.loads(args.vlm_run.read_text())
+            if value.get('status')!='completed'or value.get('phase')!='vlm_raw'or value.get('exit_code')!=0:raise ValueError('completed VLM-only run required')
+            ref=Path('data/processed/completion-input-receipts')/value['run_id']
+            copy_checked_file(args.vlm_run,clone/ref/'run.json')
+            for info in value['outputs'].values():
+                relative=Path(info['path'])
+                if not (ROOT/relative).resolve().is_relative_to((ROOT/'data/processed').resolve())or artifacts(ROOT/relative)!=info['artifacts_sha256']:raise ValueError('VLM input bytes differ')
+                shutil.copytree(ROOT/relative,clone/relative)
+                if artifacts(clone/relative)!=info['artifacts_sha256']:raise ValueError('VLM copied bytes differ')
+            command+=['--vlm-run',clone/ref/'run.json']
+        if args.phase in('vlm','vlm_raw'):
             step('vlm_dependency_check',[args.vlm_python.resolve(),'-m','pip','check'],clone)
         status=subprocess.check_output(['git','status','--porcelain=v1','--untracked-files=all'],cwd=clone)
         (out/'before_formal_git_status.txt').write_bytes(status)

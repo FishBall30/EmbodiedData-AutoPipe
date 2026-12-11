@@ -87,13 +87,15 @@ DINOv2真实CLS为384维并L2归一化，development 30集×5帧拟合k=5近邻�
 
 ## 7. 两阶段证据如何串起来
 
-昂贵CPU阶段和GPU阶段分开运行，但GPU阶段必须验证CPU run的全部本地产物hash与冻结配置。这样可以等GPU资源，不必重复50集CPU推理。每阶段都有明确代码提交和干净源码起点；若修复后代码变了，使用新提交、新run，不覆盖旧失败。
+昂贵CPU阶段、GPU原始生成和最终聚合分开运行。GPU阶段可仅消费CPU阶段**已完成prepare**的样本manifest/源hash/冻结配置，不要求CPU视觉全部结束；receipt明确写`completed_prepare_only`和当时父run状态，不能说整个CPU run完成。聚合阶段必须同时验证完整CPU与VLM两份已完成run的全部产物hash，并核对它们使用同一批RGB字节。每阶段都有明确代码提交和干净源码起点；若修复后代码变了，使用新提交、新run，不覆盖旧失败。
 
 ```powershell
 $codeA = git rev-parse HEAD
 .venv/Scripts/python.exe -B scripts/verify_completion_clone.py --phase cpu --code-commit $codeA --output reports/runs/completion-clean-cpu-example
-# CPU完成后，把真实的run.json路径放入下面参数；不要填模板路径冒充结果。
-.venv/Scripts/python.exe -B scripts/verify_completion_clone.py --phase vlm --code-commit $codeA --input-run reports/runs/实际CPU运行目录/run.json --vlm-python .venv-vlm/Scripts/python.exe --output reports/runs/completion-clean-vlm-example
+# prepare完成且GPU窗口获准后，用CPU clone里真实run路径；该父run可以仍在perception/tracking。
+.venv/Scripts/python.exe -B scripts/verify_completion_clone.py --phase vlm_raw --code-commit $codeA --sample-run artifacts/实际CPU克隆/reports/runs/实际CPU运行目录/run.json --vlm-python .venv-vlm/Scripts/python.exe --output reports/runs/completion-clean-vlm-example
+# 两份正式结果都完成并复制回主仓后，聚合不再运行模型。
+.venv/Scripts/python.exe -B scripts/verify_completion_clone.py --phase analysis --code-commit $codeA --input-run reports/runs/实际CPU运行目录/run.json --vlm-run reports/runs/实际VLM运行目录/run.json --output reports/runs/completion-clean-analysis-example
 ```
 
 这里验证的是新GitHub代码克隆，**复用显式记录的环境和已核验数据/模型缓存**，不能写成新环境或重新下载。wrapper记录clone HEAD、干净前态、复制前后hash、命令、解释器、原始stdout/stderr、退出码、实际时间。完成后新reports使工作树不再全干净，这是正常新增证据；“源码未变”必须另行验证。

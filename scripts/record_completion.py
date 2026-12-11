@@ -25,7 +25,7 @@ def source_hashes():
 
 def checked_input_run(path):
     record=json.loads(Path(path).read_text(encoding='utf-8'))
-    if record.get('status')!='completed' or record.get('exit_code')!=0 or record.get('phase')!='cpu' or record.get('source_unchanged_during_run')is not True:
+    if record.get('status')!='completed' or record.get('exit_code')!=0 or record.get('phase')!='cpu' or record.get('source_unchanged_during_run')is not True or record.get('working_tree_clean')is not True:
         raise ValueError('VLM requires a completed unchanged-source CPU run')
     if set(record.get('outputs',{}))!={'samples','perception','tracking','geometry'}:raise ValueError('CPU output set differs')
     for info in record['outputs'].values():
@@ -37,19 +37,47 @@ def checked_input_run(path):
     return record
 
 
+def checked_vlm_run(path):
+    record=json.loads(Path(path).read_text(encoding='utf-8'))
+    if record.get('status')!='completed'or record.get('exit_code')!=0 or record.get('phase')!='vlm_raw'or record.get('source_unchanged_during_run')is not True or record.get('working_tree_clean')is not True or set(record.get('outputs',{}))!={'vlm'}:
+        raise ValueError('completed unchanged-source VLM-only run required')
+    info=record['outputs']['vlm'];location=(ROOT/info['path']).resolve()
+    if not location.is_relative_to((ROOT/'data/processed').resolve())or artifacts(location)!=info['artifacts_sha256']:raise ValueError('VLM artifacts missing or changed')
+    if record['protocol']!=json.loads((ROOT/'configs/completion.json').read_text()):raise ValueError('VLM frozen protocol differs')
+    return record
+
+
+def checked_sample_receipt(path):
+    value=json.loads(Path(path).read_text(encoding='utf-8'))
+    if value.get('scope')!='completed_prepare_only' or value.get('prepare_exit_code')!=0 or value.get('parent_working_tree_clean')is not True:
+        raise ValueError('completed clean-source prepare receipt required; not full CPU completion')
+    location=(ROOT/value['samples_path']).resolve()
+    if not location.is_relative_to((ROOT/'data/processed').resolve())or artifacts(location)!=value['artifacts_sha256']:raise ValueError('sample receipt artifact mismatch')
+    if value['protocol']!=json.loads((ROOT/'configs/completion.json').read_text()):raise ValueError('sample protocol differs')
+    samples=json.loads((location/'samples.json').read_text())
+    if samples.get('decoded_frames')!=55000 or samples.get('sampled_frames')!=250 or samples.get('frame_ids')!=[0,274,549,824,1099]:raise ValueError('sample scope differs')
+    return value
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--phase',choices=('cpu','vlm'),required=True)
+    parser.add_argument('--phase',choices=('cpu','vlm','vlm_raw','analysis'),required=True)
     parser.add_argument('--input-run',type=Path)
+    parser.add_argument('--sample-receipt',type=Path)
+    parser.add_argument('--vlm-run',type=Path)
     parser.add_argument('--vlm-python',type=Path)
     parser.add_argument('--timeout-seconds',type=int,default=14400)
     parser.add_argument('--allow-dirty',action='store_true')
     args=parser.parse_args()
     if not 60<=args.timeout_seconds<=28800:parser.error('bounded per-step timeout 60..28800 required')
     if args.phase=='vlm'and(not args.input_run or not args.vlm_python):parser.error('VLM needs exact CPU input run and explicit GPU interpreter')
+    if args.phase=='vlm_raw'and(not args.sample_receipt or not args.vlm_python):parser.error('VLM-only phase needs a completed sample receipt and GPU interpreter')
+    if args.phase=='analysis'and(not args.input_run or not args.vlm_run):parser.error('analysis needs completed CPU and VLM runs')
     clean=not bool(git('status','--porcelain=v1','--untracked-files=all'))
     if not clean and not args.allow_dirty:parser.error('commit source or use a clean checkout before formal recording')
-    input_record=checked_input_run(args.input_run)if args.phase=='vlm'else None
+    input_record=checked_input_run(args.input_run)if args.phase in('vlm','analysis')else None
+    sample_receipt=checked_sample_receipt(args.sample_receipt)if args.phase=='vlm_raw'else None
+    vlm_record=checked_vlm_run(args.vlm_run)if args.phase=='analysis'else None
     run_id=datetime.now(ZONE).strftime('%Y%m%dT%H%M%S%f+0800-completion-')+args.phase
     directory=ROOT/'reports/runs'/run_id;directory.mkdir(parents=True,exist_ok=False)
     before=source_hashes();write_json(directory/'source_manifest.json',before)
@@ -69,6 +97,12 @@ def main():
             'run_sha256':hashlib.sha256(args.input_run.read_bytes()).hexdigest(),
             'source_manifest_sha256':hashlib.sha256((args.input_run.parent/'source_manifest.json').read_bytes()).hexdigest(),
             'artifacts':input_record['outputs']}
+    if sample_receipt:
+        record['sample_input']={**sample_receipt,'receipt_sha256':hashlib.sha256(args.sample_receipt.read_bytes()).hexdigest()}
+    if vlm_record:
+        record['vlm_input']={'run_id':vlm_record['run_id'],'code_commit':vlm_record['code_commit'],'run_sha256':hashlib.sha256(args.vlm_run.read_bytes()).hexdigest(),'artifacts':vlm_record['outputs']}
+        cpu_sample=input_record['outputs']['samples']['artifacts_sha256']
+        if cpu_sample!=vlm_record['sample_input']['artifacts_sha256']:raise ValueError('CPU and VLM used different sampled RGB bytes')
     write_json(directory/'run.json',record);started=time.monotonic()
 
     def step(name,command):
@@ -106,13 +140,22 @@ def main():
             step('perception',[sys.executable,'-B','scripts/run_coffee_vision.py','--stage','perception','--samples-dir',sample,'--output',perception]);output('perception',perception)
             step('tracking',[sys.executable,'-B','scripts/run_coffee_vision.py','--stage','tracking','--samples-dir',sample,'--perception-dir',perception,'--output',tracking]);output('tracking',tracking)
             step('geometry',[sys.executable,'-B','scripts/run_geometry_completion.py','--output',geometry]);output('geometry',geometry)
+        elif args.phase=='vlm_raw':
+            sample=ROOT/sample_receipt['samples_path'];vlm=base/'vlm'
+            step('tests',[sys.executable,'-B','-m','unittest','discover','-s','tests','-p','test_*.py','-v'])
+            step('vlm_environment',[args.vlm_python,'-m','pip','list','--format=json'])
+            step('vlm',[args.vlm_python,'-B','scripts/run_coffee_vlm.py','--samples-dir',sample,'--output',vlm,'--device','cuda']);output('vlm',vlm)
+            if checked_sample_receipt(args.sample_receipt)!=sample_receipt:raise ValueError('sample receipt changed during VLM phase')
         else:
             sample=ROOT/input_record['outputs']['samples']['path'];perception=ROOT/input_record['outputs']['perception']['path'];tracking=ROOT/input_record['outputs']['tracking']['path']
             vlm=base/'vlm';analysis=base/'analysis'
-            step('vlm_environment',[args.vlm_python,'-m','pip','list','--format=json'])
-            step('vlm',[args.vlm_python,'-B','scripts/run_coffee_vlm.py','--samples-dir',sample,'--output',vlm,'--device','cuda']);output('vlm',vlm)
+            if args.phase=='vlm':
+                step('vlm_environment',[args.vlm_python,'-m','pip','list','--format=json'])
+                step('vlm',[args.vlm_python,'-B','scripts/run_coffee_vlm.py','--samples-dir',sample,'--output',vlm,'--device','cuda']);output('vlm',vlm)
+            else:vlm=ROOT/vlm_record['outputs']['vlm']['path']
             step('analysis',[sys.executable,'-B','scripts/analyze_coffee.py','--samples-dir',sample,'--perception-dir',perception,'--tracking-dir',tracking,'--vlm-dir',vlm,'--output',analysis]);output('analysis',analysis)
             if checked_input_run(args.input_run)!=input_record:raise ValueError('CPU run changed during VLM phase')
+            if vlm_record and checked_vlm_run(args.vlm_run)!=vlm_record:raise ValueError('VLM run changed during analysis')
         if source_hashes()!=before:raise RuntimeError('source changed during phase')
         record.update(status='completed',exit_code=0)
     except Exception as error:

@@ -34,6 +34,22 @@ class CompletionRecordingTests(unittest.TestCase):
             path.write_text(json.dumps({'status':'completed','exit_code':0,'phase':'cpu','source_unchanged_during_run':True,'outputs':outputs}))
             with patch.object(recorder,'ROOT',base):
                 with self.assertRaises(ValueError):recorder.checked_input_run(path)
+    def test_prepare_only_receipt_can_reference_running_parent_without_claiming_complete(self):
+        with tempfile.TemporaryDirectory()as temporary:
+            base=Path(temporary);samples=base/'data/processed/samples';samples.mkdir(parents=True)
+            (base/'configs').mkdir();(base/'configs/completion.json').write_text('{"frozen":true}')
+            (samples/'samples.json').write_text(json.dumps({'decoded_frames':55000,'sampled_frames':250,'frame_ids':[0,274,549,824,1099]}))
+            receipt={'scope':'completed_prepare_only','prepare_exit_code':0,'parent_working_tree_clean':True,'parent_status_at_snapshot':'running',
+                'samples_path':'data/processed/samples','artifacts_sha256':recorder.artifacts(samples),'protocol':{'frozen':True}}
+            path=base/'receipt.json';path.write_text(json.dumps(receipt))
+            with patch.object(recorder,'ROOT',base):
+                self.assertEqual(recorder.checked_sample_receipt(path)['parent_status_at_snapshot'],'running')
+                (samples/'samples.json').write_text('{}')
+                with self.assertRaises(ValueError):recorder.checked_sample_receipt(path)
+    def test_analysis_rejects_incomplete_vlm_run(self):
+        with tempfile.TemporaryDirectory()as temporary:
+            path=Path(temporary)/'run.json';path.write_text(json.dumps({'status':'running','phase':'vlm_raw'}))
+            with self.assertRaises(ValueError):recorder.checked_vlm_run(path)
 
 
 if __name__=='__main__':unittest.main()

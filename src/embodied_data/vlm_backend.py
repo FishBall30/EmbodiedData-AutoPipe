@@ -56,7 +56,7 @@ class QwenVisualAnnotator:
             if type(frame)is not np.ndarray or frame.dtype!=np.uint8 or frame.shape!=(480,640,3):raise ValueError('VLM RGB contract')
             content.extend([{'type':'text','text':f'Frame {index}, episode timestamp {timestamp:.6f} seconds:'},{'type':'image'}])
             images.append(Image.fromarray(frame));hashes.append(hashlib.sha256(frame.tobytes(order='C')).hexdigest())
-        content.append({'type':'text','text':f'Annotate only visible evidence in these {len(frames)} frames. Return the required JSON.'})
+        content.append({'type':'text','text':f'Annotate only visible evidence in these {len(frames)} frames. Return the required JSON object directly. The first character of your response must be {{ and the last must be }}. Never use a markdown code fence (including ```json), headings, explanations, or any text before or after the JSON. Keep the exact required keys and enum values; use unknown for unsupported observations.'})
         messages=[{'role':'system','content':SYSTEM},{'role':'user','content':content}]
         rendered=self.processor.apply_chat_template(messages,tokenize=False,add_generation_prompt=True)
         inputs=self.processor(text=[rendered],images=images,padding=True,return_tensors='pt').to(self.device)

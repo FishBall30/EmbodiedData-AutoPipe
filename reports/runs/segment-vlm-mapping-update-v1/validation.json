@@ -1,0 +1,13 @@
+{
+  "observed_at": "2026-12-12T08:14:23.781372+00:00",
+  "scope": "Documentation/JSON/copy consistency only; no model, project test or independent full audit rerun",
+  "exit_code": 0,
+  "old_50_denominators_unchanged": true,
+  "non_EMB05_requirement_items_unchanged": true,
+  "full_dense_still_implemented_not_run": true,
+  "frozen_runtime_source_and_config_matches": 32,
+  "mapping_sha256": "22e19727327b5b069f3352d5eca4f6854e6d9d2cd9b975566017b2802a059b17",
+  "independent_copy_files_exact": 2,
+  "missing_local_links_or_evidence": [],
+  "new_model_calls": 0
+}

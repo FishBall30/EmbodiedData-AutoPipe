@@ -1,5 +1,7 @@
 # EmbodiedData-AutoPipe
 
+信号段VLM已完成部分现有[独立100调用复算](reports/runs/segment-vlm-independent-audit-v1/result.json)和[EMB-05需求映射](reports/completion_requirement_evidence.json)：旧3/50与新4/100分列。完整55,000帧仍未运行，后续只按[实际字段合同](docs/dense_final_update_fields.md)更新，不能用探针代填。
+
 ## 新增逐帧与信号段桥接：代码和 CPU 检查阶段
 
 原文“每帧 Mask”和“信号分段后抽起/中/止帧送入 VLM”正在独立补全，旧 250 帧/50 次模型结果继续保留。有界50帧双向SAM2、clip/跨块候选track ID、显式缺失和原子前缀恢复已通过[342项CPU检查](reports/runs/dense-completion-development-v3/run.json)，固定dev 100帧的[CUDA探针](reports/runs/dense-gpu-probe-v1/run.json)已实际运行81.737秒；**完整55,000帧尚待GPU串行窗口**。信号桥接[正式100次调用](reports/runs/segment-vlm-formal-v1/run.json)已完成：覆盖预声明100/1,925段，300次图引用对应299张唯一源图，严格合同有效4/100，96次失败保留；8个有效输出段均不可作物理信号判定，不能声称全部段语义完成。接口、恢复与追问见[阶段教程](docs/dense_completion_walkthrough.md)、[实验记录](docs/experiments/2026-12-12-dense-bridge.md)及[固定展示/隐藏启动](docs/dense_reporting_and_launch.md)。以下数字属于先前已提交的稀疏/条件几何实验。

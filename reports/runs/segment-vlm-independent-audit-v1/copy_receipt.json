@@ -1,0 +1,23 @@
+{
+  "scope": "Byte-identical archival copy of an already completed independent CPU audit; no new audit execution",
+  "copied_at": "2026-12-12T08:12:44.461170+00:00",
+  "original_directory": "projects/portfolio_delivery/segment_vlm_audit/formal-v1",
+  "original_observed_at": "2026-12-12T04:50:05.295626+00:00",
+  "original_seconds": 42.81304750000709,
+  "original_evidence_commit": "b353ba960dc4fe4f99e023a7dbaf87f6c9fe1ae8",
+  "files": {
+    "result.json": {
+      "sha256": "c5a1eadc9aebd9bdcd66cb1ffdaf5308e88252023cb446f80c46babcfa5bee93",
+      "size_bytes": 66546
+    },
+    "audit_segment_vlm.py": {
+      "sha256": "0c8f50bb5dbd15c041377bcb2275fbf83a86b682e53375d4cbb301c03a9178bc",
+      "size_bytes": 34019
+    }
+  },
+  "original_status": "formal_100_vlm_evidence_verified",
+  "new_model_calls": 0,
+  "new_audit_execution": false,
+  "dependency_boundary": "The captured auditor imports shared delivery_evidence; this archival source is not a new standalone invocation.",
+  "human_semantic_accuracy_established": false
+}

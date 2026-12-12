@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-12-12T08:12:43.624750+00:00",
+  "scope": "Observed first documentation-update preflight failure, no model or map mutation occurred",
+  "actual_command": [
+    ".venv/Scripts/python.exe",
+    "-B",
+    "artifacts/dense-reporting-work/update_vlm_map.py"
+  ],
+  "observed_exit_code": 1,
+  "observed_error_type": "ValueError",
+  "observed_error": "map/Git bytes differ",
+  "recorder_source_sha256": "7c18e58d129397f3c3b6f93a20a198b3194a6f3cb3223d655537c009cbf4141b",
+  "worktree_sha256": "2e370f698cc23919ec88a5299cfd63890c1dc8aa45f2648b134de3d6c5b7c921",
+  "git_blob_sha256": "c58b5b147c28b79deeb35e37cff6056a5158b5edf73993b85024a8c75c35fbbb",
+  "uniform_CRLF_document_normalizes_to_Git": true,
+  "worktree_CRLF": 567,
+  "git_CRLF": 0,
+  "fixed_raw_model_logs_changed": false,
+  "transcription_note": "Exit/error observed in tool output; this is a post-event observation, not invented subprocess stdout/stderr or an inferred model failure."
+}

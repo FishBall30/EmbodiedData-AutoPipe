@@ -29,4 +29,6 @@ VLM 计划按预先固定的哈希规则每集最多取两段，最多 100 次�
 
 全部100段均输入三张图，共300次图引用；299唯一源图来自跨段共享边界，不是某一调用少一张。新结果覆盖100/1,925个预选段，未选1,825段没有本次VLM标注；旧50次固定五帧实验继续单列。预先固定的episode1/segment1/frame23展示与CPU渲染/门禁见[后处理交接](../dense_reporting_and_launch.md)，正式面板仍等待完整dense结果。
 
+已有[独立CPU复算原始结果](../../reports/runs/segment-vlm-independent-audit-v1/result.json)现按原字节归档，原运行42.813秒，未再次执行。它逐调用复核原始token、prompt、图像/源帧、严格合同及信号计数，没有建立人工语义准确率。[需求映射](../../reports/completion_requirement_evidence.json)的EMB-05已将新桥接子项更新为实际本地替代运行，单列signal_bridge_denominators；旧50调用和其余条目保持原身份。将来完整dense需要的实际字段见[更新合同](../dense_final_update_fields.md)。
+
 实现步骤、命令与面试追问见[逐步教程](../dense_completion_walkthrough.md)。独立像素 GT、真实人工复核、coffee 物理标定仍需要真实输入，本轮不会自动补写为已完成。

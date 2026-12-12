@@ -242,6 +242,18 @@
         {
           "path": "reports/runs/completion-evidence-audit/formal-v1/result.json",
           "description": "Independent Git/blob/asset/pixel/metric/label arithmetic; no repeated model inference."
+        },
+        {
+          "path": "reports/runs/segment-vlm-formal-v1/run.json",
+          "description": "Actual frozen 100 signal-derived local VLM calls, all original failures retained."
+        },
+        {
+          "path": "reports/runs/segment-vlm-formal-v1/vlm.summary.json",
+          "description": "Separate 4/100 strict-contract and eight not-evaluable model-segment denominators."
+        },
+        {
+          "path": "reports/runs/segment-vlm-independent-audit-v1/result.json",
+          "description": "Original independent 42.813-second CPU artifact/token/frame/schema/signal recomputation; copied without rerunning."
         }
       ],
       "limitations": [
@@ -249,7 +261,9 @@
         "Valid JSON is format compliance, not semantic accuracy.",
         "Five sparse samples cannot establish unobserved transition times; task/relations/materials remain model candidates.",
         "No code-fence stripping, model-output repair or test-prompt tuning.",
-        "The old signal segmentation and five-frame VLM runs are separate; the new signal-derived image bridge model experiment is pending."
+        "The original five-view 50-call VLM and this signal-derived 100-call run are separate. Only 100/1925 preselected signal segments were submitted; 1825 remain unannotated by this run.",
+        "All 100 outputs ended with EOS; the 96 failures are strict schema/reference/contract failures, not evidence of token truncation.",
+        "All eight valid output segments are not_evaluable under native signal consistency; no physical open/closed/contact truth or semantic accuracy is established."
       ],
       "denominators": {
         "attempts": 50,
@@ -295,7 +309,7 @@
         },
         {
           "name": "signal candidate start/middle/end source images actually consumed by local VLM",
-          "status": "implemented_not_run",
+          "status": "local_alternative_verified",
           "evidence": [
             {
               "path": "scripts/prepare_segment_keyframes.py",
@@ -304,10 +318,62 @@
             {
               "path": "scripts/run_segment_vlm.py",
               "description": "Strict input-bound local model bridge with raw-call preservation"
+            },
+            {
+              "path": "reports/runs/segment-vlm-formal-v1/run.json",
+              "description": "Actual frozen 100 signal-derived local VLM calls, all original failures retained."
+            },
+            {
+              "path": "reports/runs/segment-vlm-formal-v1/vlm.summary.json",
+              "description": "Separate 4/100 strict-contract and eight not-evaluable model-segment denominators."
+            },
+            {
+              "path": "reports/runs/segment-vlm-independent-audit-v1/result.json",
+              "description": "Original independent 42.813-second CPU artifact/token/frame/schema/signal recomputation; copied without rerunning."
             }
-          ]
+          ],
+          "scope": "Actual execution on the frozen 100-of-1925 local-model subset; 4 valid contracts, not semantic acceptance or full-segment annotation."
         }
-      ]
+      ],
+      "denominator_scope": "denominators retains the original 50 episode/five-view VLM run; signal_bridge_denominators is the separate fixed 100 signal-segment run. Never pool 3/50 and 4/100.",
+      "signal_bridge_denominators": {
+        "candidate_signal_segments": 1925,
+        "preselected_signal_segments": 100,
+        "actual_model_calls": 100,
+        "new_calls": 100,
+        "recovered_calls": 0,
+        "strict_contract_valid_calls": 4,
+        "strict_contract_failed_calls": 96,
+        "finish_reason_counts": {
+          "eos": 100
+        },
+        "image_references": 300,
+        "unique_episode_frame_images": 299,
+        "unselected_segments_not_annotated_by_this_run": 1825,
+        "signal_consistency": {
+          "all_model_calls": 100,
+          "format_failed_calls": 96,
+          "valid_calls_without_model_segments": 0,
+          "valid_model_segments": 8,
+          "status_counts": {
+            "not_evaluable": 8
+          },
+          "physical_open_closed_or_contact_truth": null
+        },
+        "semantic_accuracy": null,
+        "human_review": "pending"
+      },
+      "signal_bridge_identity": {
+        "run": "reports/runs/segment-vlm-formal-v1/run.json",
+        "run_sha256": "870d18198618181f1d6d19a71d4a8c7719fd515754aba4ac4175d96d3c5e4485",
+        "producer_code_commit": "377dd9ac32b0e31d444c2fa46e219ce74d1e4647",
+        "evidence_commit": "b353ba960dc4fe4f99e023a7dbaf87f6c9fe1ae8",
+        "plan_sha256": "b4be89b4165ffde2fc7bacac828c56b3f69b41c8056fb3e5c1ac35580bee4959",
+        "fresh_code_checkout": false,
+        "independent_audit": "reports/runs/segment-vlm-independent-audit-v1/result.json",
+        "independent_audit_sha256": "c5a1eadc9aebd9bdcd66cb1ffdaf5308e88252023cb446f80c46babcfa5bee93",
+        "independent_seconds": 42.81304750000709
+      }
     },
     {
       "id": "EMB-06",
@@ -562,6 +628,17 @@
         "base_problems": 5,
         "personal_live_coding_verified": false
       }
+    }
+  ],
+  "supplemental_updates": [
+    {
+      "updated_at": "2026-12-12T08:12:44.461170+00:00",
+      "requirement": "EMB-05",
+      "scope": "Archive completed signal-derived VLM and independent evidence; all other requirement items and original 50-call denominators unchanged.",
+      "base_map_commit": "b7ab0933854ff1ad4b146b6ba49d0e36db1b49ce",
+      "base_map_sha256": "c58b5b147c28b79deeb35e37cff6056a5158b5edf73993b85024a8c75c35fbbb",
+      "original_builder_identity_scope": "created_at/builder_sha256/run_ids/environment_identity above describe the original completion map; this supplemental update does not claim a fresh checkout or model rerun.",
+      "producer_evidence_commit": "b353ba960dc4fe4f99e023a7dbaf87f6c9fe1ae8"
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-12-12T11:50:09.830283+08:00",
+  "scope": "Post-run source/stream byte checks and owned-process cleanup observation; independent full mask arithmetic audit pending",
+  "run_status": "completed",
+  "code_commit": "f87cfa83f335db13263e46a84b90c23fa142ed28",
+  "source_git_blobs_checked": 154,
+  "source_git_byte_mismatches": [],
+  "original_stream_hashes_verified": true,
+  "owned_pid_alive": {
+    "43012": false,
+    "30648": false,
+    "12036": false,
+    "12936": false,
+    "48820": false
+  },
+  "gpu_query_stdout": "postflight.nvidia-smi.stdout.txt",
+  "gpu_query_stdout_sha256": "dff261f687567fb2ecbad0c06bc9bfa0c6178c5d12af097494e96c067b4102a3",
+  "gpu_was_released_to_agent_owner": true,
+  "probe_source_frames": 100,
+  "block_seconds": [
+    19.603573800006416,
+    18.322198699985165
+  ],
+  "projected_full_block_seconds_at_probe_mean": 20859.17487499537,
+  "projection_limit": "Timing extrapolation from two development blocks only; varying object counts and I/O may change actual full-run time. No full-run completion claim."
+}

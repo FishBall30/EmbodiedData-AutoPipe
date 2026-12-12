@@ -1,0 +1,587 @@
+{
+  "status": "completed",
+  "scope": "two development blocks only",
+  "source": {
+    "repo_id": "lerobot/aloha_static_coffee",
+    "revision": "b144896feb1f37398a862927b22cd3abdf005a6b",
+    "license": "mit",
+    "files": [
+      {
+        "path": "README.md",
+        "size_bytes": 6505,
+        "sha256": "da783ef780c38b7a85c85db2a03dad304adfcd1de48b69b0618cf1eeab4024c8"
+      },
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size_bytes": 3328560,
+        "sha256": "ed62be90cd794f6672b26485be2b01af47409ba4cd31042fe261ddc79090bcc1"
+      },
+      {
+        "path": "meta/episodes/chunk-000/file-000.parquet",
+        "size_bytes": 130265,
+        "sha256": "171893969f80829430ee6e91c4a92a0a07cb2ebf57ae14a93bc103eaf91a2524"
+      },
+      {
+        "path": "meta/info.json",
+        "size_bytes": 4481,
+        "sha256": "b01266672ae75793cfc0ad4d769ae8601a194ec009b0cac4b443df70b517757e"
+      },
+      {
+        "path": "meta/stats.json",
+        "size_bytes": 13071,
+        "sha256": "af2a2878202a471d947001071891eb4659e2a53ebccc6c28ca78a94793dbcded"
+      },
+      {
+        "path": "meta/tasks.parquet",
+        "size_bytes": 2819,
+        "sha256": "47a2c7bbf780465f2486ce35f44f9b2e6be23d4c58c6798b09d753b7f581a74c"
+      },
+      {
+        "path": "videos/observation.images.cam_high/chunk-000/file-000.mp4",
+        "size_bytes": 502453985,
+        "sha256": "ee637bd6e56353ecc762bc7408f76c430674b0536e5a0a2eb51bf4e3640942f0"
+      }
+    ]
+  },
+  "config_sha256": "e6f5e298ada4f70ac44fcae4ba608a7826cc1dc76e7ff12afe1c38c26914216b",
+  "episode_ids": [
+    1
+  ],
+  "counts": {
+    "source_frames": 100,
+    "detection_calls": 4,
+    "blocks": 2,
+    "sam_frame_direction_outputs": 200,
+    "sam_video_sessions": 4,
+    "sam_object_frame_predictions": 400,
+    "boundary_new_fragment": 7,
+    "boundary_missing_endpoint_detection": 4,
+    "mask_predicted_nonempty": 400,
+    "mask_missing": 200,
+    "bidirectional_comparable": 100,
+    "block_endpoint_anchor_comparable": 4,
+    "propagation_only_comparable": 96,
+    "boundary_adjacent_mask_iou_link": 1,
+    "low_consistency_candidates": 50,
+    "block_endpoint_anchor_low": 2,
+    "propagation_only_low": 48
+  },
+  "blocks": [
+    {
+      "episode_id": 1,
+      "split": "development",
+      "start_frame": 0,
+      "end_frame_exclusive": 50,
+      "counts": {
+        "source_frames": 50,
+        "detection_calls": 2,
+        "blocks": 1,
+        "sam_frame_direction_outputs": 100,
+        "sam_video_sessions": 2,
+        "sam_object_frame_predictions": 200,
+        "boundary_new_fragment": 4,
+        "boundary_missing_endpoint_detection": 2,
+        "mask_predicted_nonempty": 200,
+        "mask_missing": 100,
+        "bidirectional_comparable": 50,
+        "block_endpoint_anchor_comparable": 2,
+        "propagation_only_comparable": 48
+      },
+      "detections": {
+        "forward": [
+          {
+            "label": "cup",
+            "raw_label": "cup",
+            "score": 0.6516057252883911,
+            "box_xyxy": [
+              440.55340576171875,
+              112.33262634277344,
+              522.9002075195312,
+              193.11898803710938
+            ]
+          },
+          {
+            "label": "robot gripper",
+            "raw_label": "robot gripper",
+            "score": 0.6273641586303711,
+            "box_xyxy": [
+              189.3201904296875,
+              0.04879474639892578,
+              455.7855529785156,
+              207.565185546875
+            ]
+          },
+          {
+            "label": "robot gripper",
+            "raw_label": "robot gripper",
+            "score": 0.3301437795162201,
+            "box_xyxy": [
+              0.40482044219970703,
+              112.49852752685547,
+              123.55711364746094,
+              354.77685546875
+            ]
+          },
+          {
+            "label": "coffee capsule",
+            "raw_label": "coffee capsule",
+            "score": 0.4866880178451538,
+            "box_xyxy": [
+              440.2545471191406,
+              112.07546997070312,
+              523.080810546875,
+              193.28680419921875
+            ]
+          }
+        ],
+        "backward": [
+          {
+            "label": "robot gripper",
+            "raw_label": "robot gripper",
+            "score": 0.5182599425315857,
+            "box_xyxy": [
+              189.599853515625,
+              0.09963512420654297,
+              455.72509765625,
+              207.81393432617188
+            ]
+          },
+          {
+            "label": "robot gripper",
+            "raw_label": "robot gripper",
+            "score": 0.4356403052806854,
+            "box_xyxy": [
+              0.6955814361572266,
+              143.98789978027344,
+              171.57138061523438,
+              352.7395324707031
+            ]
+          },
+          {
+            "label": "robot gripper",
+            "raw_label": "robot gripper",
+            "score": 0.3847368061542511,
+            "box_xyxy": [
+              390.25445556640625,
+              111.78841400146484,
+              638.6982421875,
+              340.97540283203125
+            ]
+          }
+        ]
+      },
+      "boundary_associations": {
+        "forward": {
+          "cup": {
+            "candidate_class_id": "episode-001/class-0",
+            "sam_clip_object_id": 1,
+            "clip_track_id": "episode-001/block-0000/forward/sam-1",
+            "track_id": "episode-001/forward/track-0001",
+            "boundary_iou": null,
+            "association": "new_fragment",
+            "previous_track_id": null
+          },
+          "robot gripper": {
+            "candidate_class_id": "episode-001/class-1",
+            "sam_clip_object_id": 2,
+            "clip_track_id": "episode-001/block-0000/forward/sam-2",
+            "track_id": "episode-001/forward/track-0002",
+            "boundary_iou": null,
+            "association": "new_fragment",
+            "previous_track_id": null
+          },
+          "coffee capsule": {
+            "candidate_class_id": "episode-001/class-2",
+            "sam_clip_object_id": 3,
+            "clip_track_id": "episode-001/block-0000/forward/sam-3",
+            "track_id": "episode-001/forward/track-0003",
+            "boundary_iou": null,
+            "association": "new_fragment",
+            "previous_track_id": null
+          }
+        },
+        "backward": {
+          "cup": {
+            "candidate_class_id": "episode-001/class-0",
+            "sam_clip_object_id": null,
+            "clip_track_id": null,
+            "track_id": null,
+            "boundary_iou": null,
+            "association": "missing_endpoint_detection"
+          },
+          "robot gripper": {
+            "candidate_class_id": "episode-001/class-1",
+            "sam_clip_object_id": 1,
+            "clip_track_id": "episode-001/block-0000/backward/sam-1",
+            "track_id": "episode-001/backward/track-0001",
+            "boundary_iou": null,
+            "association": "new_fragment",
+            "previous_track_id": null
+          },
+          "coffee capsule": {
+            "candidate_class_id": "episode-001/class-2",
+            "sam_clip_object_id": null,
+            "clip_track_id": null,
+            "track_id": null,
+            "boundary_iou": null,
+            "association": "missing_endpoint_detection"
+          }
+        }
+      },
+      "association_serial_after": {
+        "forward": 3,
+        "backward": 1
+      },
+      "endpoint_rgb_sha256": [
+        "2f29faf340a223de914b909f5c8c14f2ba0e11f70b33de6b87a2347302ad317e",
+        "a16392f5a45ae89afa47d71b17bd30f6ee6903edd07f93910f5d62bd927e1b41"
+      ],
+      "elapsed_seconds": 19.603573800006416,
+      "mask_npz_sha256": "cb7b3a4c04ecf83962354552d5080da13c592b63e216f5cc3949c3436670c3fd",
+      "frame_metadata_sha256": "08a63a808793ee22921092e175a2c4c4fb8771f90a8e91a7db77013ac607e539"
+    },
+    {
+      "episode_id": 1,
+      "split": "development",
+      "start_frame": 50,
+      "end_frame_exclusive": 100,
+      "counts": {
+        "source_frames": 50,
+        "detection_calls": 2,
+        "blocks": 1,
+        "sam_frame_direction_outputs": 100,
+        "sam_video_sessions": 2,
+        "sam_object_frame_predictions": 200,
+        "boundary_missing_endpoint_detection": 2,
+        "boundary_adjacent_mask_iou_link": 1,
+        "boundary_new_fragment": 3,
+        "mask_missing": 100,
+        "mask_predicted_nonempty": 200,
+        "bidirectional_comparable": 50,
+        "block_endpoint_anchor_comparable": 2,
+        "low_consistency_candidates": 50,
+        "block_endpoint_anchor_low": 2,
+        "propagation_only_comparable": 48,
+        "propagation_only_low": 48
+      },
+      "detections": {
+        "forward": [
+          {
+            "label": "robot gripper",
+            "raw_label": "robot gripper",
+            "score": 0.4544907808303833,
+            "box_xyxy": [
+              189.85879516601562,
+              0.08095264434814453,
+              455.7020568847656,
+              207.38543701171875
+            ]
+          },
+          {
+            "label": "robot gripper",
+            "raw_label": "robot gripper",
+            "score": 0.38987427949905396,
+            "box_xyxy": [
+              0.6647109985351562,
+              149.81422424316406,
+              171.52618408203125,
+              352.0868225097656
+            ]
+          },
+          {
+            "label": "robot gripper",
+            "raw_label": "robot gripper",
+            "score": 0.34325850009918213,
+            "box_xyxy": [
+              244.75083923339844,
+              111.97398376464844,
+              638.63134765625,
+              373.5109558105469
+            ]
+          }
+        ],
+        "backward": [
+          {
+            "label": "cup",
+            "raw_label": "cup",
+            "score": 0.3555995523929596,
+            "box_xyxy": [
+              440.1765441894531,
+              112.25143432617188,
+              523.1539916992188,
+              193.8524169921875
+            ]
+          },
+          {
+            "label": "robot gripper",
+            "raw_label": "robot gripper",
+            "score": 0.4149776101112366,
+            "box_xyxy": [
+              244.2225341796875,
+              168.54818725585938,
+              638.7816772460938,
+              344.3749694824219
+            ]
+          },
+          {
+            "label": "robot gripper",
+            "raw_label": "robot gripper",
+            "score": 0.4005269706249237,
+            "box_xyxy": [
+              189.72145080566406,
+              0.10833978652954102,
+              455.78009033203125,
+              206.217529296875
+            ]
+          },
+          {
+            "label": "robot gripper",
+            "raw_label": "robot gripper",
+            "score": 0.30530571937561035,
+            "box_xyxy": [
+              0.8521175384521484,
+              163.73240661621094,
+              227.499267578125,
+              354.86492919921875
+            ]
+          },
+          {
+            "label": "coffee capsule",
+            "raw_label": "coffee capsule",
+            "score": 0.46406885981559753,
+            "box_xyxy": [
+              439.94500732421875,
+              112.06007385253906,
+              523.2830810546875,
+              193.86279296875
+            ]
+          }
+        ]
+      },
+      "boundary_associations": {
+        "forward": {
+          "cup": {
+            "candidate_class_id": "episode-001/class-0",
+            "sam_clip_object_id": null,
+            "clip_track_id": null,
+            "track_id": null,
+            "boundary_iou": null,
+            "association": "missing_endpoint_detection"
+          },
+          "robot gripper": {
+            "candidate_class_id": "episode-001/class-1",
+            "sam_clip_object_id": 1,
+            "clip_track_id": "episode-001/block-0050/forward/sam-1",
+            "track_id": "episode-001/forward/track-0002",
+            "boundary_iou": 0.9880506806398847,
+            "association": "adjacent_mask_iou_link",
+            "previous_track_id": "episode-001/forward/track-0002"
+          },
+          "coffee capsule": {
+            "candidate_class_id": "episode-001/class-2",
+            "sam_clip_object_id": null,
+            "clip_track_id": null,
+            "track_id": null,
+            "boundary_iou": null,
+            "association": "missing_endpoint_detection"
+          }
+        },
+        "backward": {
+          "cup": {
+            "candidate_class_id": "episode-001/class-0",
+            "sam_clip_object_id": 1,
+            "clip_track_id": "episode-001/block-0050/backward/sam-1",
+            "track_id": "episode-001/backward/track-0002",
+            "boundary_iou": null,
+            "association": "new_fragment",
+            "previous_track_id": null
+          },
+          "robot gripper": {
+            "candidate_class_id": "episode-001/class-1",
+            "sam_clip_object_id": 2,
+            "clip_track_id": "episode-001/block-0050/backward/sam-2",
+            "track_id": "episode-001/backward/track-0003",
+            "boundary_iou": 0.0,
+            "association": "new_fragment",
+            "previous_track_id": "episode-001/backward/track-0001"
+          },
+          "coffee capsule": {
+            "candidate_class_id": "episode-001/class-2",
+            "sam_clip_object_id": 3,
+            "clip_track_id": "episode-001/block-0050/backward/sam-3",
+            "track_id": "episode-001/backward/track-0004",
+            "boundary_iou": null,
+            "association": "new_fragment",
+            "previous_track_id": null
+          }
+        }
+      },
+      "association_serial_after": {
+        "forward": 3,
+        "backward": 4
+      },
+      "endpoint_rgb_sha256": [
+        "92fac65e4d6d7ecfd7bc63377a8a041edddab07611d0643189294a6ee56bcdf3",
+        "08d3cf28cc94df160e21642604cacbc8c5c5520e3a4be834fb4f7c659a4712de"
+      ],
+      "elapsed_seconds": 18.322198699985165,
+      "mask_npz_sha256": "b76e80214ee618d7d84c53cdaea6c29a68d6cac2679497acc12e331e7e89e580",
+      "frame_metadata_sha256": "21d242d3dfc2d7b5d347a3f8ba31686fa863868a7a10b697abc52a583e594db5"
+    }
+  ],
+  "recovered_prefix_blocks": 0,
+  "new_execution_counts": {
+    "source_frames": 100,
+    "detection_calls": 4,
+    "blocks": 2,
+    "sam_frame_direction_outputs": 200,
+    "sam_video_sessions": 4,
+    "sam_object_frame_predictions": 400,
+    "boundary_new_fragment": 7,
+    "boundary_missing_endpoint_detection": 4,
+    "mask_predicted_nonempty": 400,
+    "mask_missing": 200,
+    "bidirectional_comparable": 100,
+    "block_endpoint_anchor_comparable": 4,
+    "propagation_only_comparable": 96,
+    "boundary_adjacent_mask_iou_link": 1,
+    "low_consistency_candidates": 50,
+    "block_endpoint_anchor_low": 2,
+    "propagation_only_low": 48
+  },
+  "recovery": {
+    "completed_units": []
+  },
+  "models": {
+    "grounding": {
+      "assets": {
+        "repo_id": "IDEA-Research/grounding-dino-tiny",
+        "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+        "license": "apache-2.0",
+        "files": [
+          {
+            "path": "README.md",
+            "size_bytes": 2580,
+            "sha256": "cf46f74c7b6850f1d5cbe406028324d8798148726016d46a69a365b4a2d3e89f"
+          },
+          {
+            "path": "added_tokens.json",
+            "size_bytes": 82,
+            "sha256": "909e96cb32d92ce728a01bc99850cbba26196d74115c17ebeb019275412588f2"
+          },
+          {
+            "path": "config.json",
+            "size_bytes": 1644,
+            "sha256": "eec82c5ab66e16df12a9a212e68ac011779927c2536cf9078658e35d85f0c67a"
+          },
+          {
+            "path": "model.safetensors",
+            "size_bytes": 689359096,
+            "sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3"
+          },
+          {
+            "path": "preprocessor_config.json",
+            "size_bytes": 457,
+            "sha256": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60"
+          },
+          {
+            "path": "special_tokens_map.json",
+            "size_bytes": 125,
+            "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3"
+          },
+          {
+            "path": "tokenizer.json",
+            "size_bytes": 711396,
+            "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+          },
+          {
+            "path": "tokenizer_config.json",
+            "size_bytes": 1237,
+            "sha256": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56"
+          },
+          {
+            "path": "vocab.txt",
+            "size_bytes": 231508,
+            "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+          }
+        ]
+      },
+      "transformers": "4.57.6",
+      "torch": "2.11.0+cu128",
+      "device": "cuda",
+      "dtype": "float32",
+      "attention": "eager",
+      "seed": 20261212,
+      "cuda_runtime": "12.8",
+      "gpu_name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "implementation": "Hugging Face Transformers GroundingDINO, explicit dense-run CUDA/CPU override"
+    },
+    "sam2": {
+      "model_id": "facebook/sam2.1-hiera-tiny",
+      "revision": "de431c4043854a71d8101e17995dfe596bf101a5",
+      "files": [
+        {
+          "path": "config.json",
+          "size_bytes": 5695,
+          "sha256": "860aff9751b139d83a4ad7df1e5535416fded533e0ead02625edbefcb9953cce",
+          "git_blob_sha1": "e8fa1e6d6d31299bba32d2f5759c2d156c8a6bd1"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size_bytes": 683,
+          "sha256": "6ebf229ee259368ce4a8d4f2fe893a72b053023710853e257253939e601f583d",
+          "git_blob_sha1": "8499e53cb79bf1786a890021550e6994b9808f39"
+        },
+        {
+          "path": "processor_config.json",
+          "size_bytes": 95,
+          "sha256": "f8a68e865cfad115c1c2763f3d93eca7b1c622da06da2a9273eb437fb2389b6d",
+          "git_blob_sha1": "7556f607c3581a19f545de09d8b3fc98502b9f36"
+        },
+        {
+          "path": "video_preprocessor_config.json",
+          "size_bytes": 705,
+          "sha256": "9fccfe5f464ec38c2f236d0e6a68e95511c80c22132fc2fa4b9f7b65f24fad95",
+          "git_blob_sha1": "aceb9b5b612e726cea11ae4db21c0964629aac3a"
+        },
+        {
+          "path": "model.safetensors",
+          "size_bytes": 155908064,
+          "sha256": "48c14467e5cf9e51870511feb72c89688e82dd74523142c0538b663e193ac2a7",
+          "git_blob_sha1": "09816a33e15303d7936f39a452e297af96c491fe"
+        }
+      ],
+      "implementation": "Hugging Face Transformers Sam2VideoModel; not native facebookresearch/sam2 runtime",
+      "transformers": "4.57.6",
+      "torch": "2.11.0+cu128",
+      "device": "cuda",
+      "dtype": "torch.bfloat16",
+      "cuda_runtime": "12.8",
+      "gpu_name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "attention": "eager",
+      "seed": 20261212,
+      "threads": 2,
+      "maximum_block_frames": 64,
+      "inference_state_device": "cpu",
+      "video_storage_device": "cpu",
+      "processing_device": "cpu",
+      "max_vision_features_cache_size": 1,
+      "session_scope": "fresh session for each contiguous block and direction",
+      "mask_rule": "postprocessed logit > 0"
+    }
+  },
+  "model_load_seconds": 4.644213799998397,
+  "elapsed_seconds": 64.80129549998674,
+  "peak_gpu_allocated_bytes": 2170684928,
+  "peak_gpu_reserved_bytes": 4800380928,
+  "human_review": "pending",
+  "source_mask_accuracy": null,
+  "tracking_identity": "SAM clip IDs plus frozen same-class adjacent endpoint mask IoU association, not semantic instance GT",
+  "limitations": [
+    "At most one detected candidate per class and direction; the gripper class does not identify both arms.",
+    "A fresh memory session is used per fifty-frame block/direction; missing or low-IoU boundary association starts a new fragment.",
+    "Forward/backward consistency is agreement, not independent mask accuracy.",
+    "All source frames have explicit predicted/missing rows; this does not imply every class was detected on every frame."
+  ],
+  "original_data_deleted": 0
+}

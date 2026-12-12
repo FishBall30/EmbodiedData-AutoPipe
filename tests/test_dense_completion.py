@@ -4,6 +4,7 @@ from copy import deepcopy
 import json
 from pathlib import Path
 import sys
+import subprocess
 import tempfile
 import types
 import unittest
@@ -14,8 +15,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src'))
 from embodied_data.dense_tracking import chunk_ranges, binary_iou, track_chunk, BoundaryAssociator, summarize_frames, pack_masks, LABELS
 from embodied_data.segment_frames import build_segment_plan
-from embodied_data.incremental_outputs import atomic_json, commit_unit, verify_unit, recover_prefix
+from embodied_data.incremental_outputs import atomic_json, commit_unit, verify_unit, recover_prefix, observe_prefix, trusted_recovery_observation
 from embodied_data.dense_source import iter_coffee_chunks
+from embodied_data.semantic_quality import signal_consistency
 
 
 def detection(label='cup', box=None):
@@ -198,7 +200,8 @@ class IncrementalRecoveryTests(unittest.TestCase):
             one = source / 'one'; one.mkdir(); atomic_json(one / 'raw.json', {'valid': False, 'raw': 'malformed model result'})
             commit_unit(one)
             two = source / 'two'; two.mkdir(); (two / 'raw.json.writing').write_bytes(b'partial')
-            result = recover_prefix(source, output, ['one', 'two'], identity, owner_alive=lambda _: False)
+            anchor = observe_prefix(source, ['one', 'two'], identity, owner_alive=lambda _: False)
+            result = recover_prefix(source, output, ['one', 'two'], identity, owner_alive=lambda _: False, anchored_observation=anchor)
             self.assertEqual(result['completed_units'], ['one'])
             self.assertEqual((output / 'one/raw.json').read_bytes(), (one / 'raw.json').read_bytes())
             self.assertFalse((output / 'two').exists())
@@ -217,15 +220,15 @@ class IncrementalRecoveryTests(unittest.TestCase):
     def test_live_owner_and_nonprefix_history_rejected(self):
         with tempfile.TemporaryDirectory() as temp:
             source, output, identity = self.fixture(Path(temp))
-            with self.assertRaises(ValueError): recover_prefix(source, output, [], identity, owner_alive=lambda _: True)
+            with self.assertRaises(ValueError): recover_prefix(source, output, [], identity, owner_alive=lambda _: True, anchored_observation={})
             two = source / 'two'; two.mkdir(); (two / 'raw').write_text('done'); commit_unit(two)
-            with self.assertRaises(ValueError): recover_prefix(source, output, ['one', 'two'], identity, owner_alive=lambda _: False)
+            with self.assertRaises(ValueError): recover_prefix(source, output, ['one', 'two'], identity, owner_alive=lambda _: False, anchored_observation={})
 
     def test_changed_source_identity_and_path_escape_rejected(self):
         with tempfile.TemporaryDirectory() as temp:
             source, output, identity = self.fixture(Path(temp))
-            with self.assertRaises(ValueError): recover_prefix(source, output, [], {'model': 'different'}, owner_alive=lambda _: False)
-            with self.assertRaises(ValueError): recover_prefix(source, output, ['../escape'], identity, owner_alive=lambda _: False)
+            with self.assertRaises(ValueError): recover_prefix(source, output, [], {'model': 'different'}, owner_alive=lambda _: False, anchored_observation={})
+            with self.assertRaises(ValueError): recover_prefix(source, output, ['../escape'], identity, owner_alive=lambda _: False, anchored_observation={})
 
     def test_atomic_immutable_output_cannot_be_replaced(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -237,7 +240,53 @@ class IncrementalRecoveryTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             source, output, identity = self.fixture(Path(temp))
             p = source / 'unknown'; p.mkdir(); (p / 'raw').write_text('done'); commit_unit(p)
-            with self.assertRaises(ValueError): recover_prefix(source, output, [], identity, owner_alive=lambda _: False)
+            with self.assertRaises(ValueError): recover_prefix(source, output, [], identity, owner_alive=lambda _: False, anchored_observation={})
+
+    def test_rehashing_changed_raw_and_marker_still_fails_external_anchor(self):
+        with tempfile.TemporaryDirectory() as temp:
+            source, output, identity = self.fixture(Path(temp))
+            unit = source / 'one'; unit.mkdir(); atomic_json(unit / 'raw.json', {'valid': False}); commit_unit(unit)
+            anchor = observe_prefix(source, ['one'], identity, owner_alive=lambda _: False)
+            atomic_json(unit / 'raw.json', {'valid': True}, replace=True)
+            from embodied_data.incremental_outputs import unit_files
+            atomic_json(unit / 'complete.json', {'files_sha256': unit_files(unit)}, replace=True)
+            verify_unit(unit)  # self-consistent forged cache is not the external anchor.
+            with self.assertRaisesRegex(ValueError, 'externally committed'):
+                recover_prefix(source, output, ['one'], identity, owner_alive=lambda _: False, anchored_observation=anchor)
+
+    def test_real_git_blob_gate_rejects_dirty_observation(self):
+        with tempfile.TemporaryDirectory() as temp:
+            repo = Path(temp); path = repo / 'reports/runs/control/observation.json'; path.parent.mkdir(parents=True)
+            obj = {'schema_version': 'stopped-model-prefix-v1', 'output_owner_observed_dead': True,
+                   'recorder_owner_observed_dead': True, 'prefix': {'explicit_synthetic_fixture': True}}
+            atomic_json(path, obj)
+            commands = [['init', '-q'], ['config', 'user.name', 'Synthetic fixture'], ['config', 'user.email', 'fixture@example.invalid'],
+                        ['add', 'reports'], ['commit', '-qm', 'synthetic recovery anchor']]
+            for args in commands: subprocess.run(['git', *args], cwd=repo, check=True, capture_output=True)
+            # Git normalizes line endings; these fixture bytes intentionally use LF.
+            self.assertEqual(trusted_recovery_observation(path, repo), obj['prefix'])
+            obj['prefix']['explicit_synthetic_fixture'] = False; atomic_json(path, obj, replace=True)
+            with self.assertRaisesRegex(ValueError, 'committed Git blob'): trusted_recovery_observation(path, repo)
+
+
+class SignalBridgeConsistencyTests(unittest.TestCase):
+    def test_uses_all_state_rows_between_actual_selected_frames(self):
+        state = np.zeros((7, 14)); state[3, 6] = .2
+        # The peak is not among frame inputs 1,2,5, but is in the actual interval.
+        semantic = {'segments': [{'start_frame': 0, 'end_frame': 2, 'gripper': 'changing'}]}
+        checked = signal_consistency(semantic, state, [1, 2, 5], change_threshold=.1)
+        self.assertEqual(checked[0]['status'], 'candidate_consistent')
+        self.assertEqual(checked[0]['native_gripper_range'], .2)
+        self.assertIsNone(checked[0]['physical_grasp_truth'])
+
+    def test_open_closed_empty_and_constant_changing_have_distinct_status(self):
+        state = np.zeros((7, 14))
+        semantic = {'segments': [{'start_frame': 0, 'end_frame': 1, 'gripper': 'open'},
+                                 {'start_frame': 0, 'end_frame': 1, 'gripper': 'closed'},
+                                 {'start_frame': 1, 'end_frame': 1, 'gripper': 'changing'},
+                                 {'start_frame': 0, 'end_frame': 2, 'gripper': 'changing'}]}
+        checked = signal_consistency(semantic, state, [1, 2, 5], change_threshold=.1)
+        self.assertEqual([r['status'] for r in checked], ['not_evaluable', 'not_evaluable', 'not_evaluable', 'candidate_conflict'])
 
 
 class SourcePTSControls(unittest.TestCase):

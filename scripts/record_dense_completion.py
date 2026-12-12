@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import importlib.metadata
 import json
+import os
 from pathlib import Path
 import platform
 import re
@@ -45,9 +46,11 @@ def main():
     parser.add_argument('--signal-run', type=Path)
     parser.add_argument('--prepare-run', type=Path)
     parser.add_argument('--resume-from', type=Path, help='Stopped raw output path, not a report directory')
+    parser.add_argument('--recovery-observation', type=Path, help='Committed observation created after original owner exited')
     parser.add_argument('--timeout-seconds', type=int, default=172800)
     parser.add_argument('--allow-dirty', action='store_true', help='Controls only; archives source snapshot')
     args = parser.parse_args()
+    if bool(args.resume_from) != bool(args.recovery_observation): parser.error('resume path and committed observation are required together')
     if not 60 <= args.timeout_seconds <= 172800: parser.error('bounded 60..172800 second job required')
     gpu_phase = args.phase in ('dense_probe', 'dense', 'vlm_probe', 'vlm')
     if gpu_phase and args.gpu_python is None: parser.error('explicit GPU interpreter required')
@@ -64,6 +67,7 @@ def main():
         for name, data in sources().items():
             path = report / 'source_snapshot' / name; path.parent.mkdir(parents=True, exist_ok=True); path.write_bytes(data)
     record = {'schema_version': 1, 'status': 'running', 'started_at': now(), 'phase': args.phase,
+        'record_owner_pid': os.getpid(),
         'code_commit': git('rev-parse', 'HEAD'), 'working_tree_clean': not dirty, 'source_manifest': 'source_manifest.json',
         'source_snapshot': 'source_snapshot' if dirty else None, 'fresh_code_checkout': False,
         'environment': {'python': sys.version, 'platform': platform.platform(), 'packages': {d.metadata['Name']: d.version for d in importlib.metadata.distributions()}},
@@ -106,7 +110,7 @@ def main():
             if args.phase.endswith('_probe'): command.append('--probe')
             if args.resume_from:
                 if not gpu_phase: raise ValueError('only model phases support exact-prefix recovery')
-                command += ['--resume-from', args.resume_from.resolve()]
+                command += ['--resume-from', args.resume_from.resolve(), '--recovery-observation', args.recovery_observation.resolve()]
             if gpu_phase:
                 step('model_environment', [args.gpu_python.resolve(), '-m', 'pip', 'list', '--format=json'], timeout=120)
             record['planned_raw_output'] = raw_output.relative_to(ROOT).as_posix()

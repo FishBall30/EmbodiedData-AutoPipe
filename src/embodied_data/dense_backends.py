@@ -49,6 +49,7 @@ class DenseGroundingDetector:
         self.model = checked_load(AutoModelForZeroShotObjectDetection, self.directory, torch.float32).to(device).eval().requires_grad_(False)
         self._metadata = {'assets': self.assets, 'transformers': transformers.__version__, 'torch': torch.__version__,
             'device': device, 'dtype': 'float32', 'attention': 'eager', 'seed': 20261212,
+            'cuda_runtime': torch.version.cuda, 'gpu_name': torch.cuda.get_device_name(0) if device == 'cuda' else None,
             'implementation': 'Hugging Face Transformers GroundingDINO, explicit dense-run CUDA/CPU override'}
 
     def metadata(self): return copy.deepcopy(self._metadata)
@@ -99,6 +100,7 @@ class DenseSam2Tracker:
         self._metadata = {'model_id': MODEL_ID, 'revision': REVISION, 'files': self.assets,
             'implementation': 'Hugging Face Transformers Sam2VideoModel; not native facebookresearch/sam2 runtime',
             'transformers': transformers.__version__, 'torch': torch.__version__, 'device': device, 'dtype': str(self.dtype),
+            'cuda_runtime': torch.version.cuda, 'gpu_name': torch.cuda.get_device_name(0) if device == 'cuda' else None,
             'attention': 'eager', 'seed': 20261212, 'threads': 2, 'maximum_block_frames': 64,
             'inference_state_device': 'cpu', 'video_storage_device': 'cpu', 'processing_device': 'cpu',
             'max_vision_features_cache_size': 1, 'session_scope': 'fresh session for each contiguous block and direction',

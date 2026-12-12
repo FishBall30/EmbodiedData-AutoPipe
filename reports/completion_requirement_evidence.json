@@ -104,8 +104,8 @@
               "description": "Explicit frame/class/direction status and same-class boundary IoU association"
             },
             {
-              "path": "reports/runs/dense-completion-development-v2/run.json",
-              "description": "338 real CPU checks; new model inference not executed"
+              "path": "reports/runs/dense-completion-development-v3/run.json",
+              "description": "342 real CPU checks; new model inference not executed"
             }
           ]
         }

@@ -16,6 +16,7 @@
   "grounding_dtype": "float32",
   "segment_selection": {"maximum_per_episode": 2, "method": "SHA256(seed:episode:segment_index:start:end)", "selection_before_inference": true},
   "vlm": {"maximum_new_tokens": 640, "max_pixels_per_frame": 200704, "do_sample": false},
+  "signal_consistency": {"native_change_threshold": 0.1, "gripper_channels": [6, 13], "scope": "changing claim only; open/closed/contact physically uncalibrated"},
   "human_review": "pending",
   "physical_open_closed_calibration": null,
   "semantic_action_ground_truth": null,

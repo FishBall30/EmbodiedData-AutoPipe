@@ -15,7 +15,7 @@ from embodied_data.completion_io import local_directory, write_json, seal
 from embodied_data.coffee_source import load_coffee_tables, episode_splits
 from embodied_data.dense_source import iter_coffee_chunks
 from embodied_data.dense_tracking import BoundaryAssociator, track_chunk, summarize_frames, pack_masks, DIRECTIONS
-from embodied_data.incremental_outputs import atomic_json, commit_unit, verify_unit, recover_prefix
+from embodied_data.incremental_outputs import atomic_json, commit_unit, verify_unit, recover_prefix, trusted_recovery_observation
 from bounded_process import active_process
 
 
@@ -25,7 +25,9 @@ def main():
     parser.add_argument('--device', choices=('cuda', 'cpu'), default='cuda')
     parser.add_argument('--probe', action='store_true', help='First two blocks of the smallest development episode only')
     parser.add_argument('--resume-from', type=Path, help='Separate stopped run output; exact completed prefix only')
+    parser.add_argument('--recovery-observation', type=Path, help='Committed stopped-prefix observation required for recovery')
     args = parser.parse_args()
+    if bool(args.resume_from) != bool(args.recovery_observation): parser.error('resume path and committed observation are required together')
     # Remove potential service credentials without reading or printing values.
     for name in tuple(os.environ):
         if any(tag in name.upper() for tag in ('API_KEY', 'TOKEN', 'SECRET', 'ANTHROPIC', 'OPENAI')):
@@ -44,15 +46,15 @@ def main():
     started = time.perf_counter()
     detector, tracker = DenseGroundingDetector(args.device), DenseSam2Tracker(args.device)
     expected_units = [f'episode-{eid:03d}/block-{start:04d}' for eid in episodes for start in (range(0, 100, 50) if args.probe else range(0, 1100, 50))]
-    source_files = ['scripts/run_dense_coffee.py', 'src/embodied_data/dense_tracking.py', 'src/embodied_data/dense_backends.py',
-                    'src/embodied_data/dense_source.py', 'src/embodied_data/coffee_source.py', 'src/embodied_data/incremental_outputs.py',
-                    'src/embodied_data/sam2_backend.py', 'src/embodied_data/vision_backends.py', 'src/embodied_data/interview_algorithms.py']
+    source_files = ['scripts/run_dense_coffee.py', 'scripts/bounded_process.py'] + sorted(
+        p.relative_to(ROOT).as_posix() for p in (ROOT / 'src/embodied_data').glob('*.py'))
     identity = {'config_sha256': config_hash, 'source': before, 'expected_units': expected_units,
                 'models': {'grounding': detector.metadata(), 'sam2': tracker.metadata()},
                 'source_files_sha256': {name: sha256(ROOT / name) for name in source_files}}
     atomic_json(output / 'execution_identity.json', identity)
     atomic_json(output / 'owner.json', {'pid': os.getpid()})
-    recovery = recover_prefix(local_directory(args.resume_from), output, expected_units, identity, owner_alive=active_process) if args.resume_from else {'completed_units': []}
+    recovery = recover_prefix(local_directory(args.resume_from), output, expected_units, identity, owner_alive=active_process,
+                              anchored_observation=trusted_recovery_observation(args.recovery_observation, ROOT)) if args.resume_from else {'completed_units': []}
     atomic_json(output / 'recovery.json', recovery)
     if args.device == 'cuda':
         torch.cuda.synchronize(); torch.cuda.reset_peak_memory_stats()
@@ -89,7 +91,8 @@ def main():
         atomic_json(folder / 'frames.json', rows)
         counts = Counter(source_frames=len(frames), detection_calls=2, blocks=1)
         for direction in DIRECTIONS:
-            counts['sam_frame_direction_calls'] += tracked['calls'][direction]['model_frames']
+            counts['sam_frame_direction_outputs'] += tracked['calls'][direction]['model_frames']
+            counts['sam_video_sessions'] += int(tracked['calls'][direction]['active_objects'] > 0)
             counts['sam_object_frame_predictions'] += tracked['calls'][direction]['active_objects'] * tracked['calls'][direction]['model_frames']
             counts.update('boundary_' + row['association'] for row in links[direction].values())
         for row in rows:

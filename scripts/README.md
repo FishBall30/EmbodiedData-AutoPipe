@@ -1,5 +1,7 @@
 # 运行入口与历史记录
 
+新增只读CPU入口`render_dense_bridge.py`核验已提交dense/prepare/VLM receipt和固定示例字节；不调用模型。预览与全量门禁、隐藏启动/恢复合同见[展示交接](../docs/dense_reporting_and_launch.md)。正式图仍等待55,000帧实际完成。
+
 ## 补全阶段的新入口
 
 完整命令、资源与面试原理见 [completion_walkthrough.md](../docs/completion_walkthrough.md)。以下脚本均已落盘；实验是否完成、模型输出是否有效，以实际run的状态和指标分别判断。

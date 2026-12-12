@@ -2,7 +2,7 @@
 
 ## 新增逐帧与信号段桥接：代码和 CPU 检查阶段
 
-原文“每帧 Mask”和“信号分段后抽起/中/止帧送入 VLM”正在独立补全，旧 250 帧/50 次模型结果继续保留。新增有界 50 帧块的双向 SAM2、真实 clip/跨块候选 track ID、每帧缺失状态、原子完成单元与中断前缀恢复；所有信号段生成来源清单，再预固定每集最多两段实际图像输入。当前 [342 项 CPU 检查](reports/runs/dense-completion-development-v3/run.json) 已通过，**不代表新增 55,000 帧或约 100 次 VLM 已运行**。固定 development 100 帧的 [CUDA 探针](reports/runs/dense-gpu-probe-v1/run.json)现已实际通过，81.737 秒，完整逐帧和段桥接仍待串行运行。接口、索引、关联、恢复与追问见[新增阶段教程](docs/dense_completion_walkthrough.md)及[阶段实验记录](docs/experiments/2026-12-12-dense-bridge.md)。以下数字属于先前已提交的稀疏/条件几何实验。
+原文“每帧 Mask”和“信号分段后抽起/中/止帧送入 VLM”正在独立补全，旧 250 帧/50 次模型结果继续保留。有界50帧双向SAM2、clip/跨块候选track ID、显式缺失和原子前缀恢复已通过[342项CPU检查](reports/runs/dense-completion-development-v3/run.json)，固定dev 100帧的[CUDA探针](reports/runs/dense-gpu-probe-v1/run.json)已实际运行81.737秒；**完整55,000帧尚待GPU串行窗口**。信号桥接[正式100次调用](reports/runs/segment-vlm-formal-v1/run.json)已完成：覆盖预声明100/1,925段，300次图引用对应299张唯一源图，严格合同有效4/100，96次失败保留；8个有效输出段均不可作物理信号判定，不能声称全部段语义完成。接口、恢复与追问见[阶段教程](docs/dense_completion_walkthrough.md)、[实验记录](docs/experiments/2026-12-12-dense-bridge.md)及[固定展示/隐藏启动](docs/dense_reporting_and_launch.md)。以下数字属于先前已提交的稀疏/条件几何实验。
 
 ## 原规划 Day8–9 补全阶段：真实数据与多模型流水线
 

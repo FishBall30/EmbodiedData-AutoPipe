@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "source": "coffee",
+  "episodes": 50,
+  "source_frames": 55000,
+  "block_frames": 50,
+  "directions": ["forward", "backward"],
+  "grounding_text": "cup. robot gripper. coffee capsule.",
+  "grounding_box_threshold": 0.3,
+  "grounding_text_threshold": 0.25,
+  "grounding_nms_iou": 0.5,
+  "boundary_association_iou": 0.1,
+  "tracking_bidirectional_iou_warning": 0.3,
+  "seed": 20261212,
+  "sam_dtype_cuda": "bfloat16",
+  "grounding_dtype": "float32",
+  "segment_selection": {"maximum_per_episode": 2, "method": "SHA256(seed:episode:segment_index:start:end)", "selection_before_inference": true},
+  "vlm": {"maximum_new_tokens": 640, "max_pixels_per_frame": 200704, "do_sample": false},
+  "human_review": "pending",
+  "physical_open_closed_calibration": null,
+  "semantic_action_ground_truth": null,
+  "original_data_deleted": 0
+}

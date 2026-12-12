@@ -1,5 +1,9 @@
 # EmbodiedData-AutoPipe
 
+## 新增逐帧与信号段桥接：代码和 CPU 检查阶段
+
+原文“每帧 Mask”和“信号分段后抽起/中/止帧送入 VLM”正在独立补全，旧 250 帧/50 次模型结果继续保留。新增有界 50 帧块的双向 SAM2、真实 clip/跨块候选 track ID、每帧缺失状态、原子完成单元与中断前缀恢复；所有信号段生成来源清单，再预固定每集最多两段实际图像输入。当前 [338 项 CPU 检查](reports/runs/dense-completion-development-v2/run.json) 已通过，**不代表新增 55,000 帧或约 100 次 VLM 已运行**。接口、索引、关联、恢复与追问见[新增阶段教程](docs/dense_completion_walkthrough.md)。以下数字属于先前已提交的稀疏/条件几何实验。
+
 ## 原规划 Day8–9 补全阶段：真实数据与多模型流水线
 
 2026-12-12已完成这轮可执行模型、信号与分析实验：真实 ALOHA coffee 50集、55,000帧完整解码，固定每集5帧、共250帧实际运行 GroundingDINO→SAM2、相对深度及DINOv2；50集各一次本机Qwen-VL；完整状态序列自动分割；另以独立BOP数据做条件几何评价。范围和阈值见[冻结协议](docs/completion_scope.md)，真实结果及失败见[实验记录](docs/experiments/2026-12-12-completion.md)。**这不代表全部模型效果良好，也不代表人工标注与coffee物理标定已补齐。**

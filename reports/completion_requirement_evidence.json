@@ -74,7 +74,8 @@
         "At most one candidate per class; one gripper candidate does not cover both arms or prove persistent instance identity.",
         "Anchor and propagation-only comparisons are separate; consistency is not independent mask accuracy.",
         "Coffee pixel GT and human acceptance remain pending.",
-        "Final masks support independent bidirectional IoU; pre-reprompt masks were not separately archived, so redetection audit verifies saved-IoU threshold flags only."
+        "Final masks support independent bidirectional IoU; pre-reprompt masks were not separately archived, so redetection audit verifies saved-IoU threshold flags only.",
+        "The preserved 250-frame run is sparse, not every-frame coverage; the new dense-frame model experiment is pending."
       ],
       "denominators": {
         "masks": 1390,
@@ -93,6 +94,20 @@
         {
           "name": "independent coffee mask/human acceptance",
           "status": "human_pending"
+        },
+        {
+          "name": "all 55000 source frames with bounded bidirectional tracking and actual clip/boundary track IDs",
+          "status": "implemented_not_run",
+          "evidence": [
+            {
+              "path": "src/embodied_data/dense_tracking.py",
+              "description": "Explicit frame/class/direction status and same-class boundary IoU association"
+            },
+            {
+              "path": "reports/runs/dense-completion-development-v2/run.json",
+              "description": "338 real CPU checks; new model inference not executed"
+            }
+          ]
         }
       ]
     },
@@ -233,7 +248,8 @@
         "Local inference replaces the original external API; no API service claim.",
         "Valid JSON is format compliance, not semantic accuracy.",
         "Five sparse samples cannot establish unobserved transition times; task/relations/materials remain model candidates.",
-        "No code-fence stripping, model-output repair or test-prompt tuning."
+        "No code-fence stripping, model-output repair or test-prompt tuning.",
+        "The old signal segmentation and five-frame VLM runs are separate; the new signal-derived image bridge model experiment is pending."
       ],
       "denominators": {
         "attempts": 50,
@@ -276,6 +292,20 @@
         {
           "name": "independent semantic atomic-action boundary accuracy",
           "status": "blocked_input"
+        },
+        {
+          "name": "signal candidate start/middle/end source images actually consumed by local VLM",
+          "status": "implemented_not_run",
+          "evidence": [
+            {
+              "path": "scripts/prepare_segment_keyframes.py",
+              "description": "Frozen per-episode selection and actual source RGB/PTS extraction"
+            },
+            {
+              "path": "scripts/run_segment_vlm.py",
+              "description": "Strict input-bound local model bridge with raw-call preservation"
+            }
+          ]
         }
       ]
     },

@@ -1,0 +1,62 @@
+{
+  "schema_version": "signal-keyframes-v1",
+  "seed": 20261212,
+  "maximum_segments_per_episode": 2,
+  "selection_method": "smallest SHA256(seed:episode:segment_index:start:end) per episode before model inference",
+  "episodes": 50,
+  "candidate_segments": 1925,
+  "selected_segments": 100,
+  "unselected_status": "not annotated by this VLM run",
+  "source": {
+    "repo_id": "lerobot/aloha_static_coffee",
+    "revision": "b144896feb1f37398a862927b22cd3abdf005a6b",
+    "license": "mit",
+    "files": [
+      {
+        "path": "README.md",
+        "size_bytes": 6505,
+        "sha256": "da783ef780c38b7a85c85db2a03dad304adfcd1de48b69b0618cf1eeab4024c8"
+      },
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size_bytes": 3328560,
+        "sha256": "ed62be90cd794f6672b26485be2b01af47409ba4cd31042fe261ddc79090bcc1"
+      },
+      {
+        "path": "meta/episodes/chunk-000/file-000.parquet",
+        "size_bytes": 130265,
+        "sha256": "171893969f80829430ee6e91c4a92a0a07cb2ebf57ae14a93bc103eaf91a2524"
+      },
+      {
+        "path": "meta/info.json",
+        "size_bytes": 4481,
+        "sha256": "b01266672ae75793cfc0ad4d769ae8601a194ec009b0cac4b443df70b517757e"
+      },
+      {
+        "path": "meta/stats.json",
+        "size_bytes": 13071,
+        "sha256": "af2a2878202a471d947001071891eb4659e2a53ebccc6c28ca78a94793dbcded"
+      },
+      {
+        "path": "meta/tasks.parquet",
+        "size_bytes": 2819,
+        "sha256": "47a2c7bbf780465f2486ce35f44f9b2e6be23d4c58c6798b09d753b7f581a74c"
+      },
+      {
+        "path": "videos/observation.images.cam_high/chunk-000/file-000.mp4",
+        "size_bytes": 502453985,
+        "sha256": "ee637bd6e56353ecc762bc7408f76c430674b0536e5a0a2eb51bf4e3640942f0"
+      }
+    ]
+  },
+  "signal_run_sha256": "a6b80ec4636bc6ca1d1b4cad3c439a42d36ca1649873de2ac7424be4254c0873",
+  "signal_code_commit": "2bfe0d7301b99b493289e2cb4e157acc044920f8",
+  "config_sha256": "6d7dcf2c07422c17558804820e2a75ed02362b8876de35257c0c76c4dc790c41",
+  "source_decoded_frames": 55000,
+  "selected_unique_images": 299,
+  "human_review": "pending",
+  "semantic_truth": null,
+  "status": "completed",
+  "plan_sha256": "dc21a8b58491b95ae0bc324a76755a42f37a4ecbf8f8a88af6c9adac7143e664",
+  "scope": "all signal candidate bounds; at most two fixed selected segments per episode for actual start/middle/end frame input"
+}

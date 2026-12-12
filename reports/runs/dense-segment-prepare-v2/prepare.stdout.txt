@@ -1,0 +1,1 @@
+{"status": "completed", "episodes": 50, "candidate_segments": 1925, "selected_segments": 100, "selected_unique_images": 299}

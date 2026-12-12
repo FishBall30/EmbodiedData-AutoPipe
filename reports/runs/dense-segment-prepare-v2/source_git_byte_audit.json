@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "scope": "Read-only byte audit after completed CPU prepare v2; original run and streams unmodified",
+  "code_commit": "0fcdbef5e527cbd019f9742123767e494dbdae56",
+  "source_file_count": 153,
+  "source_git_byte_mismatches": [
+    {
+      "path": "README.md",
+      "recorded_worktree_sha256": "28617a49b35ba463f085c6df8d2bcb822a2f6ffd28f2e5367a82a07008b772cb",
+      "git_blob_sha256": "c542efefb777f481277813188c2d7edd2f59b241acd531b9d81cc7c97bc0e676",
+      "only_crlf_vs_lf": true
+    }
+  ],
+  "interpretation": "README-only line endings differ from Git; no executable source or config difference. Preserve this actual run; normalize local README and repeat CPU preparation under exact Git bytes before model execution."
+}

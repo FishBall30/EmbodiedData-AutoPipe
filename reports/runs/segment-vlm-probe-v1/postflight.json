@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-12-12T12:00:46.133414+08:00",
+  "scope": "Owned-process cleanup and actual probe observation; no repair, retry or full-run claim",
+  "owned_pid_alive": {
+    "2924": false,
+    "32460": false,
+    "41868": false,
+    "44744": false,
+    "47256": false
+  },
+  "job_cleanup_success": [
+    true,
+    true
+  ],
+  "gpu_query_stdout": "postflight.nvidia-smi.stdout.txt",
+  "gpu_query_stdout_sha256": "dff261f687567fb2ecbad0c06bc9bfa0c6178c5d12af097494e96c067b4102a3",
+  "gpu_released_to_agent_owner": true,
+  "probe_calls": 1,
+  "strict_valid": 0,
+  "observed_generate_seconds": 10.867372600012459,
+  "projection_100_calls_seconds_at_one_probe_rate": 1086.7372600012459,
+  "projection_limit": "One development call only; output lengths vary. Excludes model loading, repeated asset verification and I/O.",
+  "source_git_blob_checks": 154,
+  "source_git_byte_mismatches": [],
+  "original_stream_sha256_verified": true,
+  "selected_output_diagnostic": {
+    "json_syntax_valid": true,
+    "objects_declared": [
+      "cup"
+    ],
+    "relation_targets": [
+      "table"
+    ],
+    "strict_contract_failure": "relation references undeclared object table; no repair or invented table object was performed",
+    "semantic_ground_truth": null
+  }
+}

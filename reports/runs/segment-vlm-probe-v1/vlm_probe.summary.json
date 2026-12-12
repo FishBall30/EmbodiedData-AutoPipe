@@ -1,0 +1,1710 @@
+{
+  "status": "completed",
+  "probe": true,
+  "plan_sha256": "b4be89b4165ffde2fc7bacac828c56b3f69b41c8056fb3e5c1ac35580bee4959",
+  "prepared_artifacts": [
+    {
+      "path": "episode-000/frame-0471.png",
+      "sha256": "3bdd3cea33758cd273d203dc4fc572821082bb15e20622886b6dfce17d34191e",
+      "size_bytes": 203721
+    },
+    {
+      "path": "episode-000/frame-0504.png",
+      "sha256": "3d0a0ee5a885172ade3d23ff90ea1a956993bed5df43facb653fa99d3c074b59",
+      "size_bytes": 202161
+    },
+    {
+      "path": "episode-000/frame-0538.png",
+      "sha256": "4674039706ba5cbc8ee3dc5fc85b322b3fddf997d5cc84aa73202bbe3ceb00d4",
+      "size_bytes": 203445
+    },
+    {
+      "path": "episode-000/frame-0840.png",
+      "sha256": "d1559dfaadddebb4f209dbd452927f2b8f68eaf6331c8a1c578c9b22a755b68c",
+      "size_bytes": 188157
+    },
+    {
+      "path": "episode-000/frame-0849.png",
+      "sha256": "957c4b3c70cb4cb8da4522df6f4b3317bd0a1df017a72eaa1e61d39075ab067a",
+      "size_bytes": 189388
+    },
+    {
+      "path": "episode-000/frame-0858.png",
+      "sha256": "f28080ad893a556151ff3d2dc79a6a710a8b85fcde9b708f1f9a3cdff83be888",
+      "size_bytes": 191880
+    },
+    {
+      "path": "episode-001/frame-0015.png",
+      "sha256": "931e603cb7aa0a2bbbe437d2d08bcea31c6f95c55773f67c53f3e6295c341d57",
+      "size_bytes": 184436
+    },
+    {
+      "path": "episode-001/frame-0023.png",
+      "sha256": "2f7fee50153dc8fdd98fba89188470f9600ee16360f993b09eddb4a307e757e9",
+      "size_bytes": 184920
+    },
+    {
+      "path": "episode-001/frame-0031.png",
+      "sha256": "49bc8de17880bfa916d9a2efadfb5a34784d7f6e10a068eb751f9a4dbb7c645a",
+      "size_bytes": 190572
+    },
+    {
+      "path": "episode-001/frame-1068.png",
+      "sha256": "1d2fca8271f8f0bd6710f0d0e0d8a9f8c7867550fa8ae01fd4e05d32b642eb2b",
+      "size_bytes": 188233
+    },
+    {
+      "path": "episode-001/frame-1074.png",
+      "sha256": "693381795d9eb8f52ed6e947863f1f4d2ab5ca4ee6a648a3a6b19a52d1ab7f0f",
+      "size_bytes": 190255
+    },
+    {
+      "path": "episode-001/frame-1081.png",
+      "sha256": "f809166ea4e4068e4a26325ca08f6170336127de8d5fd4038ad5150b125978b5",
+      "size_bytes": 190161
+    },
+    {
+      "path": "episode-002/frame-0477.png",
+      "sha256": "b142a4c0e4138c49207ed043bec3833337a2d49c3d6600ea7fe48ed737a264b5",
+      "size_bytes": 201623
+    },
+    {
+      "path": "episode-002/frame-0497.png",
+      "sha256": "1b33cf7dd22febaa30d7ae039f93907a8003751eb7a0432def497e91b09f1112",
+      "size_bytes": 200056
+    },
+    {
+      "path": "episode-002/frame-0517.png",
+      "sha256": "43197930a0de02add52e5e197c7126cff1e9ffc10581da88677e5eea94d002e9",
+      "size_bytes": 197897
+    },
+    {
+      "path": "episode-002/frame-0581.png",
+      "sha256": "6bd178f66add9f73c5e452aefa2cb5bd7cd413b46471bc1f433deb85928d735c",
+      "size_bytes": 186108
+    },
+    {
+      "path": "episode-002/frame-0612.png",
+      "sha256": "951096988a132c6062f53286f8af7934c38c507836257ecc5d8c4785232532a8",
+      "size_bytes": 202754
+    },
+    {
+      "path": "episode-002/frame-0644.png",
+      "sha256": "514c5819e41e3e2fcae6a0f65384e83788ac8b853715683f68b89b43895bbbc7",
+      "size_bytes": 196277
+    },
+    {
+      "path": "episode-003/frame-0055.png",
+      "sha256": "56a823c7eb3ccf4412884bcac6e239e112cbd7e0bc7750de9c8a0394cf71ae7c",
+      "size_bytes": 188706
+    },
+    {
+      "path": "episode-003/frame-0065.png",
+      "sha256": "aed32dd2c7f18d6384a0802db5f9bf879e8d2ca5f7fb97c46161fbb4579951c9",
+      "size_bytes": 189753
+    },
+    {
+      "path": "episode-003/frame-0076.png",
+      "sha256": "388ef766cb98023e70be8615b5bdfa467a556bad8f887e008725bae9760766bc",
+      "size_bytes": 196014
+    },
+    {
+      "path": "episode-003/frame-0717.png",
+      "sha256": "c231a61b669a7ceb6bb5dcf8b529f5be8fc64160ef9f9dc8f403984a51df0ff2",
+      "size_bytes": 187343
+    },
+    {
+      "path": "episode-003/frame-0734.png",
+      "sha256": "beedcf93006813089079cecd3ae59f644c5c40e29121ad119d7ed94306784c32",
+      "size_bytes": 186455
+    },
+    {
+      "path": "episode-003/frame-0752.png",
+      "sha256": "fcb309da58b9069e98cd73fa50b8b35920d086563c6ecf4a82ecdb1787068ad2",
+      "size_bytes": 190513
+    },
+    {
+      "path": "episode-004/frame-0013.png",
+      "sha256": "2e5d43b30fbe0ab79105254707c5bb6f2cf0bb05fd6d0e0858d880d1aefe1a5c",
+      "size_bytes": 182322
+    },
+    {
+      "path": "episode-004/frame-0019.png",
+      "sha256": "288cab9b86218c13c10abccf00b24bb6473192f7f85fe28bdb9c0c7c31578b7c",
+      "size_bytes": 187654
+    },
+    {
+      "path": "episode-004/frame-0026.png",
+      "sha256": "7039a38f6feb38894f9aa0232ec81bc577de913fff04e0f1cd665a612b0a9f9e",
+      "size_bytes": 182852
+    },
+    {
+      "path": "episode-004/frame-0057.png",
+      "sha256": "3b6a50df1989c1866979b576691d589e7a56b68ac1066c5d2bb0d0a41493da14",
+      "size_bytes": 191638
+    },
+    {
+      "path": "episode-004/frame-0070.png",
+      "sha256": "3ba560a25450116d8df3cee9880204c124642ed9cce101c2ccd3d99d2d7c5583",
+      "size_bytes": 194598
+    },
+    {
+      "path": "episode-004/frame-0084.png",
+      "sha256": "7a6bf8316cb3d8eae46ddf71e266ffcb731bee90f97a7e3656052bb51d6e557e",
+      "size_bytes": 192533
+    },
+    {
+      "path": "episode-005/frame-0454.png",
+      "sha256": "7335fe789aa64cb05143e54907b01f86e6d6e7bf83eb2f47f543b4a5c0752db6",
+      "size_bytes": 200764
+    },
+    {
+      "path": "episode-005/frame-0466.png",
+      "sha256": "de17816f800fd32daad73cf252690158d6a12d386e5a393241a20f8141749497",
+      "size_bytes": 196069
+    },
+    {
+      "path": "episode-005/frame-0479.png",
+      "sha256": "0dc2dac9541d323efb371afde81f63853f0c0aac502a8984a02ac96a86dcc4e9",
+      "size_bytes": 201324
+    },
+    {
+      "path": "episode-005/frame-0963.png",
+      "sha256": "3f842edc087a8081d5766b441740c45917e6f9b9b8366143312f9580c600b39e",
+      "size_bytes": 193626
+    },
+    {
+      "path": "episode-005/frame-1031.png",
+      "sha256": "fbccb6a210c1e0618f7fede7cf1a15ecc6c959210ed9e8829ab5f531648cbd0d",
+      "size_bytes": 193520
+    },
+    {
+      "path": "episode-005/frame-1099.png",
+      "sha256": "7c8f2a0965ed0eca985ce6a4b12c5a8f0f8d4b1dfc985143b5d03c0b1b7106f2",
+      "size_bytes": 199974
+    },
+    {
+      "path": "episode-006/frame-0030.png",
+      "sha256": "1fc5d5097fee390356137d9bcb75b1f22013475c29bea56b521b5d9c508dbf27",
+      "size_bytes": 190997
+    },
+    {
+      "path": "episode-006/frame-0036.png",
+      "sha256": "3122245929096fb7c83de97705d248a745284e7f46943e545d23e66985d85f66",
+      "size_bytes": 189332
+    },
+    {
+      "path": "episode-006/frame-0043.png",
+      "sha256": "f0b9cd7dfae9212bc5dd370011cbf10ffbd9defac6308ee44a99b4c88059ed02",
+      "size_bytes": 192868
+    },
+    {
+      "path": "episode-006/frame-0231.png",
+      "sha256": "a1e7331ccd02ad182f1337a4bef74cc545f81ffe1e6e301e8e249809238da436",
+      "size_bytes": 203866
+    },
+    {
+      "path": "episode-006/frame-0239.png",
+      "sha256": "ecbbf20090279982366aa6907ba8dab42bed16075a3f48b3abd7d072c8a2973a",
+      "size_bytes": 201872
+    },
+    {
+      "path": "episode-006/frame-0247.png",
+      "sha256": "3fd749dbc2ee1f842a7f62f2361b2d1b6bb4920cc2075d74de5ab1eb7fe7a95e",
+      "size_bytes": 199910
+    },
+    {
+      "path": "episode-007/frame-0390.png",
+      "sha256": "2d31b769fa95862e7ce0edbd2d7eb30a115876cb9aea03220ac999ab2eb16126",
+      "size_bytes": 195031
+    },
+    {
+      "path": "episode-007/frame-0415.png",
+      "sha256": "ebc33e7407dece2e839b497d85c3d43d398e9b5f1e63578f6c16beca7ac8322a",
+      "size_bytes": 193038
+    },
+    {
+      "path": "episode-007/frame-0440.png",
+      "sha256": "3dd1ef13f01a80c1a7cf31d23fdbdde990a57bef7f444a0953d167cea4c4913b",
+      "size_bytes": 201773
+    },
+    {
+      "path": "episode-007/frame-0915.png",
+      "sha256": "42d17a003ccf8c770a2b0dd32a1c2da0a1e098cba67c7ec9182fe90fd9e45714",
+      "size_bytes": 190362
+    },
+    {
+      "path": "episode-007/frame-0921.png",
+      "sha256": "174b81e80fa0c875da9a9cb531a17f5c0ec85448d0b4792ff4412fb20afb4f79",
+      "size_bytes": 190388
+    },
+    {
+      "path": "episode-007/frame-0928.png",
+      "sha256": "4acb9f8fa9b34a7b40c6e7c576210849851e8514fa45dd14005fe5a6b269329d",
+      "size_bytes": 191042
+    },
+    {
+      "path": "episode-008/frame-0083.png",
+      "sha256": "5f6b888adc761afb0b43d20f7a6c115757c8f9d7a517d00d7fe20947ca4481e6",
+      "size_bytes": 193191
+    },
+    {
+      "path": "episode-008/frame-0142.png",
+      "sha256": "b0b0caf684339b925784fcc1c82bda80cfa702d259213a25e94f97bffb0014b0",
+      "size_bytes": 202492
+    },
+    {
+      "path": "episode-008/frame-0201.png",
+      "sha256": "465159169b6e27da532278b1fdb5ea43d7fb3d109e48c906996254ace1b8c11a",
+      "size_bytes": 202546
+    },
+    {
+      "path": "episode-008/frame-0208.png",
+      "sha256": "4de02ebae78a6c2da7927e54060034944969a37c5a543e2bd854a18cbaaed16c",
+      "size_bytes": 201134
+    },
+    {
+      "path": "episode-008/frame-0216.png",
+      "sha256": "51f763f1b34f959c233ae8b7b302e90a30832da73e1bc227884fbae0860b1902",
+      "size_bytes": 203088
+    },
+    {
+      "path": "episode-009/frame-0823.png",
+      "sha256": "4aed67da948a1ff78e28645aec38e653089d5b61beab2326eae143cf85f2d26b",
+      "size_bytes": 190645
+    },
+    {
+      "path": "episode-009/frame-0830.png",
+      "sha256": "77e9cfcaed618ddc6d083539448f3dc624c2f37277bbd562d27b743c9217f2ef",
+      "size_bytes": 190216
+    },
+    {
+      "path": "episode-009/frame-0837.png",
+      "sha256": "e6b5ec19a0ae40a5390e9cab77e03b34d5be2a0ed5367820b86f0ab877b2b0e4",
+      "size_bytes": 193087
+    },
+    {
+      "path": "episode-009/frame-1021.png",
+      "sha256": "420b192ec5b2741238b99b330dc221bbe8b6dff512023f7e2a9a8fc41cdc767c",
+      "size_bytes": 195857
+    },
+    {
+      "path": "episode-009/frame-1028.png",
+      "sha256": "52cd31280bbc80291da72f60a982b153b3d722fcc435f6eabc84a3ed53bb873b",
+      "size_bytes": 193173
+    },
+    {
+      "path": "episode-009/frame-1035.png",
+      "sha256": "3c5cb80acb1aaac7b1c92eff86a0659cd2097610346bb95f0c378073ada25a5a",
+      "size_bytes": 196667
+    },
+    {
+      "path": "episode-010/frame-0254.png",
+      "sha256": "516c4ea91a0193caff507e9123ac6df630acac1f2c0760de12cdc1b4544cd0e6",
+      "size_bytes": 195521
+    },
+    {
+      "path": "episode-010/frame-0260.png",
+      "sha256": "beb25a69a20b247f24cc59f0195e3ff28db34fe7fc5a2a329416f580f74b4d67",
+      "size_bytes": 197938
+    },
+    {
+      "path": "episode-010/frame-0267.png",
+      "sha256": "2baca0de20e53694837c0dccbd6a9105ad93ff72ef54d1451f2595237080c92a",
+      "size_bytes": 198478
+    },
+    {
+      "path": "episode-010/frame-0902.png",
+      "sha256": "cd8047910692c4c78300254e80a1cdc48aca833a7651ed98733203767fc03118",
+      "size_bytes": 191923
+    },
+    {
+      "path": "episode-010/frame-0910.png",
+      "sha256": "33d68add1a25da37e7d1d4d5c16ccb3f54f074c295e7995adf00c30fe0bcf2e2",
+      "size_bytes": 189040
+    },
+    {
+      "path": "episode-010/frame-0918.png",
+      "sha256": "0c8247866e0256edc45cea52791c2098c5022732b3ae100da015d8f618e9fae2",
+      "size_bytes": 193103
+    },
+    {
+      "path": "episode-011/frame-0720.png",
+      "sha256": "2efcc79736c78034a9456bb969613ed0175f6ed2e5bb6fc7639f2268197fe8c8",
+      "size_bytes": 187077
+    },
+    {
+      "path": "episode-011/frame-0729.png",
+      "sha256": "d573a77900cfbbe6b2032cf7b82469361dca09d8485bae387f19cedc29d3e805",
+      "size_bytes": 187244
+    },
+    {
+      "path": "episode-011/frame-0739.png",
+      "sha256": "c12f6b98f0903bce2de6b3e2d18bc3fb1790af8d492cd818bbfce3eeffe0338c",
+      "size_bytes": 186803
+    },
+    {
+      "path": "episode-011/frame-0986.png",
+      "sha256": "e8e8711ef2fa2bc0698cc4da94c2fc7d495683edb56d50c371c363db8c0ab124",
+      "size_bytes": 197939
+    },
+    {
+      "path": "episode-011/frame-0993.png",
+      "sha256": "8aaf0eaf03ebbe6b8ed2795560c367c8a1ac258c1a13b57547dcd059899cf77f",
+      "size_bytes": 198770
+    },
+    {
+      "path": "episode-011/frame-1000.png",
+      "sha256": "3ffbf3e3a6acc9ef92d102b4554c485dffe708564717ac3a62912ec425183eee",
+      "size_bytes": 194536
+    },
+    {
+      "path": "episode-012/frame-0300.png",
+      "sha256": "5aef7a20b932e8fee17336b3fbc3d219bf05b7b72bea29d63a61ed57677d9f45",
+      "size_bytes": 194825
+    },
+    {
+      "path": "episode-012/frame-0354.png",
+      "sha256": "5c63e0cbac7302fd588c252368e3bb74fc8c5464e50a7405cb3f312577e68f8b",
+      "size_bytes": 206129
+    },
+    {
+      "path": "episode-012/frame-0408.png",
+      "sha256": "3d04b1d6c989121aebef29343fe35d0efe621bf7bb864623aa5dbea0f8a79cce",
+      "size_bytes": 193561
+    },
+    {
+      "path": "episode-012/frame-0947.png",
+      "sha256": "50ffdfbbc04faccbe363adb11ae9c499a09513730a1e04a58d7f4bd949a22e5b",
+      "size_bytes": 196060
+    },
+    {
+      "path": "episode-012/frame-0980.png",
+      "sha256": "62cf2994dac8c02ce3cc413388c3f4a10ea557505ec414ae457adb049cd24ea4",
+      "size_bytes": 196812
+    },
+    {
+      "path": "episode-012/frame-1013.png",
+      "sha256": "191a99afebcacee861dfef1e54c955a7b9a85257fe38ab811af6e0e0ad16646e",
+      "size_bytes": 197831
+    },
+    {
+      "path": "episode-013/frame-0357.png",
+      "sha256": "6bcf2e3c2a33f846bdb2c32e25cd8a4cb50514f78821dd1acb56008f981cc0b7",
+      "size_bytes": 214623
+    },
+    {
+      "path": "episode-013/frame-0395.png",
+      "sha256": "c030f8f19f0325757163ece8c7971e2ec2269124b5c6e28c630f8e2d25f9dd33",
+      "size_bytes": 215053
+    },
+    {
+      "path": "episode-013/frame-0433.png",
+      "sha256": "04f61a75fe7ead09224463141f08866d337b9603d40f2d58291e53a75db8bbd4",
+      "size_bytes": 210339
+    },
+    {
+      "path": "episode-013/frame-0493.png",
+      "sha256": "80bf88c631bd79e45bcc6be759814df58af600d696d8d1ced985dbc4eb376d64",
+      "size_bytes": 198026
+    },
+    {
+      "path": "episode-013/frame-0499.png",
+      "sha256": "3806682c8878b911a9025507fceb518cdf7af5f0a03d508c79f18da66f63e068",
+      "size_bytes": 188815
+    },
+    {
+      "path": "episode-013/frame-0506.png",
+      "sha256": "c8d0f95b4520d5c3597d482b1bddfb218ebdf43de13bce2c8a7c4fa1de2d029e",
+      "size_bytes": 187407
+    },
+    {
+      "path": "episode-014/frame-0027.png",
+      "sha256": "4ff965c5a7fe52dcf1c2293f919ae4a22bfc60f6a304e92a657c7232aa00d594",
+      "size_bytes": 186370
+    },
+    {
+      "path": "episode-014/frame-0034.png",
+      "sha256": "ef897a3624af9ee3d88a21072e4a6c8ce1f3c665eeb7d5944cf0ee67fa9abde9",
+      "size_bytes": 184099
+    },
+    {
+      "path": "episode-014/frame-0041.png",
+      "sha256": "fc71a030180d9339a49856632ece1fb53500adcc04f77bdebea2d108f1e7bc5f",
+      "size_bytes": 186334
+    },
+    {
+      "path": "episode-014/frame-0756.png",
+      "sha256": "f9d5e8cacc6cdebca43604540eeeff2fdc4c93331b43b3c8d851a9b74d2fa783",
+      "size_bytes": 194505
+    },
+    {
+      "path": "episode-014/frame-0762.png",
+      "sha256": "73dedc9cbbd8dd5e1ef9800c978fd65d4fb3457f07ea37cf674954567c980114",
+      "size_bytes": 193637
+    },
+    {
+      "path": "episode-014/frame-0769.png",
+      "sha256": "a37b3a765aa7ed05ffb11859eb4e87eb9fa82565a66a65eaaf81932045b1d4ec",
+      "size_bytes": 194127
+    },
+    {
+      "path": "episode-015/frame-0092.png",
+      "sha256": "fb87c89249793b70c331bff46e2b976f65b1baeb82301cf49379ae939ac5241e",
+      "size_bytes": 190749
+    },
+    {
+      "path": "episode-015/frame-0154.png",
+      "sha256": "19fa6c8a7b38320feca7159dcc2bf4ed8f70dc9bc0fd706f5b1fb2c30d9f96dc",
+      "size_bytes": 200778
+    },
+    {
+      "path": "episode-015/frame-0216.png",
+      "sha256": "c11e09f68ddaecf68b4c74edb8457b25508bcb98f572e5556db3ee1cf399046e",
+      "size_bytes": 205234
+    },
+    {
+      "path": "episode-015/frame-1032.png",
+      "sha256": "69ee5a9f3511951cb76c9d11831bbdb2cec649a7b2825462f279e6a84f73075b",
+      "size_bytes": 189263
+    },
+    {
+      "path": "episode-015/frame-1040.png",
+      "sha256": "e687eb137d5a83fa27eba1a23fba32d111ecb5cbcc4e6f0816497d43ba16d4d8",
+      "size_bytes": 193481
+    },
+    {
+      "path": "episode-015/frame-1048.png",
+      "sha256": "dae9eebc628063677d299cded88f97c82759dff3d9e4a23075a3fe81675c58d9",
+      "size_bytes": 192073
+    },
+    {
+      "path": "episode-016/frame-0039.png",
+      "sha256": "30b20e4858a4442b5422e07a3f337f7b41bdba8af0da748b66788b56717cfb0d",
+      "size_bytes": 190430
+    },
+    {
+      "path": "episode-016/frame-0045.png",
+      "sha256": "16a2d7c08f7a61b3e77d1bb6ce6c501de8f5788a0613431f6798d435c8f03dc7",
+      "size_bytes": 192436
+    },
+    {
+      "path": "episode-016/frame-0052.png",
+      "sha256": "611039127c4a26ceff95a11937e568a13dcfb8ef33071fd994cd82169896e9e7",
+      "size_bytes": 192420
+    },
+    {
+      "path": "episode-016/frame-0194.png",
+      "sha256": "e052bc4fa65f6171844ca495c2c177a94460bb75d74fd3396144dff068a4d5cd",
+      "size_bytes": 209556
+    },
+    {
+      "path": "episode-016/frame-0207.png",
+      "sha256": "fce9ef965d025ce00114afdedfebf45a84dc8367ac051d24de860b33abd65eb0",
+      "size_bytes": 203462
+    },
+    {
+      "path": "episode-016/frame-0220.png",
+      "sha256": "53f2a88776281a9d26958d176dd6f241afe2b43f3e3c584dbc5e0c0f06b69362",
+      "size_bytes": 202529
+    },
+    {
+      "path": "episode-017/frame-0027.png",
+      "sha256": "d1322143065a81626e291ede655972f81e0ca4ebf2737de79d2ab5b7ad6f0843",
+      "size_bytes": 189370
+    },
+    {
+      "path": "episode-017/frame-0034.png",
+      "sha256": "64f660cd2607e1ede2f8ff9548d161b6f83a541e65fcdc1fd05ff152113b6cd0",
+      "size_bytes": 184822
+    },
+    {
+      "path": "episode-017/frame-0041.png",
+      "sha256": "0108fc982f78a48d11e46cb3b1a91a73d2688144b18631015987ec88319314fd",
+      "size_bytes": 187686
+    },
+    {
+      "path": "episode-017/frame-0426.png",
+      "sha256": "61ac9e91b7c94f974155e6c949622f56d765965bd6e47c4511fdf2eae6919270",
+      "size_bytes": 192139
+    },
+    {
+      "path": "episode-017/frame-0432.png",
+      "sha256": "629e72efb324c8102b68b188c2d854c2092c1f0ff58e865d02e025009ed8fa6b",
+      "size_bytes": 190608
+    },
+    {
+      "path": "episode-017/frame-0439.png",
+      "sha256": "3d121ad0b0b5a9bddc6b5562a8995b3ac8ba4ac3caded1ba86c9dc64c613b48e",
+      "size_bytes": 190807
+    },
+    {
+      "path": "episode-018/frame-0448.png",
+      "sha256": "8c57dc500f181d8f985d99d0cd890f40534ab65f849b14e17349f04e18035720",
+      "size_bytes": 183923
+    },
+    {
+      "path": "episode-018/frame-0455.png",
+      "sha256": "0d03541324dea70612abfe357c3536c5688e3cea35c4c4a007db92bd2ca0b0fd",
+      "size_bytes": 183449
+    },
+    {
+      "path": "episode-018/frame-0462.png",
+      "sha256": "7760d06383fd5d802dee4f5f7472f277dcaefd8aeb666248991d68ad76f4b917",
+      "size_bytes": 185231
+    },
+    {
+      "path": "episode-018/frame-0777.png",
+      "sha256": "0ac6cbd4a41d5bd1b62e1f3f81c63c92334449e167d5ae781cd0edb70739ea4c",
+      "size_bytes": 193176
+    },
+    {
+      "path": "episode-018/frame-0784.png",
+      "sha256": "35db383992bbd91011a94fc104d7376ca93f0b33602a6e73cdbfbcfee743dc66",
+      "size_bytes": 192636
+    },
+    {
+      "path": "episode-018/frame-0791.png",
+      "sha256": "2c433d0c45eb028fb7ad434cb36fdc2d7a97f28b13161b75e084ca866174640d",
+      "size_bytes": 189634
+    },
+    {
+      "path": "episode-019/frame-0722.png",
+      "sha256": "980cd894d48072b20b43e81d87ab2fa71b626a5427afbba3ab632ceb6f24e444",
+      "size_bytes": 193901
+    },
+    {
+      "path": "episode-019/frame-0728.png",
+      "sha256": "c7c2f8017f77c9a4c9f96b16f9391afa60b519b1bfa20af272c94fa7578d49a7",
+      "size_bytes": 196955
+    },
+    {
+      "path": "episode-019/frame-0735.png",
+      "sha256": "1223de647b003dd11cd6725a55f6bbb5b5c61c63b1d0d126ec633219d1ea8042",
+      "size_bytes": 197306
+    },
+    {
+      "path": "episode-019/frame-0915.png",
+      "sha256": "d7bfbcd56795ab1c69cc2c9614afd32e179a025c84c9628b4e1b5c95a3d68881",
+      "size_bytes": 194541
+    },
+    {
+      "path": "episode-019/frame-0960.png",
+      "sha256": "3903a8b54ee765ba31f4bd494fbfd3ba079a6830602207a347a7bba904582eaf",
+      "size_bytes": 194995
+    },
+    {
+      "path": "episode-019/frame-1006.png",
+      "sha256": "5679dc8af41f230f7a37e82955df3f524d601fd3122519812df523631a9fe2c6",
+      "size_bytes": 199247
+    },
+    {
+      "path": "episode-020/frame-0239.png",
+      "sha256": "2866e21c57a39c385ceee7204f23c69b84703b298b76a71402fa7a817987d9fa",
+      "size_bytes": 202070
+    },
+    {
+      "path": "episode-020/frame-0309.png",
+      "sha256": "4fe76a3bc291efd39876b2ccdcb6d98b58852d8feb110c64304b5765e96ff682",
+      "size_bytes": 209771
+    },
+    {
+      "path": "episode-020/frame-0380.png",
+      "sha256": "5d06a107676ae86b3cc0255851487b457d09b16daa55a13a4fa42339a9825e43",
+      "size_bytes": 200843
+    },
+    {
+      "path": "episode-020/frame-0431.png",
+      "sha256": "2b553c231d70bed59ac6f46064f9f8aef4d9b3b659a2ce3a067f1084f063ba0c",
+      "size_bytes": 190291
+    },
+    {
+      "path": "episode-020/frame-0437.png",
+      "sha256": "6b567ce5a30c7ba0b9135c4ec85e876786081c185723002a119ae9e4beaa0bfc",
+      "size_bytes": 192293
+    },
+    {
+      "path": "episode-020/frame-0444.png",
+      "sha256": "d39a5a0aedc4693c4e62ba8e71b1e8adab10e9728200cadb4545b10446741789",
+      "size_bytes": 190385
+    },
+    {
+      "path": "episode-021/frame-0520.png",
+      "sha256": "b5d3a8bd337e68555bb6863e11d3c0e4a16803f49941599fdc0dd0f63adc4e64",
+      "size_bytes": 199902
+    },
+    {
+      "path": "episode-021/frame-0527.png",
+      "sha256": "3eba0b4402be4ef17c3a8b1839bd89e2d121907be29583ab1f1b58c3b8b4f9fe",
+      "size_bytes": 204534
+    },
+    {
+      "path": "episode-021/frame-0535.png",
+      "sha256": "d881dac38d9f5a8cb7cd6d052834150cd8ecc15f4cca154f10368c03f1798f34",
+      "size_bytes": 204648
+    },
+    {
+      "path": "episode-021/frame-1032.png",
+      "sha256": "493fa39df4a15970214695db8a92fee668fa25d4e6f95fd0c6289ee5272f2d0f",
+      "size_bytes": 196843
+    },
+    {
+      "path": "episode-021/frame-1039.png",
+      "sha256": "fb39870719b5ac56d811fe348ea8e3b05f4c2d436fd89ed93610d0b55fac204b",
+      "size_bytes": 195897
+    },
+    {
+      "path": "episode-021/frame-1046.png",
+      "sha256": "ad02df8d75acaa73ea64f444362b2a693a62acbf89e7bc188d256a177667c96a",
+      "size_bytes": 188796
+    },
+    {
+      "path": "episode-022/frame-0845.png",
+      "sha256": "59619fcd6b7379482baf043da6e6ee42968c4eec8e2aafe9732c294a6fb34e7e",
+      "size_bytes": 201089
+    },
+    {
+      "path": "episode-022/frame-0855.png",
+      "sha256": "c4bf12086d119dfceba7b2bd1c60ea4b1af9f6b707ab2a3a2b9ff1b8440e6b36",
+      "size_bytes": 196858
+    },
+    {
+      "path": "episode-022/frame-0866.png",
+      "sha256": "b6e66114f6aae47b2f6fa130ab8cfb69f6157241d749f5ccf3cdb86af4e2cdb0",
+      "size_bytes": 196468
+    },
+    {
+      "path": "episode-022/frame-0998.png",
+      "sha256": "69e8a2f38afcc0c2f74ed557bffcb0f773bb6be1c89456be31345a7abfb0d026",
+      "size_bytes": 196577
+    },
+    {
+      "path": "episode-022/frame-1007.png",
+      "sha256": "70be69f402fd271c127bfb0d2a1256e1aa82735e18c60db3655e6af175bd8b36",
+      "size_bytes": 197430
+    },
+    {
+      "path": "episode-022/frame-1016.png",
+      "sha256": "81d64ad6e6e447c1e3d72cfdecb7397c83bc41803b291ed07e7a429849898b27",
+      "size_bytes": 195637
+    },
+    {
+      "path": "episode-023/frame-0376.png",
+      "sha256": "4ca86a8159e838b7a29d718704662036c223d96382c32037206031e484aab942",
+      "size_bytes": 196278
+    },
+    {
+      "path": "episode-023/frame-0391.png",
+      "sha256": "8bc8d41b9555c1fea4f26d3aa8e3d8ecbc7cbabb31386a879ffe86f8a298b95e",
+      "size_bytes": 186853
+    },
+    {
+      "path": "episode-023/frame-0407.png",
+      "sha256": "16080fead37ec157f0194f0a6b5eee4f5271cb46721e985928edf0deb3d2bf6a",
+      "size_bytes": 185614
+    },
+    {
+      "path": "episode-023/frame-0986.png",
+      "sha256": "e82a8962ab63e930208b07a7a64ff84cfbca8bddf84dd802589951c59aa7a69d",
+      "size_bytes": 198682
+    },
+    {
+      "path": "episode-023/frame-0994.png",
+      "sha256": "57da7d5a56ce1f81d133942c73e137cf2b4005d6e174fff85faf4e7ae788640b",
+      "size_bytes": 197331
+    },
+    {
+      "path": "episode-023/frame-1003.png",
+      "sha256": "43f1784728856c5bb3a5e21d076ad63a47bac7e7c1e51aeb3991bda590b778e6",
+      "size_bytes": 196811
+    },
+    {
+      "path": "episode-024/frame-0041.png",
+      "sha256": "dd39df87e2965fcabeeb7356b826ef1d912b99033ff793e39a1bf414d8d56fda",
+      "size_bytes": 187227
+    },
+    {
+      "path": "episode-024/frame-0048.png",
+      "sha256": "686264fd776effe0ad7cd9427116e80eb146c6b17856854b066d2cbc04c4b949",
+      "size_bytes": 185698
+    },
+    {
+      "path": "episode-024/frame-0055.png",
+      "sha256": "459054c0ea2ed62feae50eda14bcb8c75ccd0c4ee32d7b88fa699d85a87349f8",
+      "size_bytes": 187872
+    },
+    {
+      "path": "episode-024/frame-0714.png",
+      "sha256": "1c86f279a0470257ebfe7ad490132069d1cf9247ffea448acd5ac84c7804447f",
+      "size_bytes": 191615
+    },
+    {
+      "path": "episode-024/frame-0721.png",
+      "sha256": "a322d31f49b5fadbdf71f0b1d6bacc70ec14ec5d725915df8e5da78096979459",
+      "size_bytes": 192957
+    },
+    {
+      "path": "episode-024/frame-0728.png",
+      "sha256": "65b11971e0e07b057d862047f11eeb785d60e9d80e99e3ded8dfd19a05ca58e4",
+      "size_bytes": 189888
+    },
+    {
+      "path": "episode-025/frame-0430.png",
+      "sha256": "3f60f9288937da395059f92e3a96f1434473caa08e691748944f422202674e3b",
+      "size_bytes": 205059
+    },
+    {
+      "path": "episode-025/frame-0447.png",
+      "sha256": "79a8156f21dce061f9071ced221d72154cfb7fad5bb3011ed682832b6e2ca32d",
+      "size_bytes": 203074
+    },
+    {
+      "path": "episode-025/frame-0465.png",
+      "sha256": "f0fae182a2ee58795e6d85cd6cecfac4912d0b9db1b5fec3686abf6d39a30692",
+      "size_bytes": 206933
+    },
+    {
+      "path": "episode-025/frame-0749.png",
+      "sha256": "12ade04400135599d8a4df39af3b76b324e3129970547a7d10cc301d32141236",
+      "size_bytes": 194822
+    },
+    {
+      "path": "episode-025/frame-0758.png",
+      "sha256": "3e8994297b3bee4b5f33657057f7d588e5083a92dc98494af5ffccc74a01b63f",
+      "size_bytes": 196342
+    },
+    {
+      "path": "episode-025/frame-0767.png",
+      "sha256": "ec71f8f0d8154ff4324ffcdcfe3f6c94981a067d74680e9a5a16f7d183558c97",
+      "size_bytes": 196920
+    },
+    {
+      "path": "episode-026/frame-0245.png",
+      "sha256": "a788fd71586be41fa15a51f08a1f604fe689113b20faac8f55290b1d04553b3a",
+      "size_bytes": 201762
+    },
+    {
+      "path": "episode-026/frame-0272.png",
+      "sha256": "9c7cfd1b2aeeaa13e2c93f8de1c5453c00cff883d6c1fba10f028e003878e103",
+      "size_bytes": 203783
+    },
+    {
+      "path": "episode-026/frame-0299.png",
+      "sha256": "e467a1831866da595f0641c2e0a7af44f853120c7ff29bf34e26210f1e666293",
+      "size_bytes": 205647
+    },
+    {
+      "path": "episode-026/frame-0496.png",
+      "sha256": "ddfe9095c9dd18d82f3f0bd3d06fd6c6bbfbb9240345786ae5197d2fe4f59ad7",
+      "size_bytes": 205454
+    },
+    {
+      "path": "episode-026/frame-0521.png",
+      "sha256": "238ee63c40bd4ff29e1a68ec8e1e7b3800b3f276c7d9b75174bdb7aa86dd57be",
+      "size_bytes": 206421
+    },
+    {
+      "path": "episode-026/frame-0547.png",
+      "sha256": "b4749506441447de47cf317b98e2f443a23cbdb56f1cb7e115d3d40251aae13f",
+      "size_bytes": 207683
+    },
+    {
+      "path": "episode-027/frame-0041.png",
+      "sha256": "fb1c959ef10d9f1dd3ede54f0eb1c1e790a480d52fa1960ab1964babd2ac5076",
+      "size_bytes": 194791
+    },
+    {
+      "path": "episode-027/frame-0048.png",
+      "sha256": "d60f4f0ecf1f22e2f710de74ef96ce1e3b065e78fd9c001650d4fcf242663d96",
+      "size_bytes": 189700
+    },
+    {
+      "path": "episode-027/frame-0055.png",
+      "sha256": "1cfe5c5139fd7b5623f63d8d2c66fd3d17cc6a850160e8d41cd33fb9b927a4f3",
+      "size_bytes": 196746
+    },
+    {
+      "path": "episode-027/frame-0406.png",
+      "sha256": "1cdb437ac6710b7083d363a7cb068eda611258052c3d5ac0e75ae18afb0c7e33",
+      "size_bytes": 195084
+    },
+    {
+      "path": "episode-027/frame-0414.png",
+      "sha256": "1c73012a205cb184381df61eb35b7ea04aa95b88c7ce43745e36bf2659ce47ba",
+      "size_bytes": 195806
+    },
+    {
+      "path": "episode-027/frame-0422.png",
+      "sha256": "a9ac4d947e77040d96f6585ca5425ff4ed5240f4eee91a956ec6f14e53decfa2",
+      "size_bytes": 197876
+    },
+    {
+      "path": "episode-028/frame-0219.png",
+      "sha256": "a1a9a72502653a6d6bcbaf64ff5557a7a76d4193cda8f8928b56587459de41f6",
+      "size_bytes": 202183
+    },
+    {
+      "path": "episode-028/frame-0226.png",
+      "sha256": "5172a6e3d1d7955100548d16a3e4531af746715eed72b0564d9b561fd31fff79",
+      "size_bytes": 197075
+    },
+    {
+      "path": "episode-028/frame-0234.png",
+      "sha256": "9de9ddd517970789ef508d6e420bb3b4f01e76d7264e29c7c38588d69591f8b3",
+      "size_bytes": 191973
+    },
+    {
+      "path": "episode-028/frame-0914.png",
+      "sha256": "8a38f2a51c7492f70cf3df5c549050f8cf04b813dfe8ac653ee02de862e19e47",
+      "size_bytes": 193299
+    },
+    {
+      "path": "episode-028/frame-0921.png",
+      "sha256": "4b1c52d33b0e346d1734650353c9f1c2861440ff2e4b3cccaaa31a0dda2ebf23",
+      "size_bytes": 194114
+    },
+    {
+      "path": "episode-028/frame-0928.png",
+      "sha256": "c0cdb1ae500da9759dd5d99316af45a41afe41c53bcf6c5d93dc26c39a453559",
+      "size_bytes": 189711
+    },
+    {
+      "path": "episode-029/frame-0659.png",
+      "sha256": "5346687917740744b6e44c4f93a257890bfdcff76e9bc56b1eae8462af0b029b",
+      "size_bytes": 198014
+    },
+    {
+      "path": "episode-029/frame-0665.png",
+      "sha256": "57edf6ddc98608824cc02fd0a0b741529ee72e4db7424f94cdfc446da8f20b9a",
+      "size_bytes": 199817
+    },
+    {
+      "path": "episode-029/frame-0672.png",
+      "sha256": "899f8ba6ac64066879059c104d479d411db8326986d37db837f43e7f7f58110e",
+      "size_bytes": 196248
+    },
+    {
+      "path": "episode-029/frame-0789.png",
+      "sha256": "0fc78be8597d0b5c2889c6da0e648e32bb31aca02e4a1c24c426f9da02012181",
+      "size_bytes": 194655
+    },
+    {
+      "path": "episode-029/frame-0802.png",
+      "sha256": "8d728d77454da0f0f0c4aeab6f39b060a9074cc236ae92f5e319a015ae1d6a27",
+      "size_bytes": 197139
+    },
+    {
+      "path": "episode-029/frame-0815.png",
+      "sha256": "9963bcd82366e54f172af52d0b7850be46286c53a27cb7fcceb03b125eeebd9b",
+      "size_bytes": 193367
+    },
+    {
+      "path": "episode-030/frame-0082.png",
+      "sha256": "cec2b9f4baea428135ba5f6488d789cbef9c4f2596fd2f9b716c2ae6670ff9ad",
+      "size_bytes": 192668
+    },
+    {
+      "path": "episode-030/frame-0143.png",
+      "sha256": "7c3dcad8358f6d10226e5cfde292ac2af52960c0b2ac3e97efc4d6c5aac02588",
+      "size_bytes": 202291
+    },
+    {
+      "path": "episode-030/frame-0205.png",
+      "sha256": "fcf902b6198709eb61320ae08ea19515c02fb0f7a0753d593db8d3d7ec2e099a",
+      "size_bytes": 202964
+    },
+    {
+      "path": "episode-030/frame-0733.png",
+      "sha256": "9e2b0c25b2c31405d459800be7ed7518a7f0025b23d93afc906668c0f78afc39",
+      "size_bytes": 192012
+    },
+    {
+      "path": "episode-030/frame-0739.png",
+      "sha256": "660982a9ce79d3dae200fae754f5da2f7ad67eba35db3446af18c3609187f2f9",
+      "size_bytes": 189839
+    },
+    {
+      "path": "episode-030/frame-0746.png",
+      "sha256": "2d430437fd2c122f1139fc0553cb2772e2781819625e7e72f24a442d28244209",
+      "size_bytes": 187137
+    },
+    {
+      "path": "episode-031/frame-0084.png",
+      "sha256": "c169eec6fa34fccb41b723d7205b33f77d4b8f5b4f31d1ed5265d45d7c7d2d23",
+      "size_bytes": 194421
+    },
+    {
+      "path": "episode-031/frame-0130.png",
+      "sha256": "b6170012a4e958e1a2d8ac2a8467509abcfc4b5f717ab6d184f6f56694f30d20",
+      "size_bytes": 200311
+    },
+    {
+      "path": "episode-031/frame-0176.png",
+      "sha256": "997488522c06897a8b06afbc62ba314784e1b31349075e6d45e72790055b4a21",
+      "size_bytes": 205186
+    },
+    {
+      "path": "episode-031/frame-0769.png",
+      "sha256": "11dd82d18d0555a03aec3ce404cf6b948b489029d66a42b7f3abafa8afc28747",
+      "size_bytes": 187981
+    },
+    {
+      "path": "episode-031/frame-0790.png",
+      "sha256": "9416f108e68a3901e140d4bcc6709a81d986bbbcb7bc7ad570c8e10608f2b991",
+      "size_bytes": 189271
+    },
+    {
+      "path": "episode-031/frame-0812.png",
+      "sha256": "ddff2a414f74905e182fb39b553feacd7ce5642a58bcdc6c87b88132e4535459",
+      "size_bytes": 193841
+    },
+    {
+      "path": "episode-032/frame-0795.png",
+      "sha256": "2e217d6363f6dbfa52be863c3c65cc91493a3172687029e093555ddd9337d4af",
+      "size_bytes": 188136
+    },
+    {
+      "path": "episode-032/frame-0803.png",
+      "sha256": "46f8ecad1f440eb1be64969eb8c528160defacf593710d08a6cc4d4f0c00e1d1",
+      "size_bytes": 189399
+    },
+    {
+      "path": "episode-032/frame-0812.png",
+      "sha256": "2254abf3e3b8ce49c6edc78d163173d029ae65318e16c5bbaaca8b6728212b38",
+      "size_bytes": 191286
+    },
+    {
+      "path": "episode-032/frame-1025.png",
+      "sha256": "acf19284ddf5f264aaa78b0fb0e8d6098265b77c367de3cf3c6923f99d7d689f",
+      "size_bytes": 193042
+    },
+    {
+      "path": "episode-032/frame-1032.png",
+      "sha256": "f754f05cd13add3ab06b983a2eca0a7583922bc06c7cc40e9599173483a3221a",
+      "size_bytes": 195831
+    },
+    {
+      "path": "episode-032/frame-1040.png",
+      "sha256": "2992ed85cca824ceae66f84916635f8afe20c1bdb12c1207bad282d336f57e51",
+      "size_bytes": 193306
+    },
+    {
+      "path": "episode-033/frame-0575.png",
+      "sha256": "53af5f9787297c86893b8845e1aa41d12fbfbf26aa458e7655b227d749d239cf",
+      "size_bytes": 201035
+    },
+    {
+      "path": "episode-033/frame-0581.png",
+      "sha256": "da15ae9e0632bf5739a16ae6e4395113f726d90a263faf48b760bb35ac3095e9",
+      "size_bytes": 196373
+    },
+    {
+      "path": "episode-033/frame-0588.png",
+      "sha256": "df261f5089e220ca1143d7033d6a277c90e1c105a331c0e050fde568696370bf",
+      "size_bytes": 188190
+    },
+    {
+      "path": "episode-033/frame-0643.png",
+      "sha256": "06188474a2fc785845471f30789d8b0830fd195e8468b7d20b8de89c1eb36efb",
+      "size_bytes": 183656
+    },
+    {
+      "path": "episode-033/frame-0675.png",
+      "sha256": "a02cf478681d5b89de9a97eb28ff1890b5bc10da9882250a1fbc29d464482c44",
+      "size_bytes": 199420
+    },
+    {
+      "path": "episode-033/frame-0707.png",
+      "sha256": "c6d40b4376e8cf4ac25d39cdee872f4cfcdd3d6a31a3a77546d8fd506135657f",
+      "size_bytes": 197901
+    },
+    {
+      "path": "episode-034/frame-0000.png",
+      "sha256": "e2402edb3329fd3af95f5d01f6848fa5321a10ecf3b7e23961715c01b38bb7f2",
+      "size_bytes": 184532
+    },
+    {
+      "path": "episode-034/frame-0007.png",
+      "sha256": "2603fd4c16cbb707311db1c330340734ea4f549db8d39ec6ddb22ebec245b8b6",
+      "size_bytes": 180274
+    },
+    {
+      "path": "episode-034/frame-0014.png",
+      "sha256": "5afb5b152757a6ad5cc66f515b90e5ce09c77f5b4fc2e7148c78886d410ee409",
+      "size_bytes": 181485
+    },
+    {
+      "path": "episode-034/frame-0361.png",
+      "sha256": "e4675e655ea5efede771d0e18cf0e73c725c519d75ef1207c614facb385f18d0",
+      "size_bytes": 206438
+    },
+    {
+      "path": "episode-034/frame-0379.png",
+      "sha256": "d6b49669d97d5bc0fa3d9ff63c29431cd86be326674838679ee6c461a1045915",
+      "size_bytes": 203734
+    },
+    {
+      "path": "episode-034/frame-0398.png",
+      "sha256": "15e6ee3db613d3aa35aa417e4ca709f6fa7db11813ea60eb871747b05250f4c9",
+      "size_bytes": 200089
+    },
+    {
+      "path": "episode-035/frame-0334.png",
+      "sha256": "60d308f3b563c484cf56944220ee0a7aa1641b2bb3b1d76ab1fcafa5d3eefbe6",
+      "size_bytes": 205052
+    },
+    {
+      "path": "episode-035/frame-0375.png",
+      "sha256": "a113c8ec005780eb0534eb31cd7d53c3d26cda33e9534f02892cf9c986c1c137",
+      "size_bytes": 204849
+    },
+    {
+      "path": "episode-035/frame-0416.png",
+      "sha256": "21a47d1c826af2e435ca8fc3c2fd473ea500bb085641263d1aa899d08de152f0",
+      "size_bytes": 192260
+    },
+    {
+      "path": "episode-035/frame-0600.png",
+      "sha256": "ee154d887c3468b20abb61357f77902f949f5408413c7d56f6dc49b6b3811109",
+      "size_bytes": 181861
+    },
+    {
+      "path": "episode-035/frame-0606.png",
+      "sha256": "29940acf0427dcb5e7ca734654659c100e735c8f1b1146e5a2218ca62a91c730",
+      "size_bytes": 179576
+    },
+    {
+      "path": "episode-035/frame-0613.png",
+      "sha256": "79a3088572856c2e21597f76c8a71aecc7cedaa78de56c402811e204f6e02de0",
+      "size_bytes": 181344
+    },
+    {
+      "path": "episode-036/frame-0374.png",
+      "sha256": "234643d3878bde5a0cc1a8f4019c275b1d6f6b9e36ad8dcb100b73d66d1d456b",
+      "size_bytes": 188672
+    },
+    {
+      "path": "episode-036/frame-0380.png",
+      "sha256": "8f88a8a7d742e88d9a054beace9012ab836845b39cda2a185e471b7974cc2eaa",
+      "size_bytes": 192304
+    },
+    {
+      "path": "episode-036/frame-0387.png",
+      "sha256": "236afc770c40da352a8a5e1229cac0e9c0e7a909813ac98622f0b6dd6413cb30",
+      "size_bytes": 193837
+    },
+    {
+      "path": "episode-036/frame-0403.png",
+      "sha256": "ab36224864edef89c661cebf3d8121625555148f998a02c417bf115cbbc870bb",
+      "size_bytes": 197286
+    },
+    {
+      "path": "episode-036/frame-0409.png",
+      "sha256": "74c2be8bb8badc0b6e5945aba1213716a6f874d60ff278d58e7d70354caf48d2",
+      "size_bytes": 199635
+    },
+    {
+      "path": "episode-036/frame-0416.png",
+      "sha256": "e6209ff613f43224044989bc5920df5ee8fbacd01e3d88f9217311a3c3af33b3",
+      "size_bytes": 200151
+    },
+    {
+      "path": "episode-037/frame-0074.png",
+      "sha256": "b6db8391504e4bc62f103bbec1963b024553c4f22fbc7352ef1d002724846aef",
+      "size_bytes": 195012
+    },
+    {
+      "path": "episode-037/frame-0081.png",
+      "sha256": "143a265d255e5fcd149eae5228f609500da9d3bb0f97477a349a98a70a3dfe88",
+      "size_bytes": 196547
+    },
+    {
+      "path": "episode-037/frame-0089.png",
+      "sha256": "9e50565731c7d928c5cc6377abe669a9b26276cb925bc09024c23e93200e04cb",
+      "size_bytes": 192590
+    },
+    {
+      "path": "episode-037/frame-0894.png",
+      "sha256": "0bb168da2dccd8d600dd66bcbd04ef5b4512a4e27c02307d649f612c90265dd2",
+      "size_bytes": 200367
+    },
+    {
+      "path": "episode-037/frame-0901.png",
+      "sha256": "4a0927793bfe6bb6ce393f5184d2e108eb08cd86c428d08297774a7c5e420de6",
+      "size_bytes": 198490
+    },
+    {
+      "path": "episode-037/frame-0909.png",
+      "sha256": "8809908f3713508d871c2d853dfcf841d6bf1e0590388ffdf71ab70ddac3c9cc",
+      "size_bytes": 199854
+    },
+    {
+      "path": "episode-038/frame-0401.png",
+      "sha256": "9456396603cb90c221b0ae0e72c8fc2514b2d689681430601f440052e5096479",
+      "size_bytes": 193275
+    },
+    {
+      "path": "episode-038/frame-0407.png",
+      "sha256": "0f0ff2717ec0f48aadc560f15fb5728e1a8af34f80fe5a2467e94dab2f43d4cc",
+      "size_bytes": 187915
+    },
+    {
+      "path": "episode-038/frame-0414.png",
+      "sha256": "b84e56d9da6cc472fda4e16dd193c38587a6343f24fba7c4f3ff43cbd2345836",
+      "size_bytes": 192058
+    },
+    {
+      "path": "episode-038/frame-0720.png",
+      "sha256": "fff8424b8ef8f3d61986b7225d514e988e7f83b7b5a46ee1a87c3575254aba4d",
+      "size_bytes": 196855
+    },
+    {
+      "path": "episode-038/frame-0727.png",
+      "sha256": "cb862cc5b60b939112ddb6f9c62eed5d577cb9444af40b80b5261d32c8bb6b8d",
+      "size_bytes": 196138
+    },
+    {
+      "path": "episode-038/frame-0735.png",
+      "sha256": "4e0bfc2fa3744dd51437b7b297c161c3f1eff5ad6055cb9013457e801a041a61",
+      "size_bytes": 199724
+    },
+    {
+      "path": "episode-039/frame-0436.png",
+      "sha256": "2fd3202c5aba8422b93c76d9dddad5688ba319d76e675d3a528adaa2dd258920",
+      "size_bytes": 186744
+    },
+    {
+      "path": "episode-039/frame-0442.png",
+      "sha256": "1e4f2a0183b56d54de025cd48d0bd1055415523d48292cc1edef6e27b73b6d61",
+      "size_bytes": 186029
+    },
+    {
+      "path": "episode-039/frame-0449.png",
+      "sha256": "ec3f494d1fea82b4c3c54b2a4c69a706d62cb655c5608a0bdad058084f006220",
+      "size_bytes": 186542
+    },
+    {
+      "path": "episode-039/frame-0585.png",
+      "sha256": "3128bf881ce7a0f52e9126248c9cb8ede6f98ce98db5cec9244071315320a1bc",
+      "size_bytes": 193310
+    },
+    {
+      "path": "episode-039/frame-0595.png",
+      "sha256": "bf9d2724d820071c799284afe6d8b0a31cdbe6a3bebbee6f8e0c47496f945a2b",
+      "size_bytes": 204115
+    },
+    {
+      "path": "episode-039/frame-0605.png",
+      "sha256": "b5e84731f680c3323dd89ad32c0be708f8abe066654c9ec88c9b9e45faf81b3e",
+      "size_bytes": 201116
+    },
+    {
+      "path": "episode-040/frame-0218.png",
+      "sha256": "75837f7e611420b2e379f7879ea5be48673372fdb7d8aaed09046d6659680e16",
+      "size_bytes": 199241
+    },
+    {
+      "path": "episode-040/frame-0225.png",
+      "sha256": "d2aeaf2b4fffb0e68b2bde21ea212a2a2dc92a8610ea6c855b113ff90ae5d236",
+      "size_bytes": 196048
+    },
+    {
+      "path": "episode-040/frame-0232.png",
+      "sha256": "ee115595e6c86d10c2f631949b405a9cf086a7ab0d1cd26410c74416b9669ec9",
+      "size_bytes": 190158
+    },
+    {
+      "path": "episode-040/frame-0707.png",
+      "sha256": "5c19c96dfd1f57e43c6896914e30b89bee95ea20aa83cfd2fcdee1a27b695040",
+      "size_bytes": 191458
+    },
+    {
+      "path": "episode-040/frame-0715.png",
+      "sha256": "c57bfec448f4730a71d9f59f7cc4f11c42ce22df37629dcd842c1a0d2a2678bb",
+      "size_bytes": 192917
+    },
+    {
+      "path": "episode-040/frame-0724.png",
+      "sha256": "1bc18641288f8a46269bd777bfc47ab5e02a31a3ec47502c5431b88cd43fefe5",
+      "size_bytes": 191570
+    },
+    {
+      "path": "episode-041/frame-0241.png",
+      "sha256": "d89844705ecbc65551c9f2cbc44b4410f39065f25d1aede3198cfa5ae7e94a3a",
+      "size_bytes": 203832
+    },
+    {
+      "path": "episode-041/frame-0247.png",
+      "sha256": "334f10ada2c6333d21fe3a151f4bfd9b1888149e316e3f309557eb076bd87ed5",
+      "size_bytes": 202605
+    },
+    {
+      "path": "episode-041/frame-0254.png",
+      "sha256": "97ffc7023a4b03df617d793945f658d81b6635cd1271c0b68d16ceb0374722a9",
+      "size_bytes": 190979
+    },
+    {
+      "path": "episode-041/frame-0821.png",
+      "sha256": "0099f4d1c064c5e378f5546da13fffeb48a4bc9d6f157ee33c7f188f937814d3",
+      "size_bytes": 199535
+    },
+    {
+      "path": "episode-041/frame-0827.png",
+      "sha256": "425dc870a33cc18eda6ef0f1c3221dc8fd6077b8bca966b7035e21ecad6f312b",
+      "size_bytes": 194761
+    },
+    {
+      "path": "episode-041/frame-0834.png",
+      "sha256": "416c24c449e7960aff1a2362d77657c795847e18fd1d9251693c49f227f5bf9d",
+      "size_bytes": 193370
+    },
+    {
+      "path": "episode-042/frame-0603.png",
+      "sha256": "fcf8db27436089a9e3784899638b34e3cae613d19bb1d075dc785f83d90d9b74",
+      "size_bytes": 184689
+    },
+    {
+      "path": "episode-042/frame-0624.png",
+      "sha256": "e03d4462a1dbb0593ba46a933cd1c612b436e53b55c1d9d5a89c6a5cc570173d",
+      "size_bytes": 190072
+    },
+    {
+      "path": "episode-042/frame-0646.png",
+      "sha256": "5ca0ef608d430789d302d739b0ff7e5002d4764d1c2440f68acbfb620e11f938",
+      "size_bytes": 188750
+    },
+    {
+      "path": "episode-042/frame-0881.png",
+      "sha256": "a075fd6447fdde910432e076f64dee38d161b0340dfff43eff68de5ed224cb90",
+      "size_bytes": 196364
+    },
+    {
+      "path": "episode-042/frame-0889.png",
+      "sha256": "e4bd6ebea692e2dc53934b2f7d567d258b4aaec370764ed7fdd4ac5f8afc7e6b",
+      "size_bytes": 197618
+    },
+    {
+      "path": "episode-042/frame-0898.png",
+      "sha256": "ce34c088d9dba36e570906bc12b2a5c3fb89e8f573e506112cf2c15895c0ba6d",
+      "size_bytes": 198289
+    },
+    {
+      "path": "episode-043/frame-0078.png",
+      "sha256": "ca1612ec11adac577db6230a424e876957167c3ca3e64fdc09afaca9f6fc490c",
+      "size_bytes": 194628
+    },
+    {
+      "path": "episode-043/frame-0148.png",
+      "sha256": "6070bb01f58350ac2f0ae282fc35146d5f459db59be00388e90d3b5daa7bb86c",
+      "size_bytes": 208514
+    },
+    {
+      "path": "episode-043/frame-0219.png",
+      "sha256": "6c607a80707d31310f128ef38eafc8833c812ce78befb3e71865b0930116d769",
+      "size_bytes": 206183
+    },
+    {
+      "path": "episode-043/frame-1061.png",
+      "sha256": "8015cb267b06dd59406b0c47d351bdce59963e6468c728b91dd2838a5ed0e229",
+      "size_bytes": 196430
+    },
+    {
+      "path": "episode-043/frame-1069.png",
+      "sha256": "031d4de9cd07f874edfcd52a674a5b1ae8b4369ded8e423777c37fccb134a570",
+      "size_bytes": 199692
+    },
+    {
+      "path": "episode-043/frame-1078.png",
+      "sha256": "081546d283cc785a1b1e0e78c5ada11646aaa4e75f6f4d8360e6a151f31ae8a6",
+      "size_bytes": 197593
+    },
+    {
+      "path": "episode-044/frame-0621.png",
+      "sha256": "6aca6c77d68933e01b46c2ac0d44b3de346c40d9e47342e3f44830b7e519a7c0",
+      "size_bytes": 184047
+    },
+    {
+      "path": "episode-044/frame-0648.png",
+      "sha256": "d769aba339decdc17d8a8aedd4f999fa09674ed214c423b3520509d41c80c30c",
+      "size_bytes": 193743
+    },
+    {
+      "path": "episode-044/frame-0676.png",
+      "sha256": "035f4d6a5e4d3ab4f8ba7093ea4b2345b90970207a1f9017157b4e734de8f05f",
+      "size_bytes": 192869
+    },
+    {
+      "path": "episode-044/frame-0999.png",
+      "sha256": "e7894f7c5ad713800b9d851b2c16a539871499c3fe38b7750ee40222e1f49f0e",
+      "size_bytes": 195028
+    },
+    {
+      "path": "episode-044/frame-1007.png",
+      "sha256": "a43a0078b1cc6606d6f4e54f29e470881f951e844a861d05212b6a5162ebcd9b",
+      "size_bytes": 193905
+    },
+    {
+      "path": "episode-044/frame-1015.png",
+      "sha256": "eda8573ccc1399d628c6ae8fd339f7720dadd9ce8c31d8f5ecef01d3bef6f06e",
+      "size_bytes": 196788
+    },
+    {
+      "path": "episode-045/frame-0276.png",
+      "sha256": "77214ac412b98e9948a91e64344fc4a61c1e963a2a9fe35535716a1fef473e2c",
+      "size_bytes": 195381
+    },
+    {
+      "path": "episode-045/frame-0323.png",
+      "sha256": "1a8fd58355a41cf5845b8f2f898a87c04cc19c09909cc0ac44c0e88b0a3b3601",
+      "size_bytes": 208291
+    },
+    {
+      "path": "episode-045/frame-0370.png",
+      "sha256": "d27091d8d0b2bec3280dbd95a2d460b2f5dc6f0b53529feb0f8ffa80ccd05023",
+      "size_bytes": 208168
+    },
+    {
+      "path": "episode-045/frame-0722.png",
+      "sha256": "3cbacdb7123ed1efa1c8afb8cef0fb0d8cf18ed710fcc3f54d5d75ac2ddecd05",
+      "size_bytes": 184779
+    },
+    {
+      "path": "episode-045/frame-0731.png",
+      "sha256": "73cf219acd19915c0c0f8008d8b02920ac71b5ee9bbf2d430324ee7b11a4c405",
+      "size_bytes": 183067
+    },
+    {
+      "path": "episode-045/frame-0740.png",
+      "sha256": "f62b71ac2ebd2ac33ce258e80f2ccdfbf49275ed6b51f2bc4fd2e9f280859a0c",
+      "size_bytes": 182857
+    },
+    {
+      "path": "episode-046/frame-0601.png",
+      "sha256": "55247e19a129be0dbd0a6f62c2e843a73bc7a1e6015f15d1c79d3f67a8b9cd6c",
+      "size_bytes": 175163
+    },
+    {
+      "path": "episode-046/frame-0607.png",
+      "sha256": "5454cea80104654ba1606a759ddb33823b17b0a282aa629fba03d755f43109b6",
+      "size_bytes": 178703
+    },
+    {
+      "path": "episode-046/frame-0614.png",
+      "sha256": "9d70a347bab58b43e33ac22c7093385ca29fffb1da7baf57211e3a65d5ec65d8",
+      "size_bytes": 176373
+    },
+    {
+      "path": "episode-046/frame-1061.png",
+      "sha256": "2f70f652518c4ed74e3f61501940c9189bca7ce841c26189be2107545ef953bb",
+      "size_bytes": 188869
+    },
+    {
+      "path": "episode-046/frame-1072.png",
+      "sha256": "ce4fd4b3c50d32f4371810497b6405f0dd72d8d53d55bbc2b75da1fcad42e0e4",
+      "size_bytes": 196427
+    },
+    {
+      "path": "episode-046/frame-1084.png",
+      "sha256": "1e2b8b4ab2bbaeab6103693d3588a2f426666fa09ffe2ab0a3e8161e1c23f613",
+      "size_bytes": 200716
+    },
+    {
+      "path": "episode-047/frame-0418.png",
+      "sha256": "1d7be92a03034497a1bf718a4a8678a0c7352cf369da1f4f0b55ae9bd4322911",
+      "size_bytes": 195248
+    },
+    {
+      "path": "episode-047/frame-0424.png",
+      "sha256": "b976d79e661ecb80d3773371605284d51efbfa0c0495bd9a3c5c36054bd08bb0",
+      "size_bytes": 189627
+    },
+    {
+      "path": "episode-047/frame-0431.png",
+      "sha256": "e55093bf5d792b11f1054d168c1a12e347acc0ef2d77b083b9701275476163ab",
+      "size_bytes": 192519
+    },
+    {
+      "path": "episode-047/frame-0526.png",
+      "sha256": "97e87528748feecca8c6ba44855a799df891e08ebb174e95b1b65ef7b4251263",
+      "size_bytes": 195954
+    },
+    {
+      "path": "episode-047/frame-0542.png",
+      "sha256": "57427b2a10998472454cd8e008a0c1252aded3ddbd8d5bdcd9ddb35c4b19c4dd",
+      "size_bytes": 196513
+    },
+    {
+      "path": "episode-047/frame-0558.png",
+      "sha256": "e589e2dcb746cacc88095503bd7947348c333ad39bd66b661edd3d57ef5f344b",
+      "size_bytes": 197545
+    },
+    {
+      "path": "episode-048/frame-0230.png",
+      "sha256": "06839bc8de3696d3e07a84e464dc390deb09cd04ed352f547e3e025ff376d15f",
+      "size_bytes": 204516
+    },
+    {
+      "path": "episode-048/frame-0246.png",
+      "sha256": "1492a905405bf31ce91d4df9dddb4dd7bcd46505b09ead0b92950ada7f13bda4",
+      "size_bytes": 203382
+    },
+    {
+      "path": "episode-048/frame-0263.png",
+      "sha256": "212fb077c70d550c1a313aa5e1b41e8398a4eabf3939e2b2c38a701ad756c37b",
+      "size_bytes": 202617
+    },
+    {
+      "path": "episode-048/frame-1044.png",
+      "sha256": "6d87680bda2186b172080726c84fca69ef7a6cce6d2d4abad0bd5ad14e754a99",
+      "size_bytes": 194303
+    },
+    {
+      "path": "episode-048/frame-1050.png",
+      "sha256": "a92020c2631fe087f2249ea48aa232ddf90155d962e087c6397d9be526cc8852",
+      "size_bytes": 192078
+    },
+    {
+      "path": "episode-048/frame-1057.png",
+      "sha256": "2e3d13ad12539308445e3a29eecbb81ccbafc8b35f2f89bd2238571b27cc26b8",
+      "size_bytes": 192876
+    },
+    {
+      "path": "episode-049/frame-0234.png",
+      "sha256": "037cabe625b8e5e6049b2c3ca6bb732fed114ba88b425f4c8868e2eafaa33060",
+      "size_bytes": 192909
+    },
+    {
+      "path": "episode-049/frame-0241.png",
+      "sha256": "3ee460b347a998ad7adbd0e7fd68de83cd2b1dc1e097419328c242faf37764a9",
+      "size_bytes": 196155
+    },
+    {
+      "path": "episode-049/frame-0248.png",
+      "sha256": "d8b6b3b63d00d6f4f04e8d6d3be1b37ffb8cb6d9a20015a85242d2f9a9e29bfc",
+      "size_bytes": 188520
+    },
+    {
+      "path": "episode-049/frame-0585.png",
+      "sha256": "b83a6abb2ccee051eea475fa143e6064467b5cb378032fa4800f7da4767a8c49",
+      "size_bytes": 179234
+    },
+    {
+      "path": "episode-049/frame-0607.png",
+      "sha256": "4845e05ef8867ee48bf168289d48ef28d23c6c40b50bb230e3c933dd1021861c",
+      "size_bytes": 181593
+    },
+    {
+      "path": "episode-049/frame-0629.png",
+      "sha256": "1194da01e6295ba5a598ebb860b0f3dbda4a1470914c0751ec46b6df8433363f",
+      "size_bytes": 176737
+    },
+    {
+      "path": "segment_plan.json",
+      "sha256": "b4be89b4165ffde2fc7bacac828c56b3f69b41c8056fb3e5c1ac35580bee4959",
+      "size_bytes": 1699062
+    },
+    {
+      "path": "summary.json",
+      "sha256": "cddd896fc6340dbb9d16d49795b7babdf85d87ac81816f09980026abbad1d031",
+      "size_bytes": 2370
+    }
+  ],
+  "source": {
+    "repo_id": "lerobot/aloha_static_coffee",
+    "revision": "b144896feb1f37398a862927b22cd3abdf005a6b",
+    "license": "mit",
+    "files": [
+      {
+        "path": "README.md",
+        "size_bytes": 6505,
+        "sha256": "da783ef780c38b7a85c85db2a03dad304adfcd1de48b69b0618cf1eeab4024c8"
+      },
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size_bytes": 3328560,
+        "sha256": "ed62be90cd794f6672b26485be2b01af47409ba4cd31042fe261ddc79090bcc1"
+      },
+      {
+        "path": "meta/episodes/chunk-000/file-000.parquet",
+        "size_bytes": 130265,
+        "sha256": "171893969f80829430ee6e91c4a92a0a07cb2ebf57ae14a93bc103eaf91a2524"
+      },
+      {
+        "path": "meta/info.json",
+        "size_bytes": 4481,
+        "sha256": "b01266672ae75793cfc0ad4d769ae8601a194ec009b0cac4b443df70b517757e"
+      },
+      {
+        "path": "meta/stats.json",
+        "size_bytes": 13071,
+        "sha256": "af2a2878202a471d947001071891eb4659e2a53ebccc6c28ca78a94793dbcded"
+      },
+      {
+        "path": "meta/tasks.parquet",
+        "size_bytes": 2819,
+        "sha256": "47a2c7bbf780465f2486ce35f44f9b2e6be23d4c58c6798b09d753b7f581a74c"
+      },
+      {
+        "path": "videos/observation.images.cam_high/chunk-000/file-000.mp4",
+        "size_bytes": 502453985,
+        "sha256": "ee637bd6e56353ecc762bc7408f76c430674b0536e5a0a2eb51bf4e3640942f0"
+      }
+    ]
+  },
+  "candidate_segments": 1925,
+  "planned_selected_segments": 100,
+  "actual_calls": 1,
+  "calls": [
+    {
+      "episode_id": 1,
+      "segment_index": 1,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 228,
+      "elapsed_seconds": 10.867372600012459,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-001-segment-0001/raw.json",
+      "raw_record_sha256": "4dcf19fbcc5d737867fe33ddd103c6ca50804146f34093c1a3c62197413a8422",
+      "source_frame_ids": [
+        15,
+        23,
+        31
+      ],
+      "input_rgb_sha256": [
+        "f59bfa0a582e0350431fdb4089667fea6485659f551c8d0ca7788f62c0bee573",
+        "b128c18b82eae2e9ffb0ff81c502516dde52b284c7bbe1686909fa4c788e6078",
+        "e30bfb130d65859e95a97edcac7efea28077ab4d4365f9b9192b76d6bee41430"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    }
+  ],
+  "valid_strict_json": 0,
+  "new_model_calls": 1,
+  "recovered_calls": 0,
+  "recovery": {
+    "completed_units": []
+  },
+  "signal_consistency_denominators": {
+    "all_model_calls": 1,
+    "format_failed_calls": 1,
+    "valid_calls_without_model_segments": 0,
+    "valid_model_segments": 0,
+    "status_counts": {},
+    "physical_open_closed_or_contact_truth": null
+  },
+  "models": {
+    "assets": {
+      "repo_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "license": "qwen-research-non-commercial",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size_bytes": 7387,
+          "sha256": "b5c0e5cf74cf51af1ecbc4af597cfcd13fd9925611838884a681070838a14a50"
+        },
+        {
+          "path": "README.md",
+          "size_bytes": 18276,
+          "sha256": "0b6da5a154b923da4dc66e416140c9b7f235f9b08fbbcc27fd9df7b586e3150d"
+        },
+        {
+          "path": "chat_template.json",
+          "size_bytes": 1050,
+          "sha256": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96"
+        },
+        {
+          "path": "config.json",
+          "size_bytes": 1373,
+          "sha256": "7ed3eed5be6924cc800e8a5e53fc405c1aab1aaf36bad65c33403b36c56827f5"
+        },
+        {
+          "path": "generation_config.json",
+          "size_bytes": 216,
+          "sha256": "533f191cc257b7de37a4fccd0a7a1706d75e1aa660f93efaa54e5a2a9f9aace9"
+        },
+        {
+          "path": "merges.txt",
+          "size_bytes": 1671839,
+          "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+        },
+        {
+          "path": "model-00001-of-00002.safetensors",
+          "size_bytes": 3982649232,
+          "sha256": "41a8895c164b4d32bae6b302f4603fcbc1797f32dafa45c7e9bcda23c6755df8"
+        },
+        {
+          "path": "model-00002-of-00002.safetensors",
+          "size_bytes": 3526688744,
+          "sha256": "365531ff8752420e89dee707b79d021fb2d6e25abafe486f080555a4fe6972e4"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size_bytes": 65448,
+          "sha256": "c7dd78a4c6bea60b51332f1baf37b8f8124ecab2c35395a29a29825bf2619768"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size_bytes": 350,
+          "sha256": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0"
+        },
+        {
+          "path": "tokenizer.json",
+          "size_bytes": 7031645,
+          "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size_bytes": 5702,
+          "sha256": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56"
+        },
+        {
+          "path": "vocab.json",
+          "size_bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        }
+      ]
+    },
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "device": "cuda",
+    "dtype": "torch.bfloat16",
+    "attention": [
+      "eager"
+    ],
+    "threads": 1,
+    "seed": 20261211,
+    "deterministic_algorithms": true,
+    "max_new_tokens": 640,
+    "max_pixels_per_frame": 200704,
+    "do_sample": false,
+    "gpu_name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "load_info_counts": {
+      "missing_keys": 0,
+      "unexpected_keys": 0,
+      "mismatched_keys": 0,
+      "error_msgs": 0
+    },
+    "input_protocol": "2..3 unique source boundary images per selected signal segment with actual episode timestamps; no full-video claim",
+    "license_scope": "noncommercial research and evaluation"
+  },
+  "unselected_status": "not annotated by this VLM run",
+  "human_review": "pending",
+  "semantic_action_boundary_accuracy": null,
+  "scope": "one development probe",
+  "limitations": [
+    "Signal boundaries and model actions are candidates, not independent semantic truth.",
+    "Source frame bounds/timestamps are observations; interior end boundary belongs to the next [start,end) segment.",
+    "Raw malformed/truncated outputs are retained without repair or success-based retry."
+  ]
+}

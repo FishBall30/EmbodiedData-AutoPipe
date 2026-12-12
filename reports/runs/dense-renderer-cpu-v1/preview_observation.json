@@ -1,0 +1,13 @@
+{
+  "scope": "CPU redraw of old probes only; not a new model run or formal panel",
+  "selected_episode": 1,
+  "selected_signal_segment": 1,
+  "selected_source_frame": 23,
+  "preview_artifacts_sha256": {
+    "dense-signal-development-panel.attribution.json": "2215742230f4fba7411ca1ff69be7fd8da59b8f1a4e167a073731f0b62934d1b",
+    "dense-signal-development-panel.png": "7c5ee788aabe027207b5040dfa8e7dd3e8b524d9223fc6ad6fb14517269c387f",
+    "dense_bridge_evidence.json": "1a1639cf3915acb5b515b60f03710a89d16791a169dd593f2344f3687fc2177c"
+  },
+  "formal_rejection_left_no_output": true,
+  "model_inference_performed": false
+}

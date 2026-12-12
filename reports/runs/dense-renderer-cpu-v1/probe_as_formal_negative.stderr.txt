@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\scripts\render_dense_bridge.py", line 260, in <module>
+    main()
+    ~~~~^^
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\scripts\render_dense_bridge.py", line 188, in main
+    dense_run, dense_info, dense_folder, dense, dense_binding = open_stage(repo, args.dense_run.resolve(), ('dense_probe',) if args.preview else ('dense',))
+                                                                ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\learning\interview_prep\projects\EmbodiedData-AutoPipe\scripts\render_dense_bridge.py", line 57, in open_stage
+    raise ValueError('completed clean unchanged permitted stage required')
+ValueError: completed clean unchanged permitted stage required

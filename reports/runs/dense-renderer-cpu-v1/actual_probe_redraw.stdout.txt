@@ -1,0 +1,1 @@
+{"output": "D:\\learning\\interview_prep\\projects\\EmbodiedData-AutoPipe\\artifacts\\dense-rendering-preview-v1", "scope": "probe preview only", "selected_frame": 23, "model_inference_performed": false}

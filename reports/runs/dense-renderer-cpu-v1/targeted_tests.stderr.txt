@@ -1,0 +1,17 @@
+test_changed_mask_missing_or_class_order_rejected (test_dense_rendering.DenseRenderingTests.test_changed_mask_missing_or_class_order_rejected) ... ok
+test_exact_unpack_empty_missing (test_dense_rendering.DenseRenderingTests.test_exact_unpack_empty_missing) ... ok
+test_formal_requires_vlm_before_making_output (test_dense_rendering.DenseRenderingTests.test_formal_requires_vlm_before_making_output) ... usage: python.exe -m unittest [-h] --repo-root REPO_ROOT --dense-run DENSE_RUN
+                              --prepare-run PREPARE_RUN [--vlm-run VLM_RUN]
+                              --output-dir OUTPUT_DIR [--preview]
+python.exe -m unittest: error: formal rendering requires an actual completed VLM run
+ok
+test_invalid_shape_offset_dtype_and_width (test_dense_rendering.DenseRenderingTests.test_invalid_shape_offset_dtype_and_width) ... ok
+test_missing_overlay_preserves_source_pixels (test_dense_rendering.DenseRenderingTests.test_missing_overlay_preserves_source_pixels) ... ok
+test_paths_and_archived_git_bytes (test_dense_rendering.DenseRenderingTests.test_paths_and_archived_git_bytes) ... ok
+test_probe_failed_or_dirty_receipt_is_not_formal (test_dense_rendering.DenseRenderingTests.test_probe_failed_or_dirty_receipt_is_not_formal) ... ok
+test_raw_artifact_change_rejected (test_dense_rendering.DenseRenderingTests.test_raw_artifact_change_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.127s
+
+OK

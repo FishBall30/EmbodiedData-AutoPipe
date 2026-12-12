@@ -1,0 +1,23 @@
+{
+  "observed_at": "2026-12-12T13:35:43.576815+08:00",
+  "scope": "Post-run command/source and AI visual observation only; no inference or human acceptance",
+  "executed_recorder_command": [
+    ".venv/Scripts/python.exe",
+    "-B",
+    "artifacts/dense-reporting-work/record_integration.py"
+  ],
+  "executed_recorder_sha256": "9f9f73b494bcb6b48b5cb1395d618ce18a3dfdce36883bf8e89d571be85b19ee",
+  "source_commit": "a57f5648489227f6a6d6a8446de784390e50b311",
+  "panel_sha256": "7c5ee788aabe027207b5040dfa8e7dd3e8b524d9223fc6ad6fb14517269c387f",
+  "actual_image_viewed": true,
+  "reviewer_type": "AI assistant visual inspection",
+  "visual_observations": [
+    "Four panels and footer visible without crop; PROBE PREVIEW remains explicit.",
+    "Orange robot gripper candidate covers the coffee-machine body in both directions; high agreement does not establish correct semantics.",
+    "Cup and coffee-capsule forward candidates overlap while backward candidates are missing; no independent object identity asserted."
+  ],
+  "human_mask_acceptance": "pending",
+  "model_inference_performed": false,
+  "formal_full_dense_started": false,
+  "source_code_review_note": "No frozen dense/segment algorithm, configuration, selection or historical raw bytes changed."
+}

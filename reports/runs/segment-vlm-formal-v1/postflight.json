@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-12-12T12:47:50.204176+08:00",
+  "scope": "Owned-process cleanup after the complete frozen 100-call run; no output repair or success-based retry",
+  "owned_pid_alive": {
+    "10356": false,
+    "12976": false,
+    "25972": false,
+    "28680": false,
+    "52992": false
+  },
+  "job_cleanup_success": [
+    true,
+    true
+  ],
+  "gpu_query_stdout": "postflight.nvidia-smi.stdout.txt",
+  "gpu_query_stdout_sha256": "dff261f687567fb2ecbad0c06bc9bfa0c6178c5d12af097494e96c067b4102a3",
+  "gpu_released_to_agent_owner": true,
+  "record_seconds": 1468.7682587000018,
+  "actual_calls": 100,
+  "strict_valid": 4,
+  "source_unchanged_during_run": true,
+  "source_git_blobs_checked": 154,
+  "source_git_byte_mismatches": [],
+  "original_stream_sha256_verified": true,
+  "all_ignored_artifacts_verified": 305,
+  "public_original_raw_calls_verified": 100,
+  "selected_segments": 100,
+  "frame_references": 300,
+  "unique_source_images": 299,
+  "within_selected_segment_duplicate_roles_removed": 0,
+  "new_model_calls": 100,
+  "recovered_calls": 0,
+  "all_generated_tokens": 22596,
+  "generate_seconds_sum": 1386.7407541001448,
+  "peak_gpu_allocated_bytes": 7960818688,
+  "backend_finish_reasons": {
+    "eos": 100
+  },
+  "backend_parse_errors": {
+    "ValueError": 96,
+    "None": 4
+  },
+  "generation_timing_observation": {
+    "first_50": {
+      "calls": 50,
+      "mean_output_tokens": 224.52,
+      "mean_generate_seconds": 9.359776390001644
+    },
+    "last_50": {
+      "calls": 50,
+      "mean_output_tokens": 227.4,
+      "mean_generate_seconds": 18.375038692001255
+    },
+    "cause": "Not measured. Similar token lengths do not explain the full timing increase; no causal inference about clocks, thermal state or competing workloads."
+  }
+}

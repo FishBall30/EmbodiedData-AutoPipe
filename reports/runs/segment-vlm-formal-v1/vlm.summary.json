@@ -1,0 +1,4932 @@
+{
+  "status": "completed",
+  "probe": false,
+  "plan_sha256": "b4be89b4165ffde2fc7bacac828c56b3f69b41c8056fb3e5c1ac35580bee4959",
+  "prepared_artifacts": [
+    {
+      "path": "episode-000/frame-0471.png",
+      "sha256": "3bdd3cea33758cd273d203dc4fc572821082bb15e20622886b6dfce17d34191e",
+      "size_bytes": 203721
+    },
+    {
+      "path": "episode-000/frame-0504.png",
+      "sha256": "3d0a0ee5a885172ade3d23ff90ea1a956993bed5df43facb653fa99d3c074b59",
+      "size_bytes": 202161
+    },
+    {
+      "path": "episode-000/frame-0538.png",
+      "sha256": "4674039706ba5cbc8ee3dc5fc85b322b3fddf997d5cc84aa73202bbe3ceb00d4",
+      "size_bytes": 203445
+    },
+    {
+      "path": "episode-000/frame-0840.png",
+      "sha256": "d1559dfaadddebb4f209dbd452927f2b8f68eaf6331c8a1c578c9b22a755b68c",
+      "size_bytes": 188157
+    },
+    {
+      "path": "episode-000/frame-0849.png",
+      "sha256": "957c4b3c70cb4cb8da4522df6f4b3317bd0a1df017a72eaa1e61d39075ab067a",
+      "size_bytes": 189388
+    },
+    {
+      "path": "episode-000/frame-0858.png",
+      "sha256": "f28080ad893a556151ff3d2dc79a6a710a8b85fcde9b708f1f9a3cdff83be888",
+      "size_bytes": 191880
+    },
+    {
+      "path": "episode-001/frame-0015.png",
+      "sha256": "931e603cb7aa0a2bbbe437d2d08bcea31c6f95c55773f67c53f3e6295c341d57",
+      "size_bytes": 184436
+    },
+    {
+      "path": "episode-001/frame-0023.png",
+      "sha256": "2f7fee50153dc8fdd98fba89188470f9600ee16360f993b09eddb4a307e757e9",
+      "size_bytes": 184920
+    },
+    {
+      "path": "episode-001/frame-0031.png",
+      "sha256": "49bc8de17880bfa916d9a2efadfb5a34784d7f6e10a068eb751f9a4dbb7c645a",
+      "size_bytes": 190572
+    },
+    {
+      "path": "episode-001/frame-1068.png",
+      "sha256": "1d2fca8271f8f0bd6710f0d0e0d8a9f8c7867550fa8ae01fd4e05d32b642eb2b",
+      "size_bytes": 188233
+    },
+    {
+      "path": "episode-001/frame-1074.png",
+      "sha256": "693381795d9eb8f52ed6e947863f1f4d2ab5ca4ee6a648a3a6b19a52d1ab7f0f",
+      "size_bytes": 190255
+    },
+    {
+      "path": "episode-001/frame-1081.png",
+      "sha256": "f809166ea4e4068e4a26325ca08f6170336127de8d5fd4038ad5150b125978b5",
+      "size_bytes": 190161
+    },
+    {
+      "path": "episode-002/frame-0477.png",
+      "sha256": "b142a4c0e4138c49207ed043bec3833337a2d49c3d6600ea7fe48ed737a264b5",
+      "size_bytes": 201623
+    },
+    {
+      "path": "episode-002/frame-0497.png",
+      "sha256": "1b33cf7dd22febaa30d7ae039f93907a8003751eb7a0432def497e91b09f1112",
+      "size_bytes": 200056
+    },
+    {
+      "path": "episode-002/frame-0517.png",
+      "sha256": "43197930a0de02add52e5e197c7126cff1e9ffc10581da88677e5eea94d002e9",
+      "size_bytes": 197897
+    },
+    {
+      "path": "episode-002/frame-0581.png",
+      "sha256": "6bd178f66add9f73c5e452aefa2cb5bd7cd413b46471bc1f433deb85928d735c",
+      "size_bytes": 186108
+    },
+    {
+      "path": "episode-002/frame-0612.png",
+      "sha256": "951096988a132c6062f53286f8af7934c38c507836257ecc5d8c4785232532a8",
+      "size_bytes": 202754
+    },
+    {
+      "path": "episode-002/frame-0644.png",
+      "sha256": "514c5819e41e3e2fcae6a0f65384e83788ac8b853715683f68b89b43895bbbc7",
+      "size_bytes": 196277
+    },
+    {
+      "path": "episode-003/frame-0055.png",
+      "sha256": "56a823c7eb3ccf4412884bcac6e239e112cbd7e0bc7750de9c8a0394cf71ae7c",
+      "size_bytes": 188706
+    },
+    {
+      "path": "episode-003/frame-0065.png",
+      "sha256": "aed32dd2c7f18d6384a0802db5f9bf879e8d2ca5f7fb97c46161fbb4579951c9",
+      "size_bytes": 189753
+    },
+    {
+      "path": "episode-003/frame-0076.png",
+      "sha256": "388ef766cb98023e70be8615b5bdfa467a556bad8f887e008725bae9760766bc",
+      "size_bytes": 196014
+    },
+    {
+      "path": "episode-003/frame-0717.png",
+      "sha256": "c231a61b669a7ceb6bb5dcf8b529f5be8fc64160ef9f9dc8f403984a51df0ff2",
+      "size_bytes": 187343
+    },
+    {
+      "path": "episode-003/frame-0734.png",
+      "sha256": "beedcf93006813089079cecd3ae59f644c5c40e29121ad119d7ed94306784c32",
+      "size_bytes": 186455
+    },
+    {
+      "path": "episode-003/frame-0752.png",
+      "sha256": "fcb309da58b9069e98cd73fa50b8b35920d086563c6ecf4a82ecdb1787068ad2",
+      "size_bytes": 190513
+    },
+    {
+      "path": "episode-004/frame-0013.png",
+      "sha256": "2e5d43b30fbe0ab79105254707c5bb6f2cf0bb05fd6d0e0858d880d1aefe1a5c",
+      "size_bytes": 182322
+    },
+    {
+      "path": "episode-004/frame-0019.png",
+      "sha256": "288cab9b86218c13c10abccf00b24bb6473192f7f85fe28bdb9c0c7c31578b7c",
+      "size_bytes": 187654
+    },
+    {
+      "path": "episode-004/frame-0026.png",
+      "sha256": "7039a38f6feb38894f9aa0232ec81bc577de913fff04e0f1cd665a612b0a9f9e",
+      "size_bytes": 182852
+    },
+    {
+      "path": "episode-004/frame-0057.png",
+      "sha256": "3b6a50df1989c1866979b576691d589e7a56b68ac1066c5d2bb0d0a41493da14",
+      "size_bytes": 191638
+    },
+    {
+      "path": "episode-004/frame-0070.png",
+      "sha256": "3ba560a25450116d8df3cee9880204c124642ed9cce101c2ccd3d99d2d7c5583",
+      "size_bytes": 194598
+    },
+    {
+      "path": "episode-004/frame-0084.png",
+      "sha256": "7a6bf8316cb3d8eae46ddf71e266ffcb731bee90f97a7e3656052bb51d6e557e",
+      "size_bytes": 192533
+    },
+    {
+      "path": "episode-005/frame-0454.png",
+      "sha256": "7335fe789aa64cb05143e54907b01f86e6d6e7bf83eb2f47f543b4a5c0752db6",
+      "size_bytes": 200764
+    },
+    {
+      "path": "episode-005/frame-0466.png",
+      "sha256": "de17816f800fd32daad73cf252690158d6a12d386e5a393241a20f8141749497",
+      "size_bytes": 196069
+    },
+    {
+      "path": "episode-005/frame-0479.png",
+      "sha256": "0dc2dac9541d323efb371afde81f63853f0c0aac502a8984a02ac96a86dcc4e9",
+      "size_bytes": 201324
+    },
+    {
+      "path": "episode-005/frame-0963.png",
+      "sha256": "3f842edc087a8081d5766b441740c45917e6f9b9b8366143312f9580c600b39e",
+      "size_bytes": 193626
+    },
+    {
+      "path": "episode-005/frame-1031.png",
+      "sha256": "fbccb6a210c1e0618f7fede7cf1a15ecc6c959210ed9e8829ab5f531648cbd0d",
+      "size_bytes": 193520
+    },
+    {
+      "path": "episode-005/frame-1099.png",
+      "sha256": "7c8f2a0965ed0eca985ce6a4b12c5a8f0f8d4b1dfc985143b5d03c0b1b7106f2",
+      "size_bytes": 199974
+    },
+    {
+      "path": "episode-006/frame-0030.png",
+      "sha256": "1fc5d5097fee390356137d9bcb75b1f22013475c29bea56b521b5d9c508dbf27",
+      "size_bytes": 190997
+    },
+    {
+      "path": "episode-006/frame-0036.png",
+      "sha256": "3122245929096fb7c83de97705d248a745284e7f46943e545d23e66985d85f66",
+      "size_bytes": 189332
+    },
+    {
+      "path": "episode-006/frame-0043.png",
+      "sha256": "f0b9cd7dfae9212bc5dd370011cbf10ffbd9defac6308ee44a99b4c88059ed02",
+      "size_bytes": 192868
+    },
+    {
+      "path": "episode-006/frame-0231.png",
+      "sha256": "a1e7331ccd02ad182f1337a4bef74cc545f81ffe1e6e301e8e249809238da436",
+      "size_bytes": 203866
+    },
+    {
+      "path": "episode-006/frame-0239.png",
+      "sha256": "ecbbf20090279982366aa6907ba8dab42bed16075a3f48b3abd7d072c8a2973a",
+      "size_bytes": 201872
+    },
+    {
+      "path": "episode-006/frame-0247.png",
+      "sha256": "3fd749dbc2ee1f842a7f62f2361b2d1b6bb4920cc2075d74de5ab1eb7fe7a95e",
+      "size_bytes": 199910
+    },
+    {
+      "path": "episode-007/frame-0390.png",
+      "sha256": "2d31b769fa95862e7ce0edbd2d7eb30a115876cb9aea03220ac999ab2eb16126",
+      "size_bytes": 195031
+    },
+    {
+      "path": "episode-007/frame-0415.png",
+      "sha256": "ebc33e7407dece2e839b497d85c3d43d398e9b5f1e63578f6c16beca7ac8322a",
+      "size_bytes": 193038
+    },
+    {
+      "path": "episode-007/frame-0440.png",
+      "sha256": "3dd1ef13f01a80c1a7cf31d23fdbdde990a57bef7f444a0953d167cea4c4913b",
+      "size_bytes": 201773
+    },
+    {
+      "path": "episode-007/frame-0915.png",
+      "sha256": "42d17a003ccf8c770a2b0dd32a1c2da0a1e098cba67c7ec9182fe90fd9e45714",
+      "size_bytes": 190362
+    },
+    {
+      "path": "episode-007/frame-0921.png",
+      "sha256": "174b81e80fa0c875da9a9cb531a17f5c0ec85448d0b4792ff4412fb20afb4f79",
+      "size_bytes": 190388
+    },
+    {
+      "path": "episode-007/frame-0928.png",
+      "sha256": "4acb9f8fa9b34a7b40c6e7c576210849851e8514fa45dd14005fe5a6b269329d",
+      "size_bytes": 191042
+    },
+    {
+      "path": "episode-008/frame-0083.png",
+      "sha256": "5f6b888adc761afb0b43d20f7a6c115757c8f9d7a517d00d7fe20947ca4481e6",
+      "size_bytes": 193191
+    },
+    {
+      "path": "episode-008/frame-0142.png",
+      "sha256": "b0b0caf684339b925784fcc1c82bda80cfa702d259213a25e94f97bffb0014b0",
+      "size_bytes": 202492
+    },
+    {
+      "path": "episode-008/frame-0201.png",
+      "sha256": "465159169b6e27da532278b1fdb5ea43d7fb3d109e48c906996254ace1b8c11a",
+      "size_bytes": 202546
+    },
+    {
+      "path": "episode-008/frame-0208.png",
+      "sha256": "4de02ebae78a6c2da7927e54060034944969a37c5a543e2bd854a18cbaaed16c",
+      "size_bytes": 201134
+    },
+    {
+      "path": "episode-008/frame-0216.png",
+      "sha256": "51f763f1b34f959c233ae8b7b302e90a30832da73e1bc227884fbae0860b1902",
+      "size_bytes": 203088
+    },
+    {
+      "path": "episode-009/frame-0823.png",
+      "sha256": "4aed67da948a1ff78e28645aec38e653089d5b61beab2326eae143cf85f2d26b",
+      "size_bytes": 190645
+    },
+    {
+      "path": "episode-009/frame-0830.png",
+      "sha256": "77e9cfcaed618ddc6d083539448f3dc624c2f37277bbd562d27b743c9217f2ef",
+      "size_bytes": 190216
+    },
+    {
+      "path": "episode-009/frame-0837.png",
+      "sha256": "e6b5ec19a0ae40a5390e9cab77e03b34d5be2a0ed5367820b86f0ab877b2b0e4",
+      "size_bytes": 193087
+    },
+    {
+      "path": "episode-009/frame-1021.png",
+      "sha256": "420b192ec5b2741238b99b330dc221bbe8b6dff512023f7e2a9a8fc41cdc767c",
+      "size_bytes": 195857
+    },
+    {
+      "path": "episode-009/frame-1028.png",
+      "sha256": "52cd31280bbc80291da72f60a982b153b3d722fcc435f6eabc84a3ed53bb873b",
+      "size_bytes": 193173
+    },
+    {
+      "path": "episode-009/frame-1035.png",
+      "sha256": "3c5cb80acb1aaac7b1c92eff86a0659cd2097610346bb95f0c378073ada25a5a",
+      "size_bytes": 196667
+    },
+    {
+      "path": "episode-010/frame-0254.png",
+      "sha256": "516c4ea91a0193caff507e9123ac6df630acac1f2c0760de12cdc1b4544cd0e6",
+      "size_bytes": 195521
+    },
+    {
+      "path": "episode-010/frame-0260.png",
+      "sha256": "beb25a69a20b247f24cc59f0195e3ff28db34fe7fc5a2a329416f580f74b4d67",
+      "size_bytes": 197938
+    },
+    {
+      "path": "episode-010/frame-0267.png",
+      "sha256": "2baca0de20e53694837c0dccbd6a9105ad93ff72ef54d1451f2595237080c92a",
+      "size_bytes": 198478
+    },
+    {
+      "path": "episode-010/frame-0902.png",
+      "sha256": "cd8047910692c4c78300254e80a1cdc48aca833a7651ed98733203767fc03118",
+      "size_bytes": 191923
+    },
+    {
+      "path": "episode-010/frame-0910.png",
+      "sha256": "33d68add1a25da37e7d1d4d5c16ccb3f54f074c295e7995adf00c30fe0bcf2e2",
+      "size_bytes": 189040
+    },
+    {
+      "path": "episode-010/frame-0918.png",
+      "sha256": "0c8247866e0256edc45cea52791c2098c5022732b3ae100da015d8f618e9fae2",
+      "size_bytes": 193103
+    },
+    {
+      "path": "episode-011/frame-0720.png",
+      "sha256": "2efcc79736c78034a9456bb969613ed0175f6ed2e5bb6fc7639f2268197fe8c8",
+      "size_bytes": 187077
+    },
+    {
+      "path": "episode-011/frame-0729.png",
+      "sha256": "d573a77900cfbbe6b2032cf7b82469361dca09d8485bae387f19cedc29d3e805",
+      "size_bytes": 187244
+    },
+    {
+      "path": "episode-011/frame-0739.png",
+      "sha256": "c12f6b98f0903bce2de6b3e2d18bc3fb1790af8d492cd818bbfce3eeffe0338c",
+      "size_bytes": 186803
+    },
+    {
+      "path": "episode-011/frame-0986.png",
+      "sha256": "e8e8711ef2fa2bc0698cc4da94c2fc7d495683edb56d50c371c363db8c0ab124",
+      "size_bytes": 197939
+    },
+    {
+      "path": "episode-011/frame-0993.png",
+      "sha256": "8aaf0eaf03ebbe6b8ed2795560c367c8a1ac258c1a13b57547dcd059899cf77f",
+      "size_bytes": 198770
+    },
+    {
+      "path": "episode-011/frame-1000.png",
+      "sha256": "3ffbf3e3a6acc9ef92d102b4554c485dffe708564717ac3a62912ec425183eee",
+      "size_bytes": 194536
+    },
+    {
+      "path": "episode-012/frame-0300.png",
+      "sha256": "5aef7a20b932e8fee17336b3fbc3d219bf05b7b72bea29d63a61ed57677d9f45",
+      "size_bytes": 194825
+    },
+    {
+      "path": "episode-012/frame-0354.png",
+      "sha256": "5c63e0cbac7302fd588c252368e3bb74fc8c5464e50a7405cb3f312577e68f8b",
+      "size_bytes": 206129
+    },
+    {
+      "path": "episode-012/frame-0408.png",
+      "sha256": "3d04b1d6c989121aebef29343fe35d0efe621bf7bb864623aa5dbea0f8a79cce",
+      "size_bytes": 193561
+    },
+    {
+      "path": "episode-012/frame-0947.png",
+      "sha256": "50ffdfbbc04faccbe363adb11ae9c499a09513730a1e04a58d7f4bd949a22e5b",
+      "size_bytes": 196060
+    },
+    {
+      "path": "episode-012/frame-0980.png",
+      "sha256": "62cf2994dac8c02ce3cc413388c3f4a10ea557505ec414ae457adb049cd24ea4",
+      "size_bytes": 196812
+    },
+    {
+      "path": "episode-012/frame-1013.png",
+      "sha256": "191a99afebcacee861dfef1e54c955a7b9a85257fe38ab811af6e0e0ad16646e",
+      "size_bytes": 197831
+    },
+    {
+      "path": "episode-013/frame-0357.png",
+      "sha256": "6bcf2e3c2a33f846bdb2c32e25cd8a4cb50514f78821dd1acb56008f981cc0b7",
+      "size_bytes": 214623
+    },
+    {
+      "path": "episode-013/frame-0395.png",
+      "sha256": "c030f8f19f0325757163ece8c7971e2ec2269124b5c6e28c630f8e2d25f9dd33",
+      "size_bytes": 215053
+    },
+    {
+      "path": "episode-013/frame-0433.png",
+      "sha256": "04f61a75fe7ead09224463141f08866d337b9603d40f2d58291e53a75db8bbd4",
+      "size_bytes": 210339
+    },
+    {
+      "path": "episode-013/frame-0493.png",
+      "sha256": "80bf88c631bd79e45bcc6be759814df58af600d696d8d1ced985dbc4eb376d64",
+      "size_bytes": 198026
+    },
+    {
+      "path": "episode-013/frame-0499.png",
+      "sha256": "3806682c8878b911a9025507fceb518cdf7af5f0a03d508c79f18da66f63e068",
+      "size_bytes": 188815
+    },
+    {
+      "path": "episode-013/frame-0506.png",
+      "sha256": "c8d0f95b4520d5c3597d482b1bddfb218ebdf43de13bce2c8a7c4fa1de2d029e",
+      "size_bytes": 187407
+    },
+    {
+      "path": "episode-014/frame-0027.png",
+      "sha256": "4ff965c5a7fe52dcf1c2293f919ae4a22bfc60f6a304e92a657c7232aa00d594",
+      "size_bytes": 186370
+    },
+    {
+      "path": "episode-014/frame-0034.png",
+      "sha256": "ef897a3624af9ee3d88a21072e4a6c8ce1f3c665eeb7d5944cf0ee67fa9abde9",
+      "size_bytes": 184099
+    },
+    {
+      "path": "episode-014/frame-0041.png",
+      "sha256": "fc71a030180d9339a49856632ece1fb53500adcc04f77bdebea2d108f1e7bc5f",
+      "size_bytes": 186334
+    },
+    {
+      "path": "episode-014/frame-0756.png",
+      "sha256": "f9d5e8cacc6cdebca43604540eeeff2fdc4c93331b43b3c8d851a9b74d2fa783",
+      "size_bytes": 194505
+    },
+    {
+      "path": "episode-014/frame-0762.png",
+      "sha256": "73dedc9cbbd8dd5e1ef9800c978fd65d4fb3457f07ea37cf674954567c980114",
+      "size_bytes": 193637
+    },
+    {
+      "path": "episode-014/frame-0769.png",
+      "sha256": "a37b3a765aa7ed05ffb11859eb4e87eb9fa82565a66a65eaaf81932045b1d4ec",
+      "size_bytes": 194127
+    },
+    {
+      "path": "episode-015/frame-0092.png",
+      "sha256": "fb87c89249793b70c331bff46e2b976f65b1baeb82301cf49379ae939ac5241e",
+      "size_bytes": 190749
+    },
+    {
+      "path": "episode-015/frame-0154.png",
+      "sha256": "19fa6c8a7b38320feca7159dcc2bf4ed8f70dc9bc0fd706f5b1fb2c30d9f96dc",
+      "size_bytes": 200778
+    },
+    {
+      "path": "episode-015/frame-0216.png",
+      "sha256": "c11e09f68ddaecf68b4c74edb8457b25508bcb98f572e5556db3ee1cf399046e",
+      "size_bytes": 205234
+    },
+    {
+      "path": "episode-015/frame-1032.png",
+      "sha256": "69ee5a9f3511951cb76c9d11831bbdb2cec649a7b2825462f279e6a84f73075b",
+      "size_bytes": 189263
+    },
+    {
+      "path": "episode-015/frame-1040.png",
+      "sha256": "e687eb137d5a83fa27eba1a23fba32d111ecb5cbcc4e6f0816497d43ba16d4d8",
+      "size_bytes": 193481
+    },
+    {
+      "path": "episode-015/frame-1048.png",
+      "sha256": "dae9eebc628063677d299cded88f97c82759dff3d9e4a23075a3fe81675c58d9",
+      "size_bytes": 192073
+    },
+    {
+      "path": "episode-016/frame-0039.png",
+      "sha256": "30b20e4858a4442b5422e07a3f337f7b41bdba8af0da748b66788b56717cfb0d",
+      "size_bytes": 190430
+    },
+    {
+      "path": "episode-016/frame-0045.png",
+      "sha256": "16a2d7c08f7a61b3e77d1bb6ce6c501de8f5788a0613431f6798d435c8f03dc7",
+      "size_bytes": 192436
+    },
+    {
+      "path": "episode-016/frame-0052.png",
+      "sha256": "611039127c4a26ceff95a11937e568a13dcfb8ef33071fd994cd82169896e9e7",
+      "size_bytes": 192420
+    },
+    {
+      "path": "episode-016/frame-0194.png",
+      "sha256": "e052bc4fa65f6171844ca495c2c177a94460bb75d74fd3396144dff068a4d5cd",
+      "size_bytes": 209556
+    },
+    {
+      "path": "episode-016/frame-0207.png",
+      "sha256": "fce9ef965d025ce00114afdedfebf45a84dc8367ac051d24de860b33abd65eb0",
+      "size_bytes": 203462
+    },
+    {
+      "path": "episode-016/frame-0220.png",
+      "sha256": "53f2a88776281a9d26958d176dd6f241afe2b43f3e3c584dbc5e0c0f06b69362",
+      "size_bytes": 202529
+    },
+    {
+      "path": "episode-017/frame-0027.png",
+      "sha256": "d1322143065a81626e291ede655972f81e0ca4ebf2737de79d2ab5b7ad6f0843",
+      "size_bytes": 189370
+    },
+    {
+      "path": "episode-017/frame-0034.png",
+      "sha256": "64f660cd2607e1ede2f8ff9548d161b6f83a541e65fcdc1fd05ff152113b6cd0",
+      "size_bytes": 184822
+    },
+    {
+      "path": "episode-017/frame-0041.png",
+      "sha256": "0108fc982f78a48d11e46cb3b1a91a73d2688144b18631015987ec88319314fd",
+      "size_bytes": 187686
+    },
+    {
+      "path": "episode-017/frame-0426.png",
+      "sha256": "61ac9e91b7c94f974155e6c949622f56d765965bd6e47c4511fdf2eae6919270",
+      "size_bytes": 192139
+    },
+    {
+      "path": "episode-017/frame-0432.png",
+      "sha256": "629e72efb324c8102b68b188c2d854c2092c1f0ff58e865d02e025009ed8fa6b",
+      "size_bytes": 190608
+    },
+    {
+      "path": "episode-017/frame-0439.png",
+      "sha256": "3d121ad0b0b5a9bddc6b5562a8995b3ac8ba4ac3caded1ba86c9dc64c613b48e",
+      "size_bytes": 190807
+    },
+    {
+      "path": "episode-018/frame-0448.png",
+      "sha256": "8c57dc500f181d8f985d99d0cd890f40534ab65f849b14e17349f04e18035720",
+      "size_bytes": 183923
+    },
+    {
+      "path": "episode-018/frame-0455.png",
+      "sha256": "0d03541324dea70612abfe357c3536c5688e3cea35c4c4a007db92bd2ca0b0fd",
+      "size_bytes": 183449
+    },
+    {
+      "path": "episode-018/frame-0462.png",
+      "sha256": "7760d06383fd5d802dee4f5f7472f277dcaefd8aeb666248991d68ad76f4b917",
+      "size_bytes": 185231
+    },
+    {
+      "path": "episode-018/frame-0777.png",
+      "sha256": "0ac6cbd4a41d5bd1b62e1f3f81c63c92334449e167d5ae781cd0edb70739ea4c",
+      "size_bytes": 193176
+    },
+    {
+      "path": "episode-018/frame-0784.png",
+      "sha256": "35db383992bbd91011a94fc104d7376ca93f0b33602a6e73cdbfbcfee743dc66",
+      "size_bytes": 192636
+    },
+    {
+      "path": "episode-018/frame-0791.png",
+      "sha256": "2c433d0c45eb028fb7ad434cb36fdc2d7a97f28b13161b75e084ca866174640d",
+      "size_bytes": 189634
+    },
+    {
+      "path": "episode-019/frame-0722.png",
+      "sha256": "980cd894d48072b20b43e81d87ab2fa71b626a5427afbba3ab632ceb6f24e444",
+      "size_bytes": 193901
+    },
+    {
+      "path": "episode-019/frame-0728.png",
+      "sha256": "c7c2f8017f77c9a4c9f96b16f9391afa60b519b1bfa20af272c94fa7578d49a7",
+      "size_bytes": 196955
+    },
+    {
+      "path": "episode-019/frame-0735.png",
+      "sha256": "1223de647b003dd11cd6725a55f6bbb5b5c61c63b1d0d126ec633219d1ea8042",
+      "size_bytes": 197306
+    },
+    {
+      "path": "episode-019/frame-0915.png",
+      "sha256": "d7bfbcd56795ab1c69cc2c9614afd32e179a025c84c9628b4e1b5c95a3d68881",
+      "size_bytes": 194541
+    },
+    {
+      "path": "episode-019/frame-0960.png",
+      "sha256": "3903a8b54ee765ba31f4bd494fbfd3ba079a6830602207a347a7bba904582eaf",
+      "size_bytes": 194995
+    },
+    {
+      "path": "episode-019/frame-1006.png",
+      "sha256": "5679dc8af41f230f7a37e82955df3f524d601fd3122519812df523631a9fe2c6",
+      "size_bytes": 199247
+    },
+    {
+      "path": "episode-020/frame-0239.png",
+      "sha256": "2866e21c57a39c385ceee7204f23c69b84703b298b76a71402fa7a817987d9fa",
+      "size_bytes": 202070
+    },
+    {
+      "path": "episode-020/frame-0309.png",
+      "sha256": "4fe76a3bc291efd39876b2ccdcb6d98b58852d8feb110c64304b5765e96ff682",
+      "size_bytes": 209771
+    },
+    {
+      "path": "episode-020/frame-0380.png",
+      "sha256": "5d06a107676ae86b3cc0255851487b457d09b16daa55a13a4fa42339a9825e43",
+      "size_bytes": 200843
+    },
+    {
+      "path": "episode-020/frame-0431.png",
+      "sha256": "2b553c231d70bed59ac6f46064f9f8aef4d9b3b659a2ce3a067f1084f063ba0c",
+      "size_bytes": 190291
+    },
+    {
+      "path": "episode-020/frame-0437.png",
+      "sha256": "6b567ce5a30c7ba0b9135c4ec85e876786081c185723002a119ae9e4beaa0bfc",
+      "size_bytes": 192293
+    },
+    {
+      "path": "episode-020/frame-0444.png",
+      "sha256": "d39a5a0aedc4693c4e62ba8e71b1e8adab10e9728200cadb4545b10446741789",
+      "size_bytes": 190385
+    },
+    {
+      "path": "episode-021/frame-0520.png",
+      "sha256": "b5d3a8bd337e68555bb6863e11d3c0e4a16803f49941599fdc0dd0f63adc4e64",
+      "size_bytes": 199902
+    },
+    {
+      "path": "episode-021/frame-0527.png",
+      "sha256": "3eba0b4402be4ef17c3a8b1839bd89e2d121907be29583ab1f1b58c3b8b4f9fe",
+      "size_bytes": 204534
+    },
+    {
+      "path": "episode-021/frame-0535.png",
+      "sha256": "d881dac38d9f5a8cb7cd6d052834150cd8ecc15f4cca154f10368c03f1798f34",
+      "size_bytes": 204648
+    },
+    {
+      "path": "episode-021/frame-1032.png",
+      "sha256": "493fa39df4a15970214695db8a92fee668fa25d4e6f95fd0c6289ee5272f2d0f",
+      "size_bytes": 196843
+    },
+    {
+      "path": "episode-021/frame-1039.png",
+      "sha256": "fb39870719b5ac56d811fe348ea8e3b05f4c2d436fd89ed93610d0b55fac204b",
+      "size_bytes": 195897
+    },
+    {
+      "path": "episode-021/frame-1046.png",
+      "sha256": "ad02df8d75acaa73ea64f444362b2a693a62acbf89e7bc188d256a177667c96a",
+      "size_bytes": 188796
+    },
+    {
+      "path": "episode-022/frame-0845.png",
+      "sha256": "59619fcd6b7379482baf043da6e6ee42968c4eec8e2aafe9732c294a6fb34e7e",
+      "size_bytes": 201089
+    },
+    {
+      "path": "episode-022/frame-0855.png",
+      "sha256": "c4bf12086d119dfceba7b2bd1c60ea4b1af9f6b707ab2a3a2b9ff1b8440e6b36",
+      "size_bytes": 196858
+    },
+    {
+      "path": "episode-022/frame-0866.png",
+      "sha256": "b6e66114f6aae47b2f6fa130ab8cfb69f6157241d749f5ccf3cdb86af4e2cdb0",
+      "size_bytes": 196468
+    },
+    {
+      "path": "episode-022/frame-0998.png",
+      "sha256": "69e8a2f38afcc0c2f74ed557bffcb0f773bb6be1c89456be31345a7abfb0d026",
+      "size_bytes": 196577
+    },
+    {
+      "path": "episode-022/frame-1007.png",
+      "sha256": "70be69f402fd271c127bfb0d2a1256e1aa82735e18c60db3655e6af175bd8b36",
+      "size_bytes": 197430
+    },
+    {
+      "path": "episode-022/frame-1016.png",
+      "sha256": "81d64ad6e6e447c1e3d72cfdecb7397c83bc41803b291ed07e7a429849898b27",
+      "size_bytes": 195637
+    },
+    {
+      "path": "episode-023/frame-0376.png",
+      "sha256": "4ca86a8159e838b7a29d718704662036c223d96382c32037206031e484aab942",
+      "size_bytes": 196278
+    },
+    {
+      "path": "episode-023/frame-0391.png",
+      "sha256": "8bc8d41b9555c1fea4f26d3aa8e3d8ecbc7cbabb31386a879ffe86f8a298b95e",
+      "size_bytes": 186853
+    },
+    {
+      "path": "episode-023/frame-0407.png",
+      "sha256": "16080fead37ec157f0194f0a6b5eee4f5271cb46721e985928edf0deb3d2bf6a",
+      "size_bytes": 185614
+    },
+    {
+      "path": "episode-023/frame-0986.png",
+      "sha256": "e82a8962ab63e930208b07a7a64ff84cfbca8bddf84dd802589951c59aa7a69d",
+      "size_bytes": 198682
+    },
+    {
+      "path": "episode-023/frame-0994.png",
+      "sha256": "57da7d5a56ce1f81d133942c73e137cf2b4005d6e174fff85faf4e7ae788640b",
+      "size_bytes": 197331
+    },
+    {
+      "path": "episode-023/frame-1003.png",
+      "sha256": "43f1784728856c5bb3a5e21d076ad63a47bac7e7c1e51aeb3991bda590b778e6",
+      "size_bytes": 196811
+    },
+    {
+      "path": "episode-024/frame-0041.png",
+      "sha256": "dd39df87e2965fcabeeb7356b826ef1d912b99033ff793e39a1bf414d8d56fda",
+      "size_bytes": 187227
+    },
+    {
+      "path": "episode-024/frame-0048.png",
+      "sha256": "686264fd776effe0ad7cd9427116e80eb146c6b17856854b066d2cbc04c4b949",
+      "size_bytes": 185698
+    },
+    {
+      "path": "episode-024/frame-0055.png",
+      "sha256": "459054c0ea2ed62feae50eda14bcb8c75ccd0c4ee32d7b88fa699d85a87349f8",
+      "size_bytes": 187872
+    },
+    {
+      "path": "episode-024/frame-0714.png",
+      "sha256": "1c86f279a0470257ebfe7ad490132069d1cf9247ffea448acd5ac84c7804447f",
+      "size_bytes": 191615
+    },
+    {
+      "path": "episode-024/frame-0721.png",
+      "sha256": "a322d31f49b5fadbdf71f0b1d6bacc70ec14ec5d725915df8e5da78096979459",
+      "size_bytes": 192957
+    },
+    {
+      "path": "episode-024/frame-0728.png",
+      "sha256": "65b11971e0e07b057d862047f11eeb785d60e9d80e99e3ded8dfd19a05ca58e4",
+      "size_bytes": 189888
+    },
+    {
+      "path": "episode-025/frame-0430.png",
+      "sha256": "3f60f9288937da395059f92e3a96f1434473caa08e691748944f422202674e3b",
+      "size_bytes": 205059
+    },
+    {
+      "path": "episode-025/frame-0447.png",
+      "sha256": "79a8156f21dce061f9071ced221d72154cfb7fad5bb3011ed682832b6e2ca32d",
+      "size_bytes": 203074
+    },
+    {
+      "path": "episode-025/frame-0465.png",
+      "sha256": "f0fae182a2ee58795e6d85cd6cecfac4912d0b9db1b5fec3686abf6d39a30692",
+      "size_bytes": 206933
+    },
+    {
+      "path": "episode-025/frame-0749.png",
+      "sha256": "12ade04400135599d8a4df39af3b76b324e3129970547a7d10cc301d32141236",
+      "size_bytes": 194822
+    },
+    {
+      "path": "episode-025/frame-0758.png",
+      "sha256": "3e8994297b3bee4b5f33657057f7d588e5083a92dc98494af5ffccc74a01b63f",
+      "size_bytes": 196342
+    },
+    {
+      "path": "episode-025/frame-0767.png",
+      "sha256": "ec71f8f0d8154ff4324ffcdcfe3f6c94981a067d74680e9a5a16f7d183558c97",
+      "size_bytes": 196920
+    },
+    {
+      "path": "episode-026/frame-0245.png",
+      "sha256": "a788fd71586be41fa15a51f08a1f604fe689113b20faac8f55290b1d04553b3a",
+      "size_bytes": 201762
+    },
+    {
+      "path": "episode-026/frame-0272.png",
+      "sha256": "9c7cfd1b2aeeaa13e2c93f8de1c5453c00cff883d6c1fba10f028e003878e103",
+      "size_bytes": 203783
+    },
+    {
+      "path": "episode-026/frame-0299.png",
+      "sha256": "e467a1831866da595f0641c2e0a7af44f853120c7ff29bf34e26210f1e666293",
+      "size_bytes": 205647
+    },
+    {
+      "path": "episode-026/frame-0496.png",
+      "sha256": "ddfe9095c9dd18d82f3f0bd3d06fd6c6bbfbb9240345786ae5197d2fe4f59ad7",
+      "size_bytes": 205454
+    },
+    {
+      "path": "episode-026/frame-0521.png",
+      "sha256": "238ee63c40bd4ff29e1a68ec8e1e7b3800b3f276c7d9b75174bdb7aa86dd57be",
+      "size_bytes": 206421
+    },
+    {
+      "path": "episode-026/frame-0547.png",
+      "sha256": "b4749506441447de47cf317b98e2f443a23cbdb56f1cb7e115d3d40251aae13f",
+      "size_bytes": 207683
+    },
+    {
+      "path": "episode-027/frame-0041.png",
+      "sha256": "fb1c959ef10d9f1dd3ede54f0eb1c1e790a480d52fa1960ab1964babd2ac5076",
+      "size_bytes": 194791
+    },
+    {
+      "path": "episode-027/frame-0048.png",
+      "sha256": "d60f4f0ecf1f22e2f710de74ef96ce1e3b065e78fd9c001650d4fcf242663d96",
+      "size_bytes": 189700
+    },
+    {
+      "path": "episode-027/frame-0055.png",
+      "sha256": "1cfe5c5139fd7b5623f63d8d2c66fd3d17cc6a850160e8d41cd33fb9b927a4f3",
+      "size_bytes": 196746
+    },
+    {
+      "path": "episode-027/frame-0406.png",
+      "sha256": "1cdb437ac6710b7083d363a7cb068eda611258052c3d5ac0e75ae18afb0c7e33",
+      "size_bytes": 195084
+    },
+    {
+      "path": "episode-027/frame-0414.png",
+      "sha256": "1c73012a205cb184381df61eb35b7ea04aa95b88c7ce43745e36bf2659ce47ba",
+      "size_bytes": 195806
+    },
+    {
+      "path": "episode-027/frame-0422.png",
+      "sha256": "a9ac4d947e77040d96f6585ca5425ff4ed5240f4eee91a956ec6f14e53decfa2",
+      "size_bytes": 197876
+    },
+    {
+      "path": "episode-028/frame-0219.png",
+      "sha256": "a1a9a72502653a6d6bcbaf64ff5557a7a76d4193cda8f8928b56587459de41f6",
+      "size_bytes": 202183
+    },
+    {
+      "path": "episode-028/frame-0226.png",
+      "sha256": "5172a6e3d1d7955100548d16a3e4531af746715eed72b0564d9b561fd31fff79",
+      "size_bytes": 197075
+    },
+    {
+      "path": "episode-028/frame-0234.png",
+      "sha256": "9de9ddd517970789ef508d6e420bb3b4f01e76d7264e29c7c38588d69591f8b3",
+      "size_bytes": 191973
+    },
+    {
+      "path": "episode-028/frame-0914.png",
+      "sha256": "8a38f2a51c7492f70cf3df5c549050f8cf04b813dfe8ac653ee02de862e19e47",
+      "size_bytes": 193299
+    },
+    {
+      "path": "episode-028/frame-0921.png",
+      "sha256": "4b1c52d33b0e346d1734650353c9f1c2861440ff2e4b3cccaaa31a0dda2ebf23",
+      "size_bytes": 194114
+    },
+    {
+      "path": "episode-028/frame-0928.png",
+      "sha256": "c0cdb1ae500da9759dd5d99316af45a41afe41c53bcf6c5d93dc26c39a453559",
+      "size_bytes": 189711
+    },
+    {
+      "path": "episode-029/frame-0659.png",
+      "sha256": "5346687917740744b6e44c4f93a257890bfdcff76e9bc56b1eae8462af0b029b",
+      "size_bytes": 198014
+    },
+    {
+      "path": "episode-029/frame-0665.png",
+      "sha256": "57edf6ddc98608824cc02fd0a0b741529ee72e4db7424f94cdfc446da8f20b9a",
+      "size_bytes": 199817
+    },
+    {
+      "path": "episode-029/frame-0672.png",
+      "sha256": "899f8ba6ac64066879059c104d479d411db8326986d37db837f43e7f7f58110e",
+      "size_bytes": 196248
+    },
+    {
+      "path": "episode-029/frame-0789.png",
+      "sha256": "0fc78be8597d0b5c2889c6da0e648e32bb31aca02e4a1c24c426f9da02012181",
+      "size_bytes": 194655
+    },
+    {
+      "path": "episode-029/frame-0802.png",
+      "sha256": "8d728d77454da0f0f0c4aeab6f39b060a9074cc236ae92f5e319a015ae1d6a27",
+      "size_bytes": 197139
+    },
+    {
+      "path": "episode-029/frame-0815.png",
+      "sha256": "9963bcd82366e54f172af52d0b7850be46286c53a27cb7fcceb03b125eeebd9b",
+      "size_bytes": 193367
+    },
+    {
+      "path": "episode-030/frame-0082.png",
+      "sha256": "cec2b9f4baea428135ba5f6488d789cbef9c4f2596fd2f9b716c2ae6670ff9ad",
+      "size_bytes": 192668
+    },
+    {
+      "path": "episode-030/frame-0143.png",
+      "sha256": "7c3dcad8358f6d10226e5cfde292ac2af52960c0b2ac3e97efc4d6c5aac02588",
+      "size_bytes": 202291
+    },
+    {
+      "path": "episode-030/frame-0205.png",
+      "sha256": "fcf902b6198709eb61320ae08ea19515c02fb0f7a0753d593db8d3d7ec2e099a",
+      "size_bytes": 202964
+    },
+    {
+      "path": "episode-030/frame-0733.png",
+      "sha256": "9e2b0c25b2c31405d459800be7ed7518a7f0025b23d93afc906668c0f78afc39",
+      "size_bytes": 192012
+    },
+    {
+      "path": "episode-030/frame-0739.png",
+      "sha256": "660982a9ce79d3dae200fae754f5da2f7ad67eba35db3446af18c3609187f2f9",
+      "size_bytes": 189839
+    },
+    {
+      "path": "episode-030/frame-0746.png",
+      "sha256": "2d430437fd2c122f1139fc0553cb2772e2781819625e7e72f24a442d28244209",
+      "size_bytes": 187137
+    },
+    {
+      "path": "episode-031/frame-0084.png",
+      "sha256": "c169eec6fa34fccb41b723d7205b33f77d4b8f5b4f31d1ed5265d45d7c7d2d23",
+      "size_bytes": 194421
+    },
+    {
+      "path": "episode-031/frame-0130.png",
+      "sha256": "b6170012a4e958e1a2d8ac2a8467509abcfc4b5f717ab6d184f6f56694f30d20",
+      "size_bytes": 200311
+    },
+    {
+      "path": "episode-031/frame-0176.png",
+      "sha256": "997488522c06897a8b06afbc62ba314784e1b31349075e6d45e72790055b4a21",
+      "size_bytes": 205186
+    },
+    {
+      "path": "episode-031/frame-0769.png",
+      "sha256": "11dd82d18d0555a03aec3ce404cf6b948b489029d66a42b7f3abafa8afc28747",
+      "size_bytes": 187981
+    },
+    {
+      "path": "episode-031/frame-0790.png",
+      "sha256": "9416f108e68a3901e140d4bcc6709a81d986bbbcb7bc7ad570c8e10608f2b991",
+      "size_bytes": 189271
+    },
+    {
+      "path": "episode-031/frame-0812.png",
+      "sha256": "ddff2a414f74905e182fb39b553feacd7ce5642a58bcdc6c87b88132e4535459",
+      "size_bytes": 193841
+    },
+    {
+      "path": "episode-032/frame-0795.png",
+      "sha256": "2e217d6363f6dbfa52be863c3c65cc91493a3172687029e093555ddd9337d4af",
+      "size_bytes": 188136
+    },
+    {
+      "path": "episode-032/frame-0803.png",
+      "sha256": "46f8ecad1f440eb1be64969eb8c528160defacf593710d08a6cc4d4f0c00e1d1",
+      "size_bytes": 189399
+    },
+    {
+      "path": "episode-032/frame-0812.png",
+      "sha256": "2254abf3e3b8ce49c6edc78d163173d029ae65318e16c5bbaaca8b6728212b38",
+      "size_bytes": 191286
+    },
+    {
+      "path": "episode-032/frame-1025.png",
+      "sha256": "acf19284ddf5f264aaa78b0fb0e8d6098265b77c367de3cf3c6923f99d7d689f",
+      "size_bytes": 193042
+    },
+    {
+      "path": "episode-032/frame-1032.png",
+      "sha256": "f754f05cd13add3ab06b983a2eca0a7583922bc06c7cc40e9599173483a3221a",
+      "size_bytes": 195831
+    },
+    {
+      "path": "episode-032/frame-1040.png",
+      "sha256": "2992ed85cca824ceae66f84916635f8afe20c1bdb12c1207bad282d336f57e51",
+      "size_bytes": 193306
+    },
+    {
+      "path": "episode-033/frame-0575.png",
+      "sha256": "53af5f9787297c86893b8845e1aa41d12fbfbf26aa458e7655b227d749d239cf",
+      "size_bytes": 201035
+    },
+    {
+      "path": "episode-033/frame-0581.png",
+      "sha256": "da15ae9e0632bf5739a16ae6e4395113f726d90a263faf48b760bb35ac3095e9",
+      "size_bytes": 196373
+    },
+    {
+      "path": "episode-033/frame-0588.png",
+      "sha256": "df261f5089e220ca1143d7033d6a277c90e1c105a331c0e050fde568696370bf",
+      "size_bytes": 188190
+    },
+    {
+      "path": "episode-033/frame-0643.png",
+      "sha256": "06188474a2fc785845471f30789d8b0830fd195e8468b7d20b8de89c1eb36efb",
+      "size_bytes": 183656
+    },
+    {
+      "path": "episode-033/frame-0675.png",
+      "sha256": "a02cf478681d5b89de9a97eb28ff1890b5bc10da9882250a1fbc29d464482c44",
+      "size_bytes": 199420
+    },
+    {
+      "path": "episode-033/frame-0707.png",
+      "sha256": "c6d40b4376e8cf4ac25d39cdee872f4cfcdd3d6a31a3a77546d8fd506135657f",
+      "size_bytes": 197901
+    },
+    {
+      "path": "episode-034/frame-0000.png",
+      "sha256": "e2402edb3329fd3af95f5d01f6848fa5321a10ecf3b7e23961715c01b38bb7f2",
+      "size_bytes": 184532
+    },
+    {
+      "path": "episode-034/frame-0007.png",
+      "sha256": "2603fd4c16cbb707311db1c330340734ea4f549db8d39ec6ddb22ebec245b8b6",
+      "size_bytes": 180274
+    },
+    {
+      "path": "episode-034/frame-0014.png",
+      "sha256": "5afb5b152757a6ad5cc66f515b90e5ce09c77f5b4fc2e7148c78886d410ee409",
+      "size_bytes": 181485
+    },
+    {
+      "path": "episode-034/frame-0361.png",
+      "sha256": "e4675e655ea5efede771d0e18cf0e73c725c519d75ef1207c614facb385f18d0",
+      "size_bytes": 206438
+    },
+    {
+      "path": "episode-034/frame-0379.png",
+      "sha256": "d6b49669d97d5bc0fa3d9ff63c29431cd86be326674838679ee6c461a1045915",
+      "size_bytes": 203734
+    },
+    {
+      "path": "episode-034/frame-0398.png",
+      "sha256": "15e6ee3db613d3aa35aa417e4ca709f6fa7db11813ea60eb871747b05250f4c9",
+      "size_bytes": 200089
+    },
+    {
+      "path": "episode-035/frame-0334.png",
+      "sha256": "60d308f3b563c484cf56944220ee0a7aa1641b2bb3b1d76ab1fcafa5d3eefbe6",
+      "size_bytes": 205052
+    },
+    {
+      "path": "episode-035/frame-0375.png",
+      "sha256": "a113c8ec005780eb0534eb31cd7d53c3d26cda33e9534f02892cf9c986c1c137",
+      "size_bytes": 204849
+    },
+    {
+      "path": "episode-035/frame-0416.png",
+      "sha256": "21a47d1c826af2e435ca8fc3c2fd473ea500bb085641263d1aa899d08de152f0",
+      "size_bytes": 192260
+    },
+    {
+      "path": "episode-035/frame-0600.png",
+      "sha256": "ee154d887c3468b20abb61357f77902f949f5408413c7d56f6dc49b6b3811109",
+      "size_bytes": 181861
+    },
+    {
+      "path": "episode-035/frame-0606.png",
+      "sha256": "29940acf0427dcb5e7ca734654659c100e735c8f1b1146e5a2218ca62a91c730",
+      "size_bytes": 179576
+    },
+    {
+      "path": "episode-035/frame-0613.png",
+      "sha256": "79a3088572856c2e21597f76c8a71aecc7cedaa78de56c402811e204f6e02de0",
+      "size_bytes": 181344
+    },
+    {
+      "path": "episode-036/frame-0374.png",
+      "sha256": "234643d3878bde5a0cc1a8f4019c275b1d6f6b9e36ad8dcb100b73d66d1d456b",
+      "size_bytes": 188672
+    },
+    {
+      "path": "episode-036/frame-0380.png",
+      "sha256": "8f88a8a7d742e88d9a054beace9012ab836845b39cda2a185e471b7974cc2eaa",
+      "size_bytes": 192304
+    },
+    {
+      "path": "episode-036/frame-0387.png",
+      "sha256": "236afc770c40da352a8a5e1229cac0e9c0e7a909813ac98622f0b6dd6413cb30",
+      "size_bytes": 193837
+    },
+    {
+      "path": "episode-036/frame-0403.png",
+      "sha256": "ab36224864edef89c661cebf3d8121625555148f998a02c417bf115cbbc870bb",
+      "size_bytes": 197286
+    },
+    {
+      "path": "episode-036/frame-0409.png",
+      "sha256": "74c2be8bb8badc0b6e5945aba1213716a6f874d60ff278d58e7d70354caf48d2",
+      "size_bytes": 199635
+    },
+    {
+      "path": "episode-036/frame-0416.png",
+      "sha256": "e6209ff613f43224044989bc5920df5ee8fbacd01e3d88f9217311a3c3af33b3",
+      "size_bytes": 200151
+    },
+    {
+      "path": "episode-037/frame-0074.png",
+      "sha256": "b6db8391504e4bc62f103bbec1963b024553c4f22fbc7352ef1d002724846aef",
+      "size_bytes": 195012
+    },
+    {
+      "path": "episode-037/frame-0081.png",
+      "sha256": "143a265d255e5fcd149eae5228f609500da9d3bb0f97477a349a98a70a3dfe88",
+      "size_bytes": 196547
+    },
+    {
+      "path": "episode-037/frame-0089.png",
+      "sha256": "9e50565731c7d928c5cc6377abe669a9b26276cb925bc09024c23e93200e04cb",
+      "size_bytes": 192590
+    },
+    {
+      "path": "episode-037/frame-0894.png",
+      "sha256": "0bb168da2dccd8d600dd66bcbd04ef5b4512a4e27c02307d649f612c90265dd2",
+      "size_bytes": 200367
+    },
+    {
+      "path": "episode-037/frame-0901.png",
+      "sha256": "4a0927793bfe6bb6ce393f5184d2e108eb08cd86c428d08297774a7c5e420de6",
+      "size_bytes": 198490
+    },
+    {
+      "path": "episode-037/frame-0909.png",
+      "sha256": "8809908f3713508d871c2d853dfcf841d6bf1e0590388ffdf71ab70ddac3c9cc",
+      "size_bytes": 199854
+    },
+    {
+      "path": "episode-038/frame-0401.png",
+      "sha256": "9456396603cb90c221b0ae0e72c8fc2514b2d689681430601f440052e5096479",
+      "size_bytes": 193275
+    },
+    {
+      "path": "episode-038/frame-0407.png",
+      "sha256": "0f0ff2717ec0f48aadc560f15fb5728e1a8af34f80fe5a2467e94dab2f43d4cc",
+      "size_bytes": 187915
+    },
+    {
+      "path": "episode-038/frame-0414.png",
+      "sha256": "b84e56d9da6cc472fda4e16dd193c38587a6343f24fba7c4f3ff43cbd2345836",
+      "size_bytes": 192058
+    },
+    {
+      "path": "episode-038/frame-0720.png",
+      "sha256": "fff8424b8ef8f3d61986b7225d514e988e7f83b7b5a46ee1a87c3575254aba4d",
+      "size_bytes": 196855
+    },
+    {
+      "path": "episode-038/frame-0727.png",
+      "sha256": "cb862cc5b60b939112ddb6f9c62eed5d577cb9444af40b80b5261d32c8bb6b8d",
+      "size_bytes": 196138
+    },
+    {
+      "path": "episode-038/frame-0735.png",
+      "sha256": "4e0bfc2fa3744dd51437b7b297c161c3f1eff5ad6055cb9013457e801a041a61",
+      "size_bytes": 199724
+    },
+    {
+      "path": "episode-039/frame-0436.png",
+      "sha256": "2fd3202c5aba8422b93c76d9dddad5688ba319d76e675d3a528adaa2dd258920",
+      "size_bytes": 186744
+    },
+    {
+      "path": "episode-039/frame-0442.png",
+      "sha256": "1e4f2a0183b56d54de025cd48d0bd1055415523d48292cc1edef6e27b73b6d61",
+      "size_bytes": 186029
+    },
+    {
+      "path": "episode-039/frame-0449.png",
+      "sha256": "ec3f494d1fea82b4c3c54b2a4c69a706d62cb655c5608a0bdad058084f006220",
+      "size_bytes": 186542
+    },
+    {
+      "path": "episode-039/frame-0585.png",
+      "sha256": "3128bf881ce7a0f52e9126248c9cb8ede6f98ce98db5cec9244071315320a1bc",
+      "size_bytes": 193310
+    },
+    {
+      "path": "episode-039/frame-0595.png",
+      "sha256": "bf9d2724d820071c799284afe6d8b0a31cdbe6a3bebbee6f8e0c47496f945a2b",
+      "size_bytes": 204115
+    },
+    {
+      "path": "episode-039/frame-0605.png",
+      "sha256": "b5e84731f680c3323dd89ad32c0be708f8abe066654c9ec88c9b9e45faf81b3e",
+      "size_bytes": 201116
+    },
+    {
+      "path": "episode-040/frame-0218.png",
+      "sha256": "75837f7e611420b2e379f7879ea5be48673372fdb7d8aaed09046d6659680e16",
+      "size_bytes": 199241
+    },
+    {
+      "path": "episode-040/frame-0225.png",
+      "sha256": "d2aeaf2b4fffb0e68b2bde21ea212a2a2dc92a8610ea6c855b113ff90ae5d236",
+      "size_bytes": 196048
+    },
+    {
+      "path": "episode-040/frame-0232.png",
+      "sha256": "ee115595e6c86d10c2f631949b405a9cf086a7ab0d1cd26410c74416b9669ec9",
+      "size_bytes": 190158
+    },
+    {
+      "path": "episode-040/frame-0707.png",
+      "sha256": "5c19c96dfd1f57e43c6896914e30b89bee95ea20aa83cfd2fcdee1a27b695040",
+      "size_bytes": 191458
+    },
+    {
+      "path": "episode-040/frame-0715.png",
+      "sha256": "c57bfec448f4730a71d9f59f7cc4f11c42ce22df37629dcd842c1a0d2a2678bb",
+      "size_bytes": 192917
+    },
+    {
+      "path": "episode-040/frame-0724.png",
+      "sha256": "1bc18641288f8a46269bd777bfc47ab5e02a31a3ec47502c5431b88cd43fefe5",
+      "size_bytes": 191570
+    },
+    {
+      "path": "episode-041/frame-0241.png",
+      "sha256": "d89844705ecbc65551c9f2cbc44b4410f39065f25d1aede3198cfa5ae7e94a3a",
+      "size_bytes": 203832
+    },
+    {
+      "path": "episode-041/frame-0247.png",
+      "sha256": "334f10ada2c6333d21fe3a151f4bfd9b1888149e316e3f309557eb076bd87ed5",
+      "size_bytes": 202605
+    },
+    {
+      "path": "episode-041/frame-0254.png",
+      "sha256": "97ffc7023a4b03df617d793945f658d81b6635cd1271c0b68d16ceb0374722a9",
+      "size_bytes": 190979
+    },
+    {
+      "path": "episode-041/frame-0821.png",
+      "sha256": "0099f4d1c064c5e378f5546da13fffeb48a4bc9d6f157ee33c7f188f937814d3",
+      "size_bytes": 199535
+    },
+    {
+      "path": "episode-041/frame-0827.png",
+      "sha256": "425dc870a33cc18eda6ef0f1c3221dc8fd6077b8bca966b7035e21ecad6f312b",
+      "size_bytes": 194761
+    },
+    {
+      "path": "episode-041/frame-0834.png",
+      "sha256": "416c24c449e7960aff1a2362d77657c795847e18fd1d9251693c49f227f5bf9d",
+      "size_bytes": 193370
+    },
+    {
+      "path": "episode-042/frame-0603.png",
+      "sha256": "fcf8db27436089a9e3784899638b34e3cae613d19bb1d075dc785f83d90d9b74",
+      "size_bytes": 184689
+    },
+    {
+      "path": "episode-042/frame-0624.png",
+      "sha256": "e03d4462a1dbb0593ba46a933cd1c612b436e53b55c1d9d5a89c6a5cc570173d",
+      "size_bytes": 190072
+    },
+    {
+      "path": "episode-042/frame-0646.png",
+      "sha256": "5ca0ef608d430789d302d739b0ff7e5002d4764d1c2440f68acbfb620e11f938",
+      "size_bytes": 188750
+    },
+    {
+      "path": "episode-042/frame-0881.png",
+      "sha256": "a075fd6447fdde910432e076f64dee38d161b0340dfff43eff68de5ed224cb90",
+      "size_bytes": 196364
+    },
+    {
+      "path": "episode-042/frame-0889.png",
+      "sha256": "e4bd6ebea692e2dc53934b2f7d567d258b4aaec370764ed7fdd4ac5f8afc7e6b",
+      "size_bytes": 197618
+    },
+    {
+      "path": "episode-042/frame-0898.png",
+      "sha256": "ce34c088d9dba36e570906bc12b2a5c3fb89e8f573e506112cf2c15895c0ba6d",
+      "size_bytes": 198289
+    },
+    {
+      "path": "episode-043/frame-0078.png",
+      "sha256": "ca1612ec11adac577db6230a424e876957167c3ca3e64fdc09afaca9f6fc490c",
+      "size_bytes": 194628
+    },
+    {
+      "path": "episode-043/frame-0148.png",
+      "sha256": "6070bb01f58350ac2f0ae282fc35146d5f459db59be00388e90d3b5daa7bb86c",
+      "size_bytes": 208514
+    },
+    {
+      "path": "episode-043/frame-0219.png",
+      "sha256": "6c607a80707d31310f128ef38eafc8833c812ce78befb3e71865b0930116d769",
+      "size_bytes": 206183
+    },
+    {
+      "path": "episode-043/frame-1061.png",
+      "sha256": "8015cb267b06dd59406b0c47d351bdce59963e6468c728b91dd2838a5ed0e229",
+      "size_bytes": 196430
+    },
+    {
+      "path": "episode-043/frame-1069.png",
+      "sha256": "031d4de9cd07f874edfcd52a674a5b1ae8b4369ded8e423777c37fccb134a570",
+      "size_bytes": 199692
+    },
+    {
+      "path": "episode-043/frame-1078.png",
+      "sha256": "081546d283cc785a1b1e0e78c5ada11646aaa4e75f6f4d8360e6a151f31ae8a6",
+      "size_bytes": 197593
+    },
+    {
+      "path": "episode-044/frame-0621.png",
+      "sha256": "6aca6c77d68933e01b46c2ac0d44b3de346c40d9e47342e3f44830b7e519a7c0",
+      "size_bytes": 184047
+    },
+    {
+      "path": "episode-044/frame-0648.png",
+      "sha256": "d769aba339decdc17d8a8aedd4f999fa09674ed214c423b3520509d41c80c30c",
+      "size_bytes": 193743
+    },
+    {
+      "path": "episode-044/frame-0676.png",
+      "sha256": "035f4d6a5e4d3ab4f8ba7093ea4b2345b90970207a1f9017157b4e734de8f05f",
+      "size_bytes": 192869
+    },
+    {
+      "path": "episode-044/frame-0999.png",
+      "sha256": "e7894f7c5ad713800b9d851b2c16a539871499c3fe38b7750ee40222e1f49f0e",
+      "size_bytes": 195028
+    },
+    {
+      "path": "episode-044/frame-1007.png",
+      "sha256": "a43a0078b1cc6606d6f4e54f29e470881f951e844a861d05212b6a5162ebcd9b",
+      "size_bytes": 193905
+    },
+    {
+      "path": "episode-044/frame-1015.png",
+      "sha256": "eda8573ccc1399d628c6ae8fd339f7720dadd9ce8c31d8f5ecef01d3bef6f06e",
+      "size_bytes": 196788
+    },
+    {
+      "path": "episode-045/frame-0276.png",
+      "sha256": "77214ac412b98e9948a91e64344fc4a61c1e963a2a9fe35535716a1fef473e2c",
+      "size_bytes": 195381
+    },
+    {
+      "path": "episode-045/frame-0323.png",
+      "sha256": "1a8fd58355a41cf5845b8f2f898a87c04cc19c09909cc0ac44c0e88b0a3b3601",
+      "size_bytes": 208291
+    },
+    {
+      "path": "episode-045/frame-0370.png",
+      "sha256": "d27091d8d0b2bec3280dbd95a2d460b2f5dc6f0b53529feb0f8ffa80ccd05023",
+      "size_bytes": 208168
+    },
+    {
+      "path": "episode-045/frame-0722.png",
+      "sha256": "3cbacdb7123ed1efa1c8afb8cef0fb0d8cf18ed710fcc3f54d5d75ac2ddecd05",
+      "size_bytes": 184779
+    },
+    {
+      "path": "episode-045/frame-0731.png",
+      "sha256": "73cf219acd19915c0c0f8008d8b02920ac71b5ee9bbf2d430324ee7b11a4c405",
+      "size_bytes": 183067
+    },
+    {
+      "path": "episode-045/frame-0740.png",
+      "sha256": "f62b71ac2ebd2ac33ce258e80f2ccdfbf49275ed6b51f2bc4fd2e9f280859a0c",
+      "size_bytes": 182857
+    },
+    {
+      "path": "episode-046/frame-0601.png",
+      "sha256": "55247e19a129be0dbd0a6f62c2e843a73bc7a1e6015f15d1c79d3f67a8b9cd6c",
+      "size_bytes": 175163
+    },
+    {
+      "path": "episode-046/frame-0607.png",
+      "sha256": "5454cea80104654ba1606a759ddb33823b17b0a282aa629fba03d755f43109b6",
+      "size_bytes": 178703
+    },
+    {
+      "path": "episode-046/frame-0614.png",
+      "sha256": "9d70a347bab58b43e33ac22c7093385ca29fffb1da7baf57211e3a65d5ec65d8",
+      "size_bytes": 176373
+    },
+    {
+      "path": "episode-046/frame-1061.png",
+      "sha256": "2f70f652518c4ed74e3f61501940c9189bca7ce841c26189be2107545ef953bb",
+      "size_bytes": 188869
+    },
+    {
+      "path": "episode-046/frame-1072.png",
+      "sha256": "ce4fd4b3c50d32f4371810497b6405f0dd72d8d53d55bbc2b75da1fcad42e0e4",
+      "size_bytes": 196427
+    },
+    {
+      "path": "episode-046/frame-1084.png",
+      "sha256": "1e2b8b4ab2bbaeab6103693d3588a2f426666fa09ffe2ab0a3e8161e1c23f613",
+      "size_bytes": 200716
+    },
+    {
+      "path": "episode-047/frame-0418.png",
+      "sha256": "1d7be92a03034497a1bf718a4a8678a0c7352cf369da1f4f0b55ae9bd4322911",
+      "size_bytes": 195248
+    },
+    {
+      "path": "episode-047/frame-0424.png",
+      "sha256": "b976d79e661ecb80d3773371605284d51efbfa0c0495bd9a3c5c36054bd08bb0",
+      "size_bytes": 189627
+    },
+    {
+      "path": "episode-047/frame-0431.png",
+      "sha256": "e55093bf5d792b11f1054d168c1a12e347acc0ef2d77b083b9701275476163ab",
+      "size_bytes": 192519
+    },
+    {
+      "path": "episode-047/frame-0526.png",
+      "sha256": "97e87528748feecca8c6ba44855a799df891e08ebb174e95b1b65ef7b4251263",
+      "size_bytes": 195954
+    },
+    {
+      "path": "episode-047/frame-0542.png",
+      "sha256": "57427b2a10998472454cd8e008a0c1252aded3ddbd8d5bdcd9ddb35c4b19c4dd",
+      "size_bytes": 196513
+    },
+    {
+      "path": "episode-047/frame-0558.png",
+      "sha256": "e589e2dcb746cacc88095503bd7947348c333ad39bd66b661edd3d57ef5f344b",
+      "size_bytes": 197545
+    },
+    {
+      "path": "episode-048/frame-0230.png",
+      "sha256": "06839bc8de3696d3e07a84e464dc390deb09cd04ed352f547e3e025ff376d15f",
+      "size_bytes": 204516
+    },
+    {
+      "path": "episode-048/frame-0246.png",
+      "sha256": "1492a905405bf31ce91d4df9dddb4dd7bcd46505b09ead0b92950ada7f13bda4",
+      "size_bytes": 203382
+    },
+    {
+      "path": "episode-048/frame-0263.png",
+      "sha256": "212fb077c70d550c1a313aa5e1b41e8398a4eabf3939e2b2c38a701ad756c37b",
+      "size_bytes": 202617
+    },
+    {
+      "path": "episode-048/frame-1044.png",
+      "sha256": "6d87680bda2186b172080726c84fca69ef7a6cce6d2d4abad0bd5ad14e754a99",
+      "size_bytes": 194303
+    },
+    {
+      "path": "episode-048/frame-1050.png",
+      "sha256": "a92020c2631fe087f2249ea48aa232ddf90155d962e087c6397d9be526cc8852",
+      "size_bytes": 192078
+    },
+    {
+      "path": "episode-048/frame-1057.png",
+      "sha256": "2e3d13ad12539308445e3a29eecbb81ccbafc8b35f2f89bd2238571b27cc26b8",
+      "size_bytes": 192876
+    },
+    {
+      "path": "episode-049/frame-0234.png",
+      "sha256": "037cabe625b8e5e6049b2c3ca6bb732fed114ba88b425f4c8868e2eafaa33060",
+      "size_bytes": 192909
+    },
+    {
+      "path": "episode-049/frame-0241.png",
+      "sha256": "3ee460b347a998ad7adbd0e7fd68de83cd2b1dc1e097419328c242faf37764a9",
+      "size_bytes": 196155
+    },
+    {
+      "path": "episode-049/frame-0248.png",
+      "sha256": "d8b6b3b63d00d6f4f04e8d6d3be1b37ffb8cb6d9a20015a85242d2f9a9e29bfc",
+      "size_bytes": 188520
+    },
+    {
+      "path": "episode-049/frame-0585.png",
+      "sha256": "b83a6abb2ccee051eea475fa143e6064467b5cb378032fa4800f7da4767a8c49",
+      "size_bytes": 179234
+    },
+    {
+      "path": "episode-049/frame-0607.png",
+      "sha256": "4845e05ef8867ee48bf168289d48ef28d23c6c40b50bb230e3c933dd1021861c",
+      "size_bytes": 181593
+    },
+    {
+      "path": "episode-049/frame-0629.png",
+      "sha256": "1194da01e6295ba5a598ebb860b0f3dbda4a1470914c0751ec46b6df8433363f",
+      "size_bytes": 176737
+    },
+    {
+      "path": "segment_plan.json",
+      "sha256": "b4be89b4165ffde2fc7bacac828c56b3f69b41c8056fb3e5c1ac35580bee4959",
+      "size_bytes": 1699062
+    },
+    {
+      "path": "summary.json",
+      "sha256": "cddd896fc6340dbb9d16d49795b7babdf85d87ac81816f09980026abbad1d031",
+      "size_bytes": 2370
+    }
+  ],
+  "source": {
+    "repo_id": "lerobot/aloha_static_coffee",
+    "revision": "b144896feb1f37398a862927b22cd3abdf005a6b",
+    "license": "mit",
+    "files": [
+      {
+        "path": "README.md",
+        "size_bytes": 6505,
+        "sha256": "da783ef780c38b7a85c85db2a03dad304adfcd1de48b69b0618cf1eeab4024c8"
+      },
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size_bytes": 3328560,
+        "sha256": "ed62be90cd794f6672b26485be2b01af47409ba4cd31042fe261ddc79090bcc1"
+      },
+      {
+        "path": "meta/episodes/chunk-000/file-000.parquet",
+        "size_bytes": 130265,
+        "sha256": "171893969f80829430ee6e91c4a92a0a07cb2ebf57ae14a93bc103eaf91a2524"
+      },
+      {
+        "path": "meta/info.json",
+        "size_bytes": 4481,
+        "sha256": "b01266672ae75793cfc0ad4d769ae8601a194ec009b0cac4b443df70b517757e"
+      },
+      {
+        "path": "meta/stats.json",
+        "size_bytes": 13071,
+        "sha256": "af2a2878202a471d947001071891eb4659e2a53ebccc6c28ca78a94793dbcded"
+      },
+      {
+        "path": "meta/tasks.parquet",
+        "size_bytes": 2819,
+        "sha256": "47a2c7bbf780465f2486ce35f44f9b2e6be23d4c58c6798b09d753b7f581a74c"
+      },
+      {
+        "path": "videos/observation.images.cam_high/chunk-000/file-000.mp4",
+        "size_bytes": 502453985,
+        "sha256": "ee637bd6e56353ecc762bc7408f76c430674b0536e5a0a2eb51bf4e3640942f0"
+      }
+    ]
+  },
+  "candidate_segments": 1925,
+  "planned_selected_segments": 100,
+  "actual_calls": 100,
+  "calls": [
+    {
+      "episode_id": 0,
+      "segment_index": 19,
+      "split": "validation",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1133,
+      "output_tokens": 239,
+      "elapsed_seconds": 11.552736200013896,
+      "peak_gpu_allocated_bytes": 7960405504,
+      "valid_strict_json": false,
+      "raw_record": "episode-000-segment-0019/raw.json",
+      "raw_record_sha256": "9bbd3f4f156860e141b16cd575eeb89aeb0ee0bf22c2bb6e44108095b8abbeea",
+      "source_frame_ids": [
+        471,
+        504,
+        538
+      ],
+      "input_rgb_sha256": [
+        "c49ce10116c9004b5ea7b646f26114bf5b1c261effb2b8c3982fc990de472832",
+        "90f1e9ac1a3c6a0c8f805b7a4a45d9965fd7dffa9090debd42235b1d1064b36e",
+        "11ae569667de6c726a6b08557cfc32febb8a0e316451f299bda96f845cbfafe7"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 0,
+      "segment_index": 33,
+      "split": "validation",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 225,
+      "elapsed_seconds": 9.819816999981413,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-000-segment-0033/raw.json",
+      "raw_record_sha256": "b71d636ea29d3b38b3ab21b65bf650b2a89025e1e0d82c0391f4f8cd18a51f7c",
+      "source_frame_ids": [
+        840,
+        849,
+        858
+      ],
+      "input_rgb_sha256": [
+        "864f8d93d52220bb00bab626477becc68901fe534232d9583269e7f594ba101c",
+        "adbaee3ab966eb19c819dc44fbb867a4fd49b5ff98f944b12c873195338e577b",
+        "8543ee5a97cb3266fd6711b29c84e356a834564c14313a7d4c542548f99e07f8"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 1,
+      "segment_index": 1,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 228,
+      "elapsed_seconds": 9.635092199983774,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-001-segment-0001/raw.json",
+      "raw_record_sha256": "4b6ed8b14dbb61f8bbe00a1333e8c58a066c11da8bf55d64bf02632c550113c8",
+      "source_frame_ids": [
+        15,
+        23,
+        31
+      ],
+      "input_rgb_sha256": [
+        "f59bfa0a582e0350431fdb4089667fea6485659f551c8d0ca7788f62c0bee573",
+        "b128c18b82eae2e9ffb0ff81c502516dde52b284c7bbe1686909fa4c788e6078",
+        "e30bfb130d65859e95a97edcac7efea28077ab4d4365f9b9192b76d6bee41430"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 1,
+      "segment_index": 38,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 234,
+      "elapsed_seconds": 9.661433800007217,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-001-segment-0038/raw.json",
+      "raw_record_sha256": "105da678e7a1e2e0e40483cb2ca11165f35ea839a51024f35607d7c025b65049",
+      "source_frame_ids": [
+        1068,
+        1074,
+        1081
+      ],
+      "input_rgb_sha256": [
+        "023b3ed082f696d10bbe12ce8a5fd3d40307a40234174b801fbdcb9f3107c94c",
+        "05c820bc8b6cb2b649ff3db2c3756fac04431fc28b49e8552402f4a93b481b28",
+        "68261f26544c19999f01fdadf26c25a87a545d3e45d9556edc152b7970dc6200"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 2,
+      "segment_index": 19,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1132,
+      "output_tokens": 236,
+      "elapsed_seconds": 9.708382800017716,
+      "peak_gpu_allocated_bytes": 7959990272,
+      "valid_strict_json": false,
+      "raw_record": "episode-002-segment-0019/raw.json",
+      "raw_record_sha256": "21e469546964b29856963129193bb7c9d6ff9b6b8efc589a1f36d3756084a9de",
+      "source_frame_ids": [
+        477,
+        497,
+        517
+      ],
+      "input_rgb_sha256": [
+        "cb854d2dd636c8ef1865a2de85225759269fd9fa7191f9c13bd9f80955bdd409",
+        "fb3dd6331d4d88f7b0138ac66cdfb24da587b58d19535c49fa40c1b1e65de0f7",
+        "c507c7fb113ba3b6f45b662d1dd4971b9ebaf5b7430e51ecda264d00fdeda86f"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 2,
+      "segment_index": 23,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 225,
+      "elapsed_seconds": 9.456284599989885,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-002-segment-0023/raw.json",
+      "raw_record_sha256": "735942405c2e101bb8d6f3e3177e64ed67e9acf5c8e78959a4058556b0468f96",
+      "source_frame_ids": [
+        581,
+        612,
+        644
+      ],
+      "input_rgb_sha256": [
+        "94fbf68e9dd3644e77264c9fc30c2fc33fcdaeed3348b5ab98c3c965caaef15c",
+        "a89ecde93e3981bba09e81af05ec8d66ab35ddd84f9b47efd1dd101b68164796",
+        "b442110828aa046b7180347277560409ec02edd4fab12bfb9845599f0ead4d19"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 3,
+      "segment_index": 4,
+      "split": "validation",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 264,
+      "elapsed_seconds": 11.674208700016607,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-003-segment-0004/raw.json",
+      "raw_record_sha256": "6a6e924f94a3d914bd5c920e7d470218a2508e0acc69353a9945b69f791013b1",
+      "source_frame_ids": [
+        55,
+        65,
+        76
+      ],
+      "input_rgb_sha256": [
+        "5f73ac6f649cde1db263525d88356e158e9026216fca1f486de6304ecef332e4",
+        "25415abf7fec1720e679c350a251df98fabe875d5c7a53973796d854d2e299bd",
+        "cfff06c41e6c1b183b9dd2deda7ca23ae08ba2136794c120de9ca1242c243d0a"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 3,
+      "segment_index": 24,
+      "split": "validation",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 229,
+      "elapsed_seconds": 9.765649699984351,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-003-segment-0024/raw.json",
+      "raw_record_sha256": "11a83bcef6b6402f4f8afa44884cedd1bc39ab3d826e496b768fddaf606fd238",
+      "source_frame_ids": [
+        717,
+        734,
+        752
+      ],
+      "input_rgb_sha256": [
+        "5d7b7eced680af623f1351e0b5ddfa3b25a2acc6634165c395bba35709696b01",
+        "cd1c8428d2d7546f206db58366904c7a2b983a2f98eb454dc037a139204a8ec4",
+        "689a07e8546901ee21e7b422b4ffe34132092b9955b0b152f6996c74a0b6ffa1"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 4,
+      "segment_index": 1,
+      "split": "test",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 228,
+      "elapsed_seconds": 9.359711299999617,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-004-segment-0001/raw.json",
+      "raw_record_sha256": "24373decfe8a9da4a2a84fb4c8961a73dd32200158760780cd925766234e362f",
+      "source_frame_ids": [
+        13,
+        19,
+        26
+      ],
+      "input_rgb_sha256": [
+        "ffde236d763734fcb2fa0146fbc76b39bcc4d9bb28d310dcd35890036e281096",
+        "a3d2cc834c710312d4aa60a452626d150430c7c3456df6c91ec7b229971a8d0d",
+        "44e4694dde4705e442b0e0f1470ebeff22056215ea644807432b185d074315e2"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 4,
+      "segment_index": 4,
+      "split": "test",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 175,
+      "elapsed_seconds": 7.527804500015918,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-004-segment-0004/raw.json",
+      "raw_record_sha256": "82c4a47514c030fbde36081b21133a3fa5ba8d6a00527ca905d4ec5093f84406",
+      "source_frame_ids": [
+        57,
+        70,
+        84
+      ],
+      "input_rgb_sha256": [
+        "93514a236c1d4c604dccc0f6aab202c8065d42bbab2a9d0b894a9f96b03120d0",
+        "107b6229d90f63aea117b93620f33792ce84cb4465dcd24c823baf20a4c090cd",
+        "1d765a52954f5aa898e59ab8682ef968328e78ba009df616f59e70b293837765"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 5,
+      "segment_index": 18,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 243,
+      "elapsed_seconds": 9.89767869998468,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-005-segment-0018/raw.json",
+      "raw_record_sha256": "cf93b45e746bd934f722fe926b6e7d235f3715593f69d846bb99f977dcd0810b",
+      "source_frame_ids": [
+        454,
+        466,
+        479
+      ],
+      "input_rgb_sha256": [
+        "7126a957f033784f7048781b7f70ad96af5d0774fea6136b011239fab412ab3e",
+        "295ffed9af28a1159596d5c4e448808e9187fe7fdf72a6e92b2b6b60ee07db23",
+        "7a36f214e7f8391dd5485b2b7dd6458bc29191ff9d39595d21fc76419feee6f4"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 5,
+      "segment_index": 41,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 228,
+      "elapsed_seconds": 9.336434600001667,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-005-segment-0041/raw.json",
+      "raw_record_sha256": "7d77672b432221ec20b3aa475f15e2a27fc8665b7771289127dbe6b7629b458d",
+      "source_frame_ids": [
+        963,
+        1031,
+        1099
+      ],
+      "input_rgb_sha256": [
+        "bab79c81c1aa363ebfeb68b05cbaa7d70a7cd173ff4b8f9d36d6d644429fccf1",
+        "7441a58c565a62c510739286d16abd7729889a2c687c181d3eb1f624fe3ab650",
+        "ebec9d3dc0b391ab821e0503c07aa8a000b42e026440766513d7ee4b74572139"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 6,
+      "segment_index": 2,
+      "split": "test",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 218,
+      "elapsed_seconds": 8.914603799988981,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-006-segment-0002/raw.json",
+      "raw_record_sha256": "3137cfe1c98fc6cf8568a77f3355bd70d08e91d8ffdd7cb8e3785a8add7ba31e",
+      "source_frame_ids": [
+        30,
+        36,
+        43
+      ],
+      "input_rgb_sha256": [
+        "1fe576b96938bdf3dfd529c1b560a07f112b056acbab0b2204b3aa3ed50cc483",
+        "526ee6dbf495d7018fc4e8b444be337a78dda9031f3ef08e1996926831cd0ac8",
+        "af076a602741e4d0b74d140c1f1e2f894edde8307ffddcb2c9bfc66ef11eb5d1"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 6,
+      "segment_index": 7,
+      "split": "test",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 228,
+      "elapsed_seconds": 9.248914199997671,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-006-segment-0007/raw.json",
+      "raw_record_sha256": "8b2df391410a1841782fb7644a6bcb6a656d31b7a10f05e4837a3faf8071c046",
+      "source_frame_ids": [
+        231,
+        239,
+        247
+      ],
+      "input_rgb_sha256": [
+        "cf4b3af26926a132e2fbd9252e334621d397fe423ee7e0b46a4cffdc96ca6c00",
+        "525a112f0687d303381c5eaaf6bc2291acd06cf5d88c7235699b14d9740878cd",
+        "680a1e353e68eca77191ab74b2833cc7e22efe36b2a60f0a40014fed136a27f1"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 7,
+      "segment_index": 16,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 238,
+      "elapsed_seconds": 9.903894699993543,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-007-segment-0016/raw.json",
+      "raw_record_sha256": "bdd8380587f5a74b9e23f3a08765a5a84390312462de655e19a46bce02fd8b8c",
+      "source_frame_ids": [
+        390,
+        415,
+        440
+      ],
+      "input_rgb_sha256": [
+        "76346fffc480a7e1777a1fe11ef9ff1dfcb10e54d7b6391ed6ae18c98c4dd596",
+        "aa8221182ef5023c3d4440fdfc7eb355649fefc1ec8780d0a14ccfb2a5ed18f4",
+        "5808a35668d99aa0a43c24a72fe47c3f703cef0d74029882d8da8ad6aa4ade17"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 7,
+      "segment_index": 37,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 228,
+      "elapsed_seconds": 9.625675699993735,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-007-segment-0037/raw.json",
+      "raw_record_sha256": "94e03394b0aa9ddac152d883d3a1603147fe8ce93d57f3382c9aa23058831281",
+      "source_frame_ids": [
+        915,
+        921,
+        928
+      ],
+      "input_rgb_sha256": [
+        "163fbe8fb2ce1d4e634755d4859b2f53e7acf837573f5aba74d67cfb73fc2d2d",
+        "a75562c26f010bfa420d8d273e7cb5a32363f4b2438092c4a2f211bfce6ee9de",
+        "3a0451815ba36530cfda07dcef90eb182b7b4005b4cacbf3ea12578c75316fb1"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 8,
+      "segment_index": 5,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 229,
+      "elapsed_seconds": 9.364281600021059,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-008-segment-0005/raw.json",
+      "raw_record_sha256": "29a4b29b059e124f5d964f1c86c649e78de5a0a64d03288c0db496dddf821068",
+      "source_frame_ids": [
+        83,
+        142,
+        201
+      ],
+      "input_rgb_sha256": [
+        "9a571520d63d882dccc3082531aed1908e022f1d7f34284bdcd8d79039d0dccb",
+        "db87b5ab9e98312b6ca85c0097a42c9ac0ac6e8d61e8ed83f8a43e701c34e4fe",
+        "4d0dfb4e45372fe63fc4cf7ab7865b6d55e5b2a168ac1be144b711274965d6c3"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 8,
+      "segment_index": 6,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 222,
+      "elapsed_seconds": 9.4442243000085,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-008-segment-0006/raw.json",
+      "raw_record_sha256": "d9e426d24033fa4a662d470094e5a776bd7707ba353d1bbae9d15587e72f85c8",
+      "source_frame_ids": [
+        201,
+        208,
+        216
+      ],
+      "input_rgb_sha256": [
+        "4d0dfb4e45372fe63fc4cf7ab7865b6d55e5b2a168ac1be144b711274965d6c3",
+        "51d765a6b98b8dbb7107df12537ee74c5d55cc6c365ddf879fb04f03632124e3",
+        "eb7ddf223bcaeca869f91543dec3eaf7697a82eecacb2bf862b7f05558973701"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 9,
+      "segment_index": 25,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 175,
+      "elapsed_seconds": 7.4804000000003725,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-009-segment-0025/raw.json",
+      "raw_record_sha256": "0f67f18ba4d2cc80fe494b50f89bd55ad165550e2d64e8da2f579563f3154021",
+      "source_frame_ids": [
+        823,
+        830,
+        837
+      ],
+      "input_rgb_sha256": [
+        "ebcbbc853a6ffc98dacdec79a4dfa2acfba1b783e6b88e9fc8e8734fa737fc65",
+        "dff74ccbe8405725b70fe9311fdfd3b8de5af6975fcb82478aa13656d98cbe01",
+        "b487af7504e9b01787f14a50a67d5566c56e673ede0af9c9dda4fd68d6f0cf64"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 9,
+      "segment_index": 33,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 225,
+      "elapsed_seconds": 9.64027370000258,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-009-segment-0033/raw.json",
+      "raw_record_sha256": "0163ebac1986c167efbfcbfd126351f1ff33fb99a32d7f8e55a808f67a8eb073",
+      "source_frame_ids": [
+        1021,
+        1028,
+        1035
+      ],
+      "input_rgb_sha256": [
+        "ffcfc4018d6c27a44ad65525caf46c3726da903626f64d3260f572cde1a849a1",
+        "6bcd5afcaf8e38e7fe0a8012078b082e318f2cb167f6a2e67b2a97bd69afe2a2",
+        "87a1c7e1eda834439024f9098ec326b95ddbb34a0544b5a7e6d1eee4581f6a21"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 10,
+      "segment_index": 9,
+      "split": "test",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 231,
+      "elapsed_seconds": 10.196319300011965,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-010-segment-0009/raw.json",
+      "raw_record_sha256": "e508748c6cead3c495641d5fa2212c4b355240ad17cf3f419d31587c3e8b26d5",
+      "source_frame_ids": [
+        254,
+        260,
+        267
+      ],
+      "input_rgb_sha256": [
+        "a73011a7a997d8c0d9adb4b85c92be31a43628ced20679c2b8001dec2c54bf67",
+        "957b058c20cc7cc79057a95f704abc5e9559f0ae993e0da0de5e22159acf339a",
+        "0ea24af12e87b846bb93acf8e25c94db7b5f9862264fc40cd080cf8144f5d4df"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 10,
+      "segment_index": 26,
+      "split": "test",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 230,
+      "elapsed_seconds": 9.824432399997022,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-010-segment-0026/raw.json",
+      "raw_record_sha256": "adbc39fa63e4ee5e6d2e1809bcca9fbb466db4a83df1a868869607f5cd91e8c9",
+      "source_frame_ids": [
+        902,
+        910,
+        918
+      ],
+      "input_rgb_sha256": [
+        "30605fd81e3eaf4182b6452651591a17864e270c662be80689036ca196a97681",
+        "00e030c9dbde986f233ad1e5fb494a1187e35a7c4a7615e40caa81ec2e1441e1",
+        "a4f09dc93eb141b46d0edf3c86843b2cf8f0f9b2a79e0ef66fad875c2a2635e9"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 11,
+      "segment_index": 24,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 229,
+      "elapsed_seconds": 9.331617499992717,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-011-segment-0024/raw.json",
+      "raw_record_sha256": "44efd91f2867b226a4d667dbe43f61bbcb157557a5a3b1c849f7346a4bfbd56e",
+      "source_frame_ids": [
+        720,
+        729,
+        739
+      ],
+      "input_rgb_sha256": [
+        "b7deb67e7350749c1b7ad9bca3ff39e0f10c6d70cc6ede094c5c33ac24ac9c38",
+        "a550593b6032866e99b6b07c3d83421434510e0a9ae1f25001877401511e7808",
+        "344448e169e78660fa48320bb3ba75507f5dd7185996d544bcea2ca2601df630"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 11,
+      "segment_index": 34,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 234,
+      "elapsed_seconds": 9.450211899995338,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-011-segment-0034/raw.json",
+      "raw_record_sha256": "543b6fef538d92ae5a1095f2e80b23ef3e3050e455a666c9ed990ed3b640934f",
+      "source_frame_ids": [
+        986,
+        993,
+        1000
+      ],
+      "input_rgb_sha256": [
+        "14a7f8c7e9d68ba7d8800937e4cac01a0a86212e338c5b80378750622e977ae6",
+        "6c675b08bbb5ab8669844f534735ecc382867fd6f843f34a11d8dfa91778350e",
+        "727271d04515366ddbd40b2dad5b493e415562467d6bcb7c60b19218e304549b"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 12,
+      "segment_index": 12,
+      "split": "validation",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 226,
+      "elapsed_seconds": 9.968722499994328,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-012-segment-0012/raw.json",
+      "raw_record_sha256": "620319865eeae971f1a6834be5e2f128a29465dcf0fc092d6619977e7e19e1a4",
+      "source_frame_ids": [
+        300,
+        354,
+        408
+      ],
+      "input_rgb_sha256": [
+        "8be761c0c3a891ddfaa0414782e6eb50b9853fcf18c142c3e8717ebd20e6caf4",
+        "151888f476564b3bd0883b63bb8424e5d7c5475e6d760d910dc4a8ce9bc98894",
+        "f714cc2837a8260a43d1b19bb8a809ad012e6f61622713b0c56b67aada3d7be6"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 12,
+      "segment_index": 35,
+      "split": "validation",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 234,
+      "elapsed_seconds": 9.972084800014272,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-012-segment-0035/raw.json",
+      "raw_record_sha256": "7d3e9daaa64722d050abfd2f89f634a7b884790500b7d0ffa7bdcf3272957237",
+      "source_frame_ids": [
+        947,
+        980,
+        1013
+      ],
+      "input_rgb_sha256": [
+        "52755205b06c793a6a339e258e39e3945b1777af55d1c53621cb94735d58c606",
+        "2cc0358ac7af5404706a4e01ccc79900e0eee483b38d09558d1e7746bd9d4f50",
+        "39b143787b9f6c715fbb7dd94a54e03408814560bc81eee4e03cf68720389376"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 13,
+      "segment_index": 11,
+      "split": "test",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 230,
+      "elapsed_seconds": 9.627681800018763,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-013-segment-0011/raw.json",
+      "raw_record_sha256": "d0624b274f5cb6babb2e953a98b7bcc9995f9d28ae1b4c3c01745b557a4fbc51",
+      "source_frame_ids": [
+        357,
+        395,
+        433
+      ],
+      "input_rgb_sha256": [
+        "a73c3396a302a33b2301dc750c3eb5ff6a6028ebee2085fc5f93811a53e991ec",
+        "0e5c830744e5d387b172548aa04a69373e709b2e9005cef9f0d8998c16caff71",
+        "edb29ba0050443dcd75075b2d5a2f25e2d7aae37ce10ccba60352eca49cdcd2c"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 13,
+      "segment_index": 14,
+      "split": "test",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1132,
+      "output_tokens": 225,
+      "elapsed_seconds": 9.02855910002836,
+      "peak_gpu_allocated_bytes": 7959990272,
+      "valid_strict_json": false,
+      "raw_record": "episode-013-segment-0014/raw.json",
+      "raw_record_sha256": "e7f93ec91089fd0444c48a4af17c8726a9730f6b8716a9ec6945e4dcfce2569c",
+      "source_frame_ids": [
+        493,
+        499,
+        506
+      ],
+      "input_rgb_sha256": [
+        "d5228670918328102f7511be418d7d7382db06294571651b87920c53faacdb8c",
+        "97f4441234ad25f489d1ae8720dd3c8d047b1c423e4c427235c9ddf74b535792",
+        "031a77a7a968ede27f6f10eec31fca5f3e2a582c6ee0794f0b5056f05e40302b"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 14,
+      "segment_index": 2,
+      "split": "validation",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 229,
+      "elapsed_seconds": 9.257358899980318,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-014-segment-0002/raw.json",
+      "raw_record_sha256": "8208a6f7a03eeabab2b4b3b66e9ebeef6b433231a930a27558ba3d4fe5524a9d",
+      "source_frame_ids": [
+        27,
+        34,
+        41
+      ],
+      "input_rgb_sha256": [
+        "790df6f1edeb855ea4fcc6f9a13c144fd6b2cfb55b41788f9cf1aaa4ea3743bf",
+        "b7879668d290c96cea1f339b27e2d7eac8905af6888fe4840963599e3dab4c76",
+        "bf65423954aeae859149159807a750967c30c02b78c89d9070aa02f5e192c987"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 14,
+      "segment_index": 21,
+      "split": "validation",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 226,
+      "elapsed_seconds": 9.204949400009355,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-014-segment-0021/raw.json",
+      "raw_record_sha256": "431b5b5075e8745521dc0da68e7e228b998613284efbdffe7648a0979ec3ab20",
+      "source_frame_ids": [
+        756,
+        762,
+        769
+      ],
+      "input_rgb_sha256": [
+        "bcab045c7cfe7516cdcd84595c4575a4541df2b28d1d3ac3e812c83e2408d314",
+        "8815e1e7a660e1767e5731306fa4f4155ea474e5f79a7abc7879b2ae1a93a896",
+        "b9e5bb49f03caa9a0d87f68548ce8a3eb8a350cb071d738247337209b509ba6d"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 15,
+      "segment_index": 6,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 229,
+      "elapsed_seconds": 9.552281600015704,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-015-segment-0006/raw.json",
+      "raw_record_sha256": "ef55564bf5bb3bc65f0bab9ae6dc7058dc84a99b5d16513385c77c2f1c35d56c",
+      "source_frame_ids": [
+        92,
+        154,
+        216
+      ],
+      "input_rgb_sha256": [
+        "5636efc88435609d456b7ada4c00516125586d66bdaceeda764a228b6b4f9f6f",
+        "49202e718a202b1359c36bd7a473ed872c6ea32ff36c74e1ebd895cd4a46abe2",
+        "2aa0c4e3a7a71f4fd85e2c721be4138d8ba1e4a09cfea43593ef1fe23532456d"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 15,
+      "segment_index": 37,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 234,
+      "elapsed_seconds": 9.496780200017383,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-015-segment-0037/raw.json",
+      "raw_record_sha256": "fdbc968baf45e5128e399955705fb69e3c2f65936eb3efa34a22b123d3f08ef7",
+      "source_frame_ids": [
+        1032,
+        1040,
+        1048
+      ],
+      "input_rgb_sha256": [
+        "8edd30e973a142081e1a664d360f49e42d89d39e13bfd99e666631f36e43615b",
+        "9b45150cb85103c992f817de1ebfaf3e71da38e95e155648a40c9d6f7f691e81",
+        "7adc863a17e2f392863dbc11e7827c713daaebe14d58485974da7e51cb9d29dc"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 16,
+      "segment_index": 3,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 174,
+      "elapsed_seconds": 7.087755499989726,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-016-segment-0003/raw.json",
+      "raw_record_sha256": "5c9a0abbfe5a83b80cc341c9dd7179e5ffd542d6f02174ac87fef06c98048fe4",
+      "source_frame_ids": [
+        39,
+        45,
+        52
+      ],
+      "input_rgb_sha256": [
+        "20163ef7def82e602b2794d18d49f43334bfb2a49a92c8a6aabaf5fc66b3de13",
+        "81de04683aad590f8fe2f98d174d129b52dc50b29fb64c283ad66c01d869d031",
+        "0782d91425e1741e799690fdd092748a0575bc8f9e7a0d51386a445e2cbae136"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 16,
+      "segment_index": 7,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 175,
+      "elapsed_seconds": 7.3640628999855835,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-016-segment-0007/raw.json",
+      "raw_record_sha256": "7003fcaee9c3c32866f7f000c3baaf3e58dc8ab530758c57a98fb91f80ae2f8b",
+      "source_frame_ids": [
+        194,
+        207,
+        220
+      ],
+      "input_rgb_sha256": [
+        "e3759cb9bb5ace50bb5174cd64edf842b718807bc0c2aa4e345633c6f24fa07a",
+        "83d39db6ed26df9af7e27ebffec8dc59bacf83e5d2355ae6609774d9548089d7",
+        "c57dead8a704c850ddaf24e89fa0f1facd9d61e6c6dce693810e3f2490831961"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 17,
+      "segment_index": 2,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 228,
+      "elapsed_seconds": 9.20007489999989,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-017-segment-0002/raw.json",
+      "raw_record_sha256": "0a747a98b336af8f9f69b33377569f3c9ad6aed01ac471db9d2374660a39447b",
+      "source_frame_ids": [
+        27,
+        34,
+        41
+      ],
+      "input_rgb_sha256": [
+        "5df90095116d0fbdbce405cbff222d64cdb68b41335e556c9d5cf71861057634",
+        "a6f5875377e1e4d5037a6b97f4d9ae289e0aa8211887646c1e33d06f3ecac9e9",
+        "3f20af4ad05f97506281fa49f8fc026c7d7c67de8ea1822b501ba7164ad30796"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 17,
+      "segment_index": 13,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 229,
+      "elapsed_seconds": 9.220129599998472,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-017-segment-0013/raw.json",
+      "raw_record_sha256": "f8b51d2cb65b82e26c0b7216f6c774c9e9268a9af54382bf7adbb40d0f3d60cd",
+      "source_frame_ids": [
+        426,
+        432,
+        439
+      ],
+      "input_rgb_sha256": [
+        "180600abc3649fbe002cd1b1a457997a88b214941f42e976bda1459ca07d00b2",
+        "d6e44d51ceb6b283ce6a047b55084d1ef01dcf7b1ead3f05f3f4b0c7faeef7f8",
+        "f3067bab1064aa73ee0226112c4e9006a84e0f6504f5861fdc0608a17fc7eea7"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 18,
+      "segment_index": 12,
+      "split": "test",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 175,
+      "elapsed_seconds": 7.386900000012247,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-018-segment-0012/raw.json",
+      "raw_record_sha256": "d213f8f0bbe4122ebc97cb437afb2c3563b102163d51285f0aa060f1f87b6454",
+      "source_frame_ids": [
+        448,
+        455,
+        462
+      ],
+      "input_rgb_sha256": [
+        "bf7e87beddfa082558bb56f9b9eb7b333899ce05bfe8f32709ccdfb824e47cbb",
+        "eb7a5c9c8b042ca986d8ae59bc6d53781633ac36d3eb121a809d8236c94c89e9",
+        "44ae62674972d14ab70c026a83bde69f21d186fb5162767aaaf9e9f607e4c4be"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 18,
+      "segment_index": 20,
+      "split": "test",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 229,
+      "elapsed_seconds": 9.295422099996358,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-018-segment-0020/raw.json",
+      "raw_record_sha256": "52711fb851e4a40b55ba79a7c56630849b605cd07db58e16e289086f6bed24db",
+      "source_frame_ids": [
+        777,
+        784,
+        791
+      ],
+      "input_rgb_sha256": [
+        "0a8c75ed61fd10340fe7d58526a0cbb7916d8c8940b0389ca9d29bcd32eeddb0",
+        "6393c2a6c665a91682deb2d36cb0e6164f558c0ca0959ba5f6be93851b8256b6",
+        "c2a15a936414d759d5eabc26de11880e07216f7c7b52e1658ce221755838b6a4"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 19,
+      "segment_index": 21,
+      "split": "test",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 228,
+      "elapsed_seconds": 9.287088499986567,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-019-segment-0021/raw.json",
+      "raw_record_sha256": "ce2a9d29d651d774a30f584ba1649a2783937d9a895b04170ac3b181b277fc22",
+      "source_frame_ids": [
+        722,
+        728,
+        735
+      ],
+      "input_rgb_sha256": [
+        "09736b6d70c9330f22da0ce2fc3fdaf80dee3103611e497f0beb00616b1ad7a3",
+        "8c73d3d3dcb737879377ff4905b4b7be9fc1e180b230471df3e2d3d696fa6b90",
+        "bc1b6ff67c135f9d49114b521e20437f34a635ef9afaa5dcf2d6dd8293f294f9"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 19,
+      "segment_index": 29,
+      "split": "test",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 234,
+      "elapsed_seconds": 9.45558190002339,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-019-segment-0029/raw.json",
+      "raw_record_sha256": "c90f0bd8ac929d03b3dd5f11848218b94c60f0a9bdaeb52d4e7b741df5016326",
+      "source_frame_ids": [
+        915,
+        960,
+        1006
+      ],
+      "input_rgb_sha256": [
+        "83c04058b02700bcaea5c0f64a3282ef3af8613552b40b27d32dee6f85fdc0d2",
+        "754a26e0a51c989d3597ce10ac84524292ccaf830ee649319c87c3035fc571bf",
+        "930add886a56bb017b2baa14c87b79acf31b3fbec322afb4e92b065082d4fd31"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 20,
+      "segment_index": 9,
+      "split": "validation",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 231,
+      "elapsed_seconds": 9.436447100015357,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-020-segment-0009/raw.json",
+      "raw_record_sha256": "4a20ba8aead8b18830b100059a0e3e3a029d849a311922dd2ac001b1ce235a2c",
+      "source_frame_ids": [
+        239,
+        309,
+        380
+      ],
+      "input_rgb_sha256": [
+        "48a9653ac2116afdd23fc92656ca93f6dfa3ad50ad9925ae1809b45484369c84",
+        "a32dca49136bbca41473da4e7d36f8576edfeaadfcd1bde04f6c9fee186bde43",
+        "31ee3a2f275b77cc121324b3929c8aa1c68d783d7074f08d207b68c904ff13ed"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 20,
+      "segment_index": 12,
+      "split": "validation",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 225,
+      "elapsed_seconds": 9.16700960000162,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-020-segment-0012/raw.json",
+      "raw_record_sha256": "040448eaf5454884343c5aa3776a7ef581db226c318b48cd87df5f6b4f23e1d7",
+      "source_frame_ids": [
+        431,
+        437,
+        444
+      ],
+      "input_rgb_sha256": [
+        "b9e0858fc37e9e3351a70622dcc770bbabf81acb3a3bf141307553d1155227f7",
+        "e69f752066c039d8114714e5278e0ee5f83bd459d0d7ca060547edd5a8d2934b",
+        "3f129b18c3a1b12b0f16e7a6892e9600932ed4c8f2493e5992926f56388fe848"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 21,
+      "segment_index": 16,
+      "split": "test",
+      "parse_error": null,
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 260,
+      "elapsed_seconds": 10.596880400000373,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": true,
+      "raw_record": "episode-021-segment-0016/raw.json",
+      "raw_record_sha256": "9484781b5124fa040cfe39e74b4ee11b71ca18ececf044f85d66d4d42ccff7ca",
+      "source_frame_ids": [
+        520,
+        527,
+        535
+      ],
+      "input_rgb_sha256": [
+        "dd72b214f5daba023e23d259fa7b2a3004ec37040699d9551b80de6b4231ff5b",
+        "8a084dd6a2eeaa4c7f19f5f97861d13375c02fe9775dbc3a64689acc7348d4fe",
+        "78fe6000cbf426788db7e1165c49adfeae9deb05a31389bc5e2ee4ee3abbc0e7"
+      ],
+      "signal_consistency": {
+        "model_format_status": "valid",
+        "model_segments": 2,
+        "checks": [
+          {
+            "segment": 0,
+            "status": "not_evaluable",
+            "reason": "absolute gripper state/contact not calibrated or interval empty"
+          },
+          {
+            "segment": 1,
+            "status": "not_evaluable",
+            "reason": "absolute gripper state/contact not calibrated or interval empty"
+          }
+        ],
+        "counts": {
+          "not_evaluable": 2
+        },
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 21,
+      "segment_index": 37,
+      "split": "test",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 234,
+      "elapsed_seconds": 9.459038300003158,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-021-segment-0037/raw.json",
+      "raw_record_sha256": "984b58840bdcb4f3c594a7448e1f2b83faf4988eaf2881916a8754751be768a0",
+      "source_frame_ids": [
+        1032,
+        1039,
+        1046
+      ],
+      "input_rgb_sha256": [
+        "0bf0acb80730e5a1777b01f02cd5e77b0c774d1ea021766ad728a8e2101f89d8",
+        "25a959f44152cdcac53ddbbea1109984afbd10ebd5957ce8c0ca501bfeb47b71",
+        "2397927fe73568c2f05ece60b26b7125e97ae310379b76ea19a8021762f7f9d0"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 22,
+      "segment_index": 33,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 230,
+      "elapsed_seconds": 9.664286100014579,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-022-segment-0033/raw.json",
+      "raw_record_sha256": "f5bdcc174e9ecfc7460f07eea43d5255f7147aaf6cdeef3e551d5fae8f27a7d2",
+      "source_frame_ids": [
+        845,
+        855,
+        866
+      ],
+      "input_rgb_sha256": [
+        "1d7298e037610fefb301f7f9972f7902e955cb42bbb93225ba1fad1235e2a6ae",
+        "8772400560c202194645ffe927fdbd546c82abcda935040435fbe8c7077b4832",
+        "57554ea85e5a872cbf148f5bda0eb6872c1b44460e0d7de23792e996bafa6152"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 22,
+      "segment_index": 40,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 228,
+      "elapsed_seconds": 9.292312699981267,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-022-segment-0040/raw.json",
+      "raw_record_sha256": "c92d126af512d45cddce9d8d9744d4ea038eaa3986273c7831b6e953c1ccffca",
+      "source_frame_ids": [
+        998,
+        1007,
+        1016
+      ],
+      "input_rgb_sha256": [
+        "b4d897625a487a322b4d646f0302f53c006c96bb8b2d12bc8fcdcf00ec499858",
+        "b86998d85ce0b536953331296164ae90ffcccaafb2c8335611d4475e0750ebfa",
+        "d271010c1d0995f58e8f01f879be11cc0a389a19acde839933837126eb3c9e94"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 23,
+      "segment_index": 11,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 239,
+      "elapsed_seconds": 10.082325800001854,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-023-segment-0011/raw.json",
+      "raw_record_sha256": "575c3b820e5781148ac29f85d65fddddb006e03adedd28c32be18d8dea3f51c7",
+      "source_frame_ids": [
+        376,
+        391,
+        407
+      ],
+      "input_rgb_sha256": [
+        "9acb186ce8741313dcc0086e2b8e53df2ce6490c1787acffe2e88bf3214d2244",
+        "874984fdf9669673f505c820ecf9e4c0298851dc98412ddc79a5826fe4e0c09b",
+        "c154c4e0d4d19a3b49f57ea234275700c77b2c5e08b6d00c252fa144c5222c34"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 23,
+      "segment_index": 37,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 229,
+      "elapsed_seconds": 9.472089699993376,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-023-segment-0037/raw.json",
+      "raw_record_sha256": "a699a77f2c341815495e0114bdc0a258fac0bc3b305a01bb30622f4c6fe34844",
+      "source_frame_ids": [
+        986,
+        994,
+        1003
+      ],
+      "input_rgb_sha256": [
+        "afc96d28f6ffd15c71896d4756dd8330e8397a7cb81df865c95311520964ef24",
+        "8cfb011829f13367349e2bcbbb1a3dbb5c4536277f08f34505e62398ace3d5ac",
+        "7b258def274e6e2c3d24ef63b0ccef6c7abea7e6a0fc8f3403b83909b48865b6"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 24,
+      "segment_index": 3,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 175,
+      "elapsed_seconds": 7.188970299990615,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-024-segment-0003/raw.json",
+      "raw_record_sha256": "519ac2153d4d39d8b5c4aa24651a87f26437c084eb0d3c68c3be76c0aec9d454",
+      "source_frame_ids": [
+        41,
+        48,
+        55
+      ],
+      "input_rgb_sha256": [
+        "63a3abe6348d91f3e69a6e82fa776b5459aa53a5380e5be3f8deed512d1f52e2",
+        "890d89207cabef50bee3e4dcfa46c003c4bdf6716ffe73c2766b3d1d0dc3710d",
+        "8fa187cf71101355a9ea498f27d84546bf30e929555d4817055315f9f97e5b1d"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 24,
+      "segment_index": 20,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 229,
+      "elapsed_seconds": 9.403942600009032,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-024-segment-0020/raw.json",
+      "raw_record_sha256": "baf3b56711e91c6e494e3b3bd760ed8892efa51be1c9c1213edeec678cf330dd",
+      "source_frame_ids": [
+        714,
+        721,
+        728
+      ],
+      "input_rgb_sha256": [
+        "b8dc4c730fa9deaad683216ce2181924789b7ef108a4486720e2eae7a1862c39",
+        "8ee884acebd02d5df3fef1a6d9fca3fab84ca0e1fff4b0929a666ef101376e53",
+        "83cfa5ffb5d9bc1139d81bb0c2d36f4d2f9db45b01f1429cd89e5d9fda07f78b"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 25,
+      "segment_index": 16,
+      "split": "test",
+      "parse_error": null,
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 231,
+      "elapsed_seconds": 9.385886200005189,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": true,
+      "raw_record": "episode-025-segment-0016/raw.json",
+      "raw_record_sha256": "e03c8a96688f903e0000a4118835de0dee9fcec2e5e4f69515fcb135aaf08045",
+      "source_frame_ids": [
+        430,
+        447,
+        465
+      ],
+      "input_rgb_sha256": [
+        "cbca00803464541aecf2293b93a839da6879271513dceb9d02011184d3fccbf9",
+        "30c5fa49801dac0bd6b22d326babec29bc7a928b8d8f0e1871b5544d7e5ed606",
+        "d2d06e3cbd8d8704cdbcd054e70e561a39fc373466605bd549facfd91cf7ee0f"
+      ],
+      "signal_consistency": {
+        "model_format_status": "valid",
+        "model_segments": 2,
+        "checks": [
+          {
+            "segment": 0,
+            "status": "not_evaluable",
+            "reason": "absolute gripper state/contact not calibrated or interval empty"
+          },
+          {
+            "segment": 1,
+            "status": "not_evaluable",
+            "reason": "absolute gripper state/contact not calibrated or interval empty"
+          }
+        ],
+        "counts": {
+          "not_evaluable": 2
+        },
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 25,
+      "segment_index": 28,
+      "split": "test",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 231,
+      "elapsed_seconds": 9.516085400013253,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-025-segment-0028/raw.json",
+      "raw_record_sha256": "f296804b60dbe22ce9d78541e6d7572135e41b88228227a1e14975c80870822a",
+      "source_frame_ids": [
+        749,
+        758,
+        767
+      ],
+      "input_rgb_sha256": [
+        "dd23c00da7455066f52059f6cf18b5937f3d368b533ef4b934e58227709d3980",
+        "8128baed047efe875631d048eaddd0ab4ae36362915d121aaac1d50d04525585",
+        "326eacaed90c36efc8b1ce9b8c935e1bde49340c8440f69b7a0cef27eb8eb2f9"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 26,
+      "segment_index": 11,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 228,
+      "elapsed_seconds": 9.464426099992124,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-026-segment-0011/raw.json",
+      "raw_record_sha256": "af96283d508fc498b319e7cd1eb0ac91c605ad2892abe842d3d8987c0520a89d",
+      "source_frame_ids": [
+        245,
+        272,
+        299
+      ],
+      "input_rgb_sha256": [
+        "3b10bdf9937c9eece8f94bfa8b1707318e848b47490a24d18a7ea7c6f0be89e2",
+        "f40fb80fd1ff14272dbb86bc2a1e579eecd10116718993ca939cec1f1b5b58fd",
+        "5ba3659b07ca5e72431bd2cc5eb41fa85a079ff45e822d0ce793d5ed90bcf99b"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 26,
+      "segment_index": 19,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1133,
+      "output_tokens": 238,
+      "elapsed_seconds": 9.687386700010393,
+      "peak_gpu_allocated_bytes": 7960405504,
+      "valid_strict_json": false,
+      "raw_record": "episode-026-segment-0019/raw.json",
+      "raw_record_sha256": "2040633c1c59c76e62251f48e64d281f422e4c41babfed73aa732bb80c7f86ad",
+      "source_frame_ids": [
+        496,
+        521,
+        547
+      ],
+      "input_rgb_sha256": [
+        "461e2e3ac56b558105c708e7b0ebca8a108417764851245462f860d932b17329",
+        "943a0716cd9c77684b50a4beb0b23e65ea96d8782ce36e7b8fac2d069e251cd4",
+        "f9856b4e5dba5d5d3a2143d6e461792cb9d770dff99251f612f53f0ff6324227"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 27,
+      "segment_index": 3,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 174,
+      "elapsed_seconds": 7.191543900000397,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-027-segment-0003/raw.json",
+      "raw_record_sha256": "d2b9dc828026d906c547c0ae6b2ebe9b4ea49fe08e00d585651ce2d8d888e9e9",
+      "source_frame_ids": [
+        41,
+        48,
+        55
+      ],
+      "input_rgb_sha256": [
+        "138cd2ffbbae3ff0e702c1617a506eafb5e0bdb45d89f23b10f63642362df236",
+        "837916506b74e5e9c58603b493724fd9646a9c554779361063206497dcb43fdb",
+        "6a0ffcadc9d56ed2b5469747a57e0dd1a954433794409b1918400e4111f2c974"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 27,
+      "segment_index": 15,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 229,
+      "elapsed_seconds": 9.449156699993182,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-027-segment-0015/raw.json",
+      "raw_record_sha256": "1606db359bde7edb6e0d6dff59b08701dddf6c032b485ec4fac7a5d3058fce1b",
+      "source_frame_ids": [
+        406,
+        414,
+        422
+      ],
+      "input_rgb_sha256": [
+        "de7ce4680c89e0fa2485d06acdc443b661c753aca195b8399124c19645d78c90",
+        "7d940acb1976c63e9a00a1509384d295974fa3436e267a2359ffb54e2556b1e3",
+        "eb4887dffecedb486ca0aeb27ae58e25a1671509beaa3b22205bda1f761fb49f"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 28,
+      "segment_index": 7,
+      "split": "validation",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 229,
+      "elapsed_seconds": 9.685890299995663,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-028-segment-0007/raw.json",
+      "raw_record_sha256": "ed6ed4b987d7ba15d1973e57c76dee3c59d9fa90e733962697368b0af14fb305",
+      "source_frame_ids": [
+        219,
+        226,
+        234
+      ],
+      "input_rgb_sha256": [
+        "4415d8836822af4a2ba0a17bdc13c9e720fc41ce964d87cc89745e1875955da4",
+        "ecf7f53ae84c8491a1ac25206bb79e085e34b9252309f69cbe8ddc3a3d0df78f",
+        "aaf9330fd9200ae0cce5a5f286031d17e7925fe9c4a9140ae2412f6e8a3ac0a4"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 28,
+      "segment_index": 30,
+      "split": "validation",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 230,
+      "elapsed_seconds": 9.310141900001327,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-028-segment-0030/raw.json",
+      "raw_record_sha256": "7a8cb5e618e6fb38ce4d14d6f94aa8d25244dd9af5eedc2acd80dab5fd24c33f",
+      "source_frame_ids": [
+        914,
+        921,
+        928
+      ],
+      "input_rgb_sha256": [
+        "c378cc5af8bd65ac47b68296f12bdc826b7f21defe27f7fbbcd06edec4e96782",
+        "bd4fe2af447548b1db94425013bd2e4c564e3723adb554b5e956c2de158b439a",
+        "873e54674d6f8530a8011e45b330c1763e7d6fcb80713f823e7a60d4988e2e9a"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 29,
+      "segment_index": 20,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 231,
+      "elapsed_seconds": 9.414216500008479,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-029-segment-0020/raw.json",
+      "raw_record_sha256": "d8cf5ff23c1aa77f47bcb8282ee242ae8a525a2cf74fba6d14e84790de0c50b1",
+      "source_frame_ids": [
+        659,
+        665,
+        672
+      ],
+      "input_rgb_sha256": [
+        "4b677d0add494db14338a099f7e13e3b16546b39f2efe1d1360c39a36919dc5d",
+        "f7d1b594e7fa29935592378e39a20e2ebb1c35bbb0ca94817fc8415ebed70f68",
+        "ddb112345a58d70fd9259073becd9a886df83f6bcb25e7183d4c4db04ef43c0e"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 29,
+      "segment_index": 26,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 230,
+      "elapsed_seconds": 9.423376999999164,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-029-segment-0026/raw.json",
+      "raw_record_sha256": "4b22c89dc1f94a970c8e4511274175d2fc31ce434b151689cacfc31d81624ee0",
+      "source_frame_ids": [
+        789,
+        802,
+        815
+      ],
+      "input_rgb_sha256": [
+        "63d6a78b29a09c3aa2a0e8e160fcd9b31cff243c8839198ed5c6be409e0f61ad",
+        "de7eefe19d21eddd7a8b5b6a427101f38b70ef2c0b5b17a21090025499ac95cc",
+        "d76381771f375c95c9c4639b0716a36cb02b96359f3c63a12a758117991e99c9"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 30,
+      "segment_index": 5,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 228,
+      "elapsed_seconds": 9.262968299997738,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-030-segment-0005/raw.json",
+      "raw_record_sha256": "4c26bfae7a021a2b55232090725271c1d68a2603d7a82134137f9d6cf744569d",
+      "source_frame_ids": [
+        82,
+        143,
+        205
+      ],
+      "input_rgb_sha256": [
+        "97768196558fe30541269bbc2a41f67859bda7c374fdfdf8bfc612262b0049a7",
+        "753790060f610b5d8977bd338f1999fbf2223b8d8590e8045a96e91c3dfa6519",
+        "ad45aa7f608a048b472cccc96989b38bf902417b05c820594dae15d8017e4d03"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 30,
+      "segment_index": 22,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 228,
+      "elapsed_seconds": 9.73585379999713,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-030-segment-0022/raw.json",
+      "raw_record_sha256": "3efdfe6eb11d058a89e8871f5da637c50a5afd9dac1283b802ce131e4375e623",
+      "source_frame_ids": [
+        733,
+        739,
+        746
+      ],
+      "input_rgb_sha256": [
+        "e17a0c3784fb649cb347331d7df04b5813c11c657f9d2e3fab3a2f14ef59d19a",
+        "9c913dd3e3e0017eb09a556b576d067d210136689aca548ae677c64b672d9d8b",
+        "dc8c9b2ef5b38278ab773f35e9f525a804a62e8826e6a13a7faa4b7beaa24106"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 31,
+      "segment_index": 5,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 226,
+      "elapsed_seconds": 9.283154799981276,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-031-segment-0005/raw.json",
+      "raw_record_sha256": "6ddf95ecefe131f8b8deab8de9667e161acf9801f88e012400d02f7976082e6c",
+      "source_frame_ids": [
+        84,
+        130,
+        176
+      ],
+      "input_rgb_sha256": [
+        "c301387550e15d516e6c0872e69a61512a41747cac3a2432dbab2ad892d96da9",
+        "869c6fc76fcc979254909b5131af2f52978878bb2e3620bb4850f7d1390971cb",
+        "12e8e5741f08569433f77c2307522fc39d7f6bf611040eae41c4f991d029deec"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 31,
+      "segment_index": 25,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 230,
+      "elapsed_seconds": 9.611355599976378,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-031-segment-0025/raw.json",
+      "raw_record_sha256": "06b69d869cced8ea827cb4b152592b919d1c10e6c2678ade24efe33a406e8571",
+      "source_frame_ids": [
+        769,
+        790,
+        812
+      ],
+      "input_rgb_sha256": [
+        "53e0a34e1d7955d15209426c8b030db44fd2f0889c2b229fb7ebffdf0f7a6429",
+        "4903ffa1a75af7aae03c9176be78d10c475c2af1aea62d7c5cf5a7892bdf59c3",
+        "b25d13f961c715ad6ffb9944698799658176deeec727314bcc330d6fd574f8fe"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 32,
+      "segment_index": 24,
+      "split": "test",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 175,
+      "elapsed_seconds": 7.170601899997564,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-032-segment-0024/raw.json",
+      "raw_record_sha256": "6be4aaeffc1052d6609c5e2ee23586a83f2bd92f2667636bf88db0d09560e98a",
+      "source_frame_ids": [
+        795,
+        803,
+        812
+      ],
+      "input_rgb_sha256": [
+        "bf650a5d3bb60a28394f134d5f7932fed7ec4239e0ff645aacb481a04cc15e17",
+        "8201c7184bf5552dbc64d901c47e48071c6dd9be5fa9b59edf30164cfa2f1667",
+        "aa02da6764e5b9812bfe90ff96d8342d78c27c1998e0113eb4f9aaf69fa7f8c0"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 32,
+      "segment_index": 32,
+      "split": "test",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 235,
+      "elapsed_seconds": 10.100499500025762,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-032-segment-0032/raw.json",
+      "raw_record_sha256": "d715c86ca6fc52b588b18944987ddb2ea897b3f185bc1c2edf97203830259f36",
+      "source_frame_ids": [
+        1025,
+        1032,
+        1040
+      ],
+      "input_rgb_sha256": [
+        "4b477d08e4380c9c76a23704b20b3956d67f98ce8e54058f95db7a78f7c26b42",
+        "207aa6ee04ea765632d7694833d17979925dd7026f8b6c95e09612b4d4442d73",
+        "96a34938f89d55f141e15625b48a26c1f87b7caa51516a6ad88416c578a2a79a"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 33,
+      "segment_index": 16,
+      "split": "validation",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 238,
+      "elapsed_seconds": 22.528119299997343,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-033-segment-0016/raw.json",
+      "raw_record_sha256": "4ec5a5fbc092ce7bdde965c1aa68b54cb59cffa729a7b388ae5308c9fff74af3",
+      "source_frame_ids": [
+        575,
+        581,
+        588
+      ],
+      "input_rgb_sha256": [
+        "b51549f7d98b0bfb9dce15fb30b3eb01d70f9a854b2db5297907f48be1f4af7e",
+        "ea0e0aab88eda457ca6cc5990e0d7a22bfd9be3fae313ced8ce9fc443267a4bf",
+        "d0774d445ac91ffb863dcbcd7a31d54f468bc77c686b21068fe66819d5c74add"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 33,
+      "segment_index": 19,
+      "split": "validation",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 232,
+      "elapsed_seconds": 11.976507200015476,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-033-segment-0019/raw.json",
+      "raw_record_sha256": "af751ed385aca94bf438b9d2cc83ef2556f11025c9487e046b15cb824f75e3ab",
+      "source_frame_ids": [
+        643,
+        675,
+        707
+      ],
+      "input_rgb_sha256": [
+        "ef6073c96733e26397ce6c7acf988a77336e6c934d9f553e85362cedf27955f3",
+        "d080bd52d28fff8a0e7e62cace0daaf7cbd224332700009952ef5f3195f45113",
+        "15db8a2cafe80bde63815565171aa67ee9f43fc9525da78be7131fc88ce6b780"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 34,
+      "segment_index": 0,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 222,
+      "elapsed_seconds": 22.576545099989744,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-034-segment-0000/raw.json",
+      "raw_record_sha256": "821df51bd1cfc426bd38fb1ed32999d929732ae08581c6d2b078263e32f9b67f",
+      "source_frame_ids": [
+        0,
+        7,
+        14
+      ],
+      "input_rgb_sha256": [
+        "e934c18d03bab6d1b7f423bdb3369cb143bea0c16857227f3bdb2a40c1eee368",
+        "7c3c0c874141a009e818feadb1a797ab616c91fad539aa9e10d59922d4004690",
+        "e4603c1351512c1270268e91092b2529252fbeb54244deb441623841769b2799"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 34,
+      "segment_index": 12,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 227,
+      "elapsed_seconds": 16.63178009999683,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-034-segment-0012/raw.json",
+      "raw_record_sha256": "dc8af657f45702ca59edd52f09761e00a4a1c40d3d033da6e887e0232c139bf4",
+      "source_frame_ids": [
+        361,
+        379,
+        398
+      ],
+      "input_rgb_sha256": [
+        "a46214e8f0a94c84b9d487cb484762f4710ca80604972176a0f9f2d26611b7b5",
+        "6522fcdff79c37e303f3e9fbee042199240f2cd73a3fe32a056e0095dcd32454",
+        "45980bc2a11feb9b47474a2f7b89533b64150457ba1253520d4930b08746d539"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 35,
+      "segment_index": 10,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 229,
+      "elapsed_seconds": 23.91713190000155,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-035-segment-0010/raw.json",
+      "raw_record_sha256": "4424fa5d911ab6bb49970f25f5c89c6fc7057291955ee7965af8c00a50e84517",
+      "source_frame_ids": [
+        334,
+        375,
+        416
+      ],
+      "input_rgb_sha256": [
+        "d8b1a9a2a98d24fcc531aad82e910c25bf7a26e561d0539e62b32951b3555e23",
+        "953f9ff8057b1c4b0dedd10328463d2ac7afd08cdf2a793f9018442a83b5f9fe",
+        "3819da424e3426f0132e1b05f201be4d336360db2e316ad12dc9d65242d12879"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 35,
+      "segment_index": 20,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 228,
+      "elapsed_seconds": 24.03917730000103,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-035-segment-0020/raw.json",
+      "raw_record_sha256": "a10a6d1703fc4ca1a2053dc21eb8755c5b80d9b5dedeb6b812ceafc71314bb38",
+      "source_frame_ids": [
+        600,
+        606,
+        613
+      ],
+      "input_rgb_sha256": [
+        "9fe6425be941c5c0670f671a0eadd901a486d463e2c72d2a5eb0339668d659de",
+        "b50d417a3c61b5d295e358f2ae41cbd9239fe6e1b43d45498e9593e9f59dde75",
+        "7def0a3fd91dacb3a5c00851ba1a0e71c6df1eef90b3d0eab8bd2f28c8bd5462"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 36,
+      "segment_index": 13,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 239,
+      "elapsed_seconds": 23.38699810000253,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-036-segment-0013/raw.json",
+      "raw_record_sha256": "aeb1de6bbbe1d8bb38c771a1f3b55aadb818393c4cfb4efd33ab96eaa0f3638c",
+      "source_frame_ids": [
+        374,
+        380,
+        387
+      ],
+      "input_rgb_sha256": [
+        "244ca117cc2f6ed559d4b9a64c1b76a0222ebb5076eb83d7a448e2385bf0ca40",
+        "bff9b450296b43fe8d7605264f6df1527e44868bcb9d94f8572d5d051424cdf8",
+        "7e84bb638a9e45e7198316148ab591065f88d272a8db66780b8f9754328d41ed"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 36,
+      "segment_index": 15,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 224,
+      "elapsed_seconds": 22.301846700021997,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-036-segment-0015/raw.json",
+      "raw_record_sha256": "a824fb82aad6ea9505009290485bf6d797fecce84565c2d4bf2e07b1d47e11fc",
+      "source_frame_ids": [
+        403,
+        409,
+        416
+      ],
+      "input_rgb_sha256": [
+        "9f8498f2f54423a7ed3556b50c374286436600fea142179f6548f15af8fb70cb",
+        "94556da8a173b321b8ce3e13ddd1e8752a1ef16bd296509e23231dee9ba85cde",
+        "fd6d673dd3f97c11a0291f8c2dd537c51cb646717e06e41c954bc986f12912a4"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 37,
+      "segment_index": 5,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 239,
+      "elapsed_seconds": 23.094020100019407,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-037-segment-0005/raw.json",
+      "raw_record_sha256": "ff411985b78183c39842e5705a855345f57be851ad98f4f486bfdb52148633c2",
+      "source_frame_ids": [
+        74,
+        81,
+        89
+      ],
+      "input_rgb_sha256": [
+        "40692c4a81f127fe702ab5f6bd1c837bca7bab507b68cd9d56b0f69ed18fa22f",
+        "1e813066c636e8e844b38fa54b19dc628fc059f252a0e69a86376851e9cef644",
+        "7219c762fd2104dfb6bd51f939c183e9d7b746a0cb974cde99f61c5c1c9380df"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 37,
+      "segment_index": 33,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 229,
+      "elapsed_seconds": 22.06987089998438,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-037-segment-0033/raw.json",
+      "raw_record_sha256": "0066b77573541411ca4b8f9f9be5232bbb301b3850c5c582d3e649bd4bd59387",
+      "source_frame_ids": [
+        894,
+        901,
+        909
+      ],
+      "input_rgb_sha256": [
+        "7b6471ee9e4a322d7df78d76661e943b8238acc739255f8968a69ebb92931149",
+        "bf6fc849bc8c3b3d70a84d45b764a4cbca0a200533c61d39827021d3fcc85918",
+        "d2d1f36d5a37aa0205ee90d8815db01c0abfee78e47b5bd6a48c509a585ea781"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 38,
+      "segment_index": 12,
+      "split": "validation",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 230,
+      "elapsed_seconds": 22.220527600002242,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-038-segment-0012/raw.json",
+      "raw_record_sha256": "b6db79732252990976e8c48d9f985279e2aa4b1430a8cf178dda66316de8fb46",
+      "source_frame_ids": [
+        401,
+        407,
+        414
+      ],
+      "input_rgb_sha256": [
+        "e256e7b3b21042df5f301e5a6fc40f075c5e84cd62078ff3c8d57eea971ed614",
+        "1739ec7079e8fec7bed84109e569326a2f392cde8a912188ec497da5b25e98e2",
+        "d25c24eecc70d9f2bf04f35caac2fcccad74a2f251aced213f4f2039cc325fb7"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 38,
+      "segment_index": 21,
+      "split": "validation",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 239,
+      "elapsed_seconds": 23.810810299997684,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-038-segment-0021/raw.json",
+      "raw_record_sha256": "11b03169f4b677e1ee6d2a9a2d532e4da01e5d5b4084e36cae6011c8662b27fa",
+      "source_frame_ids": [
+        720,
+        727,
+        735
+      ],
+      "input_rgb_sha256": [
+        "5c9a2580c3d3e9f6d2267c79b3d77e202e4bcefc5b6e4f971b97b62220f333aa",
+        "d539a8186c1f4429996f09ea650ccec4e910a26834c0d7debdb8cad81f608d40",
+        "d8ad29696d02eec7caaaec4c512c856a2567f19da95e613ae6d0e64f23ae3fae"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 39,
+      "segment_index": 16,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 284,
+      "elapsed_seconds": 28.810303500009468,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-039-segment-0016/raw.json",
+      "raw_record_sha256": "daf5a946c4e0fa5a7cd51703d1aba8fc6502b22a1fd5d8f39a84e6505d62cade",
+      "source_frame_ids": [
+        436,
+        442,
+        449
+      ],
+      "input_rgb_sha256": [
+        "635b5532bb0df9623e91a60edbb68c0dc21f0dbf13a7f8dee5b302e49f202b7b",
+        "ad8dfcbe5a2d38094c1cdf944b4b62f407ac88f0763e4d75ba050110ec936684",
+        "2c05f502de70a6ab9c21b6371ccbd6b4f79f77b0164bce776ec4a643c91b96b1"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 39,
+      "segment_index": 21,
+      "split": "development",
+      "parse_error": null,
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 277,
+      "elapsed_seconds": 28.28731649997644,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": true,
+      "raw_record": "episode-039-segment-0021/raw.json",
+      "raw_record_sha256": "4b667201c402ac29ae8ea9e1f733ccad9e1d30bccbea7f7b158f221e68c2d0d2",
+      "source_frame_ids": [
+        585,
+        595,
+        605
+      ],
+      "input_rgb_sha256": [
+        "b9639458973657bba79f0c7bec1ce5ed1a38a1019113e7e06d0747401aeb1411",
+        "14c4af21ca6eba8bed223b11a4d597b148809fe2092a058e047f2a4d08c733d5",
+        "a8c7e204a5ed3d416bc1532cdc649f608a9a0aeeff3d7716d78ae4f89706a64f"
+      ],
+      "signal_consistency": {
+        "model_format_status": "valid",
+        "model_segments": 2,
+        "checks": [
+          {
+            "segment": 0,
+            "status": "not_evaluable",
+            "reason": "absolute gripper state/contact not calibrated or interval empty"
+          },
+          {
+            "segment": 1,
+            "status": "not_evaluable",
+            "reason": "absolute gripper state/contact not calibrated or interval empty"
+          }
+        ],
+        "counts": {
+          "not_evaluable": 2
+        },
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 40,
+      "segment_index": 7,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 242,
+      "elapsed_seconds": 23.489296400017338,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-040-segment-0007/raw.json",
+      "raw_record_sha256": "c4cd43ec5d8ad4fbd2bb01f4c641e0d7e223e04db4b97340d2dcd0442f59a063",
+      "source_frame_ids": [
+        218,
+        225,
+        232
+      ],
+      "input_rgb_sha256": [
+        "4762784f9407524e9acae41663f82ff82c8d36b74616bb40d652d9f32071b6db",
+        "ecb9ed81f2ca148999f8dc11285e871aa8fdcba63696cf40a4a6b806b220fa81",
+        "6b259f33a0ed4de60ada7bccd92597dc1af09219d63f05a8ff495ba3ee5d5634"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 40,
+      "segment_index": 23,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 228,
+      "elapsed_seconds": 23.22303880000254,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-040-segment-0023/raw.json",
+      "raw_record_sha256": "a882cfcd2c07c1e3371c38c2bcf898cff757d817fe0c091116dd346471235b2a",
+      "source_frame_ids": [
+        707,
+        715,
+        724
+      ],
+      "input_rgb_sha256": [
+        "7301a110ccbec225b2b666d33362850086e45281da75b51b90ee4c883521c27a",
+        "f644e26ee99e9e0f151d2e00b3d845560ba7e040e38e526a0058d28e7a608b25",
+        "c344d8389397dc7ea848b62a177ff18be0dc79fa2eb9b8ad747e73f1c634602b"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 41,
+      "segment_index": 8,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 240,
+      "elapsed_seconds": 27.899460699991323,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-041-segment-0008/raw.json",
+      "raw_record_sha256": "dc5ed2666c65aa5948dbe19c3df2fef1cab57a355bbffb65e8e7cd63bbe7bac2",
+      "source_frame_ids": [
+        241,
+        247,
+        254
+      ],
+      "input_rgb_sha256": [
+        "c56bd1886c22e541044d3c928a2e137dc30b247a8c5b20cb8f4b15e430455d35",
+        "75c49be907a2b53d334350fff33747f2babf13adeb67f0dac92ec49796f8b925",
+        "4ff9805601413b1d46ce63c93527289cf252c3f82c83aca8358ba3537bffe011"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 41,
+      "segment_index": 22,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 174,
+      "elapsed_seconds": 17.055861000000732,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-041-segment-0022/raw.json",
+      "raw_record_sha256": "6a3bc7016b59b0eeaef2f1ea8cb5d50d1f4afdb1e8a40b9700db7d008c373a92",
+      "source_frame_ids": [
+        821,
+        827,
+        834
+      ],
+      "input_rgb_sha256": [
+        "2c5b9ee3fc33e1f6d0fe471a8fe3e3625d94c83aca46dbb3fd50c803c5e4eff5",
+        "7016c32db353edca2289e354a01ad99de925a8304c81d595e20cea5987ca250a",
+        "7fb93c9a0929ac8af068180397a02e444e2f6a357ee1bc4540d174ca97d4f1cf"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 42,
+      "segment_index": 20,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 234,
+      "elapsed_seconds": 22.86793239999679,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-042-segment-0020/raw.json",
+      "raw_record_sha256": "381dcf771fdbf12dae3677435ec8f2f095d2c61f3c6dea32cd7bbdaeeea68503",
+      "source_frame_ids": [
+        603,
+        624,
+        646
+      ],
+      "input_rgb_sha256": [
+        "4b4ef79e6224f05081a901d87ee65d2fe10ed347ec0f53ea511fd2d13407d3ff",
+        "398470fc500bd7ca558a5d8c49b8eea139a180e22cde45f41a7c3b361ed56244",
+        "096b0b0c26e3903b631de01d0f4c3a94fd7bcd9454eed28484271460f303b839"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 42,
+      "segment_index": 30,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 234,
+      "elapsed_seconds": 22.443937800009735,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-042-segment-0030/raw.json",
+      "raw_record_sha256": "399fb59a784a2cfe187818c5680c0f7ab2283b5418fa69e3b936c921bce86144",
+      "source_frame_ids": [
+        881,
+        889,
+        898
+      ],
+      "input_rgb_sha256": [
+        "68dd96d126389d8f07295efb652bd40a23c39394fec074f6bef0871b6d3e8ece",
+        "0aed189d0e8af40983575d9b940f495bd3c5ebb4965afae97b932b32426f4f5f",
+        "3b15dee0b4213256766e2991dc81112d3779a20fcc50181ba773d121f9efc12b"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 43,
+      "segment_index": 5,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 229,
+      "elapsed_seconds": 24.136029999994207,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-043-segment-0005/raw.json",
+      "raw_record_sha256": "97323db62489f428c06c9e2b37bc485681a7f9791bb71fdc58adb7172968310d",
+      "source_frame_ids": [
+        78,
+        148,
+        219
+      ],
+      "input_rgb_sha256": [
+        "4d9b6c6e1b92f016d0e955545b7ef23dc30d11f76894b2000ee8e0021961e2b8",
+        "2c9500c38b0b47c470ac2e64ef4f044ea9e129ff50f5d21a178bd4b08b695b9e",
+        "86f6975b0f640bfba173edb4cb58b2b181a7a7235ff55052ac06bfea170d592f"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 43,
+      "segment_index": 32,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 234,
+      "elapsed_seconds": 24.907310200011125,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-043-segment-0032/raw.json",
+      "raw_record_sha256": "60a4001a92f331a7554e45d10cd7de605c50764233e0965d5cca425c1c4ab1c1",
+      "source_frame_ids": [
+        1061,
+        1069,
+        1078
+      ],
+      "input_rgb_sha256": [
+        "cb8433dbc019c3ed85069e7e01cbe05cdeb305e5c047872ebab1925405a60690",
+        "7100deed42399231e71202702002759f0d39bda3a1dc48610dda54fb480c607c",
+        "1bd1efb8e4340b7c4e7edd47a3efaa9f4ea171137097adb80debe64c41645546"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 44,
+      "segment_index": 19,
+      "split": "test",
+      "parse_error": null,
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 273,
+      "elapsed_seconds": 28.333579300000565,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": true,
+      "raw_record": "episode-044-segment-0019/raw.json",
+      "raw_record_sha256": "77942a573b9ae6ee2132f2f64bffe0e6dbde2d0b7a0a7810ccc847ca5db1636f",
+      "source_frame_ids": [
+        621,
+        648,
+        676
+      ],
+      "input_rgb_sha256": [
+        "4478d7efca907a0c233cfec0c52ce51c3f452952ffb7f10795e51d035ad57524",
+        "0a05904b47c0d58ad59423f12168b25d2b9bd6bf23777546640030ce45a239ff",
+        "73757ceeb1b20866a7798b64951128a913e7fadbc100a17b4135e1ab3c469ba3"
+      ],
+      "signal_consistency": {
+        "model_format_status": "valid",
+        "model_segments": 2,
+        "checks": [
+          {
+            "segment": 0,
+            "status": "not_evaluable",
+            "reason": "absolute gripper state/contact not calibrated or interval empty"
+          },
+          {
+            "segment": 1,
+            "status": "not_evaluable",
+            "reason": "absolute gripper state/contact not calibrated or interval empty"
+          }
+        ],
+        "counts": {
+          "not_evaluable": 2
+        },
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 44,
+      "segment_index": 32,
+      "split": "test",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 228,
+      "elapsed_seconds": 23.681037600006675,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-044-segment-0032/raw.json",
+      "raw_record_sha256": "e0d74bd1900e127b606dc04bb0318099b6fe9b988cee29116eba592e4f638283",
+      "source_frame_ids": [
+        999,
+        1007,
+        1015
+      ],
+      "input_rgb_sha256": [
+        "58503bb74168b04ecb68cc9a471bea60364d406f8da419f9fc9ce3ed383ebea0",
+        "8e0a01564b123b6cda9ced6f3158df33aa93c8e573bdb3766f0ab4aaae42a339",
+        "926b1b5a2f595950fe75faa9eb0ad7629c21a8bde73e46e8f177f2e0de35869e"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 45,
+      "segment_index": 11,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 228,
+      "elapsed_seconds": 23.483154900022782,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-045-segment-0011/raw.json",
+      "raw_record_sha256": "7e5c4ebb78beee34d6f7cd5970146b40dadf16879013ca3684fbd9b4028553fa",
+      "source_frame_ids": [
+        276,
+        323,
+        370
+      ],
+      "input_rgb_sha256": [
+        "e82cc5b7a8a04adacd3d3c5bda64b7a77f5c4a6faeeed86c200165028affa2f5",
+        "960f6fe93b867e6cc572e722a94c1103f6b5ea88d240b7a25b20b9097fd82bfe",
+        "b897459d1fb1b427545ca42049fd58781f21b1e77b18699ad71857436d578495"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 45,
+      "segment_index": 26,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 229,
+      "elapsed_seconds": 21.8330985000066,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-045-segment-0026/raw.json",
+      "raw_record_sha256": "36fcea2ba2b28105741b72741df7147a5a91b5fd15ab0237cd4f3f5632c92a2e",
+      "source_frame_ids": [
+        722,
+        731,
+        740
+      ],
+      "input_rgb_sha256": [
+        "9f7ceba9fab55260a63d06d35874f809a7d68936296823b308bc725135e3f482",
+        "fab8e090535af6ef11820b200f340573b99bd46546b05b131e11213c335a8aaf",
+        "05cda7118024100f5a969380cdcadf92db73695a4b48efc280734134259fcf75"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 46,
+      "segment_index": 21,
+      "split": "validation",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 228,
+      "elapsed_seconds": 22.82627109999885,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-046-segment-0021/raw.json",
+      "raw_record_sha256": "5406a7c3d04c54f7cb32f8194ff4ca41b9bf381984729d556bb89466d2e94c43",
+      "source_frame_ids": [
+        601,
+        607,
+        614
+      ],
+      "input_rgb_sha256": [
+        "d0534b0d0983e85a6ba58bef21bb0065bedf474470cc6d417b4907e4acc640db",
+        "ec2db1d949a649ce24156d12a1a585fc116bc81151c9286faf4dcc9e69de9a6b",
+        "fca448b2bb980270749558e80479e2564df9545c02f4c376c4a8c8e1518e4aec"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 46,
+      "segment_index": 39,
+      "split": "validation",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 228,
+      "elapsed_seconds": 23.678911900002277,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-046-segment-0039/raw.json",
+      "raw_record_sha256": "5c460bc55d930e31993f6c4c92d68f26fc6bd3674fd233d1322df3eb220cd2ac",
+      "source_frame_ids": [
+        1061,
+        1072,
+        1084
+      ],
+      "input_rgb_sha256": [
+        "c021cbb82542fb02fa53c40d8671479f66e80e2e30a692ed84c06ecfc007195f",
+        "dac2006369ceb15c93808b9df3f7073e8a141c58d3d96d8f06a8a5160aadda06",
+        "f2b5de4c51743a17532232ed05ab85a7854e05978bb76b066b3573bf01638995"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 47,
+      "segment_index": 14,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 175,
+      "elapsed_seconds": 18.51450200000545,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-047-segment-0014/raw.json",
+      "raw_record_sha256": "dc48dbe6fab03cea832715f8f621c0ea51b4918094e1ee23d114598b00d94685",
+      "source_frame_ids": [
+        418,
+        424,
+        431
+      ],
+      "input_rgb_sha256": [
+        "e3f11195acbcd09451b5b86a685d86fa0da9a9199b0f2fafe95d0f14afd646a7",
+        "ad2e69538664204a2757cdc1392174430593fef88c7e6408e9da30d4f12d83eb",
+        "e5bd386b75a44412dc56301403d18d4fca01145db05bdc98602a7886e9983f2c"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 47,
+      "segment_index": 18,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 234,
+      "elapsed_seconds": 24.009569099987857,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-047-segment-0018/raw.json",
+      "raw_record_sha256": "ca384461fd4dc8b98c93e80272dca10f9dd93ffed091a1b246ce11de0f6b2b0e",
+      "source_frame_ids": [
+        526,
+        542,
+        558
+      ],
+      "input_rgb_sha256": [
+        "427bc43f5f5253f5a3e32181600d10f46f29340ece9006f369c48286bce6c129",
+        "66c8352090327632ef86c510765753d53372c8462e064a18539f5e210d447729",
+        "20f177ce01c7780987f84510c2a3ef8ab9f961c8b13eb1b7b5ae20f5cc77e3f1"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 48,
+      "segment_index": 7,
+      "split": "validation",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 175,
+      "elapsed_seconds": 17.592655699991155,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-048-segment-0007/raw.json",
+      "raw_record_sha256": "f7dbb1bba9d838a5774c237dd216412f8045e203f0cc42d0f0cb8563310eb5eb",
+      "source_frame_ids": [
+        230,
+        246,
+        263
+      ],
+      "input_rgb_sha256": [
+        "b8b24e81c17a3c88aacd3ef09fbbd158e7f6f15d2510e7495dc1a6c8d86135e6",
+        "c744ec818e263cd97abf264cd6bcc59dffcccdf23956565892c6ea639a320bca",
+        "d8f0962342e744815c0684bbdad5bce96003ef7258906ab41809795d3ad7d22d"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 48,
+      "segment_index": 35,
+      "split": "validation",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 234,
+      "elapsed_seconds": 23.792717800009996,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-048-segment-0035/raw.json",
+      "raw_record_sha256": "4f6d15a2cb23dd96407bf53c970b9674011fce0d89385e9a8f5e34f453fea5af",
+      "source_frame_ids": [
+        1044,
+        1050,
+        1057
+      ],
+      "input_rgb_sha256": [
+        "b21601ff19296fc048766f882f10b4d8e6df4f529b75d34dd2bd1140eb33c328",
+        "77346e190535cf3c0d09ffafdf4eae25b5bcdee443eeb48c44b7a73f2cc1abd9",
+        "5b7c02a7393f75f3f8b988d505ad69cc9ffd4b8afdd43c7c3ce2cd7c65825df1"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 49,
+      "segment_index": 8,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1131,
+      "output_tokens": 175,
+      "elapsed_seconds": 17.929671399993822,
+      "peak_gpu_allocated_bytes": 7959578624,
+      "valid_strict_json": false,
+      "raw_record": "episode-049-segment-0008/raw.json",
+      "raw_record_sha256": "ebe20e0b21d5722b85319e5e2e0d9cc50d90fac586e628764c193b5d653b4d33",
+      "source_frame_ids": [
+        234,
+        241,
+        248
+      ],
+      "input_rgb_sha256": [
+        "7e4e660ec14d3088fb3422c34d35a7c194ca73f74318772e0a55def036eb6c03",
+        "9e08ef15832c544150a186c6eee7870c53f5debd95cdc647074a8ea13853d641",
+        "b0276afc0ca34edcf2ff3d0f8f5647dc97b36d921fbeb23c976a62e5bff4bbd9"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    },
+    {
+      "episode_id": 49,
+      "segment_index": 22,
+      "split": "development",
+      "parse_error": "ValueError",
+      "finish_reason": "eos",
+      "input_tokens": 1134,
+      "output_tokens": 238,
+      "elapsed_seconds": 23.710398800001713,
+      "peak_gpu_allocated_bytes": 7960818688,
+      "valid_strict_json": false,
+      "raw_record": "episode-049-segment-0022/raw.json",
+      "raw_record_sha256": "ffa897f42340c24935e5795288ad95c7893d34fcdf2bd0958c6d0d8c07f42986",
+      "source_frame_ids": [
+        585,
+        607,
+        629
+      ],
+      "input_rgb_sha256": [
+        "05a38486e55bca18c4813ae0e80c1b526722b320824278729f391b8033357f2c",
+        "210d87ac384231cda362fa5b67fdf83bb41a0dfad54dfdbf6c3f5486132b28c1",
+        "6c378ff481c8ff65b448c43fbe0363c6f95dafb99052a46833717ee364940c3c"
+      ],
+      "signal_consistency": {
+        "model_format_status": "format_failed_not_evaluable",
+        "model_segments": 0,
+        "checks": [],
+        "counts": {},
+        "physical_open_closed_or_contact_truth": null,
+        "threshold_native_units": 0.1
+      }
+    }
+  ],
+  "valid_strict_json": 4,
+  "new_model_calls": 100,
+  "recovered_calls": 0,
+  "recovery": {
+    "completed_units": []
+  },
+  "signal_consistency_denominators": {
+    "all_model_calls": 100,
+    "format_failed_calls": 96,
+    "valid_calls_without_model_segments": 0,
+    "valid_model_segments": 8,
+    "status_counts": {
+      "not_evaluable": 8
+    },
+    "physical_open_closed_or_contact_truth": null
+  },
+  "models": {
+    "assets": {
+      "repo_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "license": "qwen-research-non-commercial",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size_bytes": 7387,
+          "sha256": "b5c0e5cf74cf51af1ecbc4af597cfcd13fd9925611838884a681070838a14a50"
+        },
+        {
+          "path": "README.md",
+          "size_bytes": 18276,
+          "sha256": "0b6da5a154b923da4dc66e416140c9b7f235f9b08fbbcc27fd9df7b586e3150d"
+        },
+        {
+          "path": "chat_template.json",
+          "size_bytes": 1050,
+          "sha256": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96"
+        },
+        {
+          "path": "config.json",
+          "size_bytes": 1373,
+          "sha256": "7ed3eed5be6924cc800e8a5e53fc405c1aab1aaf36bad65c33403b36c56827f5"
+        },
+        {
+          "path": "generation_config.json",
+          "size_bytes": 216,
+          "sha256": "533f191cc257b7de37a4fccd0a7a1706d75e1aa660f93efaa54e5a2a9f9aace9"
+        },
+        {
+          "path": "merges.txt",
+          "size_bytes": 1671839,
+          "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+        },
+        {
+          "path": "model-00001-of-00002.safetensors",
+          "size_bytes": 3982649232,
+          "sha256": "41a8895c164b4d32bae6b302f4603fcbc1797f32dafa45c7e9bcda23c6755df8"
+        },
+        {
+          "path": "model-00002-of-00002.safetensors",
+          "size_bytes": 3526688744,
+          "sha256": "365531ff8752420e89dee707b79d021fb2d6e25abafe486f080555a4fe6972e4"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size_bytes": 65448,
+          "sha256": "c7dd78a4c6bea60b51332f1baf37b8f8124ecab2c35395a29a29825bf2619768"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size_bytes": 350,
+          "sha256": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0"
+        },
+        {
+          "path": "tokenizer.json",
+          "size_bytes": 7031645,
+          "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size_bytes": 5702,
+          "sha256": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56"
+        },
+        {
+          "path": "vocab.json",
+          "size_bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        }
+      ]
+    },
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "device": "cuda",
+    "dtype": "torch.bfloat16",
+    "attention": [
+      "eager"
+    ],
+    "threads": 1,
+    "seed": 20261211,
+    "deterministic_algorithms": true,
+    "max_new_tokens": 640,
+    "max_pixels_per_frame": 200704,
+    "do_sample": false,
+    "gpu_name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "load_info_counts": {
+      "missing_keys": 0,
+      "unexpected_keys": 0,
+      "mismatched_keys": 0,
+      "error_msgs": 0
+    },
+    "input_protocol": "2..3 unique source boundary images per selected signal segment with actual episode timestamps; no full-video claim",
+    "license_scope": "noncommercial research and evaluation"
+  },
+  "unselected_status": "not annotated by this VLM run",
+  "human_review": "pending",
+  "semantic_action_boundary_accuracy": null,
+  "scope": "frozen maximum two signal-derived segments per each of fifty episodes",
+  "limitations": [
+    "Signal boundaries and model actions are candidates, not independent semantic truth.",
+    "Source frame bounds/timestamps are observations; interior end boundary belongs to the next [start,end) segment.",
+    "Raw malformed/truncated outputs are retained without repair or success-based retry."
+  ]
+}
